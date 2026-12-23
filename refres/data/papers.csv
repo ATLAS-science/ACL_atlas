@@ -13,3 +13,5 @@ edition,year,kind,title,people,session,track,programme
 1,2004,paper,Ellipsis Resolution by Controlled Default Unification for Multi-modal and Speech Dialog Systems,Michael Streit; HansUlrich Krieger,,,refres2004.txt
 1,2004,paper,An Algorithm for Resolving Individual and Abstract Anaphora in Danish Texts and Dialogues,Costanza Navarretta,,,refres2004.txt
 1,2004,paper,Topic Identification in Chinese Based on Centering Model,Ching-Long Yeh; Yi-Chun Chen,,,refres2004.txt
+1,2004,session,Organizers,,,,refres2004.txt
+1,2004,talk,Organizing committee,Sanda M. Harabagiu (organizer); David Farwell (organizer),Organizers,,refres2004.txt

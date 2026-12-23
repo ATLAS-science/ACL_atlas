@@ -1,0 +1,167 @@
+{
+ "year": 1996,
+ "source": "https://aclanthology.org/P96-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Using Eye Movements to Study Spoken Language Comprehension: Evidence for Incremental Interpretation",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Head Automata and Bilingual Tiling: Translation with Minimal Representations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Presidential Address",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Presidential Address",
+     "authors": [
+      "Oliviero Stock {Oliviero Stock Dblpsxolivierostock}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: NLP for Health Care Applications",
+     "authors": [
+      "Alison Cawsey {Alison Cawsey Dblpgaxcai}",
+      "Lawrence Fagan {Lawrence M. Fagan Dblpbdxcdde}",
+      "Bonnie Webber {Bonnie Webber Dblpjfxehdd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Bilingual Word Alignment and Lexicon Construction",
+     "authors": [
+      "Ido Dagan {Ido Dagan Dblpjfxcie}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Machine Translation",
+     "authors": [
+      "Eduard H. Hovy {Eduard Hovy Dblpehxcefe}",
+      "Kevin Knight {Kevin Knight Dblphhxbgba}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Lexical Semantics: Where Linguistics Meets the Real World",
+     "authors": [
+      "Alex Lascarides {Alex Lascarides Dblpbexbgdf}",
+      "Ann Copestake {Ann Copestake Dblphdxfiab}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Student Session",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generating an LTAG out of a Principle-based Hierarchical Representation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Parsed Corpora for Structural Disambiguation in the TRAINS Domain",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Subdeletion in Verb Phrase Ellipsis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Textual Clues to Improve Metaphor Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Reversing the Generation Process in Optimality Theory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Synopsis of Learning to Recognize Names Across Languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Application of WordNet to Prepositional Attachment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Testing the Syntax of Punctuation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Terminological Knowledge Representation Languages to Manage Linguistic Resources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transitivity and Foregrounding in News Articles: Experiments in Information Retrieval and Automatic Summarising",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Selection of the Most Probable Dependency Structure in Japanese Using Mutual Information",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Chart Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incremental Parser Generation for Tree Adjoining Grammars",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Processing Complex Sentences in the Centering Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maximizing Top-down Constraints for Unification-based Systems",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbdxcdde": "13/2334",
+  "Dblpbexbgdf": "14/1635",
+  "Dblpehxcefe": "47/2454",
+  "Dblpgaxcai": "60/208",
+  "Dblphdxfiab": "73/5801",
+  "Dblphhxbgba": "77/1610",
+  "Dblpjfxcie": "95/284",
+  "Dblpjfxehdd": "95/4733",
+  "Dblpsxolivierostock": "s/OlivieroStock"
+ }
+}

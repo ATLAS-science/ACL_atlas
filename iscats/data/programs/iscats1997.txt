@@ -1,5 +1,5 @@
 # Scalable Summarization 1997, held with ACL 1997
-# source: https://aclanthology.org/volumes/W97-7/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W97-07/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 Summarising: Where are we now? Where should we go? | Karen Sparck Jones {Karen Sparck Jones Dblpjxkarensparckjones}
 Salience-based Content Characterisation of Text Documents | Branimir Boguraev {Branimir Boguraev Dblpagxcibd}; Christopher Kennedy {Christopher Kennedy Dblpafxdbgd}

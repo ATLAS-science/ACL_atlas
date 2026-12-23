@@ -15,7 +15,7 @@
    "year": 1997,
    "dates": "July 7-12, 1997",
    "place": "Madrid, Spain",
-   "web": "https://aclanthology.org/volumes/W97-4/",
+   "web": "https://aclanthology.org/volumes/W97-04/",
    "programme": true,
    "host": "acl"
   }
@@ -27,6 +27,18 @@
    "aliases": [],
    "dblp": [
     "54/9"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:manny-rayner-dblpaaxbghf",
+   "name": "Manny Rayner",
+   "aliases": [],
+   "dblp": [
+    "00/1675"
    ],
    "orcid": "",
    "affiliations": [],
@@ -418,18 +430,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:manny-rayner-dblpaaxbghf",
-   "name": "Manny Rayner",
-   "aliases": [],
-   "dblp": [
-    "00/1675"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:mark-seligman-dblpihxcigj",
    "name": "Mark Seligman",
    "aliases": [],
@@ -582,6 +582,54 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:doug-arnold-dblphbxcajf",
+   "name": "Doug Arnold",
+   "aliases": [],
+   "dblp": [
+    "71/2095"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:harold-l-somers-dblpbhxbfhg",
+   "name": "Harold L. Somers",
+   "aliases": [],
+   "dblp": [
+    "17/1576"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:steven-krauwer-dblpjjxdhbj",
+   "name": "Steven Krauwer",
+   "aliases": [],
+   "dblp": [
+    "99/3719"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:walter-kasper-dblphgxegij",
+   "name": "Walter Kasper",
+   "aliases": [],
+   "dblp": [
+    "76/4689"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -928,6 +976,50 @@
     {
      "id": "name:jean-luc-cochard-dblphdxfdba",
      "as_printed": "Jean-Luc Cochard"
+    }
+   ]
+  },
+  {
+   "id": "slt971997:015",
+   "edition": 1,
+   "year": 1997,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "slt971997:016",
+   "edition": 1,
+   "year": 1997,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:steven-krauwer-dblpjjxdhbj",
+     "as_printed": "Steven Krauwer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:doug-arnold-dblphbxcajf",
+     "as_printed": "Doug Arnold",
+     "role": "organizer"
+    },
+    {
+     "id": "name:walter-kasper-dblphgxegij",
+     "as_printed": "Walter Kasper",
+     "role": "organizer"
+    },
+    {
+     "id": "name:manny-rayner-dblpaaxbghf",
+     "as_printed": "Manny Rayner",
+     "role": "organizer"
+    },
+    {
+     "id": "name:harold-l-somers-dblpbhxbfhg",
+     "as_printed": "Harold L. Somers",
+     "role": "organizer"
     }
    ]
   }

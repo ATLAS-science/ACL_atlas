@@ -1,7 +1,6 @@
 # Dependency Grammars 1998, held with ACL 1998
-# source: https://aclanthology.org/volumes/W98-5/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W98-05/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Towards an implementable dependency grammar | Timo Järvinen {Timo Järvinen Dblpaixehgj}; Pasi Tapanainen {Pasi Tapanainen Dblpijxcefg}
 Unit Coordination and Gapping in Dependency Theory | Vincenzo Lombardo Leonardo Lesmo
 Two Useful Measures of Word Order Complexity | Tomas Holan {Tomas Holan Dblpbaxdbed}; Vladislav Kubon {Vladislav Kubon Dblpchxbhje}; Karel Oliva {Karel Oliva Dblpiexebic}; Martin Platek {Martin Platek Dblpbgxgbd}
@@ -15,3 +14,5 @@ A Case Study in Implementing Dependency-Based Grammars | Marie Bourdon; Lyne Da 
 Parsing with Dependency Relations and Robust Parsing | Jacques Courtin {Jacques Courtin Dblpifxeda}; Damien Genthial {Damien Genthial Dblpjdxbhfi}
 Complements and Adjuncts in Dependency Grammar Parsing Emulated by a Constrained Context-Free Grammar | Tom B.Y. Lai {Tom B.Y. Lai Dblphdxegc}; Changning Huang {Changning Huang Dblpfdxeaib}
 An Annotated Corpus in Japanese Using Tesniere’s Structural Syntax | Yves Lepage {Yves Lepage Dblpfbxbda}; Shin-Ichi Ando {Shin-Ichi Ando Dblpgexbggf}; Susumu Akamine {Susumu Akamine Dblphhxfefh}; Hitoshi Iida {Hitoshi Iida Dblpebxfegf}
+@session Organizers |
+@talk Organizing committee | Sylvain Kahane {Sylvain Kahane Dblpecxbcce} [organizer]; Alain Polguère {Alain Polguère Dblphjxbigg} [organizer]

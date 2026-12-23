@@ -1,5 +1,5 @@
 # SIGLEX 99 1999, held with ACL 1999
-# source: https://aclanthology.org/volumes/W99-5/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W99-05/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # GAP: the ACL Anthology does not name the organizers.
 WordNet 2 - A Morphologically and Semantically Enhanced Resource | Sanda M. Harabagiu {Sanda M. Harabagiu Dblpfbxdief}; George A. Miller {George A. Miller Dblpbixdfdd}; Dan I. Moldovan {Dan I. Moldovan Dblpmxdanimoldovan}

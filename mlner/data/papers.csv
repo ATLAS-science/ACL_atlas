@@ -8,3 +8,5 @@ edition,year,kind,title,people,session,track,programme
 1,2003,paper,Multilingual Resources for Entity Extraction,Stephanie Strassel; Alexis Mitchell,,,mlner2003.txt
 1,2003,paper,Transliteration of Proper Names in Cross-Lingual Information Retrieval,Paola Virga; Sanjeev Khudanpur,,,mlner2003.txt
 1,2003,paper,Chinese Named Entity Recognition Combining Statistical Model wih Human Knowledge,Youzheng Wu; Jun Zhao; Bo Xu,,,mlner2003.txt
+1,2003,session,Organizers,,,,mlner2003.txt
+1,2003,talk,Organizing committee,Kevin Humphreys (organizer); Mari Broman Olsen (organizer); Joseph Pentheroudakis (organizer); Robert Stumberger (organizer); Hajime Wada (organizer),Organizers,,mlner2003.txt

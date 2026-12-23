@@ -34,6 +34,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:thierry-declerck-dblpafxgbef",
+   "name": "Thierry Declerck",
+   "aliases": [],
+   "dblp": [
+    "05/6145"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:a-meyers-dblpjexhfba",
    "name": "A. Meyers",
    "aliases": [],
@@ -454,18 +466,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:thierry-declerck-dblpafxgbef",
-   "name": "Thierry Declerck",
-   "aliases": [],
-   "dblp": [
-    "05/6145"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:tomaz-erjavec-dblpgjxfbaf",
    "name": "Tomaž Erjavec",
    "aliases": [],
@@ -512,6 +512,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:michael-rosner-dblpbcxgagc",
+   "name": "Michael Rosner",
+   "aliases": [],
+   "dblp": [
+    "12/6062"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:steven-krauwer-dblpjjxdhbj",
+   "name": "Steven Krauwer",
+   "aliases": [],
+   "dblp": [
+    "99/3719"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -828,6 +852,40 @@
     {
      "id": "name:haejoong-lee-dblpegxcged",
      "as_printed": "Haejoong Lee"
+    }
+   ]
+  },
+  {
+   "id": "sharingtools2001:014",
+   "edition": 1,
+   "year": 2001,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "sharingtools2001:015",
+   "edition": 1,
+   "year": 2001,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:thierry-declerck-dblpafxgbef",
+     "as_printed": "Thierry Declerck",
+     "role": "organizer"
+    },
+    {
+     "id": "name:steven-krauwer-dblpjjxdhbj",
+     "as_printed": "Steven Krauwer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:michael-rosner-dblpbcxgagc",
+     "as_printed": "Michael Rosner",
+     "role": "organizer"
     }
    ]
   }

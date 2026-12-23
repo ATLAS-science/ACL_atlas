@@ -1,0 +1,96 @@
+{
+ "year": 1990,
+ "source": "https://aclanthology.org/P90-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Structural Sources of Verb Meaning",
+     "authors": [
+      "Lila Gleitman {Lila R. Gleitman Dblpbhgxdejf}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Stochastic Methods for Context-Free Grammars",
+     "authors": [
+      "Fred Jelinek {Frederick Jelinek Dblpgcxcbcd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "A Report on the ACL Data Collection Initiative",
+     "authors": [
+      "Mark Y. Liberman {Mark Liberman Dblplxmarkliberman}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Presidential Address",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Presidential Address",
+     "authors": [
+      "Jerry R. Hobbs {Jerry R. Hobbs Dblpjjxfgeg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Unification in the Syntax/Semantics Interface",
+     "authors": [
+      "Per-Kristian Halvorsen {Per-Kristian Halvorsen Dblpicxggih}",
+      "John Nerbonne {John Nerbonne Dblpnxjohnnerbonne}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Tagging Linguistic Information in a Text Corpus",
+     "authors": [
+      "Terry Langendoen {D. Terence Langendoen Dblpbbxfjeg}",
+      "Mitch Marcus {Mitch Marcus Dblpijxciab}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Discourse Representation Theory",
+     "authors": [
+      "Irene Heim {Irene Heim Dblpcaixihfh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Connectionism in Natural Language Processing",
+     "authors": [
+      "David Rumelhart {David E. Rumelhart Dblpgdxceia}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbbxfjeg": "11/5946",
+  "Dblpbhgxdejf": "176/3495",
+  "Dblpcaixihfh": "208/8757",
+  "Dblpgcxcbcd": "62/2123",
+  "Dblpgdxceia": "63/2480",
+  "Dblpicxggih": "82/6687",
+  "Dblpijxciab": "89/2801",
+  "Dblpjjxfgeg": "99/5646",
+  "Dblplxmarkliberman": "l/MarkLiberman",
+  "Dblpnxjohnnerbonne": "n/JohnNerbonne"
+ }
+}

@@ -12,3 +12,5 @@ edition,year,kind,title,people,session,track,programme
 1,1998,paper,Parsing with Dependency Relations and Robust Parsing,Jacques Courtin; Damien Genthial,,,depgram1998.txt
 1,1998,paper,Complements and Adjuncts in Dependency Grammar Parsing Emulated by a Constrained Context-Free Grammar,Tom B.Y. Lai; Changning Huang,,,depgram1998.txt
 1,1998,paper,An Annotated Corpus in Japanese Using Tesniere’s Structural Syntax,Yves Lepage; Shin-Ichi Ando; Susumu Akamine; Hitoshi Iida,,,depgram1998.txt
+1,1998,session,Organizers,,,,depgram1998.txt
+1,1998,talk,Organizing committee,Sylvain Kahane (organizer); Alain Polguère (organizer),Organizers,,depgram1998.txt

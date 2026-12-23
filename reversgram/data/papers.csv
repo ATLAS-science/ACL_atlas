@@ -15,3 +15,5 @@ edition,year,kind,title,people,session,track,programme
 1,1991,paper,Shared Preferences,James Barnett; Inderjeet Mani,,,reversgram1991.txt
 1,1991,paper,Handling Pragmatic Information With A Reversible Architecture,Masato Ishizaki,,,reversgram1991.txt
 1,1991,paper,A Semantic Interpreter for Systemic Grammars,Tim F. O’Donoghue,,,reversgram1991.txt
+1,1991,session,Organizers,,,,reversgram1991.txt
+1,1991,talk,Organizing committee,Tomek Strzalkowski (organizer),Organizers,,reversgram1991.txt

@@ -12,3 +12,5 @@ edition,year,kind,title,people,session,track,programme
 1,2004,paper,Dynamic Dependency Parsing,Michael Daum,,,incparse2004.txt
 1,2004,paper,"Incremental Parsing, or Incremental Grammar?",Matthew Purver; Ruth Kempson,,,incparse2004.txt
 1,2004,paper,Modeling Sentence Processing in ACT-R,Shravan Vasishth; Richard L. Lewis,,,incparse2004.txt
+1,2004,session,Organizers,,,,incparse2004.txt
+1,2004,talk,Organizing committee,Frank Keller (organizer); Stephen Clark (organizer); Matthew W. Crocker (organizer); Mark Steedman (organizer),Organizers,,incparse2004.txt

@@ -15,3 +15,5 @@ edition,year,kind,title,people,session,track,programme
 1,1997,paper,A Model for Multimodal Reference Resolution,Luis A. Pineda; E. Gabriela Garza,,,multimref1997.txt
 1,1997,paper,The CARTOON project : Towards Integration of Multimodal and Linguistic Analysis for Cartographic Applications,J.C. Martin; X. Briffault; M.R. Goncalves; J. Vapillon,,,multimref1997.txt
 1,1997,paper,Recognition of referring expressions,Stig W. Jorgensen,,,multimref1997.txt
+1,1997,session,Organizers,,,,multimref1997.txt
+1,1997,talk,Organizing committee,Elisabeth Andre (organizer); Laurent Romary (organizer); Thomas Rist (organizer),Organizers,,multimref1997.txt

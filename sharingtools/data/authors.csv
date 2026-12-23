@@ -1,5 +1,6 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
 name:steven-bird-dblpaixddba,Steven Bird,,3,0,0,0,0,0,0,2001,2001,2001,5,1,high,one spelling of the name
+name:thierry-declerck-dblpafxgbef,Thierry Declerck,,1,0,0,0,0,1,0,2001,2001,2001,0,11,high,one spelling of the name
 name:a-meyers-dblpjexhfba,A. Meyers,,1,0,0,0,0,0,0,2001,2001,2001,3,4,high,one spelling of the name
 name:alberto-lavelli-dblpiixgccc,Alberto Lavelli,,1,0,0,0,0,0,0,2001,2001,2001,5,0,high,one spelling of the name
 name:alessandro-lenci-dblpacxchab,Alessandro Lenci,,1,0,0,0,0,0,0,2001,2001,2001,2,6,high,one spelling of the name
@@ -36,8 +37,9 @@ name:robert-malouf-dblpeaxccjc,Robert Malouf,,1,0,0,0,0,0,0,2001,2001,2001,4,2,h
 name:shubin-zhao-dblpedxhacb,Shubin Zhao,,1,0,0,0,0,0,0,2001,2001,2001,3,4,high,one spelling of the name
 name:stephan-oepen-dblpdgxfehh,Stephan Oepen,,1,0,0,0,0,0,0,2001,2001,2001,4,2,high,one spelling of the name
 name:tamas-varadi-dblpfgxfej,Tamás Váradi,,1,0,0,0,0,0,0,2001,2001,2001,1,9,high,one spelling of the name
-name:thierry-declerck-dblpafxgbef,Thierry Declerck,,1,0,0,0,0,0,0,2001,2001,2001,0,11,high,one spelling of the name
 name:tomaz-erjavec-dblpgjxfbaf,Tomaž Erjavec,,1,0,0,0,0,0,0,2001,2001,2001,1,9,high,one spelling of the name
 name:xiaoyi-ma-dblphexfedi,Xiaoyi Ma,,1,0,0,0,0,0,0,2001,2001,2001,3,1,high,one spelling of the name
 name:yusuke-miyao-dblpdexegh,Yusuke Miyao,,1,0,0,0,0,0,0,2001,2001,2001,3,5,high,one spelling of the name
 name:eric-villemonte-de-la-clergerie-dblpfexfdhd,Éric Villemonte de la Clergerie,,1,0,0,0,0,0,0,2001,2001,2001,4,3,high,one spelling of the name
+name:michael-rosner-dblpbcxgagc,Michael Rosner,,0,0,0,0,0,1,0,2001,2001,2001,0,-1,medium,"speaker or session chair only, known by name"
+name:steven-krauwer-dblpjjxdhbj,Steven Krauwer,,0,0,0,0,0,1,0,2001,2001,2001,0,-1,medium,"speaker or session chair only, known by name"

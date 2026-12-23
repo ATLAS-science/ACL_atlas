@@ -36,6 +36,44 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:elisabeth-andre-dblpaxeandre",
+   "name": "Elisabeth Andre",
+   "aliases": [
+    "Elisabeth André"
+   ],
+   "dblp": [
+    "a/EAndre"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laurent-romary-dblpcbxecci",
+   "name": "Laurent Romary",
+   "aliases": [],
+   "dblp": [
+    "21/4228"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thomas-rist-dblpibxccj",
+   "name": "Thomas Rist",
+   "aliases": [],
+   "dblp": [
+    "81/229"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:bertrand-gaiffe-dblpihxggfi",
    "name": "Bertrand Gaiffe",
    "aliases": [],
@@ -101,18 +139,6 @@
    "aliases": [],
    "dblp": [
     "43/3821"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:elisabeth-andre-dblpaxeandre",
-   "name": "Elisabeth Andre",
-   "aliases": [],
-   "dblp": [
-    "a/EAndre"
    ],
    "orcid": "",
    "affiliations": [],
@@ -272,18 +298,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:laurent-romary-dblpcbxecci",
-   "name": "Laurent Romary",
-   "aliases": [],
-   "dblp": [
-    "21/4228"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:luis-a-pineda-dblppxluisalbertopineda",
    "name": "Luis A. Pineda",
    "aliases": [],
@@ -371,18 +385,6 @@
    "aliases": [],
    "dblp": [
     "72/5018"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:thomas-rist-dblpibxccj",
-   "name": "Thomas Rist",
-   "aliases": [],
-   "dblp": [
-    "81/229"
    ],
    "orcid": "",
    "affiliations": [],
@@ -754,6 +756,40 @@
     {
      "id": "name:stig-w-jorgensen-dblphcxfabi",
      "as_printed": "Stig W. Jorgensen"
+    }
+   ]
+  },
+  {
+   "id": "multimref1997:016",
+   "edition": 1,
+   "year": 1997,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "multimref1997:017",
+   "edition": 1,
+   "year": 1997,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:elisabeth-andre-dblpaxeandre",
+     "as_printed": "Elisabeth André",
+     "role": "organizer"
+    },
+    {
+     "id": "name:laurent-romary-dblpcbxecci",
+     "as_printed": "Laurent Romary",
+     "role": "organizer"
+    },
+    {
+     "id": "name:thomas-rist-dblpibxccj",
+     "as_printed": "Thomas Rist",
+     "role": "organizer"
     }
    ]
   }

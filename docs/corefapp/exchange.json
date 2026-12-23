@@ -15,7 +15,7 @@
    "year": 1999,
    "dates": "June 20-26, 1999",
    "place": "College Park, MD, USA",
-   "web": "https://aclanthology.org/volumes/W99-2/",
+   "web": "https://aclanthology.org/volumes/W99-02/",
    "programme": true,
    "host": "acl"
   }
@@ -70,11 +70,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:antonio-ferrandez-dblprxantonioferrandezrodriguez",
-   "name": "Antonio Ferrandez",
+   "id": "name:breck-baldwin-dblpiexdcif",
+   "name": "Breck Baldwin",
    "aliases": [],
    "dblp": [
-    "r/AntonioFerrandezRodriguez"
+    "84/3285"
    ],
    "orcid": "",
    "affiliations": [],
@@ -82,11 +82,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:breck-baldwin-dblpiexdcif",
-   "name": "Breck Baldwin",
+   "id": "name:antonio-ferrandez-dblprxantonioferrandezrodriguez",
+   "name": "Antonio Ferrandez",
    "aliases": [],
    "dblp": [
-    "84/3285"
+    "r/AntonioFerrandezRodriguez"
    ],
    "orcid": "",
    "affiliations": [],
@@ -380,6 +380,16 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sara-shelton",
+   "name": "Sara Shelton",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -642,6 +652,40 @@
     {
      "id": "name:rodger-kibble-dblpabxgafj",
      "as_printed": "Rodger Kibble"
+    }
+   ]
+  },
+  {
+   "id": "corefapp1999:013",
+   "edition": 1,
+   "year": 1999,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "corefapp1999:014",
+   "edition": 1,
+   "year": 1999,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:amit-bagga-dblpcdxdfbi",
+     "as_printed": "Amit Bagga",
+     "role": "organizer"
+    },
+    {
+     "id": "name:breck-baldwin-dblpiexdcif",
+     "as_printed": "Breck Baldwin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sara-shelton",
+     "as_printed": "Sara Shelton",
+     "role": "organizer"
     }
    ]
   }

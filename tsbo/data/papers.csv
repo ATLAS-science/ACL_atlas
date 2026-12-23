@@ -18,3 +18,5 @@ edition,year,kind,title,people,session,track,programme
 1,2004,paper,Chinese Text Summarization Based on Thematic Area Detection,Po Hu; Tingting He; Donghong Ji,,,tsbo2004.txt
 1,2004,session,Talks and panels,,,,tsbo2004.txt
 1,2004,invited,Invited Lecture: Narrative Summarization,Inderjeet Mani,Talks and panels,,tsbo2004.txt
+1,2004,session,Organizers,,,,tsbo2004.txt
+1,2004,talk,Organizing committee,Marie-Francine Moens (organizer); Stan Szpakowicz (organizer),Organizers,,tsbo2004.txt

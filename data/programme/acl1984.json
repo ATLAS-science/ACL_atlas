@@ -1,0 +1,1014 @@
+{
+ "year": 1984,
+ "source": "https://aclanthology.org/P84-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Papers",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "User Models in Dialog Systems",
+     "authors": [
+      "Wolfgang Wahlster {Wolfgang Wahlster Dblpwxwolfgangwahlster}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Functional Unification Grammar: A Formalism for Machine Translation",
+     "authors": [
+      "Martin Kay {Martin Kay Dblpccxeead}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Syntactic and Semantic Parsability",
+     "authors": [
+      "Geoffrey K. Pullum {Geoffrey K. Pullum Dblphdxffaa}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Computational Linguistics in Commerce",
+     "authors": [
+      "Gary G. Hendrix {Gary G. Hendrix Dblphjxfjbd}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "What is Semantics Trying to Tell Us?",
+     "authors": [
+      "Brian C. Smith {Brian Cantwell Smith Dblpjaxejdb}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Machine Translation: Its History, Current Status and Future Prospects",
+     "authors": [
+      "Jonathan Slocum {Jonathan Slocum Dblpacxfbdh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multilingual Text Processing in a Two-Byte Code",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Consideration on the Concepts Structure and Language in Relation to Selections of Translation Equivalents of Verbs in Machine Translation Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dealing With Incompleteness of Linguistic Knowledge in Language Translation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Generation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Conveying Implicit Content in Narrative Summaries",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Natural Language Interface",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Transforming English Interfaces to Other Natural Languages: An Experiment With Portuguese",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Discourse",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Un Outil Multidimensionnel de l’Analyse du Discours",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parsing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Stochastic Approach to Sentence Parsing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Questions in Quantitative Linguistics",
+     "authors": [
+      "Hans Karlgren {Hans Karlgren Dblpdjxbjgb} [moderator]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parsing and Linguistic Theory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bounded Context Parsing and Easy Learnability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Representation of Constituent Structures for Finite-State Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Features and Values",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Lexicography and the Lexicon",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Applications of a Lexicographical Data Base for German",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Denormalization and Cross Referencing in Theoretical Lexicography",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lexicon Features for Japanese Syntactic Analysis in Mu-Project-JE",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Natural Language Interface",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Toward a Redefinition of Yes/No Questions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Syntax and Semantics of User-Defined Modifiers in Transportable Natural Language Processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interaction of Knowledge Sources in a Portable Natural Language Interface",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Semantic Networks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Uses of C-Graphs in a Prototype for Automatic Translation.",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quasi-Indexical Reference in Propositional Semantic Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Costs of Inheritance in Semantic Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Functional Unification Grammar: A Formalism for Machine Translation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Speech",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Computer Simulation of Spontaneous Speech Production",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language and Teaching",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Limited Domain Systems for Language Teaching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GTT : A General Transducer for Teaching Computational Linguistics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parsing and Syntax",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Parsing Architecture Based on Distributed Memory Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated Determination of Sublanguage Syntactic Usage",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Semantics and Knowledge Representation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Semantic Interpretation Using KL-ONE",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Two Theories for Computing the Logical Form of Mass Expressions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parsing and Logic",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Semantics of Grammar Formalisms Seen as Computer Languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Resolution of Quantificational Ambiguity in the TENDUM System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Inference",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Preventing False Inferences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Problem Localization Strategies for Pramatics Processing in Natural-Language Front Ends",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Hardware Considerations",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Connectionist Model of Some Aspects of Anaphor Resolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Concurrent Parsing in Programmable Logic Array (PLA-) Nets Problems and Proposals",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Case Analysis Method Cooperating with ATNG and Its Application to Machine Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Proper Treatmemt of Syntax and Semantics in Machine Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Consideration on the Concepts Structure and Language- In Relation to Selections of Translation Equivalents of Verbs in Machine Translation System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Morphology and the Lexicon",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Detecting Patterns in a Lexical Data Base",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Linguistic Problems in Multilingual Morphological Decomposition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A General Computational Model for Word-Form Recognition and Production",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel: Natural Language and Databases, Again",
+   "chairs": [
+    "Karen Sparck Jones {K. Sparck Jones Dblpjxkarensparckjones}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Panel: Natural Language and Databases, Again",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "There Still Is Gold in the Database Mine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Is There Natural Language after Data Bases?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Panel on Natural Language and Databases",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Natural Language for Exert Systems: Comparisons with Database Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Pragmatics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Representing Knowledge About Knowledge and Mutual Knowledge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding Pragmatically Ill-Formed Input",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Referring as Requesting",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parsing and Knowledge",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Entity-Oriented Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining Functionality and Object-Orientedness for Natural Language Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Use of Heuristic Knowledge in Chinese Language Analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Design of the Kernel Architecture for the Eurotra Software",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Machine Translation : What Type of Post-Editing on What Type of Documents for What Type of Users",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parsing and Syntax",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Simplifying Deterministic Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dealing With Conjunctions in a Machine Translation Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Parsing Preferences",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Pragmatics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Computational Theory of the Function of Clue Words in Argument Understanding",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Speech",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Control Structures and Theories of Interaction in Speech Understanding Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Analysis Grammar of Japanese in the Mu-project - A Procedural Approach to Analysis Grammar",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parsing and Syntax",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lexicon-Grammar and the Syntactic Analysis of French",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data Bases and Retrieval",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Building a Large Knowledge Base for a Natural Language System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Linguistically Motivated Descriptive Term Selection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Inference and Semantics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Inferencing on Linguistically Based Semantic Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semantic Relevance and Aspect Dependency in a Given Subject Domain",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Pragmatics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Plan Recognition Model for Clarification Subdialogues",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Computational Theory of Dispositions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Generation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Focus to Generate Complex and Simple Sentences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Rational Reconstruction of the PROTEUS Sentence Planner",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Software Tools for the Environment of a Computer Aided Translation System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of a Machine Translation System for a Sublanguage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Grammar Writing System (GRADE) of Mu-Machine Translation Project and its Characteristics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Speech and Phonology",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Discovery Procedure for Certain Phonological Rules",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What Not to Say",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel: When Is the Next ALPAC Report Due?",
+   "chairs": [
+    "Margaret King {Margaret King Dblpiixbggb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "When Is the Next ALPAC Report Due?",
+     "authors": []
+    },
+    {
+     "kind": "panel",
+     "title": "When Is the Next ALPAC Report Due?",
+     "authors": [
+      "Margaret King {Margaret King Dblpiixbggb} [moderator]",
+      "Alan Melby {Alan Melby Dblpdihxgchd}",
+      "Makoto Nagao {Makoto Nagao Dblpefxcbhc}",
+      "Sergei Perschke {Sergei Perschke Dblpcfxgjbc}",
+      "Jonathan Slocum {Jonathan Slocum Dblpacxfbdh}",
+      "Bernard Vauquois {Bernard Vauquois Dblpghxbjfa}",
+      "Yorick Wilks {Yorick Wilks Dblpwxyorickwilks}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parsing and Programming Languages",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "LR Parsers For Natural Languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LFG System in Prolog",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Design of a Computer Language for Linguistic Information",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Generation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Discourse Structures for Text Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semantic Rule Based Text Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Controlling Lexical Substitution in Computer Text Generation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Syntax and Parsing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Understanding of Japanese in an Interactive Programming System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Two-Way Finite Automata and Dependency Grammar: A Parsing Method for Inflectional Free Word Order Languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interruptable Transition Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Discourse and Texts",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic Construction of Discourse Representation Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Textual Expertise in Word Experts: An Approach to Text Parsing Based on Topic/Comment Monitoring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Some Linguistic Aspects for Automatic Text Understanding",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Discourse",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Syntactic Approach to Discourse Semantics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dealing With Incompleteness of Linguistic Knowledge in Language Translation – Transfer and Generation Stage of Mu Machine Translation Project",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Natural Language Interface",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lexical Semantics in Human-Computer Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Response to the Need for Summary Responses",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Flexible Parsing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Coping with Extragrammaticality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Correcting Object-Related Misconceptions: How Should The System Respond?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cross-Linguistic Issues",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Algorithm for Identifying Cognates Between Related Languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From HOPE en I’ESPERANCE On the Role of Computational Neurolinguistics in Cross-Language Studies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From HOPE en I’ESPERANCE On the Role of Computational Neurolinguistics in Cross-Language Studies",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel: Machine-Readable Dictionaries",
+   "chairs": [
+    "Donald E. Walker {Donald E. Walker Dblpccxgaeg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Machine-Readable Dictionaries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lexical Knowledge Bases",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Machine-Readable Dictionaries, Lexical Data Bases and the Lexical System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Dictionary Server",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How to Misread a Dictionary",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Machine-Readable Components in a Variety of Information-System Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Transfer in a Multilingual MT System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Expert Systems and Other New Techniques in MT Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Processing in Machine Translation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Syntactic Analysis",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Disambiguating Grammatically Ambiguous Sentences By Asking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ambiguity Resolution in the Human Syntactic Parser: An Experimental Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conceptual Analysis of Garden-Path Sentences",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Generation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Language Generation From Conceptual Structure: Synthesis of German in a Japanese/German MT Project",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NAtural Language driven Image Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conceptual and Linguistic Decisions in Generation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parsing and Semantics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Computational Analysis of Complex Noun Phrases in Navy Messages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Another Look at Nominal Compounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semantic Parsing as Graph Language Transformation - A Multidimensional Approach to Parsing Highly Inflectional Languages",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Handling Syntactical Ambiguity in Machine Translation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Semantics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Argumentation in Representation Semantics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Speech",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Voice Simulation: Factors Affecting Quality and Naturalness",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parsing and Semantics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Interpreting Syntactically Ill-Formed Sentences",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computational Linguistics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Intonational Delphi Poll on Future Trends in “Information Linguistics”",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpacxfbdh": "02/5137",
+  "Dblpccxeead": "22/4403",
+  "Dblpccxgaeg": "22/6046",
+  "Dblpcfxgjbc": "25/6912",
+  "Dblpdihxgchd": "387/6273",
+  "Dblpdjxbjgb": "39/1961",
+  "Dblpefxcbhc": "45/2172",
+  "Dblpghxbjfa": "67/1950",
+  "Dblphdxffaa": "73/5500",
+  "Dblphjxfjbd": "79/5913",
+  "Dblpiixbggb": "88/1661",
+  "Dblpjaxejdb": "90/4931",
+  "Dblpjxkarensparckjones": "j/KarenSparckJones",
+  "Dblpwxwolfgangwahlster": "w/WolfgangWahlster",
+  "Dblpwxyorickwilks": "w/YorickWilks"
+ }
+}

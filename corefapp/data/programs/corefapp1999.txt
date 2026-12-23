@@ -1,7 +1,6 @@
 # Coreference and Its Applications 1999, held with ACL 1999
-# source: https://aclanthology.org/volumes/W99-2/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W99-02/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Cross-Document Event Coreference: Annotations, Experiments, and Observations | Amit Bagga {Amit Bagga Dblpcdxdfbi}; Breck Baldwin {Breck Baldwin Dblpiexdcif}
 Is Hillary Rodham Clinton the President? Disambiguating Names across Documents | Yael Ravin {Yael Ravin Dblpigxcifd}; Zunaid Kazi {Zunaid Kazi Dblphixebje}
 Identification of Coreference Between Names and Faces | Koichi Yamada {Koichi Yamada Dblphjxfbjc}; Kazunari Sugiyama {Kazunari Sugiyama Dblpfaxhaab}; Yasunori Yonamine {Yasunori Yonamine Dblpccdxcfch}; Hiroshi Nakagawa {Hiroshi Nakagawa Dblphbxcfhb}
@@ -15,3 +14,5 @@ Coreference-oriented Interlingual Slot Structure & Machine Translation | Jesus P
 Using Coreference Chains for Text Summarization | Saliha Azzam {Saliha Azzam Dblpcdxfijh}; Kevin Humphreys {Kevin Humphreys Dblpbexdg}; Robert Gaizauskas {Robert Gaizauskas Dblpdixecif}
 Using Coreference for Question Answering | Thomas S. Morton {Thomas S. Morton Dblpeaxbfhd}
 What is coreference, and what should coreference annotation be? | Kees van Deemter {Kees van Deemter Dblpdaxeegf}; Rodger Kibble {Rodger Kibble Dblpabxgafj}
+@session Organizers |
+@talk Organizing committee | Amit Bagga {Amit Bagga Dblpcdxdfbi} [organizer]; Breck Baldwin {Breck Baldwin Dblpiexdcif} [organizer]; Sara Shelton [organizer]

@@ -1,7 +1,6 @@
 # ENVGRAM 1997, held with ACL 1997
 # source: https://aclanthology.org/volumes/W97-15/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Some apparently disjoint aims and requirements for grammar development environments” the case of natural language generation | John Bateman {John Bateman Dblpdcxccde}
 The TreeBanker: a Tool for Supervised Training of Parsed Corpora | David Carter {David Carter Dblpefxbcgf}
 Participatory Design for Linguistic Engineering: the Case of the GEPPETTO Development Environment | Fabio Ciravegna {Fabio Ciravegna Dblpfaxghe}; Alberto Lavelli {Alberto Lavelli Dblpiixgccc}; Daniela Petrelli {Daniela Petrelli Dblpbdxchca}; Fabio Pianesi {Fabio Pianesi Dblpejxchec}
@@ -17,3 +16,5 @@ ALEP-Based Distributed Grammar Engineering | Axel Theofilidis {Axel Theofilidis 
 Hdrug. A Flexible and Extendible Development Environment for Natural Language Processing | Gertjan van Noord {Gertjan van Noord Dblpajxebed}; Gosse Bouma {Gosse Bouma Dblpbxgossebouma}
 An Object-Oriented Linguistic Engineering Environment using LFG (Lexical Functionnal Grammar) and CG (Conceptual Graphs) | Jerome Vapillon; Xavier Briffault {Xavier Briffault Dblpccxbafd}; Gerard Sabah {Gerard Sabah Dblpgjxcjgb}; Karim Chibout {Karim Chibout Dblpfjxcj}
 Experiences with the GTU grammar development environment | Martin Volk {Martin Volk Dblpdixgegf}
+@session Organizers |
+@talk Organizing committee | Dominique Estival {Dominique Estival Dblpdixgcai} [organizer]; Alberto Lavelli {Alberto Lavelli Dblpiixgccc} [organizer]; Klaus Netter {Klaus Netter Dblpchxcjib} [organizer]; Fabio Pianesi {Fabio Pianesi Dblpejxchec} [organizer]

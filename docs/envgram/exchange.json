@@ -34,6 +34,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:fabio-pianesi-dblpejxchec",
+   "name": "Fabio Pianesi",
+   "aliases": [],
+   "dblp": [
+    "49/2742"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:anoop-sarkar-dblpsxanoopsarkar",
    "name": "Anoop Sarkar",
    "aliases": [],
@@ -123,18 +135,6 @@
    "aliases": [],
    "dblp": [
     "50/674"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:fabio-pianesi-dblpejxchec",
-   "name": "Fabio Pianesi",
-   "aliases": [],
-   "dblp": [
-    "49/2742"
    ],
    "orcid": "",
    "affiliations": [],
@@ -396,6 +396,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dominique-estival-dblpdixgcai",
+   "name": "Dominique Estival",
+   "aliases": [],
+   "dblp": [
+    "38/6208"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:klaus-netter-dblpchxcjib",
+   "name": "Klaus Netter",
+   "aliases": [],
+   "dblp": [
+    "27/2981"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -674,6 +698,45 @@
     {
      "id": "name:martin-volk-dblpdixgegf",
      "as_printed": "Martin Volk"
+    }
+   ]
+  },
+  {
+   "id": "envgram1997:015",
+   "edition": 1,
+   "year": 1997,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "envgram1997:016",
+   "edition": 1,
+   "year": 1997,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:dominique-estival-dblpdixgcai",
+     "as_printed": "Dominique Estival",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alberto-lavelli-dblpiixgccc",
+     "as_printed": "Alberto Lavelli",
+     "role": "organizer"
+    },
+    {
+     "id": "name:klaus-netter-dblpchxcjib",
+     "as_printed": "Klaus Netter",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fabio-pianesi-dblpejxchec",
+     "as_printed": "Fabio Pianesi",
+     "role": "organizer"
     }
    ]
   }

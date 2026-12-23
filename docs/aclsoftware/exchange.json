@@ -208,6 +208,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-jansche-dblpahxibg",
+   "name": "Martin Jansche",
+   "aliases": [],
+   "dblp": [
+    "07/816"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -352,6 +364,30 @@
     {
      "id": "name:shuly-wintner-dblpcfxdcce",
      "as_printed": "Shuly Wintner"
+    }
+   ]
+  },
+  {
+   "id": "aclsoftware2005:008",
+   "edition": 1,
+   "year": 2005,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "aclsoftware2005:009",
+   "edition": 1,
+   "year": 2005,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:martin-jansche-dblpahxibg",
+     "as_printed": "Martin Jansche",
+     "role": "organizer"
     }
    ]
   }

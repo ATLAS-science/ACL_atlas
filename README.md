@@ -37,14 +37,18 @@ build are in [`data/stats.json`](data/stats.json).
 - [dblp](https://dblp.org/db/conf/acl/), the computer science bibliography (dump of 2026-12-22, licence CC0).
   dblp gives every author an id of their own, so two people with the same name stay two circles. All years were compared
   with it on 2026-12-23, and the few works only dblp has were added (`data/sources/extra-acl.tsv`).
-- [Sites of the conferences](https://github.com/acl-org), kept by the society: the programmes. Each file in `data/programme/` names its page.
+- The programmes: the printed proceedings (1979-1999, 2002; first pages of each book in the ACL Anthology), the
+  [sites of the conferences](https://github.com/acl-org), kept by the society (2003-2024), and the schedules the conferences gave to
+  their visitors (2025, 2026). Each file in `data/programme/` names its page.
+- The first pages of the workshop books: the organizers of the older workshops.
 
 ## What is missing
 
 - The papers of 1964-1974 and 1976-1978: these meetings had no printed proceedings.
-- The programmes (sessions, chairs, invited talks) of 1979-2002 and 2021; the sessions of the papers of 2022 and 2024-2026.
-- The session chairs of 2003, 2008, 2013, 2014, 2020 and 2023: the pages found do not name them.
-- The organizers of 67 workshops, most of them before 2010. A workshop has a map here when at
+- The programmes of 2000 and 2001. The sessions of the papers of 1983, 1985-1996, 1998, 1999, 2022 and 2024: in the old books they mostly
+  have no names. About one paper in five of 2025 and 2026 has no session here: the schedule does not list it.
+- The names of most session chairs of 1983-2002, and those of 2003, 2008, 2013, 2014, 2020, 2023, 2025 and 2026: the pages found do not name them.
+- The organizers of 6 workshops of 1999-2004. A workshop has a map here when at
   least one of its meetings has five or more known papers and talks.
 - Some author names fit no single person in dblp and are written as printed.
 

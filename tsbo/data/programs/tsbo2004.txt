@@ -1,7 +1,6 @@
 # Text Summarization Branches Out 2004, held with ACL 2004
 # source: https://aclanthology.org/volumes/W04-10/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Extending Document Summarization to Information Graphics | Sandra Carberry {Sandra Carberry Dblpiexbbga}; Stephanie Elzer {Stephanie Elzer Dblpjhxcdee}; Nancy Green {Nancy Green Dblpfbxfdec}; Kathleen McCoy {Kathleen McCoy Dblpbebxdjcg}; Daniel Chester {Daniel Chester Dblpigxcdgd}
 The Effects of Human Variation in DUC Summarization Evaluation | Donna Harman {Donna Harman Dblphgxejci}; Paul Over {Paul Over Dblpjdxcgee}
 Paragraph-, Word- and Coherence-Based Approaches to Sentence Ranking: A Comparison of Algorithm and Human Performance | Florian Wolf {Florian Wolf Dblpbcxeegfyd}; Edward Gibson {Edward Gibson Dblpjdxfgej}
@@ -21,3 +20,5 @@ Event-Based Extractive Summarization | Elena Filatova {Elena Filatova Dblpfcxeea
 Chinese Text Summarization Based on Thematic Area Detection | Po Hu {Po Hu Dblpgcxbjcfyb}; Tingting He {Tingting He Dblpijxedgcyd}; Donghong Ji {Donghong Ji Dblpedxec}
 @session Talks and panels |
 @invited Invited Lecture: Narrative Summarization | Inderjeet Mani {Inderjeet Mani Dblphixbdda}
+@session Organizers |
+@talk Organizing committee | Marie-Francine Moens {Marie-Francine Moens Dblpmxmariefrancinemoens} [organizer]; Stan Szpakowicz {Stan Szpakowicz Dblpsxstanszpakowicz} [organizer]

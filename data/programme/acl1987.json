@@ -1,0 +1,98 @@
+{
+ "year": 1987,
+ "source": "https://aclanthology.org/P87-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Recent Developments in Speech Act Theory",
+     "authors": [
+      "C. Raymond Perrault {C. Raymond Perrault Dblpebxebbe}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "After 25 Years, Directions for Natural Language Processing",
+     "authors": [
+      "Ralph Weischedel {Ralph M. Weischedel Dblpbfxehbe} [moderator]",
+      "Jaime Carbonell {Jaime Carbonell Dblpfgxddjf}",
+      "Barbara Grosz {Barbara J. Grosz Dblpgxbarbarajgrosz}",
+      "Mitch Marcus {Mitch Marcus Dblpijxciab}",
+      "Janet Pierrehumbert {Janet Pierrehumbert Dblpgaxfibe}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Forum: Evaluating Natural Language Systems",
+     "authors": [
+      "Dan Flickinger {Dan Flickinger Dblpbcxchac} [moderator]",
+      "Jerry Hobbs {Jerry R. Hobbs Dblpjjxfgeg} [moderator]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Presidential Address",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Presidential Address",
+     "authors": [
+      "William Mann {William C. Mann Dblpedxfjic}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Evaluating Natural Language Interfaces",
+     "authors": [
+      "Madeleine Bates {Madeleine Bates Dblpidxegef}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Knowledge-Based Machine Translation",
+     "authors": [
+      "Jaime Carbonell {Jaime Carbonell Dblpfgxddjf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: The Form and Interpretation of English Intonation",
+     "authors": [
+      "Janet Pierrehumbert {Janet Pierrehumbert Dblpgaxfibe}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbcxchac": "12/2702",
+  "Dblpbfxehbe": "15/4714",
+  "Dblpebxebbe": "41/4114",
+  "Dblpedxfjic": "43/5982",
+  "Dblpfgxddjf": "56/3395",
+  "Dblpgaxfibe": "60/5814",
+  "Dblpgxbarbarajgrosz": "g/BarbaraJGrosz",
+  "Dblpidxegef": "83/4645",
+  "Dblpijxciab": "89/2801",
+  "Dblpjjxfgeg": "99/5646"
+ }
+}

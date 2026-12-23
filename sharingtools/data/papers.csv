@@ -13,3 +13,5 @@ edition,year,kind,title,people,session,track,programme
 1,2001,paper,How to Integrate Linguistic information in FILES and generate feedback for grammar errors,R. Delmonte; L. Chiran; C. Bacalu,,,sharingtools2001.txt
 1,2001,paper,"Annotation Graphs and Servers and Multi-Modal Resources: Infrastructure for Interdisciplinary Education, Research and Development",Christopher Cieri; Steven Bird,,,sharingtools2001.txt
 1,2001,paper,Annotation Tools Based on the Annotation Graph API,Steven Bird; Kazuaki Maeda; Xiaoyi Ma; Haejoong Lee,,,sharingtools2001.txt
+1,2001,session,Organizers,,,,sharingtools2001.txt
+1,2001,talk,Organizing committee,Thierry Declerck (organizer); Steven Krauwer (organizer); Michael Rosner (organizer),Organizers,,sharingtools2001.txt

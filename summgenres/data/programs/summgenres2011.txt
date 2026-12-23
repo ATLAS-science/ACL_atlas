@@ -1,5 +1,5 @@
 # Summarization for Genres 2011, held with ACL 2011
-# source: https://aclanthology.org/volumes/W11-5/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W11-05/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 Plans Toward Automated Chat Summarization | David C. Uthus {David C. Uthus Dblpajxcjhb}; David W. Aha {David W. Aha Dblpcfxffh}
 Towards Multi-Document Summarization of Scientific Articles:Making Interesting Comparisons with SciSumm | Nitin Agarwal {Nitin Agarwal Dblphcxbdjf}; Ravi Shankar Reddy {Ravi Shankar Reddy Dblpcjxjhgj}; Kiran Gvr {Kiran Gvr Dblpedxihib}; Carolyn Penstein Rosé {Carolyn Penstein Rosé Dblprxcarolynpensteinrose}

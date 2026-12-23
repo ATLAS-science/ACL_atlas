@@ -1,7 +1,6 @@
 # Discourse Structure and Reference 1999, held with ACL 1999
-# source: https://aclanthology.org/volumes/W99-1/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W99-01/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 An Integrated Approach to Reference and Presupposition Resolution | Robert T. Kasper {Robert T. Kasper Dblpghxdhdc}; Paul C. Davis {Paul C. Davis Dblpffxdij}; Craige Roberts {Craige Roberts Dblpdbexebbh}
 Approaches,to Japanese zero pronouns: Centering and relevance | Tomoko Matsui {Tomoko Matsui Dblpadxdfbb}
 Anaphora Resolution using Extended Centen’ng Algorithm in a Multi-modal Dialogue System | Harksoo Kim {Harksoo Kim Dblphfxchje}; Jeong-Mi Cho {Jeong-Mi Cho Dblpchxfba}; Jungyun Seo {Jungyun Seo Dblphaxejfi}
@@ -15,3 +14,5 @@ Comprehension of Coreferentiai Expressions | Peter C. Gordon {Peter C. Gordon Db
 Reference-based Discourse Structure for Reference Resolution | Helen Seville {Helen Seville Dblpebxbji}; Allan Ramsay {Allan Ramsay Dblpadxbfed}
 Reference Hashed | Frank Schilder {Frank Schilder Dblpcbxcebj}
 Logical Structure and Discourse Anaphora Resolution | Livia Polanyi {Livia Polanyi Dblpjhxfcej}; Martin van den Berg {Martin van den Berg Dblphjxdaja}
+@session Organizers |
+@talk Organizing committee | Dan Cristea {Dan Cristea Dblpfexgage} [organizer]; Nancy Ide {Nancy Ide Dblpixnancyide} [organizer]; Daniel Marcu {Daniel Marcu Dblpafxfdcg} [organizer]

@@ -10,4 +10,4 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2000, dates: "October 1-8, 2000", place: "Hong Kong", web: "https://aclanthology.org/volumes/W00-9/", program: "comparingcorpora2000.txt", checked: true, host: acl}
+- {n: 1, year: 2000, dates: "October 1-8, 2000", place: "Hong Kong", web: "https://aclanthology.org/volumes/W00-09/", program: "comparingcorpora2000.txt", checked: true, host: acl}

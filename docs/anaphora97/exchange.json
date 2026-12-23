@@ -294,6 +294,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:branimir-boguraev-dblpagxcibd",
+   "name": "Branimir Boguraev",
+   "aliases": [],
+   "dblp": [
+    "06/2813"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -530,6 +542,35 @@
     {
      "id": "name:isabelle-robba-dblpccxgcdj",
      "as_printed": "Isabelle Robba"
+    }
+   ]
+  },
+  {
+   "id": "anaphora971997:014",
+   "edition": 1,
+   "year": 1997,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "anaphora971997:015",
+   "edition": 1,
+   "year": 1997,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:ruslan-mitkov-dblpeexdedf",
+     "as_printed": "Ruslan Mitkov",
+     "role": "organizer"
+    },
+    {
+     "id": "name:branimir-boguraev-dblpagxcibd",
+     "as_printed": "Branimir Boguraev",
+     "role": "organizer"
     }
    ]
   }

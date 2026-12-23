@@ -1,0 +1,309 @@
+{
+ "year": 1980,
+ "source": "https://aclanthology.org/P80-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Session I",
+   "chairs": [
+    "Frederick B. Thompson {Frederick B. Thompson Dblpfdxjid}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the Spatial Uses of Prepositions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding Scene Descriptions as Event Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Existence of Primitive Meaning Units",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Metaphor - A Key to Extensible Semantic Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Metaphor Comprehension - A special mode of language processing? (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Tense, Aspect and Time Reference",
+     "authors": [
+      "Mark J. Steedman {Mark Steedman Dblpsxmarksteedman}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parasession Panel: Influence of the Problem Context",
+   "chairs": [
+    "Barbara Grosz {Barbara J. Grosz Dblpgxbarbarajgrosz}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Interactive Discourse: Influence of Problem Context Panel Chair’s Introduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Should Computers Write Spoken Language?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Signalling the Interpretation of Indirect Speech Acts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parasession on Topics in Interactive Discourse Influence of the Problem Context",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Independence of Discourse Structure and Semantic Domain",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Parameters of Conversational Style",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session III",
+   "chairs": [
+    "Martin Kay {Martin Kay Dblpccxeead}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Phrase Structure Trees Bear More Fruit Than You Would Have Thought",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Capturing Linguistic Generalizations With Metarules in an Annotated Phrase-Structure Grammar",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computational Analogues of Constraints on Grammars: A Model of Syntactic Acquisition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Linear-time Model of Language Production: some psychological implications (extended abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Problem Solving Applied to Language Generation",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "How to \"Move\" Without Using Transformations",
+     "authors": [
+      "Mark J. Steedman {Mark Steedman Dblpsxmarksteedman}",
+      "Anthony E. Ades"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parasession Panel: Influence of the Social Context and Medium",
+   "chairs": [
+    "Jerry Hobbs {Jerry R. Hobbs Dblpjjxfgeg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Interactive Discourse: Influence of the Social Context: Panel Chair’s Introduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Paralanguage in Computer Mediated Communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Expanding the Horizons of Natural Language Interfaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Process of Communication in Face to Face vs. Computerized Conferences; A Controlled Experiment Using Bales Interaction Process Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What Type of Interaction Is It to Be",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Computer as an Active Communication Medium",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What Discourse Features Aren’t Needed in On-Line Dialogue",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session V",
+   "chairs": [
+    "W. A. Martin {W. A. Martin Dblpcaxfbei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "If The Parser Fails",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flexible Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parsiug in the Absence of a Complete Lexicon",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Parsing Strategies and Closure",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Strategie Selection for an ATN Syntactic Parser",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PHRAN - A Knowledge-Based Natural Language Understander",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ATN Grammar Modeling in Applied Linguistics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parasession Panel: Future Prospects",
+   "chairs": [
+    "Bonnie Lynn Webber {Bonnie Webber Dblpjfxehdd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Interactive Discourse: Looking to the Future: Panel Chair’s Introduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prospects for Practical Natural Language Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Future Prospects for Computational Linguistics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Natural Language Interaction With Machines: A Passing Fad? Or the Way of the Future?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Natural vs. Precise Concise Languages for Human Operation of Computers: Research Issues and Experimental Approaches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Natural Language and Computer Interface Design",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session VII",
+   "chairs": [
+    "Robert Simmons {Robert Simmons Dblphfxjdjd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Word, Phrase and Sentence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Representation of Texts for Information Retrieval",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Word and Object in Disease Descriptions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Requirements of Text-Processing-Lexicons",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Chronometric Studies of Lexical Ambiguity Resolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real Reading Behavior",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Experiment in Machine Translation",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcaxfbei": "20/5148",
+  "Dblpccxeead": "22/4403",
+  "Dblpfdxjid": "53/983",
+  "Dblpgxbarbarajgrosz": "g/BarbaraJGrosz",
+  "Dblphfxjdjd": "75/9393",
+  "Dblpjfxehdd": "95/4733",
+  "Dblpjjxfgeg": "99/5646",
+  "Dblpsxmarksteedman": "s/MarkSteedman"
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "year": 1993,
+ "source": "https://aclanthology.org/P93-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Transfers of Meaning",
+     "authors": [
+      "Geoff Nunberg {Geoffrey Nunberg Dblpbjxhdg}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Quantificational Domains and Recursive Contexts",
+     "authors": [
+      "Barbara Partee {Barbara Partee Dblpcfxdjdj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Brain and Language",
+     "authors": [
+      "Helen Gigley {Helen M. Gigley Dblphcxcba}",
+      "Steve Small {Steven L. Small Dblpcaxfiff}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Mathematics of Language: How to Measure the Complexity of Natural Languages",
+     "authors": [
+      "Alexis Manaster Ramer {Alexis Manaster-Ramer Dblpcixdbhj}",
+      "Wlodek Zadrozny {Wlodek Zadrozny Dblpeaxdcbc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Multimedia and Multimodal Parsing",
+     "authors": [
+      "Kent Wittenburg {Kent Wittenburg Dblpwxkentwittenburg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Natural Language Processing and Information Retrieval",
+     "authors": [
+      "David D. Lewis {David D. Lewis Dblplxdaviddlewis}",
+      "Elizabeth D. Liddy {Elizabeth D. Liddy Dblplxelizabethdliddy}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Student Sessions",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Flexible Approach to Cooperative Response Generation in Information-Seeking Dialogues",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Identifying Relevant Prior Explanations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Responding to User Queries in a Collaborative Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Imperfective Paradox and Trajectory-of-Motion Events",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Text Segmentation Based on Similarity Between Words",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How Do We Count? The Problem of Tagging Phrasal Verbs in Parts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Raisins, Sultanas, and Currants: Lexical Classification and Abstraction Via Context Priming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Guiding an HPSG Parser using Semantic and Pragmatic Expectations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Formal Consequences of Using Variables in CCG Categories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integrating Word Boundary Identification With Sentence Understanding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extending Kimmo’s Two-Level Model of Morphology",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbjxhdg": "19/736",
+  "Dblpcaxfiff": "20/5855",
+  "Dblpcfxdjdj": "25/3939",
+  "Dblpcixdbhj": "28/3179",
+  "Dblpeaxdcbc": "40/3212",
+  "Dblphcxcba": "72/210",
+  "Dblplxdaviddlewis": "l/DavidDLewis",
+  "Dblplxelizabethdliddy": "l/ElizabethDLiddy",
+  "Dblpwxkentwittenburg": "w/KentWittenburg"
+ }
+}

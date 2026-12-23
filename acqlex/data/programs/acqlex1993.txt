@@ -1,7 +1,6 @@
 # Lexical Acquisition from Text 1993, held with ACL 1993
-# source: https://aclanthology.org/volumes/W93-1/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W93-01/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Word Sense Disambiguation by Human Subjects: Computational and Psycholinguistic Applications | Thomas Ahlswede {Thomas Ahlswede Dblpbexbcg}; David Lorand
 Towards Building Contextual Representations of Word Senses Using Statistical Models | Claudia Leacock {Claudia Leacock Dblpadxchhb}; Geoffrey Towell {Geoffrey Towell Dblpgcxchcc}; Ellen Voorhees {Ellen Voorhees Dblpgaxdhfd}
 Lexical Concept Acquisition from Collocation Map | Young S. Han {Young S. Han Dblpadxecbd}; Young Kyoon Han; Key-Sun Choi {Key-Sun Choi Dblpjhxgjgj}
@@ -17,3 +16,5 @@ Structural Methods for Lexical/Semantic Patterns | Scott Waterman {Scott Waterma
 Evaluation Techniques for Automatic Semantic Extraction: Comparing Syntactic and Window Based Approaches | Gregory Grefenstette {Gregory Grefenstette Dblpegxjgi}
 Categorization and Standardizing Proper Nouns for Efficient Information Retrieval | Woojin Paik {Woojin Paik Dblpcdxcbdg}; Elizabeth Liddy {Elizabeth Liddy Dblplxelizabethdliddy}; Edmund Yu; Mary McKenna {Mary McKenna Dblphcxddfj}
 The Long Journey from the Core to the Real Size of Large LDBs | Elena Paskaleva {Elena Paskaleva Dblpjbxdhbb}; Kiril Simov {Kiril Simov Dblpaixcggi}; Mariana Damova {Mariana Damova Dblpijxieca}; Milena Slavcheva {Milena Slavcheva Dblpcfxbja}
+@session Organizers |
+@talk Organizing committee | Branimir Boguraev {Branimir Boguraev Dblpagxcibd} [organizer]; James Pustejovsky {James Pustejovsky Dblphfxfde} [organizer]

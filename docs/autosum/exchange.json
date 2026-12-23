@@ -15,7 +15,7 @@
    "year": 2002,
    "dates": "July 6-12, 2002",
    "place": "Philadelphia, PA, USA",
-   "web": "https://aclanthology.org/volumes/W02-4/",
+   "web": "https://aclanthology.org/volumes/W02-04/",
    "programme": true,
    "host": "acl"
   }
@@ -188,6 +188,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:donna-harman-dblphgxejci",
+   "name": "Donna Harman",
+   "aliases": [],
+   "dblp": [
+    "76/4928"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:udo-hahn-dblphxudohahn",
+   "name": "Udo Hahn",
+   "aliases": [],
+   "dblp": [
+    "h/UdoHahn"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -304,6 +328,35 @@
     {
      "id": "name:eduard-hovy-dblpehxcefe",
      "as_printed": "Eduard Hovy"
+    }
+   ]
+  },
+  {
+   "id": "autosum2002:006",
+   "edition": 1,
+   "year": 2002,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "autosum2002:007",
+   "edition": 1,
+   "year": 2002,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:udo-hahn-dblphxudohahn",
+     "as_printed": "Udo Hahn",
+     "role": "organizer"
+    },
+    {
+     "id": "name:donna-harman-dblphgxejci",
+     "as_printed": "Donna Harman",
+     "role": "organizer"
     }
    ]
   }

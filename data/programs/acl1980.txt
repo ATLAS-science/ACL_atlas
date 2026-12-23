@@ -1,23 +1,30 @@
 # ACL 1980
 # source: https://aclanthology.org/events/acl-1980/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
 # the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://aclanthology.org/P80-1000.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 44 papers of the proceedings placed in their sessions, 2 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Session I | Frederick B. Thompson {Frederick B. Thompson Dblpfdxjid}
 On the Spatial Uses of Prepositions | Annette Herskovits {Annette Herskovits Dblpbexfbje}
 Understanding Scene Descriptions as Event Simulations | David L. Waltz {David L. Waltz Dblpwxdavidlwaltz}
 On the Existence of Primitive Meaning Units | Sharon C. Salveter {Sharon C. Salveter Dblpeaxdahi}
 Metaphor - A Key to Extensible Semantic Analysis | Jaime G. Carbonell {Jaime Carbonell Dblpfgxddjf}
 Metaphor Comprehension - A special mode of language processing? (Extended Abstract) | Jon M. Slack {Jon M. Slack Dblpbaxfea}
+@talk Tense, Aspect and Time Reference | Mark J. Steedman {Mark Steedman Dblpsxmarksteedman}
+@session Parasession Panel: Influence of the Problem Context | Barbara Grosz {Barbara J. Grosz Dblpgxbarbarajgrosz}
 @panel Interactive Discourse: Influence of Problem Context Panel Chair’s Introduction | Barbara Grosz {Barbara J. Grosz Dblpgxbarbarajgrosz}
 Should Computers Write Spoken Language? | Wallace L. Chafe {Wallace L. Chafe Dblpgixedcg}
 Signalling the Interpretation of Indirect Speech Acts | Philip R. Cohen {Philip R. Cohen Dblpgjxbhig}
 Parasession on Topics in Interactive Discourse Influence of the Problem Context | Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}
 On the Independence of Discourse Structure and Semantic Domain | Charlotte Linde {Charlotte Linde Dblpfaxdfi}; J.A. Goguen {J.A. Goguen Dblpgxjosephagoguen}
 The Parameters of Conversational Style | Deborah Tannen {Deborah Tannen Dblpjexifa}
+@session Session III | Martin Kay {Martin Kay Dblpccxeead}
 Phrase Structure Trees Bear More Fruit Than You Would Have Thought | Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}; Leon S. Levy {Leon S. Levy Dblpbcxcehc}
 Capturing Linguistic Generalizations With Metarules in an Annotated Phrase-Structure Grammar | Kurt Konolige {Kurt Konolige Dblpkxkurtkonolige}
 Computational Analogues of Constraints on Grammars: A Model of Syntactic Acquisition | Robert Cregar Berwick {Robert C. Berwick Dblpccxcchb}
 A Linear-time Model of Language Production: some psychological implications (extended abstract) | David D. McDonald {David D. McDonald Dblpecxdjedyc}
 Problem Solving Applied to Language Generation | Douglas E. Appelt {Douglas E. Appelt Dblphbxdghc}
+@talk How to "Move" Without Using Transformations | Mark J. Steedman {Mark Steedman Dblpsxmarksteedman}; Anthony E. Ades
+@session Parasession Panel: Influence of the Social Context and Medium | Jerry Hobbs {Jerry R. Hobbs Dblpjjxfgeg}
 @panel Interactive Discourse: Influence of the Social Context: Panel Chair’s Introduction | Jerry R. Hobbs {Jerry R. Hobbs Dblpjjxfgeg}
 Paralanguage in Computer Mediated Communication | John Carey {John Carey Dblpfdxeica}
 Expanding the Horizons of Natural Language Interfaces | Phil Hayes {Philip J. Hayes Dblphjxffbh}
@@ -25,6 +32,7 @@ The Process of Communication in Face to Face vs. Computerized Conferences; A Con
 What Type of Interaction Is It to Be | Emanuel A. Schegloff {Emanuel A. Schegloff Dblpigxbhhb}
 The Computer as an Active Communication Medium | John C. Thomas {John C. Thomas Dblpfaxcjcj}
 What Discourse Features Aren’t Needed in On-Line Dialogue | Eleanor Wynn {Eleanor Wynn Dblpbhxdija}
+@session Session V | W. A. Martin {W. A. Martin Dblpcaxfbei}
 Parsing | W. A. Martin {W. A. Martin Dblpcaxfbei}
 If The Parser Fails | Ralph M. Weischedel {Ralph M. Weischedel Dblpbfxehbe}; John E. Black {John E. Black Dblpchxegbb}
 Flexible Parsing | Phil Hayes {Philip J. Hayes Dblphjxffbh}; Geroge Mouradian {Geroge Mouradian Dblphdxcifc}
@@ -33,12 +41,14 @@ On Parsing Strategies and Closure | Kenneth Church {Kenneth Church Dblpcxkenneth
 Strategie Selection for an ATN Syntactic Parser | Giacomo Ferrari {Giacomo Ferrari Dblpigxgafi}; Oliviero Stock {Oliviero Stock Dblpsxolivierostock}
 PHRAN - A Knowledge-Based Natural Language Understander | Robert Wilensky {Robert Wilensky Dblpwxrobertwilensky}; Yigal Arens {Yigal Arens Dblpaxyigalarens}
 ATN Grammar Modeling in Applied Linguistics | T. P. Kehler {T. P. Kehler Dblpihxbcdc}; R. C. Woods {R. C. Woods Dblpgcxbdaa}
+@session Parasession Panel: Future Prospects | Bonnie Lynn Webber {Bonnie Webber Dblpjfxehdd}
 @panel Interactive Discourse: Looking to the Future: Panel Chair’s Introduction | Bonnie Lynn Webber {Bonnie Webber Dblpjfxehdd}
 Prospects for Practical Natural Language Systems | Larry R. Harris {Larry R. Harris Dblpcaxgdif}
 Future Prospects for Computational Linguistics | Gary G. Hendrix {Gary G. Hendrix Dblphjxfjbd}
 Natural Language Interaction With Machines: A Passing Fad? Or the Way of the Future? | A. Michael Noll {A. Michael Noll Dblpjbxccfb}
 Natural vs. Precise Concise Languages for Human Operation of Computers: Research Issues and Experimental Approaches | Ben Shneiderman {Ben Shneiderman Dblpsxbshneiderman}
 Natural Language and Computer Interface Design | Murray Turoff {Murray Turoff Dblptxmurrayturoff}
+@session Session VII | Robert Simmons {Robert Simmons Dblphfxjdjd}
 Word, Phrase and Sentence | Rob’t F. Simmons {Robert F. Simmons Dblpsxrobertfsimmons}
 Representation of Texts for Information Retrieval | N. J. Belkin {N. J. Belkin Dblpbxnjbelkin}; B. G. Michell {B. G. Michell Dblpaexcigj}; D. G. Kuehner {D. G. Kuehner Dblpcixdgad}
 Word and Object in Disease Descriptions | M. S. Blois {M. S. Blois Dblpdexfjfc}; D. D. Sherertz {D. D. Sherertz Dblpgjxdjch}; M. S. Tuttle {M. S. Tuttle Dblphbxfecb}

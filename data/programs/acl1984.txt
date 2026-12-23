@@ -1,120 +1,182 @@
 # ACL 1984
 # source: https://aclanthology.org/events/acl-1984/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
 # the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://aclanthology.org/P84-1000.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 115 papers of the proceedings placed in their sessions, 5 talks only in the programme, 1 papers of the proceedings not named in the programme (kept at the top), 5 papers of the programme not in the proceedings (left out)
+Semantic Relevance and Aspect Dependency in a Given Subject Domain: Contents-driven algorithmic processing of fuzzy wordmeanings to form dynamic stereotype representations | Burghard B. Rieger {Burghard B. Rieger Dblprxburghardbrieger}
+@session Invited Papers | 
+@invited User Models in Dialog Systems | Wolfgang Wahlster {Wolfgang Wahlster Dblpwxwolfgangwahlster}
+@invited Functional Unification Grammar: A Formalism for Machine Translation | Martin Kay {Martin Kay Dblpccxeead}
+@invited Syntactic and Semantic Parsability | Geoffrey K. Pullum {Geoffrey K. Pullum Dblphdxffaa}
+@invited Computational Linguistics in Commerce | Gary G. Hendrix {Gary G. Hendrix Dblphjxfjbd}
+@invited What is Semantics Trying to Tell Us? | Brian C. Smith {Brian Cantwell Smith Dblpjaxejdb}
+@invited Machine Translation: its History, Current Status, and Future Prospects | Jonathan Slocum {Jonathan Slocum Dblpacxfbdh}
+@session Machine Translation | 
 Multilingual Text Processing in a Two-Byte Code | Lloyd B. Anderson {Lloyd B. Anderson Dblpfaxcjhh}
+A Consideration on the Concepts Structure and Language- In Relation to Selections of Translation Equivalents of Verbs in Machine Translation System | Sho Yoshida {Sho Yoshida Dblpjaxbhdf}
+@session Generation | 
 Conveying Implicit Content in Narrative Summaries | Malcolm E. Cook {Malcolm E. Cook Dblphhxcdie}; Wendy G. Lehnert {Wendy G. Lehnert Dblplxwendyglehnert}; David D. McDonald {David D. McDonald Dblpecxdjedyc}
+@session Natural Language Interface | 
 Transforming English Interfaces to Other Natural Languages: An Experiment With Portuguese | Gabriel Pereira Lopes {Gabriel Pereira Lopes Dblpahxciga}
+@session Discourse | 
 Un Outil Multidimensionnel de l’Analyse du Discours | J. Chauché {J. Chauché Dblpdcxejfh}
+@session Parsing | 
 A Stochastic Approach to Sentence Parsing | Tetsunosuke Fujisaki {Tetsunosuke Fujisaki Dblpfcxii}
+@session Panels | 
+@panel Questions in Quantitative Linguistics | Hans Karlgren {Hans Karlgren Dblpdjxbjgb} [moderator]
+@session Parsing and Linguistic Theory | 
 Bounded Context Parsing and Easy Learnability | Robert C. Berwick {Robert C. Berwick Dblpccxcchb}
 The Representation of Constituent Structures for Finite-State Parsing | D. Terence Langendoen {D. Terence Langendoen Dblpbbxfjeg}; Yedidyah Langsam {Yedidyah Langsam Dblpecxfdha}
 Features and Values | Lauri Karttunen {Lauri Karttunen Dblphbxfghf}
+@session Lexicography and the Lexicon | 
 Applications of a Lexicographical Data Base for German | Wolfgang Teubert {Wolfgang Teubert Dblpcdxcggh}
 Denormalization and Cross Referencing in Theoretical Lexicography | Joseph E. Grimes {Joseph E. Grimes Dblpaixedah}
 Lexicon Features for Japanese Syntactic Analysis in Mu-Project-JE | Yoshiyuki Sakamoto {Yoshiyuki Sakamoto Dblpjjxdjec}; Masayuki Satoh {Masayuki Satoh Dblpicxbgdi}; Tetsuya Ishikawa {Tetsuya Ishikawa Dblpeexhca}
+@session Natural Language Interface | 
 Toward a Redefinition of Yes/No Questions | Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg}
 The Syntax and Semantics of User-Defined Modifiers in Transportable Natural Language Processor | Bruce W. Ballard {Bruce W. Ballard Dblpfixccec}
 Interaction of Knowledge Sources in a Portable Natural Language Interface | Carole D. Hafner {Carole D. Hafner Dblphxcaroledhafner}
+@session Semantic Networks | 
 Uses of C-Graphs in a Prototype for Automatic Translation | Marco A. Clemente-Salazar {Marco A. Clemente-Salazar Dblpdbxef}
 Quasi-Indexical Reference in Propositional Semantic Networks | William J. Rapaport {William J. Rapaport Dblphexeeea}; Stuart C. Shapiro {Stuart C. Shapiro Dblpsxstuartcshapiro}
 The Costs of Inheritance in Semantic Networks | Rob’t F. Simmons {Robert F. Simmons Dblpsxrobertfsimmons}
-Functional Unification Grammar: A Formalism for Machine Translation | Martin Kay {Martin Kay Dblpccxeead}
+@session Machine Translation | 
+@session Speech | 
 Computer Simulation of Spontaneous Speech Production | Bengt Sigurd {Bengt Sigurd Dblpidxdgeg}
+@session Language and Teaching | 
 Limited Domain Systems for Language Teaching | S. G. Pulman {S. G. Pulman Dblpigxfjhi}
 GTT : A General Transducer for Teaching Computational Linguistics | P. Shane {P. Shane Dblpacxecfj}; J.L. Cochard {J.L. Cochard Dblpijxfgfd}
+@session Parsing and Syntax | 
 A Parsing Architecture Based on Distributed Memory Machines | Jon M. Slack {Jon M. Slack Dblpbaxfea}
 Automated Determination of Sublanguage Syntactic Usage | Ralph Grishman {Ralph Grishman Dblpdcxdbhf}; Ngo Thanh Nhan {Ngo Thanh Nhan Dblpagxfagc}; Elaine Marsh {Elaine Marsh Dblpdixgfc}; Lynette Hirschman {Lynette Hirschman Dblpgjxfieg}
+@session Semantics and Knowledge Representation | 
 Semantic Interpretation Using KL-ONE | Norman K. Sondheimer {Norman K. Sondheimer Dblpigxdici}; Ralph M. Weischedel {Ralph M. Weischedel Dblpbfxehbe}; Robert J. Bobrow {Robert J. Bobrow Dblpijxchgg}
 Two Theories for Computing the Logical Form of Mass Expressions | Francis Jeffry Pelletier {Francis Jeffry Pelletier Dblpbexcdfe}; Lenhart K. Schubert {Lenhart K. Schubert Dblpsxlenhartkschubert}
-Syntactic and Semantic Parsability | Geoffrey K. Pullum {Geoffrey K. Pullum Dblphdxffaa}
+@session Parsing and Logic | 
 The Semantics of Grammar Formalisms Seen as Computer Languages | Fernando C. N. Pereira {Fernando Pereira Dblppxfernandocnpereira}; Stuart M. Shieber {Stuart M. Shieber Dblpsxstuartmshieber}
 The Resolution of Quantificational Ambiguity in the TENDUM System | Harry Bunt {H. C. Bunt Dblphfxgcfb}
+@session Inference | 
 Preventing False Inferences | Aravind Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}; Bonnie Webber {Bonnie Webber Dblpjfxehdd}; Ralph M. Weischedel {Ralph M. Weischedel Dblpbfxehbe}
 Problem Localization Strategies for Pramatics Processing in Natural-Language Front Ends | Lance A. Ramshaw {Lance A. Ramshaw Dblpacxhgh}; Ralph M. Weischedel {Ralph M. Weischedel Dblpbfxehbe}
+@session Hardware Considerations | 
 A Connectionist Model of Some Aspects of Anaphor Resolution | Ronan G. Reilly {Ronan G. Reilly Dblprxronangreilly}
 Concurrent Parsing in Programmable Logic Array (PLA-) Nets Problems and Proposals | Helmut Schnelle {Helmut Schnelle Dblphbxbcbb}
+@session Machine Translation | 
 A Case Analysis Method Cooperating with ATNG and Its Application to Machine Translation | Hitoshi Iida {Hitoshi Iida Dblpebxfegf}
 A Proper Treatmemt of Syntax and Semantics in Machine Translation | Yoshihiko Nitta {Yoshihiko Nitta Dblpjexbjdi}; Atsushi Okajima {Atsushi Okajima Dblpidxcbji}; Hiroyuki Kaji {Hiroyuki Kaji Dblpedxgejj}; Youichi Hidano {Youichi Hidano Dblpahxcedh}; Koichiro Ishihara {Koichiro Ishihara Dblpbfxiej}
-A Consideration on the Concepts Structure and Language- In Relation to Selections of Translation Equivalents of Verbs in Machine Translation System | Sho Yoshida {Sho Yoshida Dblpjaxbhdf}
+@session Morphology and the Lexicon | 
 Detecting Patterns in a Lexical Data Base | Nicoletta Calzolari {Nicoletta Calzolari Dblpjcxchfj}
 Linguistic Problems in Multilingual Morphological Decomposition | G. Thurmair
 A General Computational Model for Word-Form Recognition and Production | Kimmo Koskenniemi {Kimmo Koskenniemi Dblpbhxgjaf}
+@session Panel: Natural Language and Databases, Again | Karen Sparck Jones {K. Sparck Jones Dblpjxkarensparckjones}
 @panel Panel: Natural Language and Databases, Again | Karen Sparck Jones {K. Sparck Jones Dblpjxkarensparckjones}
 There Still Is Gold in the Database Mine | Madeleine Bates {Madeleine Bates Dblpidxegef}
 Is There Natural Language after Data Bases? | Jaime G. Carbonell {Jaime Carbonell Dblpfgxddjf}
 @panel Panel on Natural Language and Databases | Daniel P. Flickinger {Dan Flickinger Dblpbcxchac}
 Natural Language for Exert Systems: Comparisons with Database Systems | Kathleen R. McKeown {Kathleen McKeown Dblpmxkathleenmckeown}
+@session Pragmatics | 
 Representing Knowledge About Knowledge and Mutual Knowledge | Said Soulhi {Said Soulhi Dblpdaxfjcb}
 Understanding Pragmatically Ill-Formed Input | M. Sandra Carberry {Sandra Carberry Dblpiexbbga}
 Referring as Requesting | Philip R. Cohen {Philip R. Cohen Dblpgjxbhig}
+@session Parsing and Knowledge | 
 Entity-Oriented Parsing | Philip J. Hayes {Philip J. Hayes Dblphjxffbh}
 Combining Functionality and Object-Orientedness for Natural Language Processing | Toyoaki Nishida {Toyoaki Nishida Dblpijxbfdi}; Shuji Doshita {Shuji Doshita Dblpifxbgfe}
 Use of Heuristic Knowledge in Chinese Language Analysis | Yiming Yang {Yiming Yang Dblpcfxbgggyc}; Toyoaki Nishida {Toyoaki Nishida Dblpijxbfdi}; Shuji Doshita {Shuji Doshita Dblpifxbgfe}
+@session Machine Translation | 
 The Design of the Kernel Architecture for the Eurotra Software | R.L. Johnson {R.L. Johnson Dblpfcxdfgb}; M.A. Rosner {M.A. Rosner Dblpbcxgagc}
 Machine Translation : What Type of Post-Editing on What Type of Documents for What Type of Users | Anne-Marie Laurian {Anne-Marie Laurian Dblpcjxbje}
+@session Parsing and Syntax | 
 Simplifying Deterministic Parsing | Alan W. Carter {Alan W. Carter Dblpfhxcjbj}; Michael J. Freiling {Michael J. Freiling Dblpbaxcbgi}
 Dealing With Conjunctions in a Machine Translation Environment | Xiuming Huang {Xiuming Huang Dblpchxefch}
 On Parsing Preferences | Lenhart K. Schubert {Lenhart K. Schubert Dblpsxlenhartkschubert}
+@session Pragmatics | 
 A Computational Theory of the Function of Clue Words in Argument Understanding | Robin Cohen {Robin Cohen Dblpcexeeb}
+@session Speech | 
 Control Structures and Theories of Interaction in Speech Understanding Systems | E.J. Briscoe {Ted Briscoe Dblpagxgccc}; B.K. Boguraev {B.K. Boguraev Dblpagxcibd}
+@session Machine Translation | 
 Analysis Grammar of Japanese in the Mu-project - A Procedural Approach to Analysis Grammar | Jun-ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}; Jun-ichi Nakamura {Jun-ichi Nakamura Dblpeexfaag}; Makoto Nagao {Makoto Nagao Dblpefxcbhc}
+@session Parsing and Syntax | 
 Lexicon-Grammar and the Syntactic Analysis of French | Maurice Gross {Maurice Gross Dblpbaxdcjg}
+@session Data Bases and Retrieval | 
 Building a Large Knowledge Base for a Natural Language System | Jerry R. Hobbs {Jerry R. Hobbs Dblpjjxfgeg}
 Linguistically Motivated Descriptive Term Selection | K. Sparck Jones {K. Sparck Jones Dblpjxkarensparckjones}; J.I. Tait {J.I. Tait Dblptxjohntait}
+@session Inference and Semantics | 
 Inferencing on Linguistically Based Semantic Structures | Eva Hajičová {Eva Hajičová Dblpgexdfed}; Milena Hnátková {Milena Hnátková Dblpigxcadb}
-Semantic Relevance and Aspect Dependency in a Given Subject Domain: Contents-driven algorithmic processing of fuzzy wordmeanings to form dynamic stereotype representations | Burghard B. Rieger {Burghard B. Rieger Dblprxburghardbrieger}
+@session Pragmatics | 
 A Plan Recognition Model for Clarification Subdialogues | Diane J. Litman {Diane Litman Dblplxdianejlitman}; James F. Allen {James F. Allen Dblpaxjfallen}
 A Computational Theory of Dispositions | Lotfi A. Zadeh {Lotfi A. Zadeh Dblpzxlazadeh}
+@session Generation | 
 Using Focus to Generate Complex and Simple Sentences | Marcia A. Derr {Marcia A. Derr Dblphbxbacb}; Kathleen R. McKeown {Kathleen McKeown Dblpmxkathleenmckeown}
 A Rational Reconstruction of the PROTEUS Sentence Planner | Graeme Ritchie {Graeme Ritchie Dblpajxhj}
+@session Machine Translation | 
 Software Tools for the Environment of a Computer Aided Translation System | Daniel Bachut {Daniel Bachut Dblpgbxfijh}; Nelson Verastegui {Nelson Verastegui Dblpdjxfjj}
 Design of a Machine Translation System for a Sublanguage | Beat Buchmann {Beat Buchmann Dblpiexgacf}; Susan Warwick; Patrick Shann {Patrick Shann Dblpfexgiic}
 Grammar Writing System (GRADE) of Mu-Machine Translation Project and its Characteristics | Jun-ichi Nakamura {Jun-ichi Nakamura Dblpeexfaag}; Jun-ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}; Makoto Nagao {Makoto Nagao Dblpefxcbhc}
+@session Speech and Phonology | 
 A Discovery Procedure for Certain Phonological Rules | Mark Johnson {Mark Johnson Dblphfxggdcyb}
 What Not to Say | Jan Fornell {Jan Fornell Dblpbixdhcb}
+@session Panel: When Is the Next ALPAC Report Due? | Margaret King {Margaret King Dblpiixbggb}
 When Is the Next ALPAC Report Due? | Margaret King {Margaret King Dblpiixbggb}
+@panel When Is the Next ALPAC Report Due? | Margaret King {Margaret King Dblpiixbggb} [moderator]; Alan Melby {Alan Melby Dblpdihxgchd}; Makoto Nagao {Makoto Nagao Dblpefxcbhc}; Sergei Perschke {Sergei Perschke Dblpcfxgjbc}; Jonathan Slocum {Jonathan Slocum Dblpacxfbdh}; Bernard Vauquois {Bernard Vauquois Dblpghxbjfa}; Yorick Wilks {Yorick Wilks Dblpwxyorickwilks}
+@session Parsing and Programming Languages | 
 LR Parsers For Natural Languages | Masaru Tomita {Masaru Tomita Dblptxmasarutomita}
 LFG System in Prolog | Hideki Yasukawa {Hideki Yasukawa Dblpddxef}
 The Design of a Computer Language for Linguistic Information | Stuart M. Shieber {Stuart M. Shieber Dblpsxstuartmshieber}
+@session Generation | 
 Discourse Structures for Text Generation | William C. Mann {William C. Mann Dblpedxfjic}
 Semantic Rule Based Text Generation | Michael L. Mauldin {Michael L. Mauldin Dblpcdxbbgf}
 Controlling Lexical Substitution in Computer Text Generation | Robert Granville {Robert Granville Dblpecxddid}
+@session Syntax and Parsing | 
 Understanding of Japanese in an Interactive Programming System | Kenji Sugiyama {Kenji Sugiyama Dblpcixdjfc}; Masayuki Kameda {Masayuki Kameda Dblpcdxddge}; Kouji Akiyama {Kouji Akiyama Dblpdaxbiha}
 Two-Way Finite Automata and Dependency Grammar: A Parsing Method for Inflectional Free Word Order Languages | Esa Nelimarkka {Esa Nelimarkka Dblphixebbe}; Harri Jappinen {Harri Jappinen Dblpeixbijj}; Aarno Lehtola {Aarno Lehtola Dblphdxghad}
 Interruptable Transition Networks | Sergei Nirenburg {Sergei Nirenburg Dblpcixfegf}
+@session Discourse and Texts | 
 Automatic Construction of Discourse Representation Structures | Franz Guenthner {Franz Guenthner Dblpfixeahe}
 Textual Expertise in Word Experts: An Approach to Text Parsing Based on Topic/Comment Monitoring | Udo Hahn {Udo Hahn Dblphxudohahn}
 Some Linguistic Aspects for Automatic Text Understanding | Yutaka Kusanagi {Yutaka Kusanagi Dblpjdxbbhc}
+@session Discourse | 
 A Syntactic Approach to Discourse Semantics | Livia Polanyi {Livia Polanyi Dblpjhxfcej}; Remko Scha {Remko Scha Dblpfaxcfeg}
+@session Machine Translation | 
 Dealing With Incompleteness of Linguistic Knowledge in Language Translation – Transfer and Generation Stage of Mu Machine Translation Project | Makoto Nagao {Makoto Nagao Dblpefxcbhc}; Toyoaki Nishida {Toyoaki Nishida Dblpijxbfdi}; Jun-ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}
+@session Natural Language Interface | 
 Lexical Semantics in Human-Computer Communication | Jarrett Rosenberg {Jarrett Rosenberg Dblpffxdjgg}
 A Response to the Need for Summary Responses | J.K. Kalita {Jugal Kalita Dblphixfggc}; M.J. Colbourn {M.J. Colbourn Dblpgdxcgid}; G.I. McCalla {G.I. McCalla Dblpeaxdbii}
+@session Flexible Parsing | 
 Coping with Extragrammaticality | Jaime G. Carbonell {Jaime Carbonell Dblpfgxddjf}; Philip J. Hayes {Philip J. Hayes Dblphjxffbh}
 Correcting Object-Related Misconceptions: How Should The System Respond? | Kathleen F. McCoy {Kathleen F. McCoy Dblpbebxdjcg}
+@session Cross-Linguistic Issues | 
 An Algorithm for Identifying Cognates Between Related Languages | Jacques B.M. Guy {Jacques B.M. Guy Dblpbcxghbi}
 From HOPE en I’ESPERANCE On the Role of Computational Neurolinguistics in Cross-Language Studies | Helen M. Gigley {Helen M. Gigley Dblphcxcba}
+@session Panel: Machine-Readable Dictionaries | Donald E. Walker {Donald E. Walker Dblpccxgaeg}
 Machine-Readable Dictionaries | Donald E. Walker {Donald E. Walker Dblpccxgaeg}
 Lexical Knowledge Bases | Robert A. Amsler {Robert A. Amsler Dblpdaxdgid}
 Machine-Readable Dictionaries, Lexical Data Bases and the Lexical System | Nicoletta Calzolari {Nicoletta Calzolari Dblpjcxchfj}
 The Dictionary Server | Martin Kay {Martin Kay Dblpccxeead}
 How to Misread a Dictionary | George A. Miller {George A. Miller Dblpbixdfdd}
 Machine-Readable Components in a Variety of Information-System Applications | Howard R. Webber {Howard R. Webber Dblphaxdidi}
+@session Machine Translation | 
 Transfer in a Multilingual MT System | Steven Krauwer {Steven Krauwer Dblpjjxdhbj}; Louis des Tombe {Louis des Tombe Dblpgbxbigh}
 Expert Systems and Other New Techniques in MT Systems | Christian Boitet {Christian Boitet Dblpjjxcefj}; Rene Gerber {Rene Gerber Dblpjaxbefc}
 Robust Processing in Machine Translation | Doug Arnold {Doug Arnold Dblphbxcajf}; Rod Johnson {Rod Johnson Dblpdcxdice}
+@session Syntactic Analysis | 
 Disambiguating Grammatically Ambiguous Sentences By Asking | Masaru Tomita {Masaru Tomita Dblptxmasarutomita}
 Ambiguity Resolution in the Human Syntactic Parser: An Experimental Study | Howard S. Kurtzman {Howard S. Kurtzman Dblpjgxfjdh}
 Conceptual Analysis of Garden-Path Sentences | Michael J. Pazzani {Michael J. Pazzani Dblppxmjpazzani}
+@session Generation | 
 Language Generation From Conceptual Structure: Synthesis of German in a Japanese/German MT Project | J. Laubsch {J. Laubsch Dblpjjxcii}; D. Roesner; K. Hanakata {K. Hanakata Dblpdcxceh}; A. Lesniewski {A. Lesniewski Dblpcixchia}
 NAtural Language driven Image Generation | Giovanni Adorni {Giovanni Adorni Dblpdbxfbfb}; Mauro Di Manzo {Mauro Di Manzo Dblphdxeigj}; Fausto Giunchiglia {Fausto Giunchiglia Dblpgxfaustogiunchiglia}
 Conceptual and Linguistic Decisions in Generation | Laurence Danlos {Laurence Danlos Dblpbfxcbfe}
+@session Parsing and Semantics | 
 A Computational Analysis of Complex Noun Phrases in Navy Messages | Elaine Marsh {Elaine Marsh Dblpdixgfc}
 Another Look at Nominal Compounds | Pierre Isabelle {Pierre Isabelle Dblphdxeach}
 Semantic Parsing as Graph Language Transformation - A Multidimensional Approach to Parsing Highly Inflectional Languages | Eero Hyvonen {Eero Hyvonen Dblpicxfhja}
+@session Machine Translation | 
 Handling Syntactical Ambiguity in Machine Translation | Vladimir Pericliev {Vladimir Pericliev Dblpcaxebc}
+@session Semantics | 
 Argumentation in Representation Semantics | Pierre-Yves Raccah {Pierre-Yves Raccah Dblpdixgihi}
+@session Speech | 
 Voice Simulation: Factors Affecting Quality and Naturalness | B. Yegnanarayana {B. Yegnanarayana Dblpedxbfge}; J.M. Naik {J.M. Naik Dblpacxcgdf}; D.G. Childers {D.G. Childers Dblpfexbega}
+@session Parsing and Semantics | 
 Interpreting Syntactically Ill-Formed Sentences | Leonardo Lesmo {Leonardo Lesmo Dblpadxddih}; Pietro Torasso {Pietro Torasso Dblpbjxbbib}
+@session Computational Linguistics | 
 An Intonational Delphi Poll on Future Trends in “Information Linguistics” | Rainer Kuhlen {Rainer Kuhlen Dblpkxrkuhlen}
-Machine Translation: its History, Current Status, and Future Prospects | Jonathan Slocum {Jonathan Slocum Dblpacxfbdh}

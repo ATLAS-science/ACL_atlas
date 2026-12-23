@@ -1,5 +1,5 @@
 # ARTE 2006, held with ACL 2006
-# source: https://aclanthology.org/volumes/W06-9/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W06-09/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 The stages of event extraction | David Ahn {David Ahn Dblpjixeged}
 Local Semantics in the Interpretation of Temporal Expressions | Robert Dale {Robert Dale Dblpjcxfjed}; Paweł Mazur {Paweł Mazur Dblpgixdbfd}

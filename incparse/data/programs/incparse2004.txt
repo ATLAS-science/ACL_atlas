@@ -1,7 +1,6 @@
 # Incremental Parsing 2004, held with ACL 2004
-# source: https://aclanthology.org/volumes/W04-3/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W04-03/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Competence and Performance Grammar in Incremental Processing | Vincenzo Lombardo {Vincenzo Lombardo Dblpdcxdfii}; Alessandro Mazzei {Alessandro Mazzei Dblpeaxbijj}; Patrick Sturt {Patrick Sturt Dblpjexbfch}
 Stochastically Evaluating the Validity of Partial Parse Trees in Incremental Parsing | Yoshihide Kato {Yoshihide Kato Dblpaaxdbj}; Shigeki Matsubara {Shigeki Matsubara Dblpeexeddb}; Yasuyoshi Inagaki {Yasuyoshi Inagaki Dblpcdxejaa}
 Efficient Incremental Beam-Search Parsing with Generative and Discriminative Models | Brian Roark {Brian Roark Dblpajxceg}
@@ -15,3 +14,5 @@ Incrementality in Syntactic Processing: Computational Models and Experimental Ev
 Dynamic Dependency Parsing | Michael Daum
 Incremental Parsing, or Incremental Grammar? | Matthew Purver {Matthew Purver Dblpagxdbia}; Ruth Kempson {Ruth Kempson Dblpegxeafa}
 Modeling Sentence Processing in ACT-R | Shravan Vasishth {Shravan Vasishth Dblpdbxchai}; Richard L. Lewis {Richard L. Lewis Dblpbcxfja}
+@session Organizers |
+@talk Organizing committee | Frank Keller {Frank Keller Dblpdaxeihc} [organizer]; Stephen Clark {Stephen Clark Dblpbcxddg} [organizer]; Matthew W. Crocker {Matthew W. Crocker Dblpcxmatthewwcrocker} [organizer]; Mark Steedman {Mark Steedman Dblpsxmarksteedman} [organizer]

@@ -1,0 +1,218 @@
+{
+ "year": 1983,
+ "source": "https://aclanthology.org/P83-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Computational Complexity and Grammatical Formalisms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Context-Freeness and the Computer Processing of Human Languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Factoring Recursion and Dependencies: An Aspect of Tree Adjoining Grammars (TAG) and a Comparison of Some Formal Properties of TAGs, GPSGs, PLGs, and LPGs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Crossed Serial Dependencies: A low-power parseable extension to GPSG",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Formal Constraints on Metarules",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "A Prolegomenon to Situation Semantics",
+     "authors": [
+      "David J. Israel {David J. Israel Dblpixdavidjisrael}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Approaches to Phonetically Based Speech Recognition: A Tutorial",
+     "authors": [
+      "Mark Liberman {Mark Liberman Dblplxmarkliberman}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "On the Mathematical Properties of Linguistic Theories",
+     "authors": [
+      "Ray Perrault {Ray Perrault Dblpghxcdhc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Semantics and Pragmatics",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Modal Temporal Logic for Reasoning about Change",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Providing a Unified Account of Definite Noun Phrases in Discourse",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using λ-Calculus to Represent Meanings in Logic Grammars",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Improper Treatment of Quantification in Ordinary English",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Foundation for Semantic Interpretation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Generation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "TELEGRAM: A Grammar Formalism for Language Planning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Overview of the Nigel Text Generation Grammar",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Speech Analysis",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic Recognition of Intonation Patterns",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Finite-State Parser for Use in Speech Recognition",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Generative Capacity and Computational Complexity of Linguistic Theories",
+     "authors": [
+      "Ray Perrault {Ray Perrault Dblpghxcdhc} [moderator]",
+      "Robert Berwick {Robert C. Berwick Dblpccxcchb}",
+      "Aravind Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}",
+      "Ronald Kaplan {Ronald M. Kaplan Dblpgbxfhgi}",
+      "Stanley Peters {Stanley Peters Dblpdexfage}",
+      "Geoffrey Pullum {Geoffrey K. Pullum Dblphdxffaa}",
+      "Stuart Shieber {Stuart M. Shieber Dblpsxstuartmshieber}",
+      "Henry Thompson {Henry Thompson Dblpjixcdai}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parsing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Framework for Processing Partially Free Word Order",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sentence Disambiguation by a Shift-Reduce Parsing Technique",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Syntactic Constraints and Efficient Parsability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic Parsing of Syntactic Non-fluencies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "D-Theory: Talking about Talking about Trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parsing as Deduction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Design of a Knowledge-Based Report Generator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Menu-Based Natural Language Understanding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Knowledge Structures in UC, the UNIX Consultant",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discourse Pragmatics and Ellipsis Resolution in Task-Oriented Natural Language Interfaces",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpccxcchb": "22/2271",
+  "Dblpdexfage": "34/5064",
+  "Dblpgbxfhgi": "61/5768",
+  "Dblpghxcdhc": "67/2372",
+  "Dblphdxffaa": "73/5500",
+  "Dblpixdavidjisrael": "i/DavidJIsrael",
+  "Dblpjixcdai": "98/2308",
+  "Dblpjxaravindkjoshi": "j/AravindKJoshi",
+  "Dblplxmarkliberman": "l/MarkLiberman",
+  "Dblpsxstuartmshieber": "s/StuartMShieber"
+ }
+}

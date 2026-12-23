@@ -15,7 +15,7 @@
    "year": 1999,
    "dates": "June 20-26, 1999",
    "place": "College Park, MD, USA",
-   "web": "https://aclanthology.org/volumes/W99-1/",
+   "web": "https://aclanthology.org/volumes/W99-01/",
    "programme": true,
    "host": "acl"
   }
@@ -46,30 +46,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:allan-ramsay-dblpadxbfed",
-   "name": "Allan Ramsay",
-   "aliases": [],
-   "dblp": [
-    "03/1543"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:craige-roberts-dblpdbexebbh",
-   "name": "Craige Roberts",
-   "aliases": [],
-   "dblp": [
-    "314/4117"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:dan-cristea-dblpfexgage",
    "name": "Dan Cristea",
    "aliases": [],
@@ -87,6 +63,42 @@
    "aliases": [],
    "dblp": [
     "05/5326"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nancy-ide-dblpixnancyide",
+   "name": "Nancy Ide",
+   "aliases": [],
+   "dblp": [
+    "i/NancyIde"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:allan-ramsay-dblpadxbfed",
+   "name": "Allan Ramsay",
+   "aliases": [],
+   "dblp": [
+    "03/1543"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:craige-roberts-dblpdbexebbh",
+   "name": "Craige Roberts",
+   "aliases": [],
+   "dblp": [
+    "314/4117"
    ],
    "orcid": "",
    "affiliations": [],
@@ -219,18 +231,6 @@
    "aliases": [],
    "dblp": [
     "z/MassimoZancanaro"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:nancy-ide-dblpixnancyide",
-   "name": "Nancy Ide",
-   "aliases": [],
-   "dblp": [
-    "i/NancyIde"
    ],
    "orcid": "",
    "affiliations": [],
@@ -590,6 +590,40 @@
     {
      "id": "name:martin-van-den-berg-dblphjxdaja",
      "as_printed": "Martin van den Berg"
+    }
+   ]
+  },
+  {
+   "id": "discref1999:013",
+   "edition": 1,
+   "year": 1999,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "discref1999:014",
+   "edition": 1,
+   "year": 1999,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:dan-cristea-dblpfexgage",
+     "as_printed": "Dan Cristea",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nancy-ide-dblpixnancyide",
+     "as_printed": "Nancy Ide",
+     "role": "organizer"
+    },
+    {
+     "id": "name:daniel-marcu-dblpafxfdcg",
+     "as_printed": "Daniel Marcu",
+     "role": "organizer"
     }
    ]
   }

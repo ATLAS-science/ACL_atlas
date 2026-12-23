@@ -14,3 +14,5 @@ edition,year,kind,title,people,session,track,programme
 1,1997,paper,Hdrug. A Flexible and Extendible Development Environment for Natural Language Processing,Gertjan van Noord; Gosse Bouma,,,envgram1997.txt
 1,1997,paper,An Object-Oriented Linguistic Engineering Environment using LFG (Lexical Functionnal Grammar) and CG (Conceptual Graphs),Jerome Vapillon; Xavier Briffault; Gerard Sabah; Karim Chibout,,,envgram1997.txt
 1,1997,paper,Experiences with the GTU grammar development environment,Martin Volk,,,envgram1997.txt
+1,1997,session,Organizers,,,,envgram1997.txt
+1,1997,talk,Organizing committee,Dominique Estival (organizer); Alberto Lavelli (organizer); Klaus Netter (organizer); Fabio Pianesi (organizer),Organizers,,envgram1997.txt

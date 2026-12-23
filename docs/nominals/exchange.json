@@ -15,7 +15,7 @@
    "year": 1998,
    "dates": "August 10-14, 1998",
    "place": "Montreal, Canada",
-   "web": "https://aclanthology.org/volumes/W98-6/",
+   "web": "https://aclanthology.org/volumes/W98-06/",
    "programme": true,
    "host": "acl"
   }
@@ -408,6 +408,42 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:federica-busa-dblpbbgxaabc",
+   "name": "Federica Busa",
+   "aliases": [],
+   "dblp": [
+    "116/0012"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:inderjeet-mani-dblphixbdda",
+   "name": "Inderjeet Mani",
+   "aliases": [],
+   "dblp": [
+    "78/1330"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:patrick-saint-dizier-dblpsxpatricksaintdizier",
+   "name": "Patrick Saint-Dizier",
+   "aliases": [],
+   "dblp": [
+    "s/PatrickSaintDizier"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -680,6 +716,40 @@
     {
      "id": "name:helmut-horacek-dblpaaxfbai",
      "as_printed": "Helmut Horacek"
+    }
+   ]
+  },
+  {
+   "id": "nominals1998:014",
+   "edition": 1,
+   "year": 1998,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "nominals1998:015",
+   "edition": 1,
+   "year": 1998,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:federica-busa-dblpbbgxaabc",
+     "as_printed": "Federica Busa",
+     "role": "organizer"
+    },
+    {
+     "id": "name:inderjeet-mani-dblphixbdda",
+     "as_printed": "Inderjeet Mani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:patrick-saint-dizier-dblpsxpatricksaintdizier",
+     "as_printed": "Patrick Saint-Dizier",
+     "role": "organizer"
     }
    ]
   }

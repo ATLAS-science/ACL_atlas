@@ -1,5 +1,5 @@
 # Lexical Semantics and Knowledge 1991, held with ACL 1991
-# source: https://aclanthology.org/volumes/W91-2/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W91-02/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 Knowledge representation and knowledge of words | Richmond H. Thomason {Richmond H. Thomason Dblpfaxccgi}
 Syntax-Driven and Ontology-Driven Lexical Semantics | Sergei Nirenburg {Sergei Nirenburg Dblpcixfegf}; Lori Levin {Lori Levin Dblpchxcigd}

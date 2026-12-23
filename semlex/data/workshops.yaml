@@ -10,4 +10,4 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 1996, dates: "June 24-27, 1996", place: "Santa Cruz, CA, USA", web: "https://aclanthology.org/volumes/W96-3/", program: "semlex1996.txt", checked: true, host: acl}
+- {n: 1, year: 1996, dates: "June 24-27, 1996", place: "Santa Cruz, CA, USA", web: "https://aclanthology.org/volumes/W96-03/", program: "semlex1996.txt", checked: true, host: acl}

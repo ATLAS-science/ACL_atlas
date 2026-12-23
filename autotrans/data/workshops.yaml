@@ -10,4 +10,4 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 1998, dates: "August 10-14, 1998", place: "Montreal, Canada", web: "https://aclanthology.org/volumes/W98-8/", program: "autotrans1998.txt", checked: true, host: acl}
+- {n: 1, year: 1998, dates: "August 10-14, 1998", place: "Montreal, Canada", web: "https://aclanthology.org/volumes/W98-08/", program: "autotrans1998.txt", checked: true, host: acl}

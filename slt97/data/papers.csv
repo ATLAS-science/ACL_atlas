@@ -14,3 +14,5 @@ edition,year,kind,title,people,session,track,programme
 1,1997,paper,Combining Situated Reasoning with Semantic Transfer Minimally,Tsutomu Fujinami,,,slt971997.txt
 1,1997,paper,A Polish-to-English Text-to-text Translation System Based on an Electronic Dictionary,Krzysztof Jassem,,,slt971997.txt
 1,1997,paper,Spoken Language Translation with the ITSVox System,Eric Wehrli; Jean-Luc Cochard,,,slt971997.txt
+1,1997,session,Organizers,,,,slt971997.txt
+1,1997,talk,Organizing committee,Steven Krauwer (organizer); Doug Arnold (organizer); Walter Kasper (organizer); Manny Rayner (organizer); Harold L. Somers (organizer),Organizers,,slt971997.txt

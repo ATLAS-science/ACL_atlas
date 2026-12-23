@@ -15,12 +15,24 @@
    "year": 1999,
    "dates": "June 20-26, 1999",
    "place": "College Park, MD, USA",
-   "web": "https://aclanthology.org/volumes/W99-4/",
+   "web": "https://aclanthology.org/volumes/W99-04/",
    "programme": true,
    "host": "acl"
   }
  ],
  "people": [
+  {
+   "id": "name:mari-broman-olsen-dblpdexbiac",
+   "name": "Mari Broman Olsen",
+   "aliases": [],
+   "dblp": [
+    "34/1802"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
   {
    "id": "name:alessandro-lenci-dblpacxchab",
    "name": "Alessandro Lenci",
@@ -155,18 +167,6 @@
    "aliases": [],
    "dblp": [
     "90/1493"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:mari-broman-olsen-dblpdexbiac",
-   "name": "Mari Broman Olsen",
-   "aliases": [],
-   "dblp": [
-    "34/1802"
    ],
    "orcid": "",
    "affiliations": [],
@@ -434,6 +434,30 @@
     {
      "id": "name:martin-chodorow-dblpeexjgc",
      "as_printed": "Martin Chodorow"
+    }
+   ]
+  },
+  {
+   "id": "cmlassess1999:010",
+   "edition": 1,
+   "year": 1999,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cmlassess1999:011",
+   "edition": 1,
+   "year": 1999,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:mari-broman-olsen-dblpdexbiac",
+     "as_printed": "Mari Broman Olsen",
+     "role": "organizer"
     }
    ]
   }

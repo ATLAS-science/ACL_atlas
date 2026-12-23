@@ -15,7 +15,7 @@
    "year": 1998,
    "dates": "August 10-14, 1998",
    "place": "Montreal, Canada",
-   "web": "https://aclanthology.org/volumes/W98-8/",
+   "web": "https://aclanthology.org/volumes/W98-08/",
    "programme": true,
    "host": "acl"
   }
@@ -156,6 +156,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sabine-bergler-dblpbxsabinebergler",
+   "name": "Sabine Bergler",
+   "aliases": [],
+   "dblp": [
+    "b/SabineBergler"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -254,6 +266,30 @@
     {
      "id": "name:jill-hewitt-dblpcaxjdba",
      "as_printed": "Jill Hewitt"
+    }
+   ]
+  },
+  {
+   "id": "autotrans1998:005",
+   "edition": 1,
+   "year": 1998,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "autotrans1998:006",
+   "edition": 1,
+   "year": 1998,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:sabine-bergler-dblpbxsabinebergler",
+     "as_printed": "Sabine Bergler",
+     "role": "organizer"
     }
    ]
   }

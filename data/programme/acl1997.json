@@ -1,0 +1,559 @@
+{
+ "year": 1997,
+ "source": "https://aclanthology.org/P97-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Machine Learning of Natural Language",
+     "authors": [
+      "David Powers {David M. W. Powers Dblppxdavidmwpowers}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Information Retrieval from a Linguist's Perspective",
+     "authors": [
+      "Sebastian Goeser {Sebastian Goeser Dblpcixgbhe}",
+      "Gerda Ruge {Gerda Ruge Dblpcexcige}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Maximum Entropy Modeling for Natural Language",
+     "authors": [
+      "Eric Sven Ristad {Eric Sven Ristad Dblpcaxbcai}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Logical Approaches to Syntactic Theories",
+     "authors": [
+      "James Rogers {James Rogers Dblpjfxgbag}",
+      "Thomas Cornell {Thomas L. Cornell Dblpfbxgdi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parsing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Interleaving Universal Principles and Relational Constraints over Typed Feature Logic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Context-Free Parsing Requires Fast Boolean Matrix Multiplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Three Generative, Lexicalised Models for Statistical Parsing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Text Classification",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Expansion of Multi-Word Terms for Indexing and Retrieval Using Morphology and Syntax",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Detection of Text Genre",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Document Classification Using a Finite Mixture Model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Word Sense Disambiguation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Combining Unsupervised Lexical Knowledge Methods for Word Sense Disambiguation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Similarity-Based Methods for Word Sense Disambiguation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Syntactic Dependency as Local Context to Resolve Word Sense Ambiguity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Homonymy and Polysemy in Information Retrieval",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Discourse",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Features that Predict Cue Usage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Expectations in Incremental Discourse Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Rhetorical Parsing of Unrestricted Natural Language Texts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Centering in-the-Large: Computing Referential Discourse Segments",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Practical Aspects of Machine Translation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Probing the Lexicon in Evaluating Commercial MT Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ambiguity Resolution for Machine Translation of Telegraphic Messages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Machine Transliteration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Lexicon",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Intergrating Symbolic and Statistical Representations: The Lexicon Pragmatics Interface",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Negative Polarity Licensing at the Syntax-Semantics Interface",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deriving Verbal and Compositonal Lexical Aspect for NLP Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Statistics and Meaning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A DOP Model for Semantic Interpretation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fertility Models for Statistical Natural Language Understanding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicting the Semantic Orientation of Adjectives",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Independence Assumptions Considered Harmful",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Generation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Planning Reference Choices for Argumentative Teas",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sentence Planning as Description Using Tree Adjoining Grammar",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Algorithm for Generating Referential Descriptions with Flexible Interfaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Applying Explanation-based Learning to Control and Speeding-up Natural Language Generation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Rational Agency as the Basis for Natural Dialogue: The ARTIMIS Technology",
+     "authors": [
+      "David Sadek {David Sadek Dblpgcxbbad}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Current and Future EU Activities in the Field of Language Technologies",
+     "authors": [
+      "Nino Varile {Giovanni B. Varile Dblpiixeeib}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Morphological Disambiguation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Morphological Disambiguation by Voting Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mistake-Driven Mixture of Hierarchical Tag Context Trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Flexible POS Tagger Using an Automatically Acquired Language Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comparing a Linguistic and a Stochastic Tagger",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Spoken and Multimodal Interaction",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Intonational Boundaries, Speech Repairs, and Discourse Markers: Modeling Spoken Dialog",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tracking Initiative in Collaborative Dialogue Interactions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PARADISE: A Framework for Evaluating Spoken Dialogue Agents",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unification-based Multimodal Integration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Student Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Structured Language Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incorporating Context Information for the Extraction of Terms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Knowledge Acquisition from Texts: Using an Automatic Clustering Method Based on Noun-Modifier Relationship",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Choosing the Word Most Typical in Context Using a Lexical Co-occurrence Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Translation through Contextual Information",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Statistical Machine Translation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A DP-based Search Using Monotone Alignments in Statistical Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Alignment Method for Noisy Parallel Corpora based on Image Processing Techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Portable Algorithm for Mapping Bitext Correspondence",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Finite State Technologies",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Generation in Primitive Optimality Theory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Trainable Rule-Based Algorithm for Word Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compiling Regular Formalisms with Rule Features into Finite-State Automata",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Student Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generative Power of CCGs with Generalized Type-Raised Categories",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Representing Paraphrases Using Synchronous TAGs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Contrastive accent in a data-to-speech system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards resolution of bridging descriptions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compositional Semantics of German Prefix Verbs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Syntax and Morphology",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Complexity of Recognition of Linguistically Adequate Dependency Grammars",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maximal Incrementality in Linear Categorial Deduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Extraction of Aspectual Information from a Monolingual Corpus",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation and Language Modeling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Comparison of Head Transducers and Transfer for a Limited Domain Translation Application",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decoding Algorithm in Statistical Machine Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Model of Lexical Attraction and Repulsion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical Non-Emitting Markov Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Underspecification and Parallelism",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Construction of Underspecified Semantics under Massive Ambiguity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Theory of Parallelism and the Case of VP Ellipsis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Interpreting F-Structures as UDRSs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Uniform Approach to Underspecification and Parallelism",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning, Analogy, and Evolution",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Co-Evolution of Language and of the Language Acquisition Device",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Paradigmatic Cascades: A Linguistically Sound Model of Pronunciation by Analogy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memory-Based Learning: Using Similarity for Smoothing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "String Transformation Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Finite State Approximation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximating Context-Free Grammars with a Finite-State Calculus",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finite State Transducers Approximating Hidden Markov Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Representing Constraints with Automata",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Retrieving Collocations by Co-Occurrences and Word Order Constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Parse and Translation Decisions from Examples with Rich Context",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Word-to-Word Model of Translational Equivalence",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcaxbcai": "20/1208",
+  "Dblpcexcige": "24/2864",
+  "Dblpcixgbhe": "28/6174",
+  "Dblpfbxgdi": "51/638",
+  "Dblpgcxbbad": "62/1103",
+  "Dblpiixeeib": "88/4481",
+  "Dblpjfxgbag": "95/6106",
+  "Dblppxdavidmwpowers": "p/DavidMWPowers"
+ }
+}

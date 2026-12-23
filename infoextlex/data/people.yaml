@@ -20,6 +20,7 @@ info:
   - {id: name:diana-mccarthy-dblpejxbbce, dblp: "49/1124"}
   - {id: name:dietrich-h-fischer-dblpbdxdbfc, dblp: "13/3152"}
   - {id: name:frederique-segond-dblpcexehjc, dblp: "24/4792"}
+  - {id: name:geert-adriaens-dblpdfxbegd, dblp: "35/1463"}
   - {id: name:gregory-grefenstette-dblpegxjgi, dblp: "46/968"}
   - {id: name:helmut-feldweg-dblpeixgcjh, dblp: "48/6297"}
   - {id: name:hozumi-tanaka-dblpgixhaah, dblp: "68/7007"}
@@ -28,6 +29,7 @@ info:
   - {id: name:joyce-yue-chai-dblpcxjoyceychai, dblp: "c/JoyceYChai"}
   - {id: name:manuel-de-buenaga-rodriguez-dblpcgxcege, dblp: "26/2464"}
   - {id: name:naoyuki-sakurai-dblpcgxjdbg, dblp: "26/9316"}
+  - {id: name:nicoletta-calzolari-dblpjcxchfj, dblp: "92/2759"}
   - {id: name:piek-vossen-dblpvxpietvossen, dblp: "v/PietVossen"}
   - {id: name:salah-ait-mokhtar-dblpicxceii, dblp: "82/2488"}
   - {id: name:simonetta-montemagni-dblpifxbbhg, dblp: "85/1176"}
@@ -36,3 +38,4 @@ info:
   - {id: name:toshihiro-hasegawa-dblpbihxihjf, dblp: "187/8795"}
   - {id: name:vito-pirrelli-dblpccxjcj, dblp: "22/929"}
   - {id: name:wim-peters-dblpiexbgd, dblp: "84/163"}
+  - {id: name:yorick-wilks-dblpwxyorickwilks, dblp: "w/YorickWilks"}

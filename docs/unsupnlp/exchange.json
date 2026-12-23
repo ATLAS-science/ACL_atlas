@@ -15,7 +15,7 @@
    "year": 1999,
    "dates": "June 20-26, 1999",
    "place": "College Park, MD, USA",
-   "web": "https://aclanthology.org/volumes/W99-9/",
+   "web": "https://aclanthology.org/volumes/W99-09/",
    "programme": true,
    "host": "acl"
   }
@@ -236,6 +236,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andreas-stolcke-dblpsxandreasstolcke",
+   "name": "Andreas Stolcke",
+   "aliases": [],
+   "dblp": [
+    "s/AndreasStolcke"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:andrew-kehler-dblpgbxgige",
+   "name": "Andrew Kehler",
+   "aliases": [],
+   "dblp": [
+    "61/6864"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -398,6 +422,35 @@
     {
      "id": "name:suresh-manandhar-dblpigxdgif",
      "as_printed": "Suresh Manandhar"
+    }
+   ]
+  },
+  {
+   "id": "unsupnlp1999:009",
+   "edition": 1,
+   "year": 1999,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "unsupnlp1999:010",
+   "edition": 1,
+   "year": 1999,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:andrew-kehler-dblpgbxgige",
+     "as_printed": "Andrew Kehler",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andreas-stolcke-dblpsxandreasstolcke",
+     "as_printed": "Andreas Stolcke",
+     "role": "organizer"
     }
    ]
   }

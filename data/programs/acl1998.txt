@@ -2,12 +2,11 @@
 # source: https://aclanthology.org/events/acl-1998/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
 # the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # works that only dblp has: 1 (data/sources/extra-acl.tsv)
-# GAP: no sessions or session chairs (the proceedings list the papers only).
 # listed twice, kept once: Accumulation of Lexical Sets: Acquisition of Dictionary Resources and Production of New Lexical Sets
 # listed twice, kept once: Combining Stochastic and Rule-Based Methods for Disambiguation in Agglutinative Languages
 # listed twice, kept once: A Statistical Analysis of Morphemes in Japanese Terminology
-A Quasi-Dependency Model for the Structural Analysis of Chinese BaseNPs | Jun Zhao {Jun Zhao Dblpjjxefch}; Changning Huang {Changning Huang Dblpfdxeaib}
-The Production of Code-Mixed Discourse | David Sankoff {David Sankoff Dblpggxjhh}
+# programme: https://aclanthology.org/P98-1000.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 2 papers of the proceedings placed in their sessions, 0 talks only in the programme, 246 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 Towards a Single Proposal in Spelling Correction | Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}; Koldo Gojenola {Koldo Gojenola Dblpicxdbgj}; Kepa Sarasola {Kepa Sarasola Dblpdgxgdfd}; Atro Voutilainen {Atro Voutilainen Dblpdixbibg}
 A Simple Hybrid Aligner for Generating Lexical Correspondences in Parallel Texts | Lars Ahrenberg {Lars Ahrenberg Dblpgixdfii}; Mikael Andersson {Mikael Andersson Dblpdaxcggd}; Magnus Merkel {Magnus Merkel Dblpbfxgcdi}
 Parole et Prduction automatique: le module de reconnaissance RAPHAEL | Mohammad Akbar {Mohammad Akbar Dblpcgxbigb}; Jean Caelen {Jean Caelen Dblpdfxeega}
@@ -254,3 +253,6 @@ A Cognitive Model of Coherence-Driven Story Comprehension | Elliot Smith {Elliot
 Tree based Analysis of Simple Recurrent Network Learning | Ivelin Stoianov {Ivelin Stoianov Dblpejxbfgc}
 Predicting Part-of Speech Information about Unknown Words using Statistical Methods | Scott M. Thede {Scott M. Thede Dblpgixfbag}
 An Architecture for Dialogue Management, Context Tracking, and Pragmatic Adaptation in Spoken Dialogue Systems | Susann LuperFoy {Susann LuperFoy Dblpaexbdjj}; Dan Loehr {Dan Loehr Dblpedxbfcg}; David Duff {David Duff Dblpdhxgabe}; Keith J. Miller {Keith J. Miller Dblpfdxhcga}; Florence Reeder {Florence Reeder Dblpajxdjjh}; Lisa Harper {Lisa Harper Dblpaixdiic}
+@session Invited Papers | 
+@invited A Quasi-Dependency Model for the Structural Analysis of Chinese BaseNPs | Jun Zhao {Jun Zhao Dblpjjxefch}; Changning Huang {Changning Huang Dblpfdxeaib}
+@invited The Production of Code-Mixed Discourse | David Sankoff {David Sankoff Dblpggxjhh}

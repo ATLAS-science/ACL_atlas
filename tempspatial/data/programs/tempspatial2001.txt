@@ -1,7 +1,6 @@
 # Temporal and Spatial Information 2001, held with ACL 2001
 # source: https://aclanthology.org/volumes/W01-13/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Generating A 3D Simulation Of A Car Accident From A Written Description In Natural Language: The CarSim System | Sylvain Dupuy {Sylvain Dupuy Dblpfixfhef}; Arjan Egges {Arjan Egges Dblpcgxbaf}; Vincent Legendre {Vincent Legendre Dblpfaxfdj}; Pierre Nugues {Pierre Nugues Dblpgdxcgef}
 Specification In Terms Of Interactional Properties As A Way To Optimize Semantic Representation Of Spatial Expressions | Viktor Pekar
 Towards Invariant Meanings Of Spatial Prepositions and Preverbs | Jean-Pierre Desclés {Jean-Pierre Desclés Dblpjgxdcgi}; Ewa Gwiazdecka; Azucena Montes-Rendon {Azucena Montes-Rendon Dblpbhxebf}
@@ -18,3 +17,5 @@ A System For Extraction Of Temporal Expressions From French Texts Based On Synta
 The Annotation Of Temporal Information In Natural Language Sentences | Graham Katz {Graham Katz Dblpgfxcbfd}; Fabrizio Arosio {Fabrizio Arosio Dblpcgexdjhh}
 @session Talks and panels |
 @invited Some Facts About Times, Events and Subjects - Invited Talk | Fabio Pianesi {Fabio Pianesi Dblpejxchec}
+@session Organizers |
+@talk Organizing committee | Lisa Harper {Lisa Harper Dblpaixdiic} [organizer]; Inderjeet Mani {Inderjeet Mani Dblphixbdda} [organizer]; Beth Sundheim {Beth Sundheim Dblpfhxecij} [organizer]

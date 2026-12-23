@@ -9,3 +9,5 @@ edition,year,kind,title,people,session,track,programme
 1,2000,paper,A Text Categorization Based on a Summarization Extraction,Sue J. Ker; Jen-Nan Chen,,,nlpir002000.txt
 1,2000,paper,From Information Retrieval to Information Extraction,David Milward; James Thomas,,,nlpir002000.txt
 1,2000,paper,Automatic summarization of search engine hit lists,Dragomir R. Radev; Weiguo Fan,,,nlpir002000.txt
+1,2000,session,Organizers,,,,nlpir002000.txt
+1,2000,talk,Organizing committee,Judith L. Klavans (organizer); Julio Gonzalo (organizer),Organizers,,nlpir002000.txt

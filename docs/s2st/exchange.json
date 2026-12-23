@@ -15,7 +15,7 @@
    "year": 2002,
    "dates": "July 6-12, 2002",
    "place": "Philadelphia, PA, USA",
-   "web": "https://aclanthology.org/volumes/W02-7/",
+   "web": "https://aclanthology.org/volumes/W02-07/",
    "programme": true,
    "host": "acl"
   }
@@ -118,11 +118,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:alan-w-black-dblpbxalanwblack",
-   "name": "Alan W. Black",
+   "id": "name:alex-waibel-dblpaixcefg",
+   "name": "Alex Waibel",
    "aliases": [],
    "dblp": [
-    "b/AlanWBlack"
+    "08/2456"
    ],
    "orcid": "",
    "affiliations": [],
@@ -130,11 +130,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:alex-waibel-dblpaixcefg",
-   "name": "Alex Waibel",
+   "id": "name:alan-w-black-dblpbxalanwblack",
+   "name": "Alan W. Black",
    "aliases": [],
    "dblp": [
-    "08/2456"
+    "b/AlanWBlack"
    ],
    "orcid": "",
    "affiliations": [],
@@ -656,6 +656,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:yuqing-gao-dblpbgxeag",
+   "name": "Yuqing Gao",
+   "aliases": [],
+   "dblp": [
+    "16/406"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -1084,6 +1096,35 @@
     {
      "id": "name:gianni-lazzari-dblpfdxija",
      "as_printed": "Gianni Lazzari"
+    }
+   ]
+  },
+  {
+   "id": "s2st2002:018",
+   "edition": 1,
+   "year": 2002,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "s2st2002:019",
+   "edition": 1,
+   "year": 2002,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:yuqing-gao-dblpbgxeag",
+     "as_printed": "Yuqing Gao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alex-waibel-dblpaixcefg",
+     "as_printed": "Alex Waibel",
+     "role": "organizer"
     }
    ]
   }

@@ -1,7 +1,6 @@
 # Language Assessment 1999, held with ACL 1999
-# source: https://aclanthology.org/volumes/W99-4/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W99-04/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Eliciting Natural Speech From Non-Native Users: Collecting Speech Data for LVCSR | Laura Mayfield Tomokiyo {Laura Mayfield Tomokiyo Dblphixbgfb}; Susanne Burger {Susanne Burger Dblpbaxeade}
 SPEECH COMPARISON IN The Rosetta Stone TM | John Fairfield {John Fairfield Dblpiexjhad}
 Multimedia Computer Technology and Performance-Based Language Testing: A Demonstration of the Computerized Oral Proficiency Instrument (COPI) | Valerie A. Malabonga; Dorry M. Kenyon
@@ -12,3 +11,5 @@ Modeling User Language Proficiency in a Writing Tutor for Deaf Learners of Engli
 Exploiting the Student Model to Emphasize Language Pedagogy in Natural Language Processing | Trude Heift {Trude Heift Dblpejxfcec}; Paul McFetridge {Paul McFetridge Dblpegxegji}
 A Web-Based System for Automatic Language Skill Assessment: EVALING | Cedrick Fairon {Cedrick Fairon Dblpgjxbhbd}
 Automated Essay Scoring for Nonnative English Speakers | Jill Burstein {Jill Burstein Dblpbixgbgj}; Martin Chodorow {Martin Chodorow Dblpeexjgc}
+@session Organizers |
+@talk Organizing committee | Mari Broman Olsen {Mari Broman Olsen Dblpdexbiac} [organizer]

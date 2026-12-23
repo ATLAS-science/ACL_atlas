@@ -1,5 +1,5 @@
 # Interactive Spoken Dialog 1997, held with ACL 1997
-# source: https://aclanthology.org/volumes/W97-6/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W97-06/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 Evaluating Interactive Dialogue Systems: Extending Component Evaluation to Integrated System Evaluation | Marilyn A. Walker {Marilyn A. Walker Dblpwxmarilynawalker}; Diane J. Litman {Diane J. Litman Dblplxdianejlitman}; Candace A. Kamm {Candace A. Kamm Dblpghxgbai}; Alicia Abella {Alicia Abella Dblpagxbdie}
 A Generic Template to evaluate integrated components in spoken dialogue systems | Gavin E. Churcher {Gavin E. Churcher Dblpgexccch}; Eric S. Atwell {Eric S. Atwell Dblpaxericatwell}; Clive Souter {Clive Souter Dblpigxfjgh}

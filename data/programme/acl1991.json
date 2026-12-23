@@ -1,0 +1,260 @@
+{
+ "year": 1991,
+ "source": "https://aclanthology.org/P91-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Linguistic Problems and Extra-Linguistic Problems in Machine Translation",
+     "authors": [
+      "Jun-ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Word Meaning: Starting where the MRDs Stop",
+     "authors": [
+      "Charles Fillmore {Charles Fillmore Dblpcgxfagf}",
+      "Sue Atkins {Sue Atkins Dblpbbgxagjd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Natural Language Generation",
+     "authors": [
+      "Kathleen McCoy {Kathleen F. McCoy Dblpbebxdjcg}",
+      "Johanna Moore {Johanna D. Moore Dblpmxjohannadmoore}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Intonation in Spoken Language Systems",
+     "authors": [
+      "Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Computational Linguistics Methodologies for Humanities Computing",
+     "authors": [
+      "Nancy M. Ide {Nancy Ide Dblpixnancyide}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Machine Translation: An In-Depth Tutorial",
+     "authors": [
+      "Jaime Carbonell {Jaime Carbonell Dblpfgxddjf}",
+      "Yorick Wilks {Yorick Wilks Dblpwxyorickwilks}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Student Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Logical Form of Complex Sentences in Task-Oriented Dialogues",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Action representation for NL instructions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extracting Semantic Roles from a Model of Eventualities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Case Revisited: in the Shadow of Automatic Processing of Machine-Readable Dictionaries",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Student Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Discovering the Lexical Features of a Language",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lexical Disambiguation: Sources of Information and their Statistical Realization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-Literal Word Sense Identification Through Semantic Network Path Schemata",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discourse Relations and Defeasible Knowledge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Some Facts About Centers, Indexicals, and Demonstratives",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Type-Raising and Directionality in Combinatory Grammar",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Incremental Processing With Categorial Grammar",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compose-Reduce Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LR Recursive Transition Networks for Earley and Tomita Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polynomial Time and Space Shift-Reduce Parsing of Arbitrary Context-free Grammars.",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Head Corner Parsing for Discontinuous Constituency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Acquisition and Application of Context Sensitive Grammar for English",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Student Session 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Collaborating on Referring Expressions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conceptual Revision for Natural Language Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modifying Beliefs in a Plan-Based Dialogue Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resolving a Pragmatic Prepositional Phrase Attachment Ambiguity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Student Session 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Current Research in the Development of a Spoken Language Understanding System using PARSEC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Syntactic Graphs and Constraint Satisfaction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Incremental Connectionist Phrase Structure Parser",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Aligning Sentences in Parallel Corpora",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Program for Aligning Sentences in Bilingual Corpora",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Experiments and Prospects of Example-Based Machine Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resolving Translation Mismatches With Information Flow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Noun Classification by Using Japanese-English Word Pairs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Acquisition of Subcategorization Frames From Untagged Text",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiple Default Inheritance in a Unification-Based Lexicon",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Metaphoric Generalization Through Sort Coercion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Structural Ambiguity and Lexical Relations",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbbgxagjd": "116/0693",
+  "Dblpbebxdjcg": "141/3926",
+  "Dblpcgxfagf": "26/5065",
+  "Dblpfgxddjf": "56/3395",
+  "Dblphxjuliahirschberg": "h/JuliaHirschberg",
+  "Dblpixnancyide": "i/NancyIde",
+  "Dblpmxjohannadmoore": "m/JohannaDMoore",
+  "Dblptxjunichitsujii": "t/JunichiTsujii",
+  "Dblpwxyorickwilks": "w/YorickWilks"
+ }
+}

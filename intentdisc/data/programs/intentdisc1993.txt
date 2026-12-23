@@ -1,7 +1,6 @@
 # Discourse Relations 1993 1993, held with ACL 1993
-# source: https://aclanthology.org/volumes/W93-2/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W93-02/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Rhetorical Relations: Necessary But Not Sufficient | Sandra Carberry {Sandra Carberry Dblpiexbbga}; Jennifer Chu {Jennifer Chu Dblpgjxeejc}; Nancy Green {Nancy Green Dblpfbxfdec}; Lynn Lambert {Lynn Lambert Dblpaixfcch}
 Rhetoric and Intentions in Discourse | Robert Dale {Robert Dale Dblpjcxfjed}
 Knowledge, Intention, Rhetoric: Levels of Variation in Multilingual Instructions | Judy Delin {Judy Delin Dblpcbexbdig}; Donia Scott {Donia Scott Dblpiexbdd}; Tony Hartley {Tony Hartley Dblpcixdbfd}
@@ -42,3 +41,5 @@ Rhetorical Relations in Instructional Text Generation | Keith Vander Linden {Kei
 Information and Deliberation in Discourse | Marilyn Walker {Marilyn Walker Dblpwxmarilynawalker}
 Issues in Linguistic Segmentation | Janyce Wiebe {Janyce Wiebe Dblpbgxeaab}
 Closing the Gap Between Discourse Structure and Communicative Intention | Horng Jyh Paul Wu
+@session Organizers |
+@talk Organizing committee | Owen Rambow {Owen Rambow Dblpffxbdda} [organizer]

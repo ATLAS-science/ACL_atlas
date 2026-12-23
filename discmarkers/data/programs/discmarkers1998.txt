@@ -1,7 +1,6 @@
 # Discourse Markers 1998, held with ACL 1998
-# source: https://aclanthology.org/volumes/W98-3/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W98-03/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 A surface-based approach to identifying discourse markers and elementary textual units in unrestricted texts | Daniel Marcu {Daniel Marcu Dblpafxfdcg}
 Identifying the Linguistic Correlates of Rhetorical Relations | Simon H. Corston-Oliver {Simon H. Corston-Oliver Dblpjcxgbii}
 Enriching Automated Essay Scoring Using Discourse Marking | Jill Burstein {Jill Burstein Dblpbixgbgj}; Karen Kukich {Karen Kukich Dblpecxfebd}; Susanne Wolff {Susanne Wolff Dblpeexjaj}; Chi Lu {Chi Lu Dblpdbxdjfj}; Martin Chodorow {Martin Chodorow Dblpeexjgc}
@@ -21,3 +20,5 @@ Discourse Markers in Spontaneous Dialogue: A Corpus based study of Japanese and 
 Cue Phrase Selection in Instruction Dialogue Using Machine Learning | Yukiko I. Nakano {Yukiko I. Nakano Dblpcjxficd}; Tsuneaki Kato {Tsuneaki Kato Dblpadxeced}
 Automatic Disambiguation of Discourse Particles | Kerstin Fischer {Kerstin Fischer Dblpfdxghh}; Hans Brandt-Pook {Hans Brandt-Pook Dblpicxfffa}
 Lexical, Prosodic, and Syntactic Cues for Dialog Acts | Daniel Jurafsky {Daniel Jurafsky Dblpdbxjif}; Elizabeth Shriberg {Elizabeth Shriberg Dblpfdxcgii}; Barbara Fox {Barbara Fox Dblpfexfjib}; Traci Curl
+@session Organizers |
+@talk Organizing committee | Manfred Stede {Manfred Stede Dblpdaxfgff} [organizer]; Leo Wanner {Leo Wanner Dblpgdxdjcc} [organizer]; Eduard H. Hovy {Eduard H. Hovy Dblpehxcefe} [organizer]

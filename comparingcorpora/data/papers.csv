@@ -5,3 +5,5 @@ edition,year,kind,title,people,session,track,programme
 1,2000,paper,Comparison between Tagged Corpora for the Named Entity Task,Chikashi Nobata; Nigel Collier; Jun’ichi Tsujii,,,comparingcorpora2000.txt
 1,2000,paper,Verb Subcategorization Frequency Differences between Business- News and Balanced Corpora: The Role of Verb Sense,Douglas Roland; Daniel Jurafsky; Lise Menn; Susanne Gahl; Elezabeth Elder; Chris Riddoch,,,comparingcorpora2000.txt
 1,2000,paper,Discriminating the registers and styles in the Modern Greek language,George Tambouratzis; Stella Markantonatou; Nikolaos Hairetakis; Marina Vassiliou; Dimitrios Tambouratzis; George Carayannis,,,comparingcorpora2000.txt
+1,2000,session,Organizers,,,,comparingcorpora2000.txt
+1,2000,talk,Organizing committee,Adam Kilgarriff (organizer); Tony Berber Sardinha (organizer),Organizers,,comparingcorpora2000.txt

@@ -1,0 +1,147 @@
+{
+ "year": 1999,
+ "source": "https://aclanthology.org/P99-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Untangling Text Data Mining",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Automatic Speech Recognition and Its Applications to Information Extraction",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "The Lexical Component of Natural Language Processing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Computational Approaches to Gesture and Natural Language",
+     "authors": [
+      "Justine Cassell {Justine Cassell Dblpgbxbgde}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Lexicography for Computationalists",
+     "authors": [
+      "Adam Kilgarriff {Adam Kilgarriff Dblpagxfddi}",
+      "Michael Rundell {Michael Rundell Dblpcjxiagd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Symbolic Machine Learning for Natural Language Processing",
+     "authors": [
+      "Raymond Mooney {Raymond Mooney Dblpmxraymondjmooney}",
+      "Claire Cardie {Claire Cardie Dblpcxclairecardie}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Models of Memory and Analogy for Natural Language Learning and Processing",
+     "authors": [
+      "Antal van den Bosch {Antal van den Bosch Dblpbxavdbosch}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Spoken Dialogue Systems",
+     "authors": [
+      "Bob Carpenter {Bob Carpenter Dblphaxefcg}",
+      "Jennifer Chu-Carroll {Jennifer Chu-Carroll Dblpgjxeejc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Probabilistic Models for Artificial Intelligence",
+     "authors": [
+      "Michael Kearns {Michael S. Kearns Dblphixgifi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Student Session",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving Summaries by Revising Them",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Designing a Task-Based Evaluation Methodology for a Spoken Machine Translation System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust, Finite-State Parsing for Spoken Language Understanding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Packing of Feature Structures for Efficient Unification of Disjunctive Feature Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parsing preferences with Lexicalized Trey Adjoining Grammars exploiting the derivation tree",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cohesion and Collocation: Using Context Vectors in Text Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Linguistic Knowledge in Automatic Abstracting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis of Syntax-Based Pronoun Resolution Methods",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Pylonic Decision-Tree Language Model- with Optimal Question Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Unsupervised Model for Statistically Determining Coordinate Phrase Attachment",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpagxfddi": "06/5338",
+  "Dblpbxavdbosch": "b/AvdBosch",
+  "Dblpcjxiagd": "29/8063",
+  "Dblpcxclairecardie": "c/ClaireCardie",
+  "Dblpgbxbgde": "61/1634",
+  "Dblpgjxeejc": "69/4492",
+  "Dblphaxefcg": "70/4526",
+  "Dblphixgifi": "78/6858",
+  "Dblpmxraymondjmooney": "m/RaymondJMooney"
+ }
+}

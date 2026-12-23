@@ -14,3 +14,5 @@ edition,year,kind,title,people,session,track,programme
 1,2001,paper,Using the Web as a Bilingual Dictionary,Masaaki Nagata; Teruka Saito; Kenji Suzuki,,,ddmt2001.txt
 1,2001,paper,Adding Domain Specificity to an MT System,Jessie Pinkham; Monica Corston-Oliver,,,ddmt2001.txt
 1,2001,paper,"Using a Support-Vector Machine for Japanese-to-English Translation of Tense, Aspect, and Modality",Masaki Murata; Kiyotaka Uchimoto; Qing Ma; Hitoshi Isahara,,,ddmt2001.txt
+1,2001,session,Organizers,,,,ddmt2001.txt
+1,2001,talk,Organizing committee,Kevin Knight (organizer); Franz Josef Och (organizer); Jessie Pinkham (organizer); Deborah Coughlin (organizer),Organizers,,ddmt2001.txt

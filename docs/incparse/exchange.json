@@ -15,7 +15,7 @@
    "year": 2004,
    "dates": "July 21-26, 2004",
    "place": "Barcelona, Spain",
-   "web": "https://aclanthology.org/volumes/W04-3/",
+   "web": "https://aclanthology.org/volumes/W04-03/",
    "programme": true,
    "host": "acl"
   }
@@ -282,6 +282,54 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:frank-keller-dblpdaxeihc",
+   "name": "Frank Keller",
+   "aliases": [],
+   "dblp": [
+    "30/4872"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mark-steedman-dblpsxmarksteedman",
+   "name": "Mark Steedman",
+   "aliases": [],
+   "dblp": [
+    "s/MarkSteedman"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:matthew-w-crocker-dblpcxmatthewwcrocker",
+   "name": "Matthew W. Crocker",
+   "aliases": [],
+   "dblp": [
+    "c/MatthewWCrocker"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:stephen-clark-dblpbcxddg",
+   "name": "Stephen Clark",
+   "aliases": [],
+   "dblp": [
+    "12/336"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -504,6 +552,45 @@
     {
      "id": "name:richard-l-lewis-dblpbcxfja",
      "as_printed": "Richard L. Lewis"
+    }
+   ]
+  },
+  {
+   "id": "incparse2004:013",
+   "edition": 1,
+   "year": 2004,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "incparse2004:014",
+   "edition": 1,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:frank-keller-dblpdaxeihc",
+     "as_printed": "Frank Keller",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stephen-clark-dblpbcxddg",
+     "as_printed": "Stephen Clark",
+     "role": "organizer"
+    },
+    {
+     "id": "name:matthew-w-crocker-dblpcxmatthewwcrocker",
+     "as_printed": "Matthew W. Crocker",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mark-steedman-dblpsxmarksteedman",
+     "as_printed": "Mark Steedman",
+     "role": "organizer"
     }
    ]
   }

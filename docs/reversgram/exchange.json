@@ -15,7 +15,7 @@
    "year": 1991,
    "dates": "June 18-21, 1991",
    "place": "Berkeley, CA, USA",
-   "web": "https://aclanthology.org/volumes/W91-1/",
+   "web": "https://aclanthology.org/volumes/W91-01/",
    "programme": true,
    "host": "acl"
   }
@@ -39,6 +39,18 @@
    "aliases": [],
    "dblp": [
     "38/2858"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:tomek-strzalkowski-dblpsxtomekstrzalkowski",
+   "name": "Tomek Strzalkowski",
+   "aliases": [],
+   "dblp": [
+    "s/TomekStrzalkowski"
    ],
    "orcid": "",
    "affiliations": [],
@@ -228,18 +240,6 @@
    "name": "Tim F. O’Donoghue",
    "aliases": [],
    "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:tomek-strzalkowski-dblpsxtomekstrzalkowski",
-   "name": "Tomek Strzalkowski",
-   "aliases": [],
-   "dblp": [
-    "s/TomekStrzalkowski"
-   ],
    "orcid": "",
    "affiliations": [],
    "confidence": "high",
@@ -488,6 +488,30 @@
     {
      "id": "name:tim-f-o-donoghue",
      "as_printed": "Tim F. O’Donoghue"
+    }
+   ]
+  },
+  {
+   "id": "reversgram1991:016",
+   "edition": 1,
+   "year": 1991,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "reversgram1991:017",
+   "edition": 1,
+   "year": 1991,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:tomek-strzalkowski-dblpsxtomekstrzalkowski",
+     "as_printed": "Tomek Strzalkowski",
+     "role": "organizer"
     }
    ]
   }

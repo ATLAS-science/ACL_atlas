@@ -1,0 +1,135 @@
+{
+ "year": 1994,
+ "source": "https://aclanthology.org/P94-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "From Strings to Trees to Strings to Trees ...",
+     "authors": [
+      "Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Optimality Theory: Universal Grammar, Learning and Parsing Algorithms, and Connectionist Foundations",
+     "authors": [
+      "Paul Smolensky {Paul Smolensky Dblpeixbbaf}",
+      "Bruce Tesar {Bruce Tesar Dblpgexbbbd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Computational Phonology",
+     "authors": [
+      "Steven Bird {Steven Bird Dblpaixddba}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Spoken Language Understanding Systems",
+     "authors": [
+      "Stephanie Seneff {Stephanie Seneff Dblpsxstephanieseneff}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Text Analysis Tools in Spoken-Language Processing",
+     "authors": [
+      "Richard Sproat {Richard Sproat Dblpiaxcdhb}",
+      "Michael Riley {Michael Riley Dblphdxjce}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Linguistics & Biology",
+     "authors": [
+      "David Searls {David Searls Dblpbjdxddhc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Student Sessions",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reaping the Benefits of Interactive Syntax and Semantics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graded Unification: A Framework for Interactive Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Integrated Heuristic Scheme for Partial Parse Evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Temporal Relations: Reference or Discourse Coherence?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simulating Children’s Null Subjects: An Early Language Generation Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dual-Coding Theory and Connectionist Lexical Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integration Of Visual Inter-word Constraints And Linguistic Knowledge In Degraded Text Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Automatic Method of Finding Topic Boundaries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Alignment in Parallel Corpora",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conceptual Association for Compound Noun Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimality Theory: Universal Grammar, Learning and Parsing Algorithms, and Connectionist Foundations (Abstract)",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaixddba": "08/3310",
+  "Dblpbjdxddhc": "193/3372",
+  "Dblpeixbbaf": "48/1105",
+  "Dblpgexbbbd": "64/1113",
+  "Dblphdxjce": "73/924",
+  "Dblpiaxcdhb": "80/2371",
+  "Dblpjxaravindkjoshi": "j/AravindKJoshi",
+  "Dblpsxstephanieseneff": "s/StephanieSeneff"
+ }
+}

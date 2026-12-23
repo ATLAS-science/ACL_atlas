@@ -242,6 +242,42 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hannes-pirker-dblpdfxfdfi",
+   "name": "Hannes Pirker",
+   "aliases": [],
+   "dblp": [
+    "35/5358"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kai-alter-dblphixgjji",
+   "name": "Kai Alter",
+   "aliases": [],
+   "dblp": [
+    "78/6998"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:wolfgang-finkler-dblpddxechc",
+   "name": "Wolfgang Finkler",
+   "aliases": [],
+   "dblp": [
+    "33/4272"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -398,6 +434,40 @@
     {
      "id": "name:thomas-portele-dblpbbxbcjd",
      "as_printed": "Thomas Portele"
+    }
+   ]
+  },
+  {
+   "id": "conceptspeech1997:008",
+   "edition": 1,
+   "year": 1997,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "conceptspeech1997:009",
+   "edition": 1,
+   "year": 1997,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:kai-alter-dblphixgjji",
+     "as_printed": "Kai Alter",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hannes-pirker-dblpdfxfdfi",
+     "as_printed": "Hannes Pirker",
+     "role": "organizer"
+    },
+    {
+     "id": "name:wolfgang-finkler-dblpddxechc",
+     "as_printed": "Wolfgang Finkler",
+     "role": "organizer"
     }
    ]
   }

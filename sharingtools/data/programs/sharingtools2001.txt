@@ -1,7 +1,6 @@
 # Sharing Tools 2001, held with ACL 2001
 # source: https://aclanthology.org/volumes/W01-15/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Introduction: Extending NLP Tools Repositories for the Interaction with Language Data Resource Repositories | Thierry Declerck {Thierry Declerck Dblpafxgbef}
 The TELRI tool catalogue: structure and prospects | Tomaž Erjavec {Tomaž Erjavec Dblpgjxfbaf}; Tamás Váradi {Tamás Váradi Dblpfgxfej}
 An Archive for all of Europe | Martin Wynne {Martin Wynne Dblpdexibfe}
@@ -16,3 +15,5 @@ Using an Open-Source Unification-Based System for CL/NLP Teaching | Anne Copesta
 How to Integrate Linguistic information in FILES and generate feedback for grammar errors | R. Delmonte {R. Delmonte Dblphcxcdbg}; L. Chiran; C. Bacalu
 Annotation Graphs and Servers and Multi-Modal Resources: Infrastructure for Interdisciplinary Education, Research and Development | Christopher Cieri {Christopher Cieri Dblpeixbbed}; Steven Bird {Steven Bird Dblpaixddba}
 Annotation Tools Based on the Annotation Graph API | Steven Bird {Steven Bird Dblpaixddba}; Kazuaki Maeda {Kazuaki Maeda Dblpgfxdiie}; Xiaoyi Ma {Xiaoyi Ma Dblphexfedi}; Haejoong Lee {Haejoong Lee Dblpegxcged}
+@session Organizers |
+@talk Organizing committee | Thierry Declerck {Thierry Declerck Dblpafxgbef} [organizer]; Steven Krauwer {Steven Krauwer Dblpjjxdhbj} [organizer]; Michael Rosner {Michael Rosner Dblpbcxgagc} [organizer]

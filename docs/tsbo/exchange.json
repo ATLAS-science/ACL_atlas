@@ -22,6 +22,18 @@
  ],
  "people": [
   {
+   "id": "name:stan-szpakowicz-dblpsxstanszpakowicz",
+   "name": "Stan Szpakowicz",
+   "aliases": [],
+   "dblp": [
+    "s/StanSzpakowicz"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ahmed-a-mohamed",
    "name": "Ahmed A. Mohamed",
    "aliases": [],
@@ -426,18 +438,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:stan-szpakowicz-dblpsxstanszpakowicz",
-   "name": "Stan Szpakowicz",
-   "aliases": [],
-   "dblp": [
-    "s/StanSzpakowicz"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:stephanie-elzer-dblpjhxcdee",
    "name": "Stephanie Elzer",
    "aliases": [],
@@ -525,6 +525,18 @@
    "aliases": [],
    "dblp": [
     "78/1330"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marie-francine-moens-dblpmxmariefrancinemoens",
+   "name": "Marie-Francine Moens",
+   "aliases": [],
+   "dblp": [
+    "m/MarieFrancineMoens"
    ],
    "orcid": "",
    "affiliations": [],
@@ -891,6 +903,35 @@
     {
      "id": "name:inderjeet-mani-dblphixbdda",
      "as_printed": "Inderjeet Mani"
+    }
+   ]
+  },
+  {
+   "id": "tsbo2004:019",
+   "edition": 1,
+   "year": 2004,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "tsbo2004:020",
+   "edition": 1,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:marie-francine-moens-dblpmxmariefrancinemoens",
+     "as_printed": "Marie-Francine Moens",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stan-szpakowicz-dblpsxstanszpakowicz",
+     "as_printed": "Stan Szpakowicz",
+     "role": "organizer"
     }
    ]
   }

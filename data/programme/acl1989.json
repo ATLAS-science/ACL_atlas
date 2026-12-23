@@ -1,0 +1,121 @@
+{
+ "year": 1989,
+ "source": "https://aclanthology.org/P89-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Natural Language and Knowledge Representation: So Close Together Yet So Far Apart",
+     "authors": [
+      "James Allen {James F. Allen Dblpaxjfallen}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Repair and the Organization of Natural Language",
+     "authors": [
+      "Emmanuel Schegloff {Emanuel A. Schegloff Dblpigxbhhb}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "How Many Words Do People Know?",
+     "authors": [
+      "Mark Liberman {Mark Liberman Dblplxmarkliberman}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Computational Linguistics and Research in the Humanities",
+     "authors": [
+      "Don Walker {Don Walker Dblpejxegjc} [moderator]",
+      "Patrick Hanks {Patrick Hanks Dblpahxhada}",
+      "Mary Dee Harris {Mary Dee Harris Dblpacxcdgd}",
+      "Mark Liberman {Mark Liberman Dblplxmarkliberman}",
+      "Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}",
+      "Antonio Zampolli {Antonio Zampolli Dblpacxfcaa}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Presidential Address",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Presidential Address",
+     "authors": [
+      "Candy Sidner {Candace L. Sidner Dblpifxgahe}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Constrained Grammatical Formalisms",
+     "authors": [
+      "Aravind Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}",
+      "K. Vijay-Shanker {K. Vijay-Shanker Dblpgaxgabj}",
+      "David Weir {David Weir Dblpaexdicc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Psycholinguistic Approaches to Language Comprehension",
+     "authors": [
+      "Michael Tanenhaus {Michael K. Tanenhaus Dblpjexgahb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Morphology and Computational Morphology",
+     "authors": [
+      "Richard Sproat {Richard Sproat Dblpiaxcdhb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Speech Technology",
+     "authors": [
+      "Jared Bernstein {Jared Bernstein Dblpdexdibb}",
+      "Patti Price {Patti Price Dblpfdxcece}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpacxcdgd": "02/2363",
+  "Dblpacxfcaa": "02/5200",
+  "Dblpaexdicc": "04/3822",
+  "Dblpahxhada": "07/7030",
+  "Dblpaxjfallen": "a/JFAllen",
+  "Dblpdexdibb": "34/3811",
+  "Dblpejxegjc": "49/4692",
+  "Dblpfdxcece": "53/2424",
+  "Dblpgaxgabj": "60/6019",
+  "Dblpiaxcdhb": "80/2371",
+  "Dblpifxgahe": "85/6074",
+  "Dblpigxbhhb": "86/1771",
+  "Dblpjexgahb": "94/6071",
+  "Dblpjxaravindkjoshi": "j/AravindKJoshi",
+  "Dblplxmarkliberman": "l/MarkLiberman",
+  "Dblppxmarthastonepalmer": "p/MarthaStonePalmer"
+ }
+}

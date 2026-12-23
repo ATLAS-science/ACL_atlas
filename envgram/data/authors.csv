@@ -1,5 +1,6 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:alberto-lavelli-dblpiixgccc,Alberto Lavelli,,1,0,0,0,0,0,0,1997,1997,1997,3,1,high,one spelling of the name
+name:alberto-lavelli-dblpiixgccc,Alberto Lavelli,,1,0,0,0,0,1,0,1997,1997,1997,3,1,high,one spelling of the name
+name:fabio-pianesi-dblpejxchec,Fabio Pianesi,,1,0,0,0,0,1,0,1997,1997,1997,3,1,high,one spelling of the name
 name:anoop-sarkar-dblpsxanoopsarkar,Anoop Sarkar,,1,0,0,0,0,0,0,1997,1997,1997,6,0,high,one spelling of the name
 name:axel-theofilidis-dblpeixbdbi,Axel Theofilidis,,1,0,0,0,0,0,0,1997,1997,1997,0,7,high,one spelling of the name
 name:b-srinivas-dblpjexdfga,B. Srinivas,,1,0,0,0,0,0,0,1997,1997,1997,6,0,high,one spelling of the name
@@ -8,7 +9,6 @@ name:christine-doran-dblpjexcj,Christine Doran,,1,0,0,0,0,0,0,1997,1997,1997,6,0
 name:daniela-petrelli-dblpbdxchca,Daniela Petrelli,,1,0,0,0,0,0,0,1997,1997,1997,3,1,high,one spelling of the name
 name:david-carter-dblpefxbcgf,David Carter,,1,0,0,0,0,0,0,1997,1997,1997,0,8,high,one spelling of the name
 name:fabio-ciravegna-dblpfaxghe,Fabio Ciravegna,,1,0,0,0,0,0,0,1997,1997,1997,3,1,high,one spelling of the name
-name:fabio-pianesi-dblpejxchec,Fabio Pianesi,,1,0,0,0,0,0,0,1997,1997,1997,3,1,high,one spelling of the name
 name:fei-xia,Fei Xia,,1,0,0,0,0,0,0,1997,1997,1997,6,0,high,one spelling of the name
 name:gerald-penn-dblpdhxbfdb,Gerald Penn,,1,0,0,0,0,0,0,1997,1997,1997,0,9,high,one spelling of the name
 name:gerard-sabah-dblpgjxcjgb,Gerard Sabah,,1,0,0,0,0,0,0,1997,1997,1997,3,2,high,one spelling of the name
@@ -31,3 +31,5 @@ name:thilo-gotz-dblphcxiig,Thilo Gotz,,1,0,0,0,0,0,0,1997,1997,1997,1,6,high,one
 name:walt-detmar-meurers-dblpmxwaltdetmarmeurers,Walt Detmar Meurers,,1,0,0,0,0,0,0,1997,1997,1997,1,6,high,one spelling of the name
 name:xavier-briffault-dblpccxbafd,Xavier Briffault,,1,0,0,0,0,0,0,1997,1997,1997,3,2,high,one spelling of the name
 name:yasunobu-kawaguchi,Yasunobu Kawaguchi,,1,0,0,0,0,0,0,1997,1997,1997,2,3,high,one spelling of the name
+name:dominique-estival-dblpdixgcai,Dominique Estival,,0,0,0,0,0,1,0,1997,1997,1997,0,-1,medium,"speaker or session chair only, known by name"
+name:klaus-netter-dblpchxcjib,Klaus Netter,,0,0,0,0,0,1,0,1997,1997,1997,0,-1,medium,"speaker or session chair only, known by name"

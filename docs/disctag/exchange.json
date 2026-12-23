@@ -15,7 +15,7 @@
    "year": 1999,
    "dates": "June 20-26, 1999",
    "place": "College Park, MD, USA",
-   "web": "https://aclanthology.org/volumes/W99-3/",
+   "web": "https://aclanthology.org/volumes/W99-03/",
    "programme": true,
    "host": "acl"
   }
@@ -512,6 +512,54 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:barbara-di-eugenio-dblpddxfdie",
+   "name": "Barbara Di Eugenio",
+   "aliases": [],
+   "dblp": [
+    "33/5384"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:johanna-d-moore-dblpmxjohannadmoore",
+   "name": "Johanna D. Moore",
+   "aliases": [],
+   "dblp": [
+    "m/JohannaDMoore"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:marilyn-a-walker-dblpwxmarilynawalker",
+   "name": "Marilyn A. Walker",
+   "aliases": [],
+   "dblp": [
+    "w/MarilynAWalker"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:morena-danieli-dblpcdxciff",
+   "name": "Morena Danieli",
+   "aliases": [],
+   "dblp": [
+    "23/2855"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -828,6 +876,45 @@
     {
      "id": "name:mark-core-dblpgaxbiej",
      "as_printed": "Mark Core"
+    }
+   ]
+  },
+  {
+   "id": "disctag1999:014",
+   "edition": 1,
+   "year": 1999,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "disctag1999:015",
+   "edition": 1,
+   "year": 1999,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:marilyn-a-walker-dblpwxmarilynawalker",
+     "as_printed": "Marilyn A. Walker",
+     "role": "organizer"
+    },
+    {
+     "id": "name:morena-danieli-dblpcdxciff",
+     "as_printed": "Morena Danieli",
+     "role": "organizer"
+    },
+    {
+     "id": "name:barbara-di-eugenio-dblpddxfdie",
+     "as_printed": "Barbara Di Eugenio",
+     "role": "organizer"
+    },
+    {
+     "id": "name:johanna-d-moore-dblpmxjohannadmoore",
+     "as_printed": "Johanna D. Moore",
+     "role": "organizer"
     }
    ]
   }

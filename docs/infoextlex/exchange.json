@@ -15,7 +15,7 @@
    "year": 1997,
    "dates": "July 7-12, 1997",
    "place": "Madrid, Spain",
-   "web": "https://aclanthology.org/volumes/W97-8/",
+   "web": "https://aclanthology.org/volumes/W97-08/",
    "programme": true,
    "host": "acl"
   }
@@ -58,6 +58,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:antonio-sanfilippo-dblpiexfaba",
+   "name": "Antonio Sanfilippo",
+   "aliases": [],
+   "dblp": [
+    "84/5010"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:piek-vossen-dblpvxpietvossen",
+   "name": "Piek Vossen",
+   "aliases": [],
+   "dblp": [
+    "v/PietVossen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:alan-w-biermann-dblpbxawbiermann",
    "name": "Alan W. Biermann",
    "aliases": [],
@@ -87,18 +111,6 @@
    "aliases": [],
    "dblp": [
     "03/4446"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:antonio-sanfilippo-dblpiexfaba",
-   "name": "Antonio Sanfilippo",
-   "aliases": [],
-   "dblp": [
-    "84/5010"
    ],
    "orcid": "",
    "affiliations": [],
@@ -270,18 +282,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:piek-vossen-dblpvxpietvossen",
-   "name": "Piek Vossen",
-   "aliases": [],
-   "dblp": [
-    "v/PietVossen"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:salah-ait-mokhtar-dblpicxceii",
    "name": "Salah Ait-Mokhtar",
    "aliases": [],
@@ -352,6 +352,42 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:geert-adriaens-dblpdfxbegd",
+   "name": "Geert Adriaens",
+   "aliases": [],
+   "dblp": [
+    "35/1463"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:nicoletta-calzolari-dblpjcxchfj",
+   "name": "Nicoletta Calzolari",
+   "aliases": [],
+   "dblp": [
+    "92/2759"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yorick-wilks-dblpwxyorickwilks",
+   "name": "Yorick Wilks",
+   "aliases": [],
+   "dblp": [
+    "w/YorickWilks"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -606,6 +642,50 @@
     {
      "id": "name:vito-pirrelli-dblpccxjcj",
      "as_printed": "Vito Pirrelli"
+    }
+   ]
+  },
+  {
+   "id": "infoextlex1997:013",
+   "edition": 1,
+   "year": 1997,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "infoextlex1997:014",
+   "edition": 1,
+   "year": 1997,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:piek-vossen-dblpvxpietvossen",
+     "as_printed": "Piek Vossen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:geert-adriaens-dblpdfxbegd",
+     "as_printed": "Geert Adriaens",
+     "role": "organizer"
+    },
+    {
+     "id": "name:nicoletta-calzolari-dblpjcxchfj",
+     "as_printed": "Nicoletta Calzolari",
+     "role": "organizer"
+    },
+    {
+     "id": "name:antonio-sanfilippo-dblpiexfaba",
+     "as_printed": "Antonio Sanfilippo",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yorick-wilks-dblpwxyorickwilks",
+     "as_printed": "Yorick Wilks",
+     "role": "organizer"
     }
    ]
   }

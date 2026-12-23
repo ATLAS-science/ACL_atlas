@@ -12,6 +12,7 @@ info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
   - {id: name:arul-menezes-dblpijxcigj, dblp: "89/2869"}
   - {id: name:benoit-lavoie-dblpbbxfagb, dblp: "11/5061"}
+  - {id: name:deborah-coughlin-dblpbbxefef, dblp: "11/4545"}
   - {id: name:eiichiro-sumita-dblpjfxfegf, dblp: "95/5465"}
   - {id: name:federico-prat-dblpbaxdb, dblp: "10/31"}
   - {id: name:franz-josef-och-dblpfexbef, dblp: "54/145"}
@@ -20,6 +21,7 @@ info:
   - {id: name:jessie-pinkham-dblphgxdcjg, dblp: "76/3296"}
   - {id: name:kaoru-yamamoto-dblpcixdbga, dblp: "28/3160"}
   - {id: name:kenji-suzuki-dblpjjxfeeb, dblp: "99/5441"}
+  - {id: name:kevin-knight-dblphhxbgba, dblp: "77/1610"}
   - {id: name:kiyotaka-uchimoto-dblpejxbggg, dblp: "49/1666"}
   - {id: name:mark-jan-nederhof-dblpidxbgf, dblp: "83/165"}
   - {id: name:masaaki-nagata-dblpbgxdfca, dblp: "16/3520"}

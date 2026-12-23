@@ -18,3 +18,5 @@ edition,year,kind,title,people,session,track,programme
 1,1998,paper,Cue Phrase Selection in Instruction Dialogue Using Machine Learning,Yukiko I. Nakano; Tsuneaki Kato,,,discmarkers1998.txt
 1,1998,paper,Automatic Disambiguation of Discourse Particles,Kerstin Fischer; Hans Brandt-Pook,,,discmarkers1998.txt
 1,1998,paper,"Lexical, Prosodic, and Syntactic Cues for Dialog Acts",Daniel Jurafsky; Elizabeth Shriberg; Barbara Fox; Traci Curl,,,discmarkers1998.txt
+1,1998,session,Organizers,,,,discmarkers1998.txt
+1,1998,talk,Organizing committee,Manfred Stede (organizer); Leo Wanner (organizer); Eduard H. Hovy (organizer),Organizers,,discmarkers1998.txt

@@ -1,7 +1,6 @@
 # HLT and Knowledge Management 2001, held with ACL 2001
 # source: https://aclanthology.org/volumes/W01-10/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Human Language Technologies for Knowledge Management | Mark Maybury {Mark Maybury Dblpbjxcec}
 Using HLT for Acquiring, Retrieving and Publishing Knowledge in AKT | Kalina Bontcheva {Kalina Bontcheva Dblpbxkalinabontcheva}; Christopher Brewster {Christopher Brewster Dblphgxcg}; Fabio Ciravegna {Fabio Ciravegna Dblpfaxghe}; Hamish Cunningham {Hamish Cunningham Dblpabxbbje}; Louise Guthrie {Louise Guthrie Dblpahxdiha}; Robert Gaizauskas {Robert Gaizauskas Dblpdixecif}; Yorick Wilks {Yorick Wilks Dblpwxyorickwilks}
 Identification of Relevant Terms to Support the Construction of Domain Ontologies | Paola Velardi {Paola Velardi Dblpbcxciah}; Michele Missikoff {Michele Missikoff Dblpmxmmissikoff}; Roberto Basili {Roberto Basili Dblphjxcaaa}
@@ -21,3 +20,5 @@ Human Language Technology and Knowledge Management - Final Roadmap Session | Nie
 @invited Knowledge Portals (invited talk) | Steffen Staab {Steffen Staab Dblpsxsteffenstaab}
 @invited Crosslingual Language Technologies for Knowledge Creation and Knowledge Sharing (invited talk) | Hans Uszkoreit {Hans Uszkoreit Dblpdexfhcf}
 @invited Invited Speaker - Supporting Organisational Learning through the Enrichment of Documents | J. B. Domingue {J. B. Domingue Dblpjjxgjfi}
+@session Organizers |
+@talk Organizing committee | Mark T. Maybury {Mark Maybury Dblpbjxcec} [organizer]; Niels Ole Bernsen {Niels Ole Bernsen Dblpbxnielsolebernsen} [organizer]; Steven Krauwer {Steven Krauwer Dblpjjxdhbj} [organizer]

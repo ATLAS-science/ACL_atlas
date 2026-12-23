@@ -10,4 +10,4 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 1994, dates: "June 27-30, 1994", place: "Las Cruces, NM, USA", web: "https://aclanthology.org/volumes/W94-1/", program: "balancing1994.txt", checked: true, host: acl}
+- {n: 1, year: 1994, dates: "June 27-30, 1994", place: "Las Cruces, NM, USA", web: "https://aclanthology.org/volumes/W94-01/", program: "balancing1994.txt", checked: true, host: acl}

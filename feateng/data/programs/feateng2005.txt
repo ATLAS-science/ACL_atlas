@@ -1,5 +1,5 @@
 # Feature Engineering 2005, held with ACL 2005
-# source: https://aclanthology.org/volumes/W05-4/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W05-04/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 A Novel Machine Learning Approach for the Identification of Named Entity Relations | Tianfang Yao {Tianfang Yao Dblphdxibh}; Hans Uszkoreit {Hans Uszkoreit Dblpdexfhcf}
 Feature Engineering and Post-Processing for Temporal Expression Recognition Using Conditional Random Fields | Sisay Fissaha Adafre {Sisay Fissaha Adafre Dblpbaxcg}; Maarten de Rijke {Maarten de Rijke Dblprxmdrijke}

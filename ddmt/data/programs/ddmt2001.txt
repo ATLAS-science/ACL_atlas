@@ -1,7 +1,6 @@
 # Data-Driven MT 2001, held with ACL 2001
 # source: https://aclanthology.org/volumes/W01-14/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Example-based machine translation using DP-matching between work sequences | Eiichiro Sumita {Eiichiro Sumita Dblpjfxfegf}
 Overcoming the customization bottleneck using example-based MT | Stephen D. Richardson {Stephen D. Richardson Dblpiaxfdci}; William B. Dolan {William B. Dolan Dblpbdxeig}; Arul Menezes {Arul Menezes Dblpijxcigj}; Monica Corston-Oliver {Monica Corston-Oliver Dblpcbdxffjf}
 Inducing Lexico-Structural Transfer Rules from Parsed Bi-texts | Benoit Lavoie {Benoit Lavoie Dblpbbxfagb}; Michael White {Michael White Dblphgxghgdyb}; Tanya Korelsky {Tanya Korelsky Dblpeixbfid}
@@ -17,3 +16,5 @@ A Comparative Study on Translation Units for Bilingual Lexicon Extraction | Kaor
 Using the Web as a Bilingual Dictionary | Masaaki Nagata {Masaaki Nagata Dblpbgxdfca}; Teruka Saito {Teruka Saito Dblpcbdxfgdh}; Kenji Suzuki {Kenji Suzuki Dblpjjxfeeb}
 Adding Domain Specificity to an MT System | Jessie Pinkham {Jessie Pinkham Dblphgxdcjg}; Monica Corston-Oliver {Monica Corston-Oliver Dblpcbdxffjf}
 Using a Support-Vector Machine for Japanese-to-English Translation of Tense, Aspect, and Modality | Masaki Murata {Masaki Murata Dblpijxcbff}; Kiyotaka Uchimoto {Kiyotaka Uchimoto Dblpejxbggg}; Qing Ma {Qing Ma Dblpdaxeffg}; Hitoshi Isahara {Hitoshi Isahara Dblpaixdgcd}
+@session Organizers |
+@talk Organizing committee | Kevin Knight {Kevin Knight Dblphhxbgba} [organizer]; Franz Josef Och {Franz Josef Och Dblpfexbef} [organizer]; Jessie Pinkham {Jessie Pinkham Dblphgxdcjg} [organizer]; Deborah Coughlin {Deborah Coughlin Dblpbbxefef} [organizer]

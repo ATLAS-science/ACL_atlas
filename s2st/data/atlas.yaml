@@ -17,8 +17,7 @@ intro: >-
 # e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
-gaps: >-
-  Not complete yet: the organizers of 2002 (the ACL Anthology does not name them).
+gaps: ""
 talks_note: >-
   Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
   see in the list “Show”.

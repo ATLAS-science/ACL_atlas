@@ -8,3 +8,5 @@ edition,year,kind,title,people,session,track,programme
 1,1999,paper,Detecting Sub-Topic Correspondence through Bipartite Term Clustering,Zvika Marx; Ido Dagan; Eli Shamir,,,unsupnlp1999.txt
 1,1999,paper,"Text Classification by Bootstrapping with Keywords, EM and Shrinkage",Andrew McCallum; Kamal Nigam,,,unsupnlp1999.txt
 1,1999,paper,Unsupervised Lexical Learning with Categorial Grammars,Stephen Watkinson; Suresh Manandhar,,,unsupnlp1999.txt
+1,1999,session,Organizers,,,,unsupnlp1999.txt
+1,1999,talk,Organizing committee,Andrew Kehler (organizer); Andreas Stolcke (organizer),Organizers,,unsupnlp1999.txt

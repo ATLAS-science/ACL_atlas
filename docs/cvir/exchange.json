@@ -15,12 +15,26 @@
    "year": 1998,
    "dates": "August 10-14, 1998",
    "place": "Montreal, Canada",
-   "web": "https://aclanthology.org/volumes/W98-2/",
+   "web": "https://aclanthology.org/volumes/W98-02/",
    "programme": true,
    "host": "acl"
   }
  ],
  "people": [
+  {
+   "id": "name:mark-maybury-dblpbjxcec",
+   "name": "Mark T. Maybury",
+   "aliases": [
+    "Mark Maybury"
+   ],
+   "dblp": [
+    "19/242"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
   {
    "id": "name:andy-merlino",
    "name": "Andy Merlino",
@@ -242,18 +256,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:mark-maybury-dblpbjxcec",
-   "name": "Mark Maybury",
-   "aliases": [],
-   "dblp": [
-    "19/242"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:mihai-nadin-dblpidxhfb",
    "name": "Mihai Nadin",
    "aliases": [],
@@ -448,6 +450,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:james-pustejovsky-dblphfxfde",
+   "name": "James Pustejovsky",
+   "aliases": [],
+   "dblp": [
+    "75/534"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -756,6 +770,35 @@
     {
      "id": "name:dominique-estival-dblpdixgcai",
      "as_printed": "Dominique Estival"
+    }
+   ]
+  },
+  {
+   "id": "cvir1998:016",
+   "edition": 1,
+   "year": 1998,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "cvir1998:017",
+   "edition": 1,
+   "year": 1998,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:james-pustejovsky-dblphfxfde",
+     "as_printed": "James Pustejovsky",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mark-maybury-dblpbjxcec",
+     "as_printed": "Mark T. Maybury",
+     "role": "organizer"
     }
    ]
   }

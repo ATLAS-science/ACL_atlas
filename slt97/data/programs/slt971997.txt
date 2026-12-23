@@ -1,7 +1,6 @@
 # Spoken Language Translation 1997, held with ACL 1997
-# source: https://aclanthology.org/volumes/W97-4/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W97-04/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Discourse particles and routine formulas in spoken language translation | Manfred Stede {Manfred Stede Dblpdaxfgff}; Birte Schmitz {Birte Schmitz Dblpfcxihf}
 A Dialogue Analysis Model with Statistical Speech Act Processing for Dialogue Machine Translation | Jae-won Lee {Jae-won Lee Dblpcixecjc}; Gil Chang Kim {Gil Chang Kim Dblpdaxdhda}
 Towards Translating Spoken Language Pragmatics in an Analogical Framework | Keiko Horiguchi {Keiko Horiguchi Dblpfexj}
@@ -17,3 +16,5 @@ Six Issues in Speech Translation | Mark Seligman {Mark Seligman Dblpihxcigj}
 Combining Situated Reasoning with Semantic Transfer Minimally | Tsutomu Fujinami {Tsutomu Fujinami Dblpehxbffa}
 A Polish-to-English Text-to-text Translation System Based on an Electronic Dictionary | Krzysztof Jassem {Krzysztof Jassem Dblpgcxbibb}
 Spoken Language Translation with the ITSVox System | Eric Wehrli {Eric Wehrli Dblphexeibg}; Jean-Luc Cochard {Jean-Luc Cochard Dblphdxfdba}
+@session Organizers |
+@talk Organizing committee | Steven Krauwer {Steven Krauwer Dblpjjxdhbj} [organizer]; Doug Arnold {Doug Arnold Dblphbxcajf} [organizer]; Walter Kasper {Walter Kasper Dblphgxegij} [organizer]; Manny Rayner {Manny Rayner Dblpaaxbghf} [organizer]; Harold L. Somers {Harold L. Somers Dblpbhxbfhg} [organizer]

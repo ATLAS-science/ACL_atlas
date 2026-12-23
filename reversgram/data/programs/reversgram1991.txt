@@ -1,7 +1,6 @@
 # Reversible Grammar 1991, held with ACL 1991
-# source: https://aclanthology.org/volumes/W91-1/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W91-01/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Monotonicity, Headedness, and Reversible Grammar | Martin Kay {Martin Kay Dblpccxeead}
 Reversibility in a Constraint and Type based Logic Grammar: Application to Secondary Predication | Palmira Marrafa {Palmira Marrafa Dblpcaxgiah}; Patrick Saint-Dizier {Patrick Saint-Dizier Dblpsxpatricksaintdizier}
 Towards Uniform Processing of Constraint-based Categorial Grammars | Gertjan van Noord {Gertjan van Noord Dblpajxebed}
@@ -18,3 +17,5 @@ Compiling Trace & Unification Grammar for Parsing and Generation | Hans Ulrich B
 Shared Preferences | James Barnett {James Barnett Dblpdixcifi}; Inderjeet Mani {Inderjeet Mani Dblphixbdda}
 Handling Pragmatic Information With A Reversible Architecture | Masato Ishizaki {Masato Ishizaki Dblpfjxgdff}
 A Semantic Interpreter for Systemic Grammars | Tim F. O’Donoghue
+@session Organizers |
+@talk Organizing committee | Tomek Strzalkowski {Tomek Strzalkowski Dblpsxtomekstrzalkowski} [organizer]

@@ -4,8 +4,10 @@ edition,year,kind,title,people,session,track,programme
 1,1997,paper,Simple NLP Techniques for Expanding Telegraphic Sentences,Kathleen F. McCoy,,,commaids1997.txt
 1,1997,paper,"Profet, A New Generation of Word Prediction: An Evaluation Study",Alice Carlberger; Johan Carlberger; Tina Magnuson; M. Sharon Hunnicutt; Sira E. Palazuelos-Cagigas; Santiago Aguilera Navarro,,,commaids1997.txt
 1,1997,paper,Word Prediction for Inflected Languages. Application to Basque Language,Nestor Garay-Vitoria; Julio G. Abascal,,,commaids1997.txt
-1,1997,paper,Augmented and alternative NLP techniques for augmentative and alternative communication,Ann Copestake,,,commaids1997.txt
+1,1997,paper,Augmented and alternative NLP techniques for augmentative and alternative communication,Ann A. Copestake,,,commaids1997.txt
 1,1997,paper,Using NLP in the design of a conversation aid for non-speaking children,Portia File; Leona Elder,,,commaids1997.txt
 1,1997,paper,A Tutor for Teaching English as a Second Language for Deaf Users of American Sign Language,Kathleen F. McCoy; Lisa N. Masterman,,,commaids1997.txt
 1,1997,paper,Application of NLP technologyto production of closed-caption TV. programs in Japanese for the hearing impaired,Takahiro Wakao; Terumasa Ehara; Eiji Sawamura; Yoshiharu Abe; Katsuhiko Shirai,,,commaids1997.txt
 1,1997,paper,A software for language education and rehabilitation of autistic-like children,Elisabeth Godbert; Pascal Mouret; Robert Pasero; Monique Rolbert,,,commaids1997.txt
+1,1997,session,Organizers,,,,commaids1997.txt
+1,1997,talk,Organizing committee,Ann A. Copestake (organizer); Stefan Langer (organizer); Sira E. Palazuelos-Cagigas (organizer),Organizers,,commaids1997.txt

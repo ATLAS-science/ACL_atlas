@@ -1,5 +1,5 @@
 # Evaluation Measures 2005, held with ACL 2005
-# source: https://aclanthology.org/volumes/W05-9/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W05-09/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 A Methodology for Extrinsic Evaluation of Text Summarization: Does ROUGE Correlate? | Bonnie Dorr {Bonnie Dorr Dblpdxbonniejdorr}; Christof Monz {Christof Monz Dblpmxchristofmonz}; Stacy President {Stacy President Dblpdhxfdcc}; Richard Schwartz {Richard Schwartz Dblpfhxbgfi}; David Zajic {David Zajic Dblphcxdgdi}
 On the Subjectivity of Human Authored Summaries | BalaKrishna Kolluru {BalaKrishna Kolluru Dblpfaxbiei}; Yoshihiko Gotoh {Yoshihiko Gotoh Dblpfcxgchb}

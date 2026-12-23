@@ -1,7 +1,6 @@
 # NLP and IR 2000, held with ACL 2000
 # source: https://aclanthology.org/volumes/W00-11/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Adapting a synonym database to specific domains | Davide Turcato {Davide Turcato Dblpjixedbc}; Fred Popowich {Fred Popowich Dblppxfpopowich}; Janine Toole {Janine Toole Dblpdexdbag}; Dan Fass {Dan Fass Dblphdxgegf}; Devlan Nicholson {Devlan Nicholson Dblphjxcjei}; Gordon Tisher {Gordon Tisher Dblpiaxgeje}
 Exploiting Lexical Expansions and Boolean Compositions for Web Querying | Bernardo Magnini {Bernardo Magnini Dblpajxbice}; Roberto Prevete {Roberto Prevete Dblpabxjcj}
 Use of Dependency Tree Structures for the Microcontext Extraction | Martin Holub {Martin Holub Dblpbaxhab}; Alena Bohmova {Alena Bohmova Dblpffxddg}
@@ -12,3 +11,5 @@ REXTOR: A System for Generating Relations from Natural Language | Boris Katz {Bo
 A Text Categorization Based on a Summarization Extraction | Sue J. Ker {Sue J. Ker Dblpgaxgihf}; Jen-Nan Chen {Jen-Nan Chen Dblpcixfieh}
 From Information Retrieval to Information Extraction | David Milward {David Milward Dblpacxjif}; James Thomas
 Automatic summarization of search engine hit lists | Dragomir R. Radev {Dragomir R. Radev Dblprxdragomirrradev}; Weiguo Fan {Weiguo Fan Dblpfxweiguofan}
+@session Organizers |
+@talk Organizing committee | Judith L. Klavans {Judith L. Klavans Dblpkxjudithklavans} [organizer]; Julio Gonzalo {Julio Gonzalo Dblpfcxdffj} [organizer]

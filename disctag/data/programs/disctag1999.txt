@@ -1,7 +1,6 @@
 # Discourse Tagging 1999, held with ACL 1999
-# source: https://aclanthology.org/volumes/W99-3/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W99-03/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Annotation Graphs as a Framework for Multidimensional Linguistic Data Analysis | Steven Bird {Steven Bird Dblpaixddba}; Mark Liberman {Mark Liberman Dblplxmarkliberman}
 The MATE Annotation Workbench: User Requirements | Jean Carletta {Jean Carletta Dblpghxfdec}; Amy Isard {Amy Isard Dblphaxbcij}
 Argumentation Mark-Up: A Proposal | Jean-Francois Delannoy {Jean-Francois Delannoy Dblpjaxefja}
@@ -16,3 +15,5 @@ Discourse-level argumentation in scientific articles: human and automatic annota
 A mark up language for tagging discourse and annotating documents in context sensitive interpretation environments | Graziella Tonfoni {Graziella Tonfoni Dblpacxgada}
 A Two-level Approach to Coding Dialogue for Discourse Structure: Activities of the 1998 DRI Working Group on Higher-level Structures | David R. Traum {David R. Traum Dblpeixcjdc}; Christine H. Nakatani {Christine H. Nakatani Dblpehxeheg}
 Automatically Extracting Grounding Tags from BF Tags | Teresa Zollo; Mark Core {Mark Core Dblpgaxbiej}
+@session Organizers |
+@talk Organizing committee | Marilyn A. Walker {Marilyn A. Walker Dblpwxmarilynawalker} [organizer]; Morena Danieli {Morena Danieli Dblpcdxciff} [organizer]; Barbara Di Eugenio {Barbara Di Eugenio Dblpddxfdie} [organizer]; Johanna D. Moore {Johanna D. Moore Dblpmxjohannadmoore} [organizer]
