@@ -1,0 +1,80 @@
+{
+ "year": 1988,
+ "source": "https://aclanthology.org/P88-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Analogy and the Interpretation of Metaphor",
+     "authors": [
+      "Dedre Gentner {Dedre Gentner Dblpgdxgcaj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Presidential Address",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Presidential Address",
+     "authors": [
+      "Alan Biermann {Alan Biermann Dblpbxawbiermann}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Contemporary Syntactic Theories",
+     "authors": [
+      "Peter Sells {Peter Sells Dblpigxfefc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Text Processing Systems",
+     "authors": [
+      "Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}",
+      "Lynette Hirschman {Lynette Hirschman Dblpgjxfieg}",
+      "Deborah Dahl {Deborah Dahl Dblpcbhxidjf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Natural Language Generation",
+     "authors": [
+      "David McDonald {David D. McDonald Dblpecxdjedyc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Efficient Parsing Algorithms",
+     "authors": [
+      "Masaru Tomita {Masaru Tomita Dblptxmasarutomita}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbxawbiermann": "b/AWBiermann",
+  "Dblpcbhxidjf": "217/8395",
+  "Dblpecxdjedyc": "42/3943-2",
+  "Dblpgdxgcaj": "63/6209",
+  "Dblpgjxfieg": "69/5846",
+  "Dblpigxfefc": "86/5452",
+  "Dblppxmarthastonepalmer": "p/MarthaStonePalmer",
+  "Dblptxmasarutomita": "t/MasaruTomita"
+ }
+}

@@ -1,7 +1,6 @@
 # Unsupervised Learning in NLP 1999, held with ACL 1999
-# source: https://aclanthology.org/volumes/W99-9/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W99-09/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Hiding a Semantic Hierarchy in a Markov Model | Steven Abney {Steven Abney Dblpjixfhfg}; Marc Light {Marc Light Dblpaixfjbc}
 The applications of unsupervised learning to Japanese grapheme-phoneme alignment | Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}; Hozumi Tanaka {Hozumi Tanaka Dblpgixhaah}
 Dual Distributional Verb Sense Disambiguation with Small Corpora and Machine Readable Dictionaries | Jeong-Mi Cho {Jeong-Mi Cho Dblpchxfba}; Jungyun Seo {Jungyun Seo Dblphaxejfi}; Gil Chang Kim {Gil Chang Kim Dblpdaxdhda}
@@ -11,3 +10,5 @@ A Computational Approach to Deciphering Unknown Scripts | Kevin Knight {Kevin Kn
 Detecting Sub-Topic Correspondence through Bipartite Term Clustering | Zvika Marx {Zvika Marx Dblpcdxgdaj}; Ido Dagan {Ido Dagan Dblpjfxcie}; Eli Shamir {Eli Shamir Dblpeixeajc}
 Text Classification by Bootstrapping with Keywords, EM and Shrinkage | Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}; Kamal Nigam {Kamal Nigam Dblphixdbaj}
 Unsupervised Lexical Learning with Categorial Grammars | Stephen Watkinson {Stephen Watkinson Dblpejxbhgh}; Suresh Manandhar {Suresh Manandhar Dblpigxdgif}
+@session Organizers |
+@talk Organizing committee | Andrew Kehler {Andrew Kehler Dblpgbxgige} [organizer]; Andreas Stolcke {Andreas Stolcke Dblpsxandreasstolcke} [organizer]

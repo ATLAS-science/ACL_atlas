@@ -1,7 +1,6 @@
 # Speech-to-Speech Translation 2002, held with ACL 2002
-# source: https://aclanthology.org/volumes/W02-7/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W02-07/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Corpus-Centered Computation | Eiichiro Sumita {Eiichiro Sumita Dblpjfxfegf}
 Topic Detection Based on Dialogue History | Takayuki Nakata {Takayuki Nakata Dblpbexbjih}; Takahiro Ikeda {Takahiro Ikeda Dblpfbxibe}; Shinichi Ando {Shinichi Ando Dblpgexbggf}; Akitoshi Okumura {Akitoshi Okumura Dblpbdxdgb}
 Spoken Language Parsing Using Phrase-Level Grammars and Trainable Classifiers | Chad Langley {Chad Langley Dblpbiixijja}; Alon Lavie {Alon Lavie Dblpgexcdgj}; Lori Levin {Lori Levin Dblpchxcigd}; Dorcas Wallace {Dorcas Wallace Dblpiaxbecg}; Donna Gates {Donna Gates Dblpdjxhji}; Kay Peterson {Kay Peterson Dblpgaxbfeg}
@@ -20,3 +19,5 @@ Quality-Sensitive Test Set Selection for a Speech Translation System | Fumiaki S
 Towards a Speech-to-Speech Machine Translation Quality Metric | Kurt Godden {Kurt Godden Dblpbbxegcf}
 A Multi-Perspective Evaluation of the NESPOLE! Speech-to-Speech Translation System | Alon Lavie {Alon Lavie Dblpgexcdgj}; Florian Metze {Florian Metze Dblpcgxbgfc}; Roldano Cattoni {Roldano Cattoni Dblpjhxfedf}; Erica Costantini {Erica Costantini Dblpdjxbeae}
 The VI Framework Program in Europe: Some Thoughts About Speech to Speech Translation Research | Gianni Lazzari {Gianni Lazzari Dblpfdxija}
+@session Organizers |
+@talk Organizing committee | Yuqing Gao {Yuqing Gao Dblpbgxeag} [organizer]; Alex Waibel {Alex Waibel Dblpaixcefg} [organizer]

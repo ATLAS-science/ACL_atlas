@@ -16,3 +16,5 @@ edition,year,kind,title,people,session,track,programme
 1,2002,paper,Improving Subcategorization Acquisition with WSD,Judita Preiss; Anna Korhonen,,,wsdfuture2002.txt
 1,2002,paper,Lexical Substitution as a Task for WSD Evaluation,Diana McCarthy,,,wsdfuture2002.txt
 1,2002,paper,Building a Sense Tagged Corpus with Open Mind Word Expert,Timothy Chklovski; Rada Mihalcea,,,wsdfuture2002.txt
+1,2002,session,Organizers,,,,wsdfuture2002.txt
+1,2002,talk,Organizing committee,Philip Edmonds (organizer); Rada Mihalcea (organizer); Patrick Saint-Dizier (organizer),Organizers,,wsdfuture2002.txt

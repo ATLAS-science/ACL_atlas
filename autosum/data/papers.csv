@@ -5,3 +5,5 @@ edition,year,kind,title,people,session,track,programme
 1,2002,paper,Revisions that improve cohesion in multi-document summaries: a preliminary study,Jahna C. Otterbacher; Dragomir R. Radev; Airong Luo,,,autosum2002.txt
 1,2002,paper,Using summaries in document retrieval,Mark Wasson,,,autosum2002.txt
 1,2002,paper,Manual and automatic evaluation of summaries,Chin-Yew Lin; Eduard Hovy,,,autosum2002.txt
+1,2002,session,Organizers,,,,autosum2002.txt
+1,2002,talk,Organizing committee,Udo Hahn (organizer); Donna Harman (organizer),Organizers,,autosum2002.txt

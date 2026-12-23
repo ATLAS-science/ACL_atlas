@@ -15,3 +15,5 @@ edition,year,kind,title,people,session,track,programme
 1,2001,paper,The Annotation Of Temporal Information In Natural Language Sentences,Graham Katz; Fabrizio Arosio,,,tempspatial2001.txt
 1,2001,session,Talks and panels,,,,tempspatial2001.txt
 1,2001,invited,"Some Facts About Times, Events and Subjects - Invited Talk",Fabio Pianesi,Talks and panels,,tempspatial2001.txt
+1,2001,session,Organizers,,,,tempspatial2001.txt
+1,2001,talk,Organizing committee,Lisa Harper (organizer); Inderjeet Mani (organizer); Beth Sundheim (organizer),Organizers,,tempspatial2001.txt

@@ -22,6 +22,30 @@
  ],
  "people": [
   {
+   "id": "name:beth-sundheim-dblpfhxecij",
+   "name": "Beth Sundheim",
+   "aliases": [],
+   "dblp": [
+    "57/4289"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:inderjeet-mani-dblphixbdda",
+   "name": "Inderjeet Mani",
+   "aliases": [],
+   "dblp": [
+    "78/1330"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:andrea-setzer-dblphixccj",
    "name": "Andrea Setzer",
    "aliases": [],
@@ -63,18 +87,6 @@
    "aliases": [],
    "dblp": [
     "17/415"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:beth-sundheim-dblpfhxecij",
-   "name": "Beth Sundheim",
-   "aliases": [],
-   "dblp": [
-    "57/4289"
    ],
    "orcid": "",
    "affiliations": [],
@@ -203,18 +215,6 @@
    "aliases": [],
    "dblp": [
     "65/2153"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:inderjeet-mani-dblphixbdda",
-   "name": "Inderjeet Mani",
-   "aliases": [],
-   "dblp": [
-    "78/1330"
    ],
    "orcid": "",
    "affiliations": [],
@@ -381,6 +381,18 @@
    "aliases": [],
    "dblp": [
     "49/2742"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lisa-harper-dblpaixdiic",
+   "name": "Lisa Harper",
+   "aliases": [],
+   "dblp": [
+    "08/3882"
    ],
    "orcid": "",
    "affiliations": [],
@@ -669,6 +681,40 @@
     {
      "id": "name:fabio-pianesi-dblpejxchec",
      "as_printed": "Fabio Pianesi"
+    }
+   ]
+  },
+  {
+   "id": "tempspatial2001:016",
+   "edition": 1,
+   "year": 2001,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "tempspatial2001:017",
+   "edition": 1,
+   "year": 2001,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:lisa-harper-dblpaixdiic",
+     "as_printed": "Lisa Harper",
+     "role": "organizer"
+    },
+    {
+     "id": "name:inderjeet-mani-dblphixbdda",
+     "as_printed": "Inderjeet Mani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:beth-sundheim-dblpfhxecij",
+     "as_printed": "Beth Sundheim",
+     "role": "organizer"
     }
    ]
   }

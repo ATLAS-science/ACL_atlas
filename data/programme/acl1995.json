@@ -1,0 +1,157 @@
+{
+ "year": 1995,
+ "source": "https://aclanthology.org/P95-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Spoken Language Interfaces to Computers: Achievements and Challenges",
+     "authors": [
+      "Victor Zue {Victor Zue Dblpjaxgci}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Exploring Natural Language through Agent Animation",
+     "authors": [
+      "Bonnie Webber {Bonnie Webber Dblpjfxehdd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Presidential Address",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Presidential Address",
+     "authors": [
+      "Douglas Appelt {Douglas E. Appelt Dblphbxdghc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Lexical Semantics",
+     "authors": [
+      "Beth Levin {Beth Levin Dblpghxehcj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Finite-State Tools for Language Processing",
+     "authors": [
+      "Emmanuel Roche {Emmanuel Roche Dblpgjxjjj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Ngrams",
+     "authors": [
+      "Kenneth Ward Church {Kenneth Church Dblpcxkennethwardchurch}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Extracting Information from the MUC",
+     "authors": [
+      "Lynette Hirschman {Lynette Hirschman Dblpgjxfieg}",
+      "Marc Vilain {Marc Vilain Dblpfbxfidg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Student Session",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evaluation of Semantic Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tagset Reduction Without Information Loss",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Effect of Pitch Accenting on Pronoun Referent Resolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sense Disambiguation Using Semantic Relations and Adjacency Information",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TAL Recognition in O(M(n2)) Time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constraint-Based Event Recognition for Information Extraction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From route descriptions to sketches: a model for a text-to-image translator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Computational Framework for Composition in Multiple Linguistic Domains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polyphony and Argumentative Semantics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Knowledge-based Automatic Topic Identification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Acquiring a Lexicon from Unsegmented Speech",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semantic Information Preprocessing for Natural Language Interfaces to Databases",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mapping Scrambled Korean Sentences into English Using Synchronous TAGs",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcxkennethwardchurch": "c/KennethWardChurch",
+  "Dblpfbxfidg": "51/5836",
+  "Dblpghxehcj": "67/4729",
+  "Dblpgjxfieg": "69/5846",
+  "Dblpgjxjjj": "69/999",
+  "Dblphbxdghc": "71/3672",
+  "Dblpjaxgci": "90/628",
+  "Dblpjfxehdd": "95/4733"
+ }
+}

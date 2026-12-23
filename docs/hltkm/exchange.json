@@ -58,6 +58,32 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:mark-maybury-dblpbjxcec",
+   "name": "Mark T. Maybury",
+   "aliases": [
+    "Mark Maybury"
+   ],
+   "dblp": [
+    "19/242"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:niels-ole-bernsen-dblpbxnielsolebernsen",
+   "name": "Niels Ole Bernsen",
+   "aliases": [],
+   "dblp": [
+    "b/NielsOleBernsen"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:ana-garcia-serrano-dblpihxdbj",
    "name": "Ana García-Serrano",
    "aliases": [],
@@ -322,18 +348,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:mark-maybury-dblpbjxcec",
-   "name": "Mark Maybury",
-   "aliases": [],
-   "dblp": [
-    "19/242"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:michele-missikoff-dblpmxmmissikoff",
    "name": "Michele Missikoff",
    "aliases": [],
@@ -351,18 +365,6 @@
    "aliases": [],
    "dblp": [
     "84/3115"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:niels-ole-bernsen-dblpbxnielsolebernsen",
-   "name": "Niels Ole Bernsen",
-   "aliases": [],
-   "dblp": [
-    "b/NielsOleBernsen"
    ],
    "orcid": "",
    "affiliations": [],
@@ -531,6 +533,18 @@
    "aliases": [],
    "dblp": [
     "s/SteffenStaab"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:steven-krauwer-dblpjjxdhbj",
+   "name": "Steven Krauwer",
+   "aliases": [],
+   "dblp": [
+    "99/3719"
    ],
    "orcid": "",
    "affiliations": [],
@@ -909,6 +923,40 @@
     {
      "id": "name:j-b-domingue-dblpjjxgjfi",
      "as_printed": "J. B. Domingue"
+    }
+   ]
+  },
+  {
+   "id": "hltkm2001:019",
+   "edition": 1,
+   "year": 2001,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "hltkm2001:020",
+   "edition": 1,
+   "year": 2001,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:mark-maybury-dblpbjxcec",
+     "as_printed": "Mark T. Maybury",
+     "role": "organizer"
+    },
+    {
+     "id": "name:niels-ole-bernsen-dblpbxnielsolebernsen",
+     "as_printed": "Niels Ole Bernsen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:steven-krauwer-dblpjjxdhbj",
+     "as_printed": "Steven Krauwer",
+     "role": "organizer"
     }
    ]
   }

@@ -1,7 +1,8 @@
 # ACL 1995
 # source: https://aclanthology.org/events/acl-1995/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
 # the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://aclanthology.org/P95-1000.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 13 papers of the proceedings placed in their sessions, 7 talks only in the programme, 43 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 Learning Phonological Rule Probabilities from Speech Corpora with Exploratory Computational Phonology | Gary Tajchman {Gary Tajchman Dblpihxdfdd}; Daniel Jurafsky {Dan Jurafsky Dblpdbxjif}; Eric Fosler {Eric Fosler-Lussier Dblpiaxgdcg}
 Automatic Induction of Finite State Transducers for Simple Phonological Rules | Daniel Gildea {Daniel Gildea Dblpfbxiee}; Daniel Jurafsky {Dan Jurafsky Dblpdbxjif}
 The Replace Operator | Lauri Karttunen {Lauri Karttunen Dblphbxfghf}
@@ -24,7 +25,6 @@ Response Generation in Collaborative Negotiation | Jennifer Chu-Carroll {Jennife
 A Uniform Treatment of Pragmatic Inferences in Simple and Complex Utterances and Sequences of Utterances | Daniel Marcu {Daniel Marcu Dblpafxfdcg}; Graeme Hirst {Graeme Hirst Dblphxgraemehirst}
 D-Tree Grammars | Owen Rambow {Owen Rambow Dblpffxbdda}; K. Vijay-Shanker {K. Vijay-Shanker Dblpgaxgabj}; David Weir {David Weir Dblpaexdicc}
 The intersection of Finite State Automata and Definite Clause Grammars | Gertjan van Noord {Gertjan van Noord Dblpajxebed}
-TAL Recognition in O(M(n2)) Time | Sanguthevar Rajasekaran {Sanguthevar Rajasekaran Dblprxsanguthevarrajasekaran}; Shibu Yooseph {Shibu Yooseph Dblphjxghca}
 Extraposition via Complex Domain Formation | Andreas Kathol {Andreas Kathol Dblpggxbbjh}; Carl Pollard {Carl Pollard Dblpgixficg}
 Statistical Sense Disambiguation with Relatively Small Corpora Using Dictionary Definitions | Alpha K. Luk {Alpha K. Luk Dblpadxeeba}
 Unsupervised Word Sense Disambiguation Rivaling Supervised Methods | David Yarowsky {David Yarowsky Dblpcfxdiaf}
@@ -39,10 +39,29 @@ Two-Level, Many-Paths Generation | Kevin Knight {Kevin Knight Dblphhxbgba}; Vasi
 An Efficient Generation Algorithm for Lexicalist MT | Victor Poznanski {Victor Poznanski Dblphgxeefg}; John L. Beaven {John L. Beaven Dblpfhxbdfc}; Pete Whitelock {Pete Whitelock Dblpjexfbe}
 Some Novel Applications of Explanation-Based Learning to Parsing Lexicalized Tree-Adjoining Grammars | B. Srinivas {Srinivas Bangalore Dblpjexdfga}; Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}
 Statistical Decision-Tree Models for Parsing | David M. Magerman {David M. Magerman Dblpedxdejg}
+Identifying Word Translations in Non-Parallel Texts | Reinhard Rapp {Reinhard Rapp Dblpbdxccgh}
+Towards a Cognitively Plausible Model for Quantification | Walid S. Saba {Walid S. Saba Dblpsxwalidssaba}
+Aspect and Discourse Structure: Is a Neutral Viewpoint Required? | Frank Schilder {Frank Schilder Dblpcbxcebj}
+Conciseness through Aggregation in Text Generation | James Shaw {James Shaw Dblpehxhade}
+Quantifying lexical influence: Giving direction to context | V Kripȧsundar {V Kripȧsundar Dblphaxfjdd}
+Acquisition of a Lexicon from Semantic Representations of Sentences | Cynthia A. Thompson {Cynthia A. Thompson Dblpchxcahb}
+A Minimalist Head-Corner Parser | Mettina Veenstra {Mettina Veenstra Dblpacxbcgc}
+@session Invited Talks | 
+@invited Spoken Language Interfaces to Computers: Achievements and Challenges | Victor Zue {Victor Zue Dblpjaxgci}
+@invited Exploring Natural Language through Agent Animation | Bonnie Webber {Bonnie Webber Dblpjfxehdd}
+@session Presidential Address | 
+@talk Presidential Address | Douglas Appelt {Douglas E. Appelt Dblphbxdghc}
+@session Tutorials | 
+@talk Tutorial: Lexical Semantics | Beth Levin {Beth Levin Dblpghxehcj}
+@talk Tutorial: Finite-State Tools for Language Processing | Emmanuel Roche {Emmanuel Roche Dblpgjxjjj}
+@talk Tutorial: Ngrams | Kenneth Ward Church {Kenneth Church Dblpcxkennethwardchurch}
+@talk Tutorial: Extracting Information from the MUC | Lynette Hirschman {Lynette Hirschman Dblpgjxfieg}; Marc Vilain {Marc Vilain Dblpfbxfidg}
+@session Student Session | 
 Evaluation of Semantic Clusters | Rajeev Agarwal {Rajeev Agarwal Dblpccxdgdb}
 Tagset Reduction Without Information Loss | Thorsten Brants {Thorsten Brants Dblpcjxbhgf}
 The Effect of Pitch Accenting on Pronoun Referent Resolution | Janet Cahn {Janet Cahn Dblpjixeaej}
 Sense Disambiguation Using Semantic Relations and Adjacency Information | Anil S. Chakravarthy {Anil S. Chakravarthy Dblpbcxdfba}
+TAL Recognition in O(M(n2)) Time | Sanguthevar Rajasekaran {Sanguthevar Rajasekaran Dblprxsanguthevarrajasekaran}; Shibu Yooseph {Shibu Yooseph Dblphjxghca}
 Constraint-Based Event Recognition for Information Extraction | Jeremy Crowe {Jeremy Crowe Dblpbdxbjfb}
 From route descriptions to sketches: a model for a text-to-image translator | Lidia Fraczak {Lidia Fraczak Dblpccxdhib}
 A Computational Framework for Composition in Multiple Linguistic Domains | Elvan Gocmen {Elvan Gocmen Dblpdexfgad}
@@ -51,10 +70,3 @@ Knowledge-based Automatic Topic Identification | Chin-Yew Lin {Chin-Yew Lin Dblp
 Acquiring a Lexicon from Unsegmented Speech | Carl de Marcken {Carl de Marcken Dblpjexdbca}
 Semantic Information Preprocessing for Natural Language Interfaces to Databases | Milan Mosny {Milan Mosny Dblpbexccij}; Simon Fraser {Simon Fraser Dblpjhxggfa}
 Mapping Scrambled Korean Sentences into English Using Synchronous TAGs | Hyun S. Park {Hyun S. Park Dblpbaxcbjh}
-Identifying Word Translations in Non-Parallel Texts | Reinhard Rapp {Reinhard Rapp Dblpbdxccgh}
-Towards a Cognitively Plausible Model for Quantification | Walid S. Saba {Walid S. Saba Dblpsxwalidssaba}
-Aspect and Discourse Structure: Is a Neutral Viewpoint Required? | Frank Schilder {Frank Schilder Dblpcbxcebj}
-Conciseness through Aggregation in Text Generation | James Shaw {James Shaw Dblpehxhade}
-Quantifying lexical influence: Giving direction to context | V Kripȧsundar {V Kripȧsundar Dblphaxfjdd}
-Acquisition of a Lexicon from Semantic Representations of Sentences | Cynthia A. Thompson {Cynthia A. Thompson Dblpchxcahb}
-A Minimalist Head-Corner Parser | Mettina Veenstra {Mettina Veenstra Dblpacxbcgc}

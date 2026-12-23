@@ -15,7 +15,7 @@
    "year": 2004,
    "dates": "July 21-26, 2004",
    "place": "Barcelona, Spain",
-   "web": "https://aclanthology.org/volumes/W04-7/",
+   "web": "https://aclanthology.org/volumes/W04-07/",
    "programme": true,
    "host": "acl"
   }
@@ -348,6 +348,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-farwell-dblpadxcgdj",
+   "name": "David Farwell",
+   "aliases": [],
+   "dblp": [
+    "03/2639"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sanda-m-harabagiu-dblpfbxdief",
+   "name": "Sanda M. Harabagiu",
+   "aliases": [],
+   "dblp": [
+    "51/3845"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -604,6 +628,35 @@
     {
      "id": "name:yi-chun-chen",
      "as_printed": "Yi-Chun Chen"
+    }
+   ]
+  },
+  {
+   "id": "refres2004:014",
+   "edition": 1,
+   "year": 2004,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "refres2004:015",
+   "edition": 1,
+   "year": 2004,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:sanda-m-harabagiu-dblpfbxdief",
+     "as_printed": "Sanda M. Harabagiu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:david-farwell-dblpadxcgdj",
+     "as_printed": "David Farwell",
+     "role": "organizer"
     }
    ]
   }

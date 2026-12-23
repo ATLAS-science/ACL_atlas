@@ -2,6 +2,8 @@
 # source: https://aclanthology.org/events/acl-1990/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
 # the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://aclanthology.org/P90-1000.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 0 papers of the proceedings placed in their sessions, 8 talks only in the programme, 39 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 Polynomial Time Parsing of Combinatory Categorial Grammars | K. Vijay-Shanker {K. Vijay-Shanker Dblpgaxgabj}; David J. Weir {David Weir Dblpaexdicc}
 Structure and Intonation in Spoken Language Understanding | Mark Steedman {Mark Steedman Dblpsxmarksteedman}
 Prosody, Syntax and Parsing | John Bear {John Bear Dblphdxbccj}; Patti Price {Patti Price Dblpfdxcece}
@@ -41,3 +43,14 @@ An Efficient Parsing Algorithm for Tree Adjoining Grammars | Karin Harbusch {Kar
 Lexical and Syntactic Rules in a Tree Adjoining Grammar | Anne Abeille {Anne Abeille Dblpjixdjjc}
 Bottom-Up Parsing Extending Context-Freeness in a Process Grammar Processor | Massimo Marino {Massimo Marino Dblpfjxhee}
 A Hardware Algorithm for High Speed Morpheme Extraction and Its Implementation | Toshikazu Fukushima {Toshikazu Fukushima Dblpdaxbhef}; Yutaka Ohyama {Yutaka Ohyama Dblpifxejaj}; Hitoshi Miyai {Hitoshi Miyai Dblpaaxfjdj}
+@session Invited Talks | 
+@invited Structural Sources of Verb Meaning | Lila Gleitman {Lila R. Gleitman Dblpbhgxdejf}
+@invited Stochastic Methods for Context-Free Grammars | Fred Jelinek {Frederick Jelinek Dblpgcxcbcd}
+@talk A Report on the ACL Data Collection Initiative | Mark Y. Liberman {Mark Liberman Dblplxmarkliberman}
+@session Presidential Address | 
+@talk Presidential Address | Jerry R. Hobbs {Jerry R. Hobbs Dblpjjxfgeg}
+@session Tutorials | 
+@talk Tutorial: Unification in the Syntax/Semantics Interface | Per-Kristian Halvorsen {Per-Kristian Halvorsen Dblpicxggih}; John Nerbonne {John Nerbonne Dblpnxjohnnerbonne}
+@talk Tutorial: Tagging Linguistic Information in a Text Corpus | Terry Langendoen {D. Terence Langendoen Dblpbbxfjeg}; Mitch Marcus {Mitch Marcus Dblpijxciab}
+@talk Tutorial: Discourse Representation Theory | Irene Heim {Irene Heim Dblpcaixihfh}
+@talk Tutorial: Connectionism in Natural Language Processing | David Rumelhart {David E. Rumelhart Dblpgdxceia}

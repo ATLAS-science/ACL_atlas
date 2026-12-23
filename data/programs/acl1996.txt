@@ -1,14 +1,14 @@
 # ACL 1996
 # source: https://aclanthology.org/events/acl-1996/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
 # the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://aclanthology.org/P96-1000.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 17 papers of the proceedings placed in their sessions, 5 talks only in the programme, 41 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 Higher-Order Coloured Unification and Natural Language Semantics | Claire Gardent {Claire Gardent Dblphbxgibj}; Michael Kohlhase {Michael Kohlhase Dblpkxmkohlhase}
 A Model-Theoretic Framework for Theories of Syntax | James Rogers {James Rogers Dblpjfxgbag}
 Noun Phrase Analysis in Large Unrestricted Text for Information Retrieval | David A. Evans {David A. Evans Dblphbxfhaf}; Chengxiang Zhai {ChengXiang Zhai Dblpzxchengxiangzhai}
 Morphological Cues for Lexical Semantics | Marc Light {Marc Light Dblpaixfjbc}
 From Submit to Submitted via Submission: On Lexical Rules in Large-Scale Lexicon Acquisition | Evelyne Viegas {Evelyne Viegas Dblpaaxecdd}; Boyan Onyshkevych {Boyan Onyshkevych Dblpdexgfcg}; Victor Raskin {Victor Raskin Dblpcexcaca}; Sergei Nirenburg {Sergei Nirenburg Dblpcixfegf}
 Integrating Multiple Knowledge Sources to Disambiguate Word Sense: An Exemplar-Based Approach | Hwee Tou Ng {Hwee Tou Ng Dblpjhxdadh}; Hian Beng Lee {Hian Beng Lee Dblpebxgiag}
-@invited Using Eye Movements to Study Spoken Language Comprehension: Evidence for Incremental Interpretation (Invited Talk) | Michael K. Tanenhaus {Michael K. Tanenhaus Dblpjexgahb}; Julie C. Sedivy {Julie C. Sedivy Dblpacxdbbb}; Michael J. Spivey-Knowlton {Michael J. Spivey-Knowlton Dblpadxbhac}; Paul D. Allopenna {Paul D. Allopenna Dblpfixeeeh}; Kathleen M. Eberhard {Kathleen M. Eberhard Dblpacxfeig}; James S. Magnuson {James S. Magnuson Dblpbexehef}
 A Fully Statistical Approach to Natural Language Interfaces | Scott Miller {Scott Miller Dblpbixbjif}; David Stallard {David Stallard Dblphixebaf}; Robert Bobrow {Robert J. Bobrow Dblpijxchgg}; Richard Schwartz {Richard Schwartz Dblpfhxbgfi}
 A Robust System for Natural Spoken Dialogue | James F. Allen {James F. Allen Dblpaxjfallen}; Bradford W. Miller {Bradford W. Miller Dblpfcxeieg}; Eric K. Ringger {Eric Ringger Dblpbjxfggg}; Teresa Sikorski {Teresa Sikorski Dblpefxcia}
 Combining Trigram-Based and Feature-Based Methods for Context-Sensitive Spelling Correction | Andrew Golding {Andrew Golding Dblpebxcjje}; Yves Schabes {Yves Schabes Dblpcexbfd}
@@ -24,11 +24,9 @@ An Iterative Algorithm to Build Chinese Language Models | Xiaoqiang Luo {Xiaoqia
 Pattern-Based Context-Free Grammars for Machine Translation | Koichi Takeda {Koichi Takeda Dblpbgcxibid}
 A Polynomial-Time Algorithm for Statistical Machine Translation | Dekai Wu {Dekai Wu Dblpgixdeif}
 SEMHE: A Generalised Two-level System | George Anton Kiraz {George Anton Kiraz Dblphfxcijb}
-@invited Head Automata and Bilingual Tiling: Translation with Minimal Representations (Invited Talk) | Hiyan Alshawi {Hiyan Alshawi Dblpcfxeeae}
 Parsing Algorithms and Metrics | Joshua Goodman {Joshua Goodman Dblpgxjoshuagoodman}
 A New Statistical Parser Based on Bigram Lexical Dependencies | Michael John Collins {Michael Collins Dblpcjxbdeayb}
 Two Sources of Control Over the Generation of Software Instructions | Anthony Hartley {Anthony Hartley Dblpfixeeci}; Cecile Paris {Cecile Paris Dblppxcparis}
-Chart Generation | Martin Kay {Martin Kay Dblpccxeead}
 Evaluating the Portability of Revision Rules for Incremental Summary Generation | Jacques Robin {Jacques Robin Dblprxjacquesrobin}
 Compilation of Weighted Finite-State Transducers from Decision Trees | Richard Sproat {Richard Sproat Dblpiaxcdhb}; Michael Riley {Michael Riley Dblphdxjce}
 Fast Parsing Using Pruning and Grammar Specialization | Manny Rayner {Manny Rayner Dblpaaxbghf}; David Carter {David Carter Dblpefxbcgf}
@@ -46,6 +44,17 @@ An Empirical Study of Smoothing Techniques for Language Modeling | Stanley F. Ch
 Minimizing Manual Annotation Cost in Supervised Training from Corpora | Sean P. Engelson {Sean P. Engelson Dblpaxshlomoargamon}; Ido Dagan {Ido Dagan Dblpjfxcie}
 Unsupervised Learning of Word-Category Guessing Rules | Andrei Mikheev {Andrei Mikheev Dblpabxgcae}
 Linguistic Structure as Composition and Perturbation | Carl de Marcken {Carl de Marcken Dblpjexdbca}
+@session Invited Talks | 
+@invited Using Eye Movements to Study Spoken Language Comprehension: Evidence for Incremental Interpretation (Invited Talk) | Michael K. Tanenhaus {Michael K. Tanenhaus Dblpjexgahb}; Julie C. Sedivy {Julie C. Sedivy Dblpacxdbbb}; Michael J. Spivey-Knowlton {Michael J. Spivey-Knowlton Dblpadxbhac}; Paul D. Allopenna {Paul D. Allopenna Dblpfixeeeh}; Kathleen M. Eberhard {Kathleen M. Eberhard Dblpacxfeig}; James S. Magnuson {James S. Magnuson Dblpbexehef}
+@invited Head Automata and Bilingual Tiling: Translation with Minimal Representations (Invited Talk) | Hiyan Alshawi {Hiyan Alshawi Dblpcfxeeae}
+@session Presidential Address | 
+@talk Presidential Address | Oliviero Stock {Oliviero Stock Dblpsxolivierostock}
+@session Tutorials | 
+@talk Tutorial: NLP for Health Care Applications | Alison Cawsey {Alison Cawsey Dblpgaxcai}; Lawrence Fagan {Lawrence M. Fagan Dblpbdxcdde}; Bonnie Webber {Bonnie Webber Dblpjfxehdd}
+@talk Tutorial: Bilingual Word Alignment and Lexicon Construction | Ido Dagan {Ido Dagan Dblpjfxcie}
+@talk Tutorial: Machine Translation | Eduard H. Hovy {Eduard Hovy Dblpehxcefe}; Kevin Knight {Kevin Knight Dblphhxbgba}
+@talk Tutorial: Lexical Semantics: Where Linguistics Meets the Real World | Alex Lascarides {Alex Lascarides Dblpbexbgdf}; Ann Copestake {Ann Copestake Dblphdxfiab}
+@session Student Session | 
 Generating an LTAG out of a Principle-based Hierarchical Representation | Marie-Helene Candito {Marie-Helene Candito Dblphexeecj}
 Using Parsed Corpora for Structural Disambiguation in the TRAINS Domain | Mark Core {Mark Core Dblpgaxbiej}
 Subdeletion in Verb Phrase Ellipsis | Paul G. Donecker {Paul G. Donecker Dblphfxdddi}
@@ -57,6 +66,7 @@ Towards Testing the Syntax of Punctuation | Bernard Jones {Bernard Jones Dblpbbx
 Using Terminological Knowledge Representation Languages to Manage Linguistic Resources | Pamela W. Jordan {Pamela Jordan Dblpdjxbhie}
 Transitivity and Foregrounding in News Articles: Experiments in Information Retrieval and Automatic Summarising | Roderick Kay {Roderick Kay Dblpafxehac}; Ruth Aylett {Ruth Aylett Dblpaxruthaylett}
 The Selection of the Most Probable Dependency Structure in Japanese Using Mutual Information | Eduardo de Paiva Alves {Eduardo de Paiva Alves Dblpiixbhaj}
+Chart Generation | Martin Kay {Martin Kay Dblpccxeead}
 Incremental Parser Generation for Tree Adjoining Grammars | Anoop Sarkar {Anoop Sarkar Dblpsxanoopsarkar}
 Processing Complex Sentences in the Centering Framework | Michael Strube {Michael Strube Dblpsxmichaelstrubeb}
 Maximizing Top-down Constraints for Unification-based Systems | Noriko Tomuro {Noriko Tomuro Dblpbaxbhec}

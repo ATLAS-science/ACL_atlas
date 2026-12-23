@@ -70,6 +70,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:franz-josef-och-dblpfexbef",
+   "name": "Franz Josef Och",
+   "aliases": [],
+   "dblp": [
+    "54/145"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jessie-pinkham-dblphgxdcjg",
+   "name": "Jessie Pinkham",
+   "aliases": [],
+   "dblp": [
+    "76/3296"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:benoit-lavoie-dblpbbxfagb",
    "name": "Benoit Lavoie",
    "aliases": [],
@@ -106,35 +130,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:franz-josef-och-dblpfexbef",
-   "name": "Franz Josef Och",
-   "aliases": [],
-   "dblp": [
-    "54/145"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:hitoshi-isahara-dblpaixdgcd",
    "name": "Hitoshi Isahara",
    "aliases": [],
    "dblp": [
     "08/3623"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:jessie-pinkham-dblphgxdcjg",
-   "name": "Jessie Pinkham",
-   "aliases": [],
-   "dblp": [
-    "76/3296"
    ],
    "orcid": "",
    "affiliations": [],
@@ -344,6 +344,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:deborah-coughlin-dblpbbxefef",
+   "name": "Deborah Coughlin",
+   "aliases": [],
+   "dblp": [
+    "11/4545"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kevin-knight-dblphhxbgba",
+   "name": "Kevin Knight",
+   "aliases": [],
+   "dblp": [
+    "77/1610"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -622,6 +646,45 @@
     {
      "id": "name:hitoshi-isahara-dblpaixdgcd",
      "as_printed": "Hitoshi Isahara"
+    }
+   ]
+  },
+  {
+   "id": "ddmt2001:015",
+   "edition": 1,
+   "year": 2001,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ddmt2001:016",
+   "edition": 1,
+   "year": 2001,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:kevin-knight-dblphhxbgba",
+     "as_printed": "Kevin Knight",
+     "role": "organizer"
+    },
+    {
+     "id": "name:franz-josef-och-dblpfexbef",
+     "as_printed": "Franz Josef Och",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jessie-pinkham-dblphgxdcjg",
+     "as_printed": "Jessie Pinkham",
+     "role": "organizer"
+    },
+    {
+     "id": "name:deborah-coughlin-dblpbbxefef",
+     "as_printed": "Deborah Coughlin",
+     "role": "organizer"
     }
    ]
   }

@@ -1,7 +1,6 @@
 # Semantic Lexicons 1996, held with ACL 1996
-# source: https://aclanthology.org/volumes/W96-3/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W96-03/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Breadth and Depth of Semantic Lexicons - Notes on the Workshop | Evelyne Viegas {Evelyne Viegas Dblpaaxecdd}
 How Language Structures Concepts - an Outline | Leonard Talmy {Leonard Talmy Dblpedxcidf}
 Controlling the Application of Lexical Rules | Ted Briscoe {Ted Briscoe Dblpagxgccc}; Ann Copestake {Ann Copestake Dblphdxfiab}
@@ -13,3 +12,5 @@ Lexical Rules is Italicized | Stephen Helmreich {Stephen Helmreich Dblpgdxbgcb};
 Qualia Structure and the Compositional Interpretation of Compounds | Michael Johnston {Michael Johnston Dblphhxcfcj}; Federica Busa {Federica Busa Dblpbbgxaabc}
 Lexical Rules for Deverbal Adjectives | Victor Raskin {Victor Raskin Dblpcexcaca}; Sergei Nirenburg {Sergei Nirenburg Dblpcixfegf}
 Morphological Productivity in the Lexicon | Onur T. Sehitoglu {Onur T. Sehitoglu Dblpfgxbfcd}; H. Cem Bozsahin {H. Cem Bozsahin Dblpddxdeje}
+@session Organizers |
+@talk Organizing committee | Evelyne Viegas {Evelyne Viegas Dblpaaxecdd} [organizer]

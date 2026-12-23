@@ -2,6 +2,8 @@ person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,jou
 name:hamish-cunningham-dblpabxbbje,Hamish Cunningham,,2,0,0,0,0,0,0,2001,2001,2001,8,0,high,one spelling of the name
 name:roberto-basili-dblphjxcaaa,Roberto Basili,,2,0,0,0,0,0,0,2001,2001,2001,10,0,high,one spelling of the name
 name:yorick-wilks-dblpwxyorickwilks,Yorick Wilks,,2,0,0,0,0,0,0,2001,2001,2001,14,0,high,one spelling of the name
+name:mark-maybury-dblpbjxcec,Mark T. Maybury,Mark Maybury,1,0,0,0,0,1,0,2001,2001,2001,0,10,high,one spelling of the name
+name:niels-ole-bernsen-dblpbxnielsolebernsen,Niels Ole Bernsen,,1,0,0,0,0,1,0,2001,2001,2001,0,11,high,one spelling of the name
 name:ana-garcia-serrano-dblpihxdbj,Ana García-Serrano,,1,0,0,0,0,0,0,2001,2001,2001,2,1,high,one spelling of the name
 name:andrea-setzer-dblphixccj,Andrea Setzer,,1,0,0,0,0,0,0,2001,2001,2001,8,0,high,one spelling of the name
 name:boris-katz-dblpkxboriskatz,Boris Katz,,1,0,0,0,0,0,0,2001,2001,2001,2,2,high,one spelling of the name
@@ -24,10 +26,8 @@ name:lluis-padro-dblpfgxfheh,Lluís Padró,,1,0,0,0,0,0,0,2001,2001,2001,8,0,hig
 name:louise-guthrie-dblpahxdiha,Louise Guthrie,,1,0,0,0,0,0,0,2001,2001,2001,6,0,high,one spelling of the name
 name:luis-rodrigo-dblpdfxdjfa,Luis Rodrigo,,1,0,0,0,0,0,0,2001,2001,2001,2,1,high,one spelling of the name
 name:maria-teresa-pazienza-dblpjixcahg,Maria Teresa Pazienza,,1,0,0,0,0,0,0,2001,2001,2001,8,0,high,one spelling of the name
-name:mark-maybury-dblpbjxcec,Mark Maybury,,1,0,0,0,0,0,0,2001,2001,2001,0,10,high,one spelling of the name
 name:michele-missikoff-dblpmxmmissikoff,Michele Missikoff,,1,0,0,0,0,0,0,2001,2001,2001,2,0,high,one spelling of the name
 name:nick-webb-dblpiexdbbf,Nick Webb,,1,0,0,0,0,0,0,2001,2001,2001,8,0,high,one spelling of the name
-name:niels-ole-bernsen-dblpbxnielsolebernsen,Niels Ole Bernsen,,1,0,0,0,0,0,0,2001,2001,2001,0,11,high,one spelling of the name
 name:nigel-dewdney-dblpcbdxjbbd,Nigel Dewdney,,1,0,0,0,0,0,0,2001,2001,2001,2,3,high,one spelling of the name
 name:paloma-martinez-dblpmxpalomamartinez,Paloma Martínez,,1,0,0,0,0,0,0,2001,2001,2001,2,1,high,one spelling of the name
 name:paola-velardi-dblpbcxciah,Paola Velardi,,1,0,0,0,0,0,0,2001,2001,2001,2,0,high,one spelling of the name
@@ -42,3 +42,4 @@ name:thierry-declerck-dblpafxgbef,Thierry Declerck,,1,0,0,0,0,0,0,2001,2001,2001
 name:hans-uszkoreit-dblpdexfhcf,Hans Uszkoreit,,0,0,0,0,0,1,0,2001,2001,2001,0,-1,medium,"speaker or session chair only, known by name"
 name:j-b-domingue-dblpjjxgjfi,J. B. Domingue,,0,0,0,0,0,1,0,2001,2001,2001,0,-1,medium,"speaker or session chair only, known by name"
 name:steffen-staab-dblpsxsteffenstaab,Steffen Staab,,0,0,0,0,0,1,0,2001,2001,2001,0,-1,medium,"speaker or session chair only, known by name"
+name:steven-krauwer-dblpjjxdhbj,Steven Krauwer,,0,0,0,0,0,1,0,2001,2001,2001,0,-1,medium,"speaker or session chair only, known by name"

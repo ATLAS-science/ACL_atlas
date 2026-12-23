@@ -15,7 +15,7 @@
    "year": 1998,
    "dates": "August 10-14, 1998",
    "place": "Montreal, Canada",
-   "web": "https://aclanthology.org/volumes/W98-5/",
+   "web": "https://aclanthology.org/volumes/W98-05/",
    "programme": true,
    "host": "acl"
   }
@@ -370,6 +370,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alain-polguere-dblphjxbigg",
+   "name": "Alain Polguère",
+   "aliases": [],
+   "dblp": [
+    "79/1866"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sylvain-kahane-dblpecxbcce",
+   "name": "Sylvain Kahane",
+   "aliases": [],
+   "dblp": [
+    "42/1224"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -620,6 +644,35 @@
     {
      "id": "name:hitoshi-iida-dblpebxfegf",
      "as_printed": "Hitoshi Iida"
+    }
+   ]
+  },
+  {
+   "id": "depgram1998:013",
+   "edition": 1,
+   "year": 1998,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "depgram1998:014",
+   "edition": 1,
+   "year": 1998,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:sylvain-kahane-dblpecxbcce",
+     "as_printed": "Sylvain Kahane",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alain-polguere-dblphjxbigg",
+     "as_printed": "Alain Polguère",
+     "role": "organizer"
     }
    ]
   }

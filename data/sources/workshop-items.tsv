@@ -17,6 +17,7 @@ acl	1991	reversgram	paper	Compiling Trace & Unification Grammar for Parsing and 
 acl	1991	reversgram	paper	Shared Preferences	James Barnett#38/2858;Inderjeet Mani#78/1330		https://aclanthology.org/W91-0114/
 acl	1991	reversgram	paper	Handling Pragmatic Information With A Reversible Architecture	Masato Ishizaki#59/6355		https://aclanthology.org/W91-0115/
 acl	1991	reversgram	paper	A Semantic Interpreter for Systemic Grammars	Tim F. O’Donoghue#		https://aclanthology.org/W91-0116/
+acl	1991	reversgram	organizer	Organizing committee	Tomek Strzalkowski#s/TomekStrzalkowski		https://aclanthology.org/volumes/W91-01/
 acl	1991	lexsemkr	paper	Knowledge representation and knowledge of words	Richmond H. Thomason#50/2268		https://aclanthology.org/W91-0201/
 acl	1991	lexsemkr	paper	Syntax-Driven and Ontology-Driven Lexical Semantics	Sergei Nirenburg#28/5465;Lori Levin#27/2863	conf/siglex/NirenburgL91	https://aclanthology.org/W91-0202/
 acl	1991	lexsemkr	paper	Knowledge Management for Terminology-Intensive Applications: Needs and Tools	Ingrid Meyer#94/3452	conf/siglex/Meyer91	https://aclanthology.org/W91-0203/
@@ -40,7 +41,7 @@ acl	1991	lexsemkr	paper	Presuppositions and Default Reasoning: A Study in Lexica
 acl	1991	lexsemkr	paper	Lexicon, Ontology and Text Meaning	Boyan A. Onyshkevych#34/6526	conf/siglex/OnyshkevychN91	https://aclanthology.org/W91-0221/
 acl	1991	lexsemkr	paper	A Two-Level Knowledge Representation for Machine Translation: Lexical Semantics and Tense/Aspect	Bonnie J. Dorr#d/BonnieJDorr	conf/siglex/Dorr91	https://aclanthology.org/W91-0222/
 acl	1991	lexsemkr	paper	The Autonomy of Shallow Lexical Knowledge	Kathleen Dahlgren#64/1070	conf/siglex/Dahlgren91	https://aclanthology.org/W91-0223/
-acl	1991	lexsemkr	organizer	Organizing committee	James Pustejovsky#75/534;Sabine Bergler#b/SabineBergler		https://aclanthology.org/volumes/W91-2/
+acl	1991	lexsemkr	organizer	Organizing committee	James Pustejovsky#75/534;Sabine Bergler#b/SabineBergler		https://aclanthology.org/volumes/W91-02/
 acl	1993	acqlex	paper	Word Sense Disambiguation by Human Subjects: Computational and Psycholinguistic Applications	Thomas Ahlswede#14/126;David Lorand#		https://aclanthology.org/W93-0101/
 acl	1993	acqlex	paper	Towards Building Contextual Representations of Word Senses Using Statistical Models	Claudia Leacock#03/2771;Geoffrey Towell#62/2722;Ellen Voorhees#60/3753		https://aclanthology.org/W93-0102/
 acl	1993	acqlex	paper	Lexical Concept Acquisition from Collocation Map	Young S. Han#03/4213;Young Kyoon Han#;Key-Sun Choi#97/6969		https://aclanthology.org/W93-0103/
@@ -56,6 +57,7 @@ acl	1993	acqlex	paper	Structural Methods for Lexical/Semantic Patterns	Scott Wat
 acl	1993	acqlex	paper	Evaluation Techniques for Automatic Semantic Extraction: Comparing Syntactic and Window Based Approaches	Gregory Grefenstette#46/968		https://aclanthology.org/W93-0113/
 acl	1993	acqlex	paper	Categorization and Standardizing Proper Nouns for Efficient Information Retrieval	Woojin Paik#23/2136;Elizabeth Liddy#l/ElizabethDLiddy;Edmund Yu#;Mary McKenna#72/3359		https://aclanthology.org/W93-0114/
 acl	1993	acqlex	paper	The Long Journey from the Core to the Real Size of Large LDBs	Elena Paskaleva#91/3711;Kiril Simov#08/2668;Mariana Damova#89/8420;Milena Slavcheva#25/190		https://aclanthology.org/W93-0115/
+acl	1993	acqlex	organizer	Organizing committee	Branimir Boguraev#06/2813;James Pustejovsky#75/534		https://aclanthology.org/volumes/W93-01/
 acl	1993	intentdisc	paper	Rhetorical Relations: Necessary But Not Sufficient	Sandra Carberry#84/1160;Jennifer Chu#69/4492;Nancy Green#51/5342;Lynn Lambert#08/5227		https://aclanthology.org/W93-0201/
 acl	1993	intentdisc	paper	Rhetoric and Intentions in Discourse	Robert Dale#92/5943		https://aclanthology.org/W93-0202/
 acl	1993	intentdisc	paper	Knowledge, Intention, Rhetoric: Levels of Variation in Multilingual Instructions	Judy Delin#214/1386;Donia Scott#84/133;Tony Hartley#28/3153		https://aclanthology.org/W93-0203/
@@ -96,6 +98,7 @@ acl	1993	intentdisc	paper	Rhetorical Relations in Instructional Text Generation	
 acl	1993	intentdisc	paper	Information and Deliberation in Discourse	Marilyn Walker#w/MarilynAWalker		https://aclanthology.org/W93-0238/
 acl	1993	intentdisc	paper	Issues in Linguistic Segmentation	Janyce Wiebe#16/4001		https://aclanthology.org/W93-0239/
 acl	1993	intentdisc	paper	Closing the Gap Between Discourse Structure and Communicative Intention	Horng Jyh Paul Wu#		https://aclanthology.org/W93-0240/
+acl	1993	intentdisc	organizer	Organizing committee	Owen Rambow#55/1330		https://aclanthology.org/volumes/W93-02/
 acl	1994	balancing	invited	INVITED TALK: Qualitative and Quantitative Designs for Speech Translation	Hiyan Alshawi#25/4404		https://aclanthology.org/W94-0101/
 acl	1994	balancing	paper	The Noisy Channel and the Braying Donkey	Roberto Basili#79/2000;Maria Teresa Pazienza#98/2076;Paola Velardi#12/2807		https://aclanthology.org/W94-0102/
 acl	1994	balancing	paper	AMALGAM: Automatic Mapping Among Lexico-Grammatical Annotation Models	Eric Atwell#a/EricAtwell;John Hughes#;Clive Souter#86/5967		https://aclanthology.org/W94-0103/
@@ -111,7 +114,7 @@ acl	1994	balancing	paper	Bootstrapping Statistical Processing into a Rule-Based 
 acl	1994	balancing	paper	Recovering From Parser Failures: A Hybrid Statistical/Symbolic Approach	Carolyn Penstein Rose#r/CarolynPensteinRose;Alex Waibel#08/2456	journals/corr/RoseW94	https://aclanthology.org/W94-0113/
 acl	1994	balancing	paper	Statistical versus Symbolic Parsing for Captioned-Information Retrieval	Neil C. Rowe#r/NeilCRowe	journals/corr/Rowe94	https://aclanthology.org/W94-0114/
 acl	1994	balancing	paper	Learning a Radically Lexical Grammar	Danny Soloman#;Mary McGee Wood#86/3533		https://aclanthology.org/W94-0115/
-acl	1994	balancing	organizer	Organizing committee	David D. McDonald#42/3943-2		https://aclanthology.org/volumes/W94-1/
+acl	1994	balancing	organizer	Organizing committee	David D. McDonald#42/3943-2		https://aclanthology.org/volumes/W94-01/
 acl	1996	semlex	paper	Breadth and Depth of Semantic Lexicons - Notes on the Workshop	Evelyne Viegas#00/4233		https://aclanthology.org/W96-0301/
 acl	1996	semlex	paper	How Language Structures Concepts - an Outline	Leonard Talmy#43/2835		https://aclanthology.org/W96-0302/
 acl	1996	semlex	paper	Controlling the Application of Lexical Rules	Ted Briscoe#06/6222;Ann Copestake#73/5801		https://aclanthology.org/W96-0303/
@@ -123,6 +126,7 @@ acl	1996	semlex	paper	Lexical Rules is Italicized	Stephen Helmreich#63/1621;Davi
 acl	1996	semlex	paper	Qualia Structure and the Compositional Interpretation of Compounds	Michael Johnston#77/2529;Federica Busa#116/0012		https://aclanthology.org/W96-0309/
 acl	1996	semlex	paper	Lexical Rules for Deverbal Adjectives	Victor Raskin#24/2020;Sergei Nirenburg#28/5465		https://aclanthology.org/W96-0310/
 acl	1996	semlex	paper	Morphological Productivity in the Lexicon	Onur T. Sehitoglu#56/1523;H. Cem Bozsahin#33/3494	journals/corr/cmp-lg-9608015	https://aclanthology.org/W96-0311/
+acl	1996	semlex	organizer	Organizing committee	Evelyne Viegas#00/4233		https://aclanthology.org/volumes/W96-03/
 acl	1997	slt97	paper	Discourse particles and routine formulas in spoken language translation	Manfred Stede#30/5655;Birte Schmitz#52/875		https://aclanthology.org/W97-0401/
 acl	1997	slt97	paper	A Dialogue Analysis Model with Statistical Speech Act Processing for Dialogue Machine Translation	Jae-won Lee#28/4292;Gil Chang Kim#30/3730		https://aclanthology.org/W97-0402/
 acl	1997	slt97	paper	Towards Translating Spoken Language Pragmatics in an Analogical Framework	Keiko Horiguchi#54/9		https://aclanthology.org/W97-0403/
@@ -138,6 +142,7 @@ acl	1997	slt97	paper	Six Issues in Speech Translation	Mark Seligman#87/2869		htt
 acl	1997	slt97	paper	Combining Situated Reasoning with Semantic Transfer Minimally	Tsutomu Fujinami#47/1550		https://aclanthology.org/W97-0413/
 acl	1997	slt97	paper	A Polish-to-English Text-to-text Translation System Based on an Electronic Dictionary	Krzysztof Jassem#62/1811		https://aclanthology.org/W97-0414/
 acl	1997	slt97	paper	Spoken Language Translation with the ITSVox System	Eric Wehrli#74/4816;Jean-Luc Cochard#73/5310		https://aclanthology.org/W97-0415/
+acl	1997	slt97	organizer	Organizing committee	Steven Krauwer#99/3719;Doug Arnold#71/2095;Walter Kasper#76/4689;Manny Rayner#00/1675;Harold L. Somers#17/1576		https://aclanthology.org/volumes/W97-04/
 acl	1997	commaids	paper	Pragmatics and AAC approaches to conversational goals	John Todman#17/4505;Norman Alm#29/163		https://aclanthology.org/W97-0501/
 acl	1997	commaids	paper	Automatic Message Indexing and Full Text Retrieval for a Communication Aid	Stefan Langer#77/4012;Marianne Hickey#87/6784		https://aclanthology.org/W97-0502/
 acl	1997	commaids	paper	Simple NLP Techniques for Expanding Telegraphic Sentences	Kathleen F. McCoy#141/3926		https://aclanthology.org/W97-0503/
@@ -148,6 +153,7 @@ acl	1997	commaids	paper	Using NLP in the design of a conversation aid for non-sp
 acl	1997	commaids	paper	A Tutor for Teaching English as a Second Language for Deaf Users of American Sign Language	Kathleen F. McCoy#141/3926;Lisa N. Masterman#54/2350		https://aclanthology.org/W97-0508/
 acl	1997	commaids	paper	Application of NLP technologyto production of closed-caption TV. programs in Japanese for the hearing impaired	Takahiro Wakao#27/6852;Terumasa Ehara#08/1665;Eiji Sawamura#24/5062;Yoshiharu Abe#62/9309;Katsuhiko Shirai#39/888		https://aclanthology.org/W97-0509/
 acl	1997	commaids	paper	A software for language education and rehabilitation of autistic-like children	Elisabeth Godbert#291/6608;Pascal Mouret#27/2665;Robert Pasero#58/6671;Monique Rolbert#75/5468		https://aclanthology.org/W97-0510/
+acl	1997	commaids	organizer	Organizing committee	Ann A. Copestake#73/5801;Stefan Langer#77/4012;Sira Palazuelos-Cagigas#61/2748		https://aclanthology.org/volumes/W97-05/
 acl	1997	isds	paper	Evaluating Interactive Dialogue Systems: Extending Component Evaluation to Integrated System Evaluation	Marilyn A. Walker#w/MarilynAWalker;Diane J. Litman#l/DianeJLitman;Candace A. Kamm#67/6108;Alicia Abella#06/1384	conf/eacl/WalkerLKA97	https://aclanthology.org/W97-0601/
 acl	1997	isds	paper	A Generic Template to evaluate integrated components in spoken dialogue systems	Gavin E. Churcher#64/2227;Eric S. Atwell#a/EricAtwell;Clive Souter#86/5967	conf/eacl/ChurcherAS97	https://aclanthology.org/W97-0602/
 acl	1997	isds	paper	GENERALITY AND OBJECTIVITY Central Issues in Putting a Dialogue Evaluation Tool into Practical Use	Laila Dybkjaer#;Niels Ole Bernsen#b/NielsOleBernsen;Hans Dybkjaer#		https://aclanthology.org/W97-0603/
@@ -169,7 +175,7 @@ acl	1997	isds	paper	A Programmable Multi-Blackboard Architecture for Dialogue Pr
 acl	1997	isds	paper	Corpus-Based Information Presentation for a Spoken Public Transport Information System	M.M.M. Rats#30/9334;R.J. van Vark#83/1834;J.P.M. de Vreught#07/2827	conf/eacl/RatsVV97	https://aclanthology.org/W97-0619/
 acl	1997	isds	paper	Dialogue Strategies for Improving the Usability of Telephone Human-Machine Communication	Morena Danieli#23/2855;Elisabetta Gerbino#03/6122;Loreta M. Moisa#92/4465	conf/eacl/DanieliGM97	https://aclanthology.org/W97-0620/
 acl	1997	isds	paper	Speech-Graphics Dialogue Systems	Alan W. Biermann#b/AWBiermann;Michael S. Fulkerson#75/5660;Greg A. Keim#39/917	conf/eacl/BiermannFK97	https://aclanthology.org/W97-0621/
-acl	1997	isds	organizer	Organizing committee	Julia Hirschberg#h/JuliaHirschberg;Candace A. Kamm#67/6108;Marilyn A. Walker#w/MarilynAWalker		https://aclanthology.org/volumes/W97-6/
+acl	1997	isds	organizer	Organizing committee	Julia Hirschberg#h/JuliaHirschberg;Candace A. Kamm#67/6108;Marilyn A. Walker#w/MarilynAWalker		https://aclanthology.org/volumes/W97-06/
 acl	1997	iscats	paper	Summarising: Where are we now? Where should we go?	Karen Sparck Jones#j/KarenSparckJones		https://aclanthology.org/W97-0701/
 acl	1997	iscats	paper	Salience-based Content Characterisation of Text Documents	Branimir Boguraev#06/2813;Christopher Kennedy#05/3163		https://aclanthology.org/W97-0702/
 acl	1997	iscats	paper	Using Lexical Chains for Text Summarization	Regina Barzilay#b/ReginaBarzilay;Michael Elhadad#69/1744		https://aclanthology.org/W97-0703/
@@ -185,7 +191,7 @@ acl	1997	iscats	paper	COSY-MATS: An Intelligent and Scalable Summarisation Shell
 acl	1997	iscats	paper	From discourse structures to text summaries	Daniel Marcu#05/5326		https://aclanthology.org/W97-0713/
 acl	1997	iscats	paper	SimSum: Simulation of summarizing	Brigitte Endres-Niggemeyer#e/BEndresN		https://aclanthology.org/W97-0714/
 acl	1997	iscats	paper	A Formal Model of Text Summarization Based on Condensation Operators of a Terminological Logic	Ulrich Reimer#r/UlrichReimer;Udo Hahn#h/UdoHahn		https://aclanthology.org/W97-0715/
-acl	1997	iscats	organizer	Organizing committee	Inderjeet Mani#78/1330;Mark Maybury#19/242		https://aclanthology.org/volumes/W97-7/
+acl	1997	iscats	organizer	Organizing committee	Inderjeet Mani#78/1330;Mark Maybury#19/242		https://aclanthology.org/volumes/W97-07/
 acl	1997	infoextlex	paper	Multilingual design of EuroWordNet	Piek Vossen#v/PietVossen;Pedro Diez-Orzas#;Wim Peters#84/163		https://aclanthology.org/W97-0801/
 acl	1997	infoextlex	paper	GermaNet - a Lexical-Semantic Net for German	Birgit Hamp#;Helmut Feldweg#48/6297		https://aclanthology.org/W97-0802/
 acl	1997	infoextlex	paper	Extending a thesaurus by classifying words	Takenobu Tokunaga#35/4614;Atsushi Fujii#14/2149;Naoyuki Sakurai#26/9316;Hozumi Tanaka#68/7007		https://aclanthology.org/W97-0803/
@@ -199,6 +205,7 @@ acl	1997	infoextlex	paper	Subject and Object Dependency Extraction Using Finite-
 acl	1997	infoextlex	paper	An Experiment in Semantic Tagging using Hidden Markov Model Tagging	Frederique Segond#24/4792;Anne Schiller#03/4446;Gregory Grefenstette#46/968;Jean-Pierre Chanod#50/699		https://aclanthology.org/W97-0811/
 acl	1997	infoextlex	paper	Using Semantic Similarity to Acquire Cooccurrence Restrictions from Corpora	Antonio Sanfilippo#84/5010		https://aclanthology.org/W97-0812/
 acl	1997	infoextlex	paper	Inferring Semantic Similarity from Distributional Evidence: an Analogy-based Approach to Word Sense Disambiguation	Stefano Federici#64/6596;Simonetta Montemagni#85/1176;Vito Pirrelli#22/929		https://aclanthology.org/W97-0813/
+acl	1997	infoextlex	organizer	Organizing committee	Piek Vossen#v/PietVossen;Geert Adriaens#35/1463;Nicoletta Calzolari#92/2759;Antonio Sanfilippo#84/5010;Yorick Wilks#w/YorickWilks		https://aclanthology.org/volumes/W97-08/
 acl	1997	researchcom	paper	Reuse of a Proper Noun Recognition System in Commercial and Operational NLP Applications	Chinatsu Aone#76/5955;John Maloney#17/6830		https://aclanthology.org/W97-0901/
 acl	1997	researchcom	paper	Developing a new grammar checker for English as a second language	Cornelia Tschichold#126/2181;Franck Bodmer#126/2186;Etienne Cornu#66/9278;Francois Grosjean#121/5882;Lysiane Grosjean#126/2157;Natalie Kubler#126/2154;Nicolas Lewy#126/2135;Corinne Tschumi#126/2185		https://aclanthology.org/W97-0902/
 acl	1997	researchcom	paper	Software Re-Use and Evolution in Text Generation Applications	Karen Kukich#42/5413;Rebecca Passonneau#04/696;Kathleen McKeown#m/KathleenMcKeown;Dragomir Radev#r/DragomirRRadev;Vasileios Hatzivassiloglou#15/4175;Hongyan Jing#97/1205		https://aclanthology.org/W97-0903/
@@ -209,6 +216,7 @@ acl	1997	researchcom	paper	A Language Identification Application Built on the Ja
 acl	1997	researchcom	paper	Practical Experience with Grammar Sharing in Multilingual NLP	Michael Gamon#g/MichaelGamon;Carmen Lozano#30/9029;Jessie Pinkham#76/3296;Tom Reutter#298/7957		https://aclanthology.org/W97-0908/
 acl	1997	researchcom	paper	NLP and Industry: Transfer and Reuse of Technologies	Leo Obrst#72/155;Krishna Nanda Jha#		https://aclanthology.org/W97-0909/
 acl	1997	researchcom	paper	Recycling Lingware in a Multilingual MT System	Manny Rayner#00/1675;David Carter#45/1265;Ivan Bretan#89/5603;Robert Eklund#35/2460;Mats Wiren#55/491;Steffen Leo Hansen#82/3718;Sabine Kirchmeier-Andersen#78/5337;Christina Philp#00/3671;Finn Sorensen#87/4691;Hanne Erdman Thomsen#43/4733	journals/corr/cmp-lg-9705007	https://aclanthology.org/W97-0910/
+acl	1997	researchcom	organizer	Organizing committee	Jill Burstein#18/6169;Claudia Leacock#03/2771		https://aclanthology.org/volumes/W97-09/
 acl	1997	conceptspeech	paper	Probabilistic Model of Acoustic/Prosody/Concept Relationships for Speech Synthesis	Nanette M. Veilleux#61/7720		https://aclanthology.org/W97-1201/
 acl	1997	conceptspeech	paper	Message-to-Speech: high quality speech generation for messaging and dialogue systems	P. Spyns#s/PeterSpyns;F. Deprez#73/9249;L. Van Tichelen#138/5760;B. Van Coile#28/7155		https://aclanthology.org/W97-1202/
 acl	1997	conceptspeech	paper	A compact Representation of prosodically relevant Knowledge in a Speech Dialogue System	Peter Poller#19/3453		https://aclanthology.org/W97-1203/
@@ -217,6 +225,7 @@ acl	1997	conceptspeech	paper	Can pitch accent type convey information status in 
 acl	1997	conceptspeech	paper	Computing prosodic properties in a data-to-speech system	M. Theune#01/4635;E. Klabbers#;J. Odijk#;J.R. de Pijper#		https://aclanthology.org/W97-1206/
 acl	1997	conceptspeech	paper	Semantic and Discourse Information for Text-to-Speech Intonation	Laurie Hiyakumoto#97/1587;Scott Prevost#66/6210;Justine Cassell#61/1634		https://aclanthology.org/W97-1207/
 acl	1997	conceptspeech	paper	Looking for the Presence of Linguistic Concepts in the Prosody of Spoken Utterances	Gerit P. Sonntag#45/7172;Thomas Portele#11/1293		https://aclanthology.org/W97-1208/
+acl	1997	conceptspeech	organizer	Organizing committee	Kai Alter#78/6998;Hannes Pirker#35/5358;Wolfgang Finkler#33/4272		https://aclanthology.org/volumes/W97-12/
 acl	1997	anaphora97	paper	Resolving bridging references in unrestricted text	Massimo Poesio#60/6334;Renata Vieira#05/465;Simone Teufel#61/6424		https://aclanthology.org/W97-1301/
 acl	1997	anaphora97	paper	Constraints and defaults of zero pronouns in Japanese instruction manuals	Tatsunori Mori#69/3792;Mamoru Matsuo#00/4763;Hiroshi Nakagawa#71/2571		https://aclanthology.org/W97-1302/
 acl	1997	anaphora97	paper	Factors in anaphora resolution: they are not the only things that matter. A case study based on two different approaches	Ruslan Mitkov#44/3435		https://aclanthology.org/W97-1303/
@@ -231,6 +240,7 @@ acl	1997	anaphora97	paper	Event coreference for information extraction	Kevin Hum
 acl	1997	anaphora97	paper	How far are we from (semi-)automatic of anaphoric links in corpora?	Ruslan Mitkov#44/3435		https://aclanthology.org/W97-1312/
 acl	1997	anaphora97	paper	What brings a higher-order entity into focus of attention? Sentential pronouns in English and Norwegian.	Kaja Borthen#67/979;Thorstein Fretheim#02/6138		https://aclanthology.org/W97-1313/
 acl	1997	anaphora97	paper	Cooperation between pronoun and reference resolution for unrestricted texts	Andrei Popescu-Belis#57/175;Isabelle Robba#22/6239		https://aclanthology.org/W97-1314/
+acl	1997	anaphora97	organizer	Organizing committee	Ruslan Mitkov#44/3435;Branimir Boguraev#06/2813		https://aclanthology.org/volumes/W97-13/
 acl	1997	multimref	paper	Integration and Synchronization of Input Modes during Multimodal Human-Computer Interaction	Sharon Oviatt#o/SharonLOviatt;Antonella DeAngeli#68/4673;Karen Kuhn#31/1778	conf/chi/OviattDK97	https://aclanthology.org/W97-1401/
 acl	1997	multimref	paper	Referring in Multimodal Systems: The Importance of User Expertise and System Features	Daniela Petrelli#13/2720;Antonella De Angeli#68/4673;Walter Gerbino#06/149;Giulia Cassano#09/322		https://aclanthology.org/W97-1402/
 acl	1997	multimref	paper	Towards Generation of Fluent Referring Action in Multimodal Situations	Tsuneaki Kato#03/4243;Yukiko I. Nakano#29/5823		https://aclanthology.org/W97-1403/
@@ -247,6 +257,7 @@ acl	1997	multimref	paper	Constraints on the Use of Language, Gesture and Speech 
 acl	1997	multimref	paper	A Model for Multimodal Reference Resolution	Luis A. Pineda#p/LuisAlbertoPineda;E. Gabriela Garza#43/3821	journals/coling/PinedaG00	https://aclanthology.org/W97-1414/
 acl	1997	multimref	paper	The CARTOON project : Towards Integration of Multimodal and Linguistic Analysis for Cartographic Applications	J.C. Martin#53/6183;X. Briffault#;M.R. Goncalves#;J. Vapillon#		https://aclanthology.org/W97-1415/
 acl	1997	multimref	paper	Recognition of referring expressions	Stig W. Jorgensen#72/5018		https://aclanthology.org/W97-1416/
+acl	1997	multimref	organizer	Organizing committee	Elisabeth André#a/EAndre;Laurent Romary#21/4228;Thomas Rist#81/229		https://aclanthology.org/volumes/W97-14/
 acl	1997	envgram	paper	Some apparently disjoint aims and requirements for grammar development environments” the case of natural language generation	John Bateman#32/2234	journals/corr/cmp-lg-9711005	https://aclanthology.org/W97-1501/
 acl	1997	envgram	paper	The TreeBanker: a Tool for Supervised Training of Parsed Corpora	David Carter#45/1265	journals/corr/cmp-lg-9705008	https://aclanthology.org/W97-1502/
 acl	1997	envgram	paper	Participatory Design for Linguistic Engineering: the Case of the GEPPETTO Development Environment	Fabio Ciravegna#50/674;Alberto Lavelli#88/6222;Daniela Petrelli#13/2720;Fabio Pianesi#49/2742		https://aclanthology.org/W97-1503/
@@ -262,6 +273,7 @@ acl	1997	envgram	paper	ALEP-Based Distributed Grammar Engineering	Axel Theofilid
 acl	1997	envgram	paper	Hdrug. A Flexible and Extendible Development Environment for Natural Language Processing.	Gertjan van Noord#09/4143;Gosse Bouma#b/GosseBouma		https://aclanthology.org/W97-1513/
 acl	1997	envgram	paper	An Object-Oriented Linguistic Engineering Environment using LFG (Lexical Functionnal Grammar) and CG (Conceptual Graphs)	Jerome Vapillon#;Xavier Briffault#22/1053;Gerard Sabah#69/2961;Karim Chibout#59/29		https://aclanthology.org/W97-1514/
 acl	1997	envgram	paper	Experiences with the GTU grammar development environment	Martin Volk#38/6465	journals/corr/cmp-lg-9707010	https://aclanthology.org/W97-1515/
+acl	1997	envgram	organizer	Organizing committee	Dominique Estival#38/6208;Alberto Lavelli#88/6222;Klaus Netter#27/2981;Fabio Pianesi#49/2742		https://aclanthology.org/volumes/W97-15/
 acl	1998	cvir	paper	The Pausanian Notation: a method for representing the structure and the content of a hyperdocument	Nickolas Gouraros#;Wendy Hall#		https://aclanthology.org/W98-0201/
 acl	1998	cvir	paper	Intelligent Network News Reader with Visual User Interface	Hitoshi Isahara#08/3623;Kiyotaka Uchimoto#49/1666;Hiromi Ozaku#15/2285		https://aclanthology.org/W98-0202/
 acl	1998	cvir	paper	Coreference as the Foundations for Link Analysis over Free Text Databases	Breck Baldwin#84/3285		https://aclanthology.org/W98-0203/
@@ -278,6 +290,7 @@ acl	1998	cvir	paper	Multimodal Visualization of Geometrical Constructions	Valeri
 acl	1998	cvir	paper	Navigating maps with little or no sight: An audio-tactile approach	R. Dan Jacobson#		https://aclanthology.org/W98-0214/
 acl	1998	cvir	paper	Visualization by People without Vision	Vladimir Bulatov#00/4893;John Gardner#98/7285		https://aclanthology.org/W98-0215/
 acl	1998	cvir	paper	Integration of Speech and Vision in a small mobile robot	Dominique Estival#38/6208		https://aclanthology.org/W98-0216/
+acl	1998	cvir	organizer	Organizing committee	James Pustejovsky#75/534;Mark T. Maybury#19/242		https://aclanthology.org/volumes/W98-02/
 acl	1998	discmarkers	paper	A surface-based approach to identifying discourse markers and elementary textual units in unrestricted texts	Daniel Marcu#05/5326		https://aclanthology.org/W98-0301/
 acl	1998	discmarkers	paper	Identifying the Linguistic Correlates of Rhetorical Relations	Simon H. Corston-Oliver#92/6188		https://aclanthology.org/W98-0302/
 acl	1998	discmarkers	paper	Enriching Automated Essay Scoring Using Discourse Marking	Jill Burstein#18/6169;Karen Kukich#42/5413;Susanne Wolff#44/909;Chi Lu#31/3959;Martin Chodorow#44/962		https://aclanthology.org/W98-0303/
@@ -297,6 +310,7 @@ acl	1998	discmarkers	paper	Discourse Markers in Spontaneous Dialogue: A Corpus b
 acl	1998	discmarkers	paper	Cue Phrase Selection in Instruction Dialogue Using Machine Learning	Yukiko I. Nakano#29/5823;Tsuneaki Kato#03/4243		https://aclanthology.org/W98-0317/
 acl	1998	discmarkers	paper	Automatic Disambiguation of Discourse Particles	Kerstin Fischer#53/677;Hans Brandt-Pook#82/5550		https://aclanthology.org/W98-0318/
 acl	1998	discmarkers	paper	Lexical, Prosodic, and Syntactic Cues for Dialog Acts	Daniel Jurafsky#31/985;Elizabeth Shriberg#53/2688;Barbara Fox#54/5981;Traci Curl#		https://aclanthology.org/W98-0319/
+acl	1998	discmarkers	organizer	Organizing committee	Manfred Stede#30/5655;Leo Wanner#63/3922;Eduard H. Hovy#47/2454		https://aclanthology.org/volumes/W98-03/
 acl	1998	depgram	paper	Towards an implementable dependency grammar	Timo Järvinen#08/4769;Pasi Tapanainen#89/2456	journals/corr/cmp-lg-9809001	https://aclanthology.org/W98-0501/
 acl	1998	depgram	paper	Unit Coordination and Gapping in Dependency Theory	Vincenzo Lombardo Leonardo Lesmo#		https://aclanthology.org/W98-0502/
 acl	1998	depgram	paper	Two Useful Measures of Word Order Complexity	Tomas Holan#10/3143;Vladislav Kubon#27/1794;Karel Oliva#84/4182;Martin Platek#16/613		https://aclanthology.org/W98-0503/
@@ -310,6 +324,7 @@ acl	1998	depgram	paper	A Case Study in Implementing Dependency-Based Grammars	Ma
 acl	1998	depgram	paper	Parsing with Dependency Relations and Robust Parsing	Jacques Courtin#85/430;Damien Genthial#93/1758		https://aclanthology.org/W98-0511/
 acl	1998	depgram	paper	Complements and Adjuncts in Dependency Grammar Parsing Emulated by a Constrained Context-Free Grammar	Tom B.Y. Lai#73/462;Changning Huang#53/4081		https://aclanthology.org/W98-0512/
 acl	1998	depgram	paper	An Annotated Corpus in Japanese Using Tesniere’s Structural Syntax	Yves Lepage#51/130;Shin-Ichi Ando#64/1665;Susumu Akamine#77/5457;Hitoshi Iida#41/5465		https://aclanthology.org/W98-0513/
+acl	1998	depgram	organizer	Organizing committee	Sylvain Kahane#42/1224;Alain Polguère#79/1866		https://aclanthology.org/volumes/W98-05/
 acl	1998	nominals	paper	The representation of syntactically unexpressed complements to Nouns	Ralf Naumann#24/5610		https://aclanthology.org/W98-0601/
 acl	1998	nominals	paper	A Dynamic Temporal Logic of Events, Intervals and States for Nominalization in Natural Language	Raft Naumann#		https://aclanthology.org/W98-0602/
 acl	1998	nominals	paper	Representation and Processing of Chinese Nominals and Compounds	Evelyne Viegas#00/4233;Wanying Jin#62/946;Ron Dolan#;Stephen Beale#27/4891		https://aclanthology.org/W98-0603/
@@ -324,6 +339,7 @@ acl	1998	nominals	paper	Tools for locating noun phrases with finite state transd
 acl	1998	nominals	paper	Exemplar-Based Sense Modulation	Mohsen Rais-Ghasem#145/2266;Jean-Pierre Corriveau#99/1104		https://aclanthology.org/W98-0612/
 acl	1998	nominals	paper	Nominal Metonymy Processing	Boyan Onyshkevych#34/6526		https://aclanthology.org/W98-0613/
 acl	1998	nominals	paper	The Role of Cardinality in Metonymic Extensions to Nouns	Helmut Horacek#00/5108		https://aclanthology.org/W98-0614/
+acl	1998	nominals	organizer	Organizing committee	Federica Busa#116/0012;Inderjeet Mani#78/1330;Patrick Saint-Dizier#s/PatrickSaintDizier		https://aclanthology.org/volumes/W98-06/
 acl	1998	wordnetuse	paper	General Word Sense Disambiguation Method Based on a Full Sentential Context	Jiri Stetina#213/4797;Sadao Kurohashi#42/2149;Makoto Nagao#45/2172	conf/coling/StetinaKN98	https://aclanthology.org/W98-0701/
 acl	1998	wordnetuse	paper	Disambiguating Verbs with the WordNet Category of the Direct Object	Eric V. Siegel#38/5150	conf/coling/Siegel98	https://aclanthology.org/W98-0702/
 acl	1998	wordnetuse	paper	Word Sense Disambiguation based on Semantic Density	Rada Mihalcea#m/RadaMihalcea;Dan I. Moldovan#m/DanIMoldovan	conf/coling/MihalceaM98	https://aclanthology.org/W98-0703/
@@ -344,12 +360,13 @@ acl	1998	wordnetuse	paper	Incorporating Knowledge in Natural Language Learning: 
 acl	1998	wordnetuse	paper	Usage of WordNet in Natural Language Generation	Hongyan Jing#97/1205	conf/coling/Jing98	https://aclanthology.org/W98-0718/
 acl	1998	wordnetuse	paper	Lexical Discovery with an Enriched Semantic Network	Doug Beeferman#57/5617	conf/coling/Beeferman98	https://aclanthology.org/W98-0719/
 acl	1998	wordnetuse	paper	Deriving Metonymic Coercions from WordNet	Sanda M. Harabagiu#51/3845	conf/coling/Harabagiu98	https://aclanthology.org/W98-0720/
-acl	1998	wordnetuse	organizer	Organizing committee	Sanda M. Harabagiu#51/3845		https://aclanthology.org/volumes/W98-7/
+acl	1998	wordnetuse	organizer	Organizing committee	Sanda M. Harabagiu#51/3845		https://aclanthology.org/volumes/W98-07/
 acl	1998	autotrans	paper	Recognition of spontaneous speech	Peter Stubley#14/10650		https://aclanthology.org/W98-0801/
 acl	1998	autotrans	paper	Towards Multimodal Spoken Language Corpora: TransTool and SyncTool	Joakim Nivre#n/JoakimNivre;Jens Allwood#12/555;Jenny Holm#;Dario Lopez-Kasten#		https://aclanthology.org/W98-0802/
 acl	1998	autotrans	paper	Speech Annotation by Multi-sensory Recording	Robert Luk#385/9391		https://aclanthology.org/W98-0803/
 acl	1998	autotrans	paper	Grapheme-to-phoneme transcription rules for Spanish, with application to automatic speech recognition and synthesis	Patrizia Bonaventura#66/1208;Fabio Giuliani#;Juan Maria Garrido#116/0413;Isabel Ortin#		https://aclanthology.org/W98-0804/
 acl	1998	autotrans	paper	The value of minimal prosodic information in spoken language corpora	Caroline Lyon#07/6247;Jill Hewitt#20/9310		https://aclanthology.org/W98-0805/
+acl	1998	autotrans	organizer	Organizing committee	Sabine Bergler#b/SabineBergler		https://aclanthology.org/volumes/W98-08/
 acl	1999	discref	paper	An Integrated Approach to Reference and Presupposition Resolution	Robert T. Kasper#67/3732;Paul C. Davis#55/389;Craige Roberts#314/4117		https://aclanthology.org/W99-0101/
 acl	1999	discref	paper	Approaches,to Japanese zero pronouns: Centering and relevance	Tomoko Matsui#03/3511		https://aclanthology.org/W99-0102/
 acl	1999	discref	paper	Anaphora Resolution using Extended Centen’ng Algorithm in a Multi-modal Dialogue System	Harksoo Kim#75/2794;Jeong-Mi Cho#27/510;Jungyun Seo#70/4958		https://aclanthology.org/W99-0103/
@@ -363,6 +380,7 @@ acl	1999	discref	paper	Comprehension of Coreferentiai Expressions	Peter C. Gordo
 acl	1999	discref	paper	Reference-based Discourse Structure for Reference Resolution	Helen Seville#41/198;Allan Ramsay#03/1543		https://aclanthology.org/W99-0111/
 acl	1999	discref	paper	Reference Hashed	Frank Schilder#21/2419		https://aclanthology.org/W99-0112/
 acl	1999	discref	paper	Logical Structure and Discourse Anaphora Resolution	Livia Polanyi#97/5249;Martin van den Berg#79/3090		https://aclanthology.org/W99-0113/
+acl	1999	discref	organizer	Organizing committee	Dan Cristea#54/6064;Nancy Ide#i/NancyIde;Daniel Marcu#05/5326		https://aclanthology.org/volumes/W99-01/
 acl	1999	corefapp	paper	Cross-Document Event Coreference: Annotations, Experiments, and Observations	Amit Bagga#23/3518;Breck Baldwin#84/3285	conf/acl/BaggaB99	https://aclanthology.org/W99-0201/
 acl	1999	corefapp	paper	Is Hillary Rodham Clinton the President? Disambiguating Names across Documents	Yael Ravin#86/2853;Zunaid Kazi#78/4194	conf/acl/RavinK99	https://aclanthology.org/W99-0202/
 acl	1999	corefapp	paper	Identification of Coreference Between Names and Faces	Koichi Yamada#79/5192;Kazunari Sugiyama#50/7001;Yasunori Yonamine#223/2527;Hiroshi Nakagawa#71/2571	conf/acl/YamadaSYN99	https://aclanthology.org/W99-0203/
@@ -376,6 +394,7 @@ acl	1999	corefapp	paper	Coreference-oriented Interlingual Slot Structure & Machi
 acl	1999	corefapp	paper	Using Coreference Chains for Text Summarization	Saliha Azzam#23/5897;Kevin Humphreys#14/36;Robert Gaizauskas#38/4285	conf/acl/AzzamHG99	https://aclanthology.org/W99-0211/
 acl	1999	corefapp	paper	Using Coreference for Question Answering	Thomas S. Morton#40/1573	conf/acl/Morton99	https://aclanthology.org/W99-0212/
 acl	1999	corefapp	paper	What is coreference, and what should coreference annotation be?	Kees van Deemter#30/4465;Rodger Kibble#01/6059	conf/acl/DeemterK99	https://aclanthology.org/W99-0213/
+acl	1999	corefapp	organizer	Organizing committee	Amit Bagga#23/3518;Breck Baldwin#84/3285;Sara Shelton#		https://aclanthology.org/volumes/W99-02/
 acl	1999	disctag	paper	Annotation Graphs as a Framework for Multidimensional Linguistic Data Analysis	Steven Bird#08/3310;Mark Liberman#l/MarkLiberman	journals/corr/cs-CL-9907003	https://aclanthology.org/W99-0301/
 acl	1999	disctag	paper	The MATE Annotation Workbench: User Requirements	Jean Carletta#67/5342;Amy Isard#70/1289		https://aclanthology.org/W99-0302/
 acl	1999	disctag	paper	Argumentation Mark-Up: A Proposal	Jean-Francois Delannoy#90/4590		https://aclanthology.org/W99-0303/
@@ -390,6 +409,7 @@ acl	1999	disctag	paper	Discourse-level argumentation in scientific articles: hum
 acl	1999	disctag	paper	A mark up language for tagging discourse and annotating documents in context sensitive interpretation environments	Graziella Tonfoni#02/6030		https://aclanthology.org/W99-0312/
 acl	1999	disctag	paper	A Two-level Approach to Coding Dialogue for Discourse Structure: Activities of the 1998 DRI Working Group on Higher-level Structures	David R. Traum#48/2932;Christine H. Nakatani#47/4746		https://aclanthology.org/W99-0313/
 acl	1999	disctag	paper	Automatically Extracting Grounding Tags from BF Tags	Teresa Zollo#;Mark Core#60/1849		https://aclanthology.org/W99-0314/
+acl	1999	disctag	organizer	Organizing committee	Marilyn A. Walker#w/MarilynAWalker;Morena Danieli#23/2855;Barbara Di Eugenio#33/5384;Johanna D. Moore#m/JohannaDMoore		https://aclanthology.org/volumes/W99-03/
 acl	1999	cmlassess	paper	Eliciting Natural Speech From Non-Native Users: Collecting Speech Data for LVCSR	Laura Mayfield Tomokiyo#78/1651;Susanne Burger#10/4034		https://aclanthology.org/W99-0402/
 acl	1999	cmlassess	paper	SPEECH COMPARISON IN The Rosetta Stone TM	John Fairfield#84/9703		https://aclanthology.org/W99-0403/
 acl	1999	cmlassess	paper	Multimedia Computer Technology and Performance-Based Language Testing: A Demonstration of the Computerized Oral Proficiency Instrument (COPI)	Valerie A. Malabonga#;Dorry M. Kenyon#		https://aclanthology.org/W99-0404/
@@ -400,6 +420,7 @@ acl	1999	cmlassess	paper	Modeling User Language Proficiency in a Writing Tutor f
 acl	1999	cmlassess	paper	Exploiting the Student Model to Emphasize Language Pedagogy in Natural Language Processing	Trude Heift#49/5242;Paul McFetridge#46/4698		https://aclanthology.org/W99-0409/
 acl	1999	cmlassess	paper	A Web-Based System for Automatic Language Skill Assessment: EVALING	Cedrick Fairon#69/1713		https://aclanthology.org/W99-0410/
 acl	1999	cmlassess	paper	Automated Essay Scoring for Nonnative English Speakers	Jill Burstein#18/6169;Martin Chodorow#44/962		https://aclanthology.org/W99-0411/
+acl	1999	cmlassess	organizer	Organizing committee	Mari Broman Olsen#34/1802		https://aclanthology.org/volumes/W99-04/
 acl	1999	siglex99	paper	WordNet 2 - A Morphologically and Semantically Enhanced Resource	Sanda M. Harabagiu#51/3845;George A. Miller#18/3533;Dan I. Moldovan#m/DanIMoldovan		https://aclanthology.org/W99-0501/
 acl	1999	siglex99	paper	A Case Study on Inter-Annotator Agreement for Word Sense Disambiguation	Hwee Tou Ng#97/3037;Chung Yong Lim#81/3741;Shou King Foo#19/2574		https://aclanthology.org/W99-0502/
 acl	1999	siglex99	paper	Supervised Learning of Lexical Semantic Verb Classes Using Frequency Distributions	Suzanne Stevenson#99/4001;Paola Merlo#94/2907;Natalia Kariaeva Rutgers#69/2382		https://aclanthology.org/W99-0503/
@@ -422,12 +443,14 @@ acl	1999	unsupnlp	paper	A Computational Approach to Deciphering Unknown Scripts	
 acl	1999	unsupnlp	paper	Detecting Sub-Topic Correspondence through Bipartite Term Clustering	Zvika Marx#23/6309;Ido Dagan#95/284;Eli Shamir#48/4092	journals/corr/cs-CL-9908001	https://aclanthology.org/W99-0907/
 acl	1999	unsupnlp	paper	Text Classification by Bootstrapping with Keywords, EM and Shrinkage	Andrew McCallum#m/AndrewMcCallum;Kamal Nigam#78/3109		https://aclanthology.org/W99-0908/
 acl	1999	unsupnlp	paper	Unsupervised Lexical Learning with Categorial Grammars	Stephen Watkinson#49/1767;Suresh Manandhar#86/3685		https://aclanthology.org/W99-0909/
+acl	1999	unsupnlp	organizer	Organizing committee	Andrew Kehler#61/6864;Andreas Stolcke#s/AndreasStolcke		https://aclanthology.org/volumes/W99-09/
 acl	2000	comparingcorpora	paper	Comparing Corpora using Frequency Profiling	Paul Rayson#96/5736;Roger Garside#12/89		https://aclanthology.org/W00-0901/
 acl	2000	comparingcorpora	paper	Comparing corpora with WordSmith Tools: How large must the reference corpus be?	Tony Berber Sardinha#16/2220		https://aclanthology.org/W00-0902/
 acl	2000	comparingcorpora	paper	Comparing corpora and lexical ambiguity	Patrick Ruch#70/4767;Arnaud Gaudinat#94/6168		https://aclanthology.org/W00-0903/
 acl	2000	comparingcorpora	paper	Comparison between Tagged Corpora for the Named Entity Task	Chikashi Nobata#36/883;Nigel Collier#90/2619;Jun’ichi Tsujii#t/JunichiTsujii		https://aclanthology.org/W00-0904/
 acl	2000	comparingcorpora	paper	Verb Subcategorization Frequency Differences between Business- News and Balanced Corpora: The Role of Verb Sense	Douglas Roland#89/2305;Daniel Jurafsky#31/985;Lise Menn#64/7190;Susanne Gahl#55/3194;Elezabeth Elder#;Chris Riddoch#25/6399		https://aclanthology.org/W00-0905/
 acl	2000	comparingcorpora	paper	Discriminating the registers and styles in the Modern Greek language	George Tambouratzis#64/2764;Stella Markantonatou#47/6515;Nikolaos Hairetakis#22/6658;Marina Vassiliou#11/5107;Dimitrios Tambouratzis#89/11356;George Carayannis#87/7029		https://aclanthology.org/W00-0906/
+acl	2000	comparingcorpora	organizer	Organizing committee	Adam Kilgarriff#06/5338;Tony Berber Sardinha#16/2220		https://aclanthology.org/volumes/W00-09/
 acl	2000	nlpir00	paper	Adapting a synonym database to specific domains	Davide Turcato#98/4312;Fred Popowich#p/FPopowich;Janine Toole#34/3106;Dan Fass#73/6465;Devlan Nicholson#79/2948;Gordon Tisher#80/6494		https://aclanthology.org/W00-1101/
 acl	2000	nlpir00	paper	Exploiting Lexical Expansions and Boolean Compositions for Web Querying	Bernardo Magnini#09/1824;Roberto Prevete#01/929		https://aclanthology.org/W00-1102/
 acl	2000	nlpir00	paper	Use of Dependency Tree Structures for the Microcontext Extraction	Martin Holub#10/701;Alena Bohmova#55/336		https://aclanthology.org/W00-1103/
@@ -438,6 +461,7 @@ acl	2000	nlpir00	paper	REXTOR: A System for Generating Relations from Natural La
 acl	2000	nlpir00	paper	A Text Categorization Based on a Summarization Extraction	Sue J. Ker#60/6875;Jen-Nan Chen#28/5847		https://aclanthology.org/W00-1108/
 acl	2000	nlpir00	paper	From Information Retrieval to Information Extraction	David Milward#02/985;James Thomas#		https://aclanthology.org/W00-1109/
 acl	2000	nlpir00	paper	Automatic summarization of search engine hit lists	Dragomir R. Radev#r/DragomirRRadev;Weiguo Fan#f/WeiguoFan		https://aclanthology.org/W00-1110/
+acl	2000	nlpir00	organizer	Organizing committee	Judith L. Klavans#k/JudithKlavans;Julio Gonzalo#52/3559		https://aclanthology.org/volumes/W00-11/
 acl	2001	evaldial	paper	Empirical Methods for Evaluating Dialog Systems	Tim Paek#94/4879	conf/sigdial/Paek01	https://aclanthology.org/W01-0902/
 acl	2001	evaldial	paper	Usability Evaluation in Spoken Language Dialogue Systems	Laila Dybkjær#69/2491;Niels O. Bernsen#b/NielsOleBernsen		https://aclanthology.org/W01-0903/
 acl	2001	evaldial	paper	Translating Treebank Annotation for Evaluation	Stephen Watkinson#49/1767;Suresh Manandhar#86/3685		https://aclanthology.org/W01-0904/
@@ -446,6 +470,7 @@ acl	2001	evaldial	paper	Verification and validation of language processing syste
 acl	2001	evaldial	paper	The ARC A3 Project: Terminology Acquisition Tools: Evaluation Method and Task	Widad Mustafa El Hadi#116/0278;Ismail Timimi#62/7406;Annette Beguin#;Marcilio de Brito#185/2862		https://aclanthology.org/W01-0907/
 acl	2001	evaldial	paper	Using the Distribution of Performance for Studying Statistical NLP Systems and Corpora	Yuval Krymolowski#58/752	journals/corr/cs-CL-0106043	https://aclanthology.org/W01-0908/
 acl	2001	evaldial	paper	A Cross-Comparison of Two Clustering Methods	Michele Jardino#04/5382;Brigitte Grau#10/3237;Olivier Ferret#79/6612		https://aclanthology.org/W01-0909/
+acl	2001	evaldial	organizer	Organizing committee	David G. Novick#78/3481		https://aclanthology.org/volumes/W01-09/
 acl	2001	hltkm	invited	Knowledge Portals (invited talk)	Steffen Staab#s/SteffenStaab	conf/acl/Staab01	https://aclanthology.org/W01-1001/
 acl	2001	hltkm	paper	Human Language Technologies for Knowledge Management	Mark Maybury#19/242	conf/acl/Maybury01	https://aclanthology.org/W01-1002/
 acl	2001	hltkm	invited	Crosslingual Language Technologies for Knowledge Creation and Knowledge Sharing (invited talk)	Hans Uszkoreit#34/5725	conf/acl/Uszkoreit01	https://aclanthology.org/W01-1003/
@@ -464,6 +489,7 @@ acl	2001	hltkm	paper	Adapting and Extending Lexical Resources in a Dialogue Syst
 acl	2001	hltkm	paper	Component-Based Multimodal Dialog Interfaces for Mobile Knowledge Creation	Georg Niklfeld#83/4467	conf/acl/Niklfeld01	https://aclanthology.org/W01-1016/
 acl	2001	hltkm	paper	The Automatic Generation of Formal Annotations in a Multimedia Indexing and Searching Environment	Thierry Declerck#05/6145;Peter Wittenburg#79/1907;Hamish Cunningham#01/1194	conf/acl/DeclerckWC01	https://aclanthology.org/W01-1017/
 acl	2001	hltkm	paper	Human Language Technology and Knowledge Management - Final Roadmap Session	Niels Ole Bernsen#b/NielsOleBernsen	conf/acl/Bernsen01	https://aclanthology.org/W01-1018/
+acl	2001	hltkm	organizer	Organizing committee	Mark T. Maybury#19/242;Niels Ole Bernsen#b/NielsOleBernsen;Steven Krauwer#99/3719		https://aclanthology.org/volumes/W01-10/
 acl	2001	opendomqa	paper	Looking Under the Hood: Tools for Diagnosing Your Question Answering Engine	Eric Breck#16/2435;Marc Light#08/5912;Gideon Mann#m/GideonSMann;Ellen Riloff#r/ERiloff;Brianne Brown#96/360;Pranav Anand#83/6482	journals/corr/cs-CL-0107006	https://aclanthology.org/W01-1201/
 acl	2001	opendomqa	paper	MAYA: A Fast Question-answering System Based on a Predictive Answer Indexer	Harksoo Kim#75/2794;Kyungsun Kim#89/6953;Gary Geunbae Lee#l/GGLee;Jungyun Seo#70/4958		https://aclanthology.org/W01-1202/
 acl	2001	opendomqa	paper	Parsing and Question Classification for Question Answering	Ulf Hermjakob#80/5317		https://aclanthology.org/W01-1203/
@@ -472,6 +498,7 @@ acl	2001	opendomqa	paper	Towards Ontological Question Answering	Remi Zajac#44/45
 acl	2001	opendomqa	paper	Answer Mining from On-Line Documents	Marius Pasca#31/3168;Sanda Harabagiu#51/3845		https://aclanthology.org/W01-1206/
 acl	2001	opendomqa	paper	Terminological Variants for Document Selection and Question/Answer Matching	Olivier Ferret#79/6612;Brigitte Grau#10/3237;Martine Hurault-Plantet#84/1998;Gabriel Illouz#77/4020;Christian Jacquemin#73/3688		https://aclanthology.org/W01-1207/
 acl	2001	opendomqa	paper	Question Answering Using Encyclopedic Knowledge Generated from the Web	Atsushi Fujii#14/2149;Tetsuya Ishikawa#44/720		https://aclanthology.org/W01-1208/
+acl	2001	opendomqa	organizer	Organizing committee	Yael Ravin#86/2853;John M. Prager#82/4659;Sanda M. Harabagiu#51/3845		https://aclanthology.org/volumes/W01-12/
 acl	2001	tempspatial	paper	Generating A 3D Simulation Of A Car Accident From A Written Description In Natural Language: The CarSim System	Sylvain Dupuy#58/5745;Arjan Egges#26/105;Vincent Legendre#50/539;Pierre Nugues#63/2645	journals/corr/cs-CL-0105023	https://aclanthology.org/W01-1301/
 acl	2001	tempspatial	paper	Specification In Terms Of Interactional Properties As A Way To Optimize Semantic Representation Of Spatial Expressions	Viktor Pekar#		https://aclanthology.org/W01-1302/
 acl	2001	tempspatial	paper	Towards Invariant Meanings Of Spatial Prepositions and Preverbs	Jean-Pierre Desclés#96/3268;Ewa Gwiazdecka#;Azucena Montes-Rendon#17/415		https://aclanthology.org/W01-1303/
@@ -487,6 +514,7 @@ acl	2001	tempspatial	paper	A Multilingual Approach To Annotating And Extracting 
 acl	2001	tempspatial	paper	Assigning Time-Stamps To Event-Clauses	Elena Filatova#52/4409;Eduard Hovy#47/2454	books/ox/05/FilatovaH05	https://aclanthology.org/W01-1313/
 acl	2001	tempspatial	paper	A System For Extraction Of Temporal Expressions From French Texts Based On Syntactic And Semantic Constraints	Nikolai Vazov#68/1132		https://aclanthology.org/W01-1314/
 acl	2001	tempspatial	paper	The Annotation Of Temporal Information In Natural Language Sentences	Graham Katz#65/2153;Fabrizio Arosio#264/3977	books/ox/05/KatzA05	https://aclanthology.org/W01-1315/
+acl	2001	tempspatial	organizer	Organizing committee	Lisa Harper#08/3882;Inderjeet Mani#78/1330;Beth Sundheim#57/4289		https://aclanthology.org/volumes/W01-13/
 acl	2001	ddmt	paper	Example-based machine translation using DP-matching between work sequences	Eiichiro Sumita#95/5465	conf/acl/Sumita01	https://aclanthology.org/W01-1401/
 acl	2001	ddmt	paper	Overcoming the customization bottleneck using example-based MT	Stephen D. Richardson#80/5328;William B. Dolan#13/486;Arul Menezes#89/2869;Monica Corston-Oliver#213/5595	conf/acl/RichardsonDMC01	https://aclanthology.org/W01-1402/
 acl	2001	ddmt	paper	Inducing Lexico-Structural Transfer Rules from Parsed Bi-texts	Benoit Lavoie#11/5061;Michael White#76/6763-1;Tanya Korelsky#48/1583	conf/acl/LavoieWK01	https://aclanthology.org/W01-1403/
@@ -502,6 +530,7 @@ acl	2001	ddmt	paper	A Comparative Study on Translation Units for Bilingual Lexic
 acl	2001	ddmt	paper	Using the Web as a Bilingual Dictionary	Masaaki Nagata#16/3520;Teruka Saito#213/5637;Kenji Suzuki#99/5441	conf/acl/NagataSS01	https://aclanthology.org/W01-1413/
 acl	2001	ddmt	paper	Adding Domain Specificity to an MT System	Jessie Pinkham#76/3296;Monica Corston-Oliver#213/5595	conf/acl/PinkhamC01	https://aclanthology.org/W01-1414/
 acl	2001	ddmt	paper	Using a Support-Vector Machine for Japanese-to-English Translation of Tense, Aspect, and Modality	Masaki Murata#89/2155;Kiyotaka Uchimoto#49/1666;Qing Ma#30/4556;Hitoshi Isahara#08/3623	conf/acl/MurataUMI01	https://aclanthology.org/W01-1415/
+acl	2001	ddmt	organizer	Organizing committee	Kevin Knight#77/1610;Franz Josef Och#54/145;Jessie Pinkham#76/3296;Deborah Coughlin#11/4545		https://aclanthology.org/volumes/W01-14/
 acl	2001	sharingtools	paper	Introduction: Extending NLP Tools Repositories for the Interaction with Language Data Resource Repositories	Thierry Declerck#05/6145		https://aclanthology.org/W01-1502/
 acl	2001	sharingtools	paper	The TELRI tool catalogue: structure and prospects	Tomaž Erjavec#69/5105;Tamás Váradi#56/549		https://aclanthology.org/W01-1503/
 acl	2001	sharingtools	paper	An Archive for all of Europe	Martin Wynne#34/8154		https://aclanthology.org/W01-1504/
@@ -516,12 +545,14 @@ acl	2001	sharingtools	paper	Using an Open-Source Unification-Based System for CL
 acl	2001	sharingtools	paper	How to Integrate Linguistic information in FILES and generate feedback for grammar errors	R. Delmonte#72/2316;L. Chiran#;C. Bacalu#		https://aclanthology.org/W01-1513/
 acl	2001	sharingtools	paper	Annotation Graphs and Servers and Multi-Modal Resources: Infrastructure for Interdisciplinary Education, Research and Development	Christopher Cieri#48/1143;Steven Bird#08/3310	journals/corr/cs-CL-0204022	https://aclanthology.org/W01-1514/
 acl	2001	sharingtools	paper	Annotation Tools Based on the Annotation Graph API	Steven Bird#08/3310;Kazuaki Maeda#65/3884;Xiaoyi Ma#74/5438;Haejoong Lee#46/2643		https://aclanthology.org/W01-1515/
+acl	2001	sharingtools	organizer	Organizing committee	Thierry Declerck#05/6145;Steven Krauwer#99/3719;Michael Rosner#12/6062		https://aclanthology.org/volumes/W01-15/
 acl	2002	autosum	paper	Using maximum entropy for sentence extraction	Miles Osborne#90/2594		https://aclanthology.org/W02-0401/
 acl	2002	autosum	paper	Selecting sentences for multidocument summaries using randomized local search	Michael White#76/6763-1;Claire Cardie#c/ClaireCardie		https://aclanthology.org/W02-0402/
 acl	2002	autosum	paper	Using a text engineering framework to build an extendable and portable IE-based summarisation system	Diana Maynard#69/4767;Kalina Bontcheva#b/KalinaBontcheva;Horacio Saggion#36/2688;Hamish Cunningham#01/1194;Oana Hamza#60/1917		https://aclanthology.org/W02-0403/
 acl	2002	autosum	paper	Revisions that improve cohesion in multi-document summaries: a preliminary study	Jahna C. Otterbacher#40/3725;Dragomir R. Radev#r/DragomirRRadev;Airong Luo#84/6241		https://aclanthology.org/W02-0404/
 acl	2002	autosum	paper	Using summaries in document retrieval	Mark Wasson#57/5507		https://aclanthology.org/W02-0405/
 acl	2002	autosum	paper	Manual and automatic evaluation of summaries	Chin-Yew Lin#64/6843;Eduard Hovy#47/2454		https://aclanthology.org/W02-0406/
+acl	2002	autosum	organizer	Organizing committee	Udo Hahn#h/UdoHahn;Donna Harman#76/4928		https://aclanthology.org/volumes/W02-04/
 acl	2002	s2st	paper	Corpus-Centered Computation	Eiichiro Sumita#95/5465	conf/acl/Sumita02	https://aclanthology.org/W02-0701/
 acl	2002	s2st	paper	Topic Detection Based on Dialogue History	Takayuki Nakata#14/1987;Takahiro Ikeda#51/814;Shinichi Ando#64/1665;Akitoshi Okumura#13/361	conf/acl/NakataIAO02	https://aclanthology.org/W02-0702/
 acl	2002	s2st	paper	Spoken Language Parsing Using Phrase-Level Grammars and Trainable Classifiers	Chad Langley#188/8990;Alon Lavie#64/2369;Lori Levin#27/2863;Dorcas Wallace#80/1426;Donna Gates#39/798;Kay Peterson#60/1546	conf/acl/LangleyLLWGP02	https://aclanthology.org/W02-0703/
@@ -540,6 +571,7 @@ acl	2002	s2st	paper	Quality-Sensitive Test Set Selection for a Speech Translatio
 acl	2002	s2st	paper	Towards a Speech-to-Speech Machine Translation Quality Metric	Kurt Godden#11/4625	conf/acl/Godden02	https://aclanthology.org/W02-0716/
 acl	2002	s2st	paper	A Multi-Perspective Evaluation of the NESPOLE! Speech-to-Speech Translation System	Alon Lavie#64/2369;Florian Metze#26/1652;Roldano Cattoni#97/5435;Erica Costantini#39/1404	conf/acl/LavieMCC02	https://aclanthology.org/W02-0717/
 acl	2002	s2st	paper	The VI Framework Program in Europe: Some Thoughts About Speech to Speech Translation Research	Gianni Lazzari#53/890	conf/acl/Lazzari02	https://aclanthology.org/W02-0718/
+acl	2002	s2st	organizer	Organizing committee	Yuqing Gao#16/406;Alex Waibel#08/2456		https://aclanthology.org/volumes/W02-07/
 acl	2002	wsdfuture	paper	A Multilingual Approach to Disambiguate Prepositions and Case Suffixes	Eneko Agirre#a/EnekoAgirre;Mikel Lersundi#48/2062;David Martinez#02/5773-1	conf/semeval/AgirreLM02	https://aclanthology.org/W02-0801/
 acl	2002	wsdfuture	paper	Digraph Analysis of Dictionary Preposition definition	Kenneth C. Litkowski#94/4239	conf/semeval/Litkowski02	https://aclanthology.org/W02-0802/
 acl	2002	wsdfuture	paper	Under-specification and contextual variability of abstract	Alda Mari#00/2129	conf/semeval/Mari02	https://aclanthology.org/W02-0803/
@@ -557,6 +589,7 @@ acl	2002	wsdfuture	paper	Evaluating the results of a memory-based word-expert ap
 acl	2002	wsdfuture	paper	Improving Subcategorization Acquisition with WSD	Judita Preiss#21/3712;Anna Korhonen#14/6532	conf/semeval/PreissK02	https://aclanthology.org/W02-0815/
 acl	2002	wsdfuture	paper	Lexical Substitution as a Task for WSD Evaluation	Diana McCarthy#49/1124	conf/semeval/McCarthy02	https://aclanthology.org/W02-0816/
 acl	2002	wsdfuture	paper	Building a Sense Tagged Corpus with Open Mind Word Expert	Timothy Chklovski#95/6995;Rada Mihalcea#m/RadaMihalcea	conf/semeval/ChklovskiM02	https://aclanthology.org/W02-0817/
+acl	2002	wsdfuture	organizer	Organizing committee	Philip Edmonds#e/PhilipEdmonds;Rada Mihalcea#m/RadaMihalcea;Patrick Saint-Dizier#s/PatrickSaintDizier		https://aclanthology.org/volumes/W02-08/
 acl	2002	unsuplex	paper	Identification of Probable Real Words: An Entropy-based Approach	Youngja Park#65/6400		https://aclanthology.org/W02-0901/
 acl	2002	unsuplex	paper	Learning a Translation Lexicon from Monolingual Corpora	Philipp Koehn#84/4538;Kevin Knight#77/1610		https://aclanthology.org/W02-0902/
 acl	2002	unsuplex	paper	Boosting automatic lexical acquisition with morphological information	Massimiliano Ciaramita#31/916		https://aclanthology.org/W02-0903/
@@ -574,6 +607,7 @@ acl	2003	lexfig	paper	Conceptual Metaphors: Ontology-based Representation and Co
 acl	2003	lexfig	paper	Let’s Paint the Town Red for a Few Hours: Composition of Aspect in Idioms	Sheila R. Glasbey#37/4637		https://aclanthology.org/W03-1406/
 acl	2003	lexfig	paper	The Organization of the Lexicon: The Polysemy of Grow and Disambiguation	Yukiko Sasaki Alam#33/2379		https://aclanthology.org/W03-1407/
 acl	2003	lexfig	paper	The Semantics of Metaphor in the Game Theoretic Semantics with at Least Two Coordination Equilibria	Chiaki Ohkura#		https://aclanthology.org/W03-1408/
+acl	2003	lexfig	organizer	Organizing committee	John A. Barnden#b/JohnABarnden;Sheila Glasbey#37/4637		https://aclanthology.org/volumes/W03-14/
 acl	2003	mlner	paper	Learning Formulation and Transformation Rules for Multilingual Named Entities	Hsin-Hsi Chen#84/3130;Changhua Yang#58/3409;Ying Lin#24/3392	conf/acl/ChenYL03	https://aclanthology.org/W03-1501/
 acl	2003	mlner	paper	Automatic Extraction of Named Entity Translingual Equivalence Based on Multi-Feature Cost Minimization	Fei Huang#h/FeiHuang-2;Stephan Vogel#11/4081;Alex Waibel#08/2456	conf/acl/HuangVW03	https://aclanthology.org/W03-1502/
 acl	2003	mlner	paper	Construction and Analysis of Japanese-English Broadcast News Corpus with Named Entity Tags	Tadashi Kumano#53/1259;Hideki Kashioka#92/6978;Hideki Tanaka#55/3834;Takahiro Fukusima#50/441	conf/acl/KumanoKTF03	https://aclanthology.org/W03-1503/
@@ -583,6 +617,7 @@ acl	2003	mlner	paper	Multi-Language Named-Entity Recognition System based on HMM
 acl	2003	mlner	paper	Multilingual Resources for Entity Extraction	Stephanie Strassel#65/1644;Alexis Mitchell#116/0282	conf/acl/StrasselM03	https://aclanthology.org/W03-1507/
 acl	2003	mlner	paper	Transliteration of Proper Names in Cross-Lingual Information Retrieval	Paola Virga#60/6449;Sanjeev Khudanpur#77/4919	conf/acl/VirgaK03	https://aclanthology.org/W03-1508/
 acl	2003	mlner	paper	Chinese Named Entity Recognition Combining Statistical Model wih Human Knowledge	Youzheng Wu#01/3620;Jun Zhao#47/2026-1;Bo Xu#26/1194-2	conf/acl/WuZX03	https://aclanthology.org/W03-1509/
+acl	2003	mlner	organizer	Organizing committee	Kevin Humphreys#14/36;Mari Broman Olsen#34/1802;Joseph Pentheroudakis#67/6913;Robert Stumberger#;Hajime Wada#47/5636		https://aclanthology.org/volumes/W03-15/
 acl	2003	annomodel	paper	Outline of the International Standard Linguistic Annotation Framework	Nancy Ide#i/NancyIde;Laurent Romary#21/4228	conf/acl/IdeR03	https://aclanthology.org/W03-1901/
 acl	2003	annomodel	paper	From Concrete to Virtual Annotation Mark-up Language: The Case of COMMOn-REFs	Renata Vieira#05/465;Caroline Gasperin#04/6267;Rodrigo Goulart#222/6669;Susanne Salmon-Alt#70/6491	conf/acl/VieiraGGS03	https://aclanthology.org/W03-1902/
 acl	2003	annomodel	paper	Ontology-based Linguistic Annotation	Philipp Cimiano#12/1983;Siegfried Handschuh#h/SiegfriedHandschuh	conf/acl/CimianoH03	https://aclanthology.org/W03-1903/
@@ -615,6 +650,7 @@ acl	2004	tsbo	paper	Sentence Compression for Automated Subtitling: A Hybrid Appr
 acl	2004	tsbo	paper	Generic Sentence Fusion is an Ill-Defined Summarization Task	Hal Daume III#77/2856;Daniel Marcu#05/5326		https://aclanthology.org/W04-1016/
 acl	2004	tsbo	paper	Event-Based Extractive Summarization	Elena Filatova#52/4409;Vasileios Hatzivassiloglou#15/4175		https://aclanthology.org/W04-1017/
 acl	2004	tsbo	paper	Chinese Text Summarization Based on Thematic Area Detection	Po Hu#62/1925-1;Tingting He#89/4362-3;Donghong Ji#43/42		https://aclanthology.org/W04-1018/
+acl	2004	tsbo	organizer	Organizing committee	Marie-Francine Moens#m/MarieFrancineMoens;Stan Szpakowicz#s/StanSzpakowicz		https://aclanthology.org/volumes/W04-10/
 acl	2004	discanno	paper	A Framework for Feature based Description of Low level Discourse	Laura Alonso Alemany#78/6966;Ezequiel Andujar Hinojosa#;Robert Sola Salvatierra#		https://aclanthology.org/W04-0201/
 acl	2004	discanno	paper	COOPML: Towards Annotating Cooperative Discourse	Farah Benamara#63/1299;Veronique Moriceau#42/6383;Patrick Saint-Dizier#s/PatrickSaintDizier		https://aclanthology.org/W04-0202/
 acl	2004	discanno	paper	Using a Probabilistic Model of Discourse Relations to Investigate Word Order Variation	Cassandre Creswell#31/6820		https://aclanthology.org/W04-0203/
@@ -644,6 +680,7 @@ acl	2004	incparse	paper	Incrementality in Syntactic Processing: Computational Mo
 acl	2004	incparse	paper	Dynamic Dependency Parsing	Michael Daum#		https://aclanthology.org/W04-0311/
 acl	2004	incparse	paper	Incremental Parsing, or Incremental Grammar?	Matthew Purver#06/3180;Ruth Kempson#46/4050		https://aclanthology.org/W04-0312/
 acl	2004	incparse	paper	Modeling Sentence Processing in ACT-R	Shravan Vasishth#31/2708;Richard L. Lewis#12/590		https://aclanthology.org/W04-0313/
+acl	2004	incparse	organizer	Organizing committee	Frank Keller#30/4872;Stephen Clark#12/336;Matthew W. Crocker#c/MatthewWCrocker;Mark Steedman#s/MarkSteedman		https://aclanthology.org/volumes/W04-03/
 acl	2004	refres	paper	Multi-Document Person Name Resolution	Michael Fleischman#34/3530;Eduard Hovy#47/2454		https://aclanthology.org/W04-0701/
 acl	2004	refres	paper	Cross Document Co-Reference Resolution Applications for People in the Legal Domain	Christopher Dozier#43/5490;Thomas Zielund#		https://aclanthology.org/W04-0702/
 acl	2004	refres	paper	Event Clustering on Streaming News Using Co-Reference Chains and Event Words	June-Jei Kuo#76/5030;Hsin-Hsi Chen#84/3130		https://aclanthology.org/W04-0703/
@@ -658,6 +695,7 @@ acl	2004	refres	paper	BioAR: Anaphora Resolution for Relating Protein Names to P
 acl	2004	refres	paper	Ellipsis Resolution by Controlled Default Unification for Multi-modal and Speech Dialog Systems	Michael Streit#74/647;HansUlrich Krieger#82/5143		https://aclanthology.org/W04-0712/
 acl	2004	refres	paper	An Algorithm for Resolving Individual and Abstract Anaphora in Danish Texts and Dialogues	Costanza Navarretta#28/7010		https://aclanthology.org/W04-0713/
 acl	2004	refres	paper	Topic Identification in Chinese Based on Centering Model	Ching-Long Yeh#66/2358;Yi-Chun Chen#		https://aclanthology.org/W04-0714/
+acl	2004	refres	organizer	Organizing committee	Sanda M. Harabagiu#51/3845;David Farwell#03/2639		https://aclanthology.org/volumes/W04-07/
 acl	2005	deeplexacq	paper	Data Homogeneity and Semantic Role Tagging in Chinese	Oi Yee Kwong#51/519;Benjamin K. Tsou#t/BenjamenYaYinTsou		https://aclanthology.org/W05-1001/
 acl	2005	deeplexacq	paper	Verb Subcategorization Kernels for Automatic Semantic Labeling	Alessandro Moschitti#54/2140;Roberto Basili#79/2000		https://aclanthology.org/W05-1002/
 acl	2005	deeplexacq	paper	Identifying Concept Attributes Using a Classifier	Massimo Poesio#60/6334;Abdulrahman Almuhareb#37/2991		https://aclanthology.org/W05-1003/
@@ -678,6 +716,7 @@ acl	2005	aclsoftware	paper	The Evolution of Dominance Constraint Solvers	Alexand
 acl	2005	aclsoftware	paper	Hunmorph: Open Source Word Analysis	Viktor Trón#37/1755;Gyögy Gyepesi#;Péter Halácsky#55/6717;András Kornai#99/1066;László Németh#;Dániel Varga#24/3190		https://aclanthology.org/W05-1106/
 acl	2005	aclsoftware	paper	Scaling High-Order Character Language Models to Gigabytes	Bob Carpenter#70/4526		https://aclanthology.org/W05-1107/
 acl	2005	aclsoftware	paper	XFST2FSA: Comparing Two Finite-State Toolboxes	Yael Cohen-Sygal#72/3951;Shuly Wintner#25/3224		https://aclanthology.org/W05-1108/
+acl	2005	aclsoftware	organizer	Organizing committee	Martin Jansche#07/816		https://aclanthology.org/volumes/W05-11/
 acl	2005	semequiv	paper	Classification of Semantic Relations by Humans and Machines	Erwin Marsi#47/4472;Emiel Krahmer#61/3236	conf/acl/MarsiK05	https://aclanthology.org/W05-1201/
 acl	2005	semequiv	paper	The Distributional Similarity of Sub-Parses	Julie Weeds#54/994;David Weir#04/3822;Bill Keller#94/3191	conf/acl/WeedsWK05	https://aclanthology.org/W05-1202/
 acl	2005	semequiv	paper	Measuring the Semantic Similarity of Texts	Courtney Corley#27/1262;Rada Mihalcea#m/RadaMihalcea	conf/acl/CorleyM05	https://aclanthology.org/W05-1203/
@@ -698,7 +737,7 @@ acl	2005	feateng	paper	Identifying Non-Referential it: A Machine Learning Approa
 acl	2005	feateng	paper	Engineering of Syntactic Features for Shallow Semantic Parsing	Alessandro Moschitti#54/2140;Bonaventura Coppola#78/6554;Daniele Pighin#73/6839;Roberto Basili#79/2000		https://aclanthology.org/W05-0407/
 acl	2005	feateng	paper	Automatic Identification of Sentiment Vocabulary: Exploiting Low Association with Known Sentiment Terms	Michael Gamon#g/MichaelGamon;Anthony Aue#a/AnthonyAue		https://aclanthology.org/W05-0408/
 acl	2005	feateng	paper	Studying Feature Generation from Various Data Representations for Answer Extraction	Dan Shen#86/3562-1;Geert-Jan M. Kruijff#28/3913;Dietrich Klakow#00/1846		https://aclanthology.org/W05-0409/
-acl	2005	feateng	organizer	Organizing committee	Eric Ringger#19/5666		https://aclanthology.org/volumes/W05-4/
+acl	2005	feateng	organizer	Organizing committee	Eric Ringger#19/5666		https://aclanthology.org/volumes/W05-04/
 acl	2005	mtse	paper	A Methodology for Extrinsic Evaluation of Text Summarization: Does ROUGE Correlate?	Bonnie Dorr#d/BonnieJDorr;Christof Monz#m/ChristofMonz;Stacy President#37/5322;Richard Schwartz#57/1658;David Zajic#72/3638	conf/acl/DorrMPSZ05	https://aclanthology.org/W05-0901/
 acl	2005	mtse	paper	On the Subjectivity of Human Authored Summaries	BalaKrishna Kolluru#50/1848;Yoshihiko Gotoh#52/6271	conf/acl/KolluruG05	https://aclanthology.org/W05-0902/
 acl	2005	mtse	paper	Preprocessing and Normalization for Automatic Evaluation of Machine Translation	Gregor Leusch#11/1372;Nicola Ueffing#88/3938;David Vilar#06/6883;Hermann Ney#n/HermannNey	conf/acl/LeuschUVN05	https://aclanthology.org/W05-0903/
@@ -708,7 +747,7 @@ acl	2005	mtse	paper	Evaluating Summaries and Answers: Two Sides of the Same Coin
 acl	2005	mtse	paper	Evaluating DUC 2004 Tasks with the QARLA Framework	Enrique Amigó#71/5174;Julio Gonzalo#52/3559;Anselmo Peñas#87/2287;Felisa Verdejo#v/MFelisaVerdejo	conf/acl/AmigoGPV05a	https://aclanthology.org/W05-0907/
 acl	2005	mtse	paper	On Some Pitfalls in Automatic Evaluation and Significance Testing for MT	Stefan Riezler#33/2631;John T. Maxwell#71/1838	conf/acl/RiezlerM05	https://aclanthology.org/W05-0908/
 acl	2005	mtse	paper	METEOR: An Automatic Metric for MT Evaluation with Improved Correlation with Human Judgments	Satanjeev Banerjee#76/1659;Alon Lavie#64/2369	conf/acl/BanerjeeL05	https://aclanthology.org/W05-0909/
-acl	2005	mtse	organizer	Organizing committee	Jade Goldstein#47/4881;Alon Lavie#64/2369;Chin-Yew Lin#64/6843;Clare Voss#41/3792		https://aclanthology.org/volumes/W05-9/
+acl	2005	mtse	organizer	Organizing committee	Jade Goldstein#47/4881;Alon Lavie#64/2369;Chin-Yew Lin#64/6843;Clare Voss#41/3792		https://aclanthology.org/volumes/W05-09/
 acl	2006	lingdist	paper	Linguistic Distances	John Nerbonne#n/JohnNerbonne;Erhard Hinrichs#55/5453		https://aclanthology.org/W06-1101/
 acl	2006	lingdist	paper	Semantic Similarity: What for?	Ido Dagan#95/284		https://aclanthology.org/W06-1102/
 acl	2006	lingdist	paper	Similarity Judgments: Philosophical, Psychological and Mathematical Investigations	Claude St-Jacques#00/5810;Caroline Barrière#09/6021		https://aclanthology.org/W06-1103/
@@ -732,7 +771,7 @@ acl	2006	iebeyond	paper	Automatic Knowledge Representation using a Graph-based A
 acl	2006	iebeyond	paper	Data Selection in Semi-supervised Learning for Name Tagging	Heng Ji#61/2408-1;Ralph Grishman#32/3175		https://aclanthology.org/W06-0206/
 acl	2006	iebeyond	paper	LoLo: A System based on Terminology for Multilingual Extraction	Yousif Almas#36/3916;Khurshid Ahmad#		https://aclanthology.org/W06-0207/
 acl	2006	iebeyond	paper	Learning Domain-Specific Information Extraction Patterns from the Web	Siddharth Patwardhan#05/6562;Ellen Riloff#r/ERiloff		https://aclanthology.org/W06-0208/
-acl	2006	iebeyond	organizer	Organizing committee	Mary Elaine Califf#37/6181;Mark A. Greenwood#45/5214;Mark Stevenson#68/6-1;Roman Yangarber#56/4582		https://aclanthology.org/volumes/W06-2/
+acl	2006	iebeyond	organizer	Organizing committee	Mary Elaine Califf#37/6181;Mark A. Greenwood#45/5214;Mark Stevenson#68/6-1;Roman Yangarber#56/4582		https://aclanthology.org/volumes/W06-02/
 acl	2006	sentsubj	paper	Extracting Opinions, Opinion Holders, and Topics Expressed in Online News Media Text	Soo-Min Kim#145/5306;Eduard Hovy#47/2454		https://aclanthology.org/W06-0301/
 acl	2006	sentsubj	paper	Toward Opinion Summarization: Linking the Sources	Veselin Stoyanov#275/3258;Claire Cardie#c/ClaireCardie		https://aclanthology.org/W06-0302/
 acl	2006	sentsubj	paper	A System for Summarizing and Visualizing Arguments in Subjective Documents: Toward Supporting Decision Making	Atsushi Fujii#14/2149;Tetsuya Ishikawa#44/720		https://aclanthology.org/W06-0303/
@@ -741,7 +780,7 @@ acl	2006	sentsubj	paper	Annotating Attribution in the Penn Discourse TreeBank	Ra
 acl	2006	sentsubj	paper	Searching for Sentences Expressing Opinions by using Declaratively Subjective Clues	Nobuaki Hiroshima#36/2103;Setsuo Yamada#31/1050;Osamu Furuse#11/2974;Ryoji Kataoka#87/290		https://aclanthology.org/W06-0306/
 acl	2006	sentsubj	paper	Exploitation in Affect Detection in Open-Ended Improvisational Text	Li Zhang#;John A. Barnden#b/JohnABarnden;Robert J. Hendley#87/5071;Alan M. Wallington#w/AlanMWallington		https://aclanthology.org/W06-0307/
 acl	2006	sentsubj	paper	Towards a validated model for affective classification of texts	Michel Généreux#40/5247;Roger Evans#07/3690		https://aclanthology.org/W06-0308/
-acl	2006	sentsubj	organizer	Organizing committee	Michael Gamon#g/MichaelGamon;Anthony Aue#a/AnthonyAue		https://aclanthology.org/volumes/W06-3/
+acl	2006	sentsubj	organizer	Organizing committee	Michael Gamon#g/MichaelGamon;Anthony Aue#a/AnthonyAue		https://aclanthology.org/volumes/W06-03/
 acl	2006	tfsumqa	paper	Dimensionality Reduction Aids Term Co-Occurrence Based Multi-Document Summarization	Ben Hachey#73/2373;Gabriel Murray#69/4961;David Reitter#68/1814		https://aclanthology.org/W06-0701/
 acl	2006	tfsumqa	paper	Challenges in Evaluating Summaries of Short Stories	Anna Kazantseva#05/1116;Stan Szpakowicz#s/StanSzpakowicz		https://aclanthology.org/W06-0702/
 acl	2006	tfsumqa	paper	Question Pre-Processing in a QA System on Internet Discussion Groups	Chuan-Jie Lin#51/2888;Chun-Hung Cho#254/0083		https://aclanthology.org/W06-0703/
@@ -749,13 +788,13 @@ acl	2006	tfsumqa	paper	Situated Question Answering in the Clinical Domain: Selec
 acl	2006	tfsumqa	paper	Using Scenario Knowledge in Automatic Question Answering	Sanda Harabagiu#51/3845;Andrew Hickl#59/5016		https://aclanthology.org/W06-0705/
 acl	2006	tfsumqa	paper	Automating Help-desk Responses: A Comparative Study of Information-gathering Approaches	Yuval Marom#84/5379;Ingrid Zukerman#z/IngridZukerman		https://aclanthology.org/W06-0706/
 acl	2006	tfsumqa	paper	DUC 2005: Evaluation of Question-Focused Summarization Systems	Hoa Trang Dang#02/1356		https://aclanthology.org/W06-0707/
-acl	2006	tfsumqa	organizer	Organizing committee	Tat-Seng Chua#24/6606;Jade Goldstein#47/4881;Simone Teufel#61/6424;Lucy Vanderwende#49/6197		https://aclanthology.org/volumes/W06-7/
+acl	2006	tfsumqa	organizer	Organizing committee	Tat-Seng Chua#24/6606;Jade Goldstein#47/4881;Simone Teufel#61/6424;Lucy Vanderwende#49/6197		https://aclanthology.org/volumes/W06-07/
 acl	2006	cliir	paper	Indonesian-Japanese CLIR Using Only Limited Resource	Ayu Purwarianti#15/2527;Masatoshi Tsuchiya#51/1195;Seiichi Nakagawa#17/1219		https://aclanthology.org/W06-0801/
 acl	2006	cliir	paper	Hybrid Systems for Information Extraction and Question Answering	Rodolfo Delmonte#72/2316		https://aclanthology.org/W06-0802/
 acl	2006	cliir	paper	Extracting Key Phrases to Disambiguate Personal Name Queries in Web Search	Danushka Bollegala#b/DanushkaBollegala;Yutaka Matsuo#m/YMatsuo;Mitsuru Ishizuka#i/MIshizuka		https://aclanthology.org/W06-0803/
 acl	2006	cliir	paper	How to Find Better Index Terms Through Citations	Anna Ritchie#02/5331;Simone Teufel#61/6424;Stephen Robertson#r/SERobertson		https://aclanthology.org/W06-0804/
 acl	2006	cliir	paper	Exploring Semantic Constraints for Document Retrieval	Hua Cheng#;Yan Qu#28/271;Jesse Montgomery#51/2673;David A. Evans#71/5705		https://aclanthology.org/W06-0805/
-acl	2006	cliir	organizer	Organizing committee	John Tait#t/JohnTait;Michael Oakes#39/6868		https://aclanthology.org/volumes/W06-8/
+acl	2006	cliir	organizer	Organizing committee	John Tait#t/JohnTait;Michael Oakes#39/6868		https://aclanthology.org/volumes/W06-08/
 acl	2006	arte	paper	The stages of event extraction	David Ahn#98/4643		https://aclanthology.org/W06-0901/
 acl	2006	arte	paper	Local Semantics in the Interpretation of Temporal Expressions	Robert Dale#92/5943;Paweł Mazur#68/3153		https://aclanthology.org/W06-0902/
 acl	2006	arte	paper	Automatic Dating of Documents and Temporal Text Classification	Angelo Dalli#65/2594;Yorick Wilks#w/YorickWilks		https://aclanthology.org/W06-0903/
@@ -763,7 +802,7 @@ acl	2006	arte	paper	A Pilot Study on Acquiring Metric Temporal Constraints for E
 acl	2006	arte	paper	Evaluating Knowledge-based Approaches to the Multilingual Extension of a Temporal Expression Normalizer	Matteo Negri#95/3678;Estela Saquete#s/EstelaSaqueteBoro;Patricio Martínez-Barco#44/4292;Rafael Muñoz#m/RafaelMunoz		https://aclanthology.org/W06-0905/
 acl	2006	arte	paper	Extending TimeML with Typical Durations of Events	Feng Pan#84/1769-12;Rutu Mulkar#99/1404;Jerry R. Hobbs#99/5646		https://aclanthology.org/W06-0906/
 acl	2006	arte	paper	Marking Time in Developmental Biology: Annotating Developmental Events and their Links with Molecular Events	Gail Sinclair#88/4019;Bonnie Webber#95/4733;Duncan Davidson#23/1655		https://aclanthology.org/W06-0907/
-acl	2006	arte	organizer	Organizing committee	Branimir Boguraev#06/2813;Rafael Muñoz#m/RafaelMunoz;James Pustejovsky#75/534		https://aclanthology.org/volumes/W06-9/
+acl	2006	arte	organizer	Organizing committee	Branimir Boguraev#06/2813;Rafael Muñoz#m/RafaelMunoz;James Pustejovsky#75/534		https://aclanthology.org/volumes/W06-09/
 acl	2007	deepling	paper	Multi-Component Tree Adjoining Grammars, Dependency Graph Models, and Linguistic Analyses	Joan Chen-Main#152/2577;Aravind Joshi#j/AravindKJoshi		https://aclanthology.org/W07-1201/
 acl	2007	deepling	paper	Perceptron Training for a Wide-Coverage Lexicalized-Grammar Parser	Stephen Clark#12/336;James Curran#96/3617		https://aclanthology.org/W07-1202/
 acl	2007	deepling	paper	Filling Statistics with Linguistics – Property Design for the Disambiguation of German LFG Parses	Martin Forst#43/4957		https://aclanthology.org/W07-1203/
@@ -851,7 +890,7 @@ acl	2008	mobilelp	paper	Small Statistical Models by Random Feature Mixing	Kuzman
 acl	2008	mobilelp	paper	Mixture Pruning and Roughening for Scalable Acoustic Models	David Huggins-Daines#82/4588;Alexander I. Rudnicky#29/5401		https://aclanthology.org/W08-0805/
 acl	2008	mobilelp	paper	Assistive Mobile Communication Support	Sonya Nikolova#25/6970;Xiaojuan Ma#06/4530-1		https://aclanthology.org/W08-0806/
 acl	2008	mobilelp	paper	A Distributed Database for Mobile NLP Applications	Petr Homola#14/6336		https://aclanthology.org/W08-0807/
-acl	2008	mobilelp	organizer	Organizing committee	Barbara Rosario#69/2681;Tim Paek#94/4879		https://aclanthology.org/volumes/W08-8/
+acl	2008	mobilelp	organizer	Organizing committee	Barbara Rosario#69/2681;Tim Paek#94/4879		https://aclanthology.org/volumes/W08-08/
 acl	2009	nlpir4dl	paper	Researcher affiliation extraction from homepages	István Nagy#52/10057;Richárd Farkas#31/149;Márk Jelasity#99/618		https://aclanthology.org/W09-3601/
 acl	2009	nlpir4dl	paper	Anchor Text Extraction for Academic Search	Shuming Shi#s/ShumingShi-1;Fei Xing#;Mingjie Zhu#77/1687;Zaiqing Nie#n/ZaiqingNie;Ji-Rong Wen#w/JRWen		https://aclanthology.org/W09-3602/
 acl	2009	nlpir4dl	paper	Accurate Argumentative Zoning with Maximum Entropy models	Stephen Merity#177/9285;Tara Murphy#70/6822;James R. Curran#96/3617		https://aclanthology.org/W09-3603/
@@ -939,7 +978,7 @@ acl	2011	summgenres	paper	Who wrote What Where: Analyzing the content of human a
 acl	2011	summgenres	paper	WikiTopics: What is Popular on Wikipedia and Why	Byung Gyu Ahn#00/1303;Benjamin Van Durme#06/4775;Chris Callison-Burch#78/1408		https://aclanthology.org/W11-0505/
 acl	2011	summgenres	paper	Abstractive Summarization of Line Graphs from Popular Media	Charles Greenbacker#63/9018;Peng Wu#;Sandra Carberry#84/1160;Kathleen McCoy#141/3926;Stephanie Elzer#97/2344		https://aclanthology.org/W11-0506/
 acl	2011	summgenres	paper	Extractive Multi-Document Summaries Should Explicitly Not Contain Document Specific Content	Rebecca Mason#116/0613;Eugene Charniak#c/ECharniak		https://aclanthology.org/W11-0507/
-acl	2011	summgenres	organizer	Organizing committee	Ani Nenkova#58/896;Julia Hirschberg#h/JuliaHirschberg;Yang Liu#51/3710-4		https://aclanthology.org/volumes/W11-5/
+acl	2011	summgenres	organizer	Organizing committee	Ani Nenkova#58/896;Julia Hirschberg#h/JuliaHirschberg;Yang Liu#51/3710-4		https://aclanthology.org/volumes/W11-05/
 acl	2011	relms	paper	Going Beyond Shallow Semantics	Martha Palmer#p/MarthaStonePalmer	conf/acl/Palmer11	https://aclanthology.org/W11-0901/
 acl	2011	relms	paper	Customizing an Information Extraction System to a New Domain	Mihai Surdeanu#18/3479;David McClosky#41/108;Mason Smith#223/2302;Andrey Gusev#185/9653;Christopher Manning#m/ChristopherDManning	conf/acl/SurdeanuMSGM11	https://aclanthology.org/W11-0902/
 acl	2011	relms	paper	Extraction of Semantic Word Relations in Turkish from Dictionary Definitions	Şerbetçi Ayşe#223/2399;Orhan Zeynep#93/3585;Pehlivan İlknur#223/2341	conf/acl/AyseOI11	https://aclanthology.org/W11-0903/
@@ -950,7 +989,7 @@ acl	2011	relms	paper	Using Grammar Rule Clusters for Semantic Relation Classific
 acl	2011	relms	paper	Desperately Seeking Implicit Arguments in Text	Sara Tonelli#20/1398;Rodolfo Delmonte#72/2316	conf/acl/TonelliD11	https://aclanthology.org/W11-0908/
 acl	2011	relms	paper	A Joint Model of Implicit Arguments for Nominal Predicates	Matthew Gerber#33/4009;Joyce Chai#c/JoyceYChai;Robert Bart#117/4054	conf/acl/GerberCB11	https://aclanthology.org/W11-0909/
 acl	2011	relms	paper	Incorporating Coercive Constructions into a Verb Lexicon	Claire Bonial#40/8157;Susan Windisch Brown#46/8156;Jena D. Hwang#83/10905;Christopher Parisien#84/268;Martha Palmer#p/MarthaStonePalmer;Suzanne Stevenson#99/4001	conf/acl/BonialBHPPS11	https://aclanthology.org/W11-0910/
-acl	2011	relms	organizer	Organizing committee	Su Nam Kim#p/SuNamKim;Zornitsa Kozareva#63/5321;Preslav Nakov#19/1947;Diarmuid Ó Séaghdha#00/3005;Sebastian Padó#p/SebastianPado;Stan Szpakowicz#s/StanSzpakowicz		https://aclanthology.org/volumes/W11-9/
+acl	2011	relms	organizer	Organizing committee	Su Nam Kim#p/SuNamKim;Zornitsa Kozareva#63/5321;Preslav Nakov#19/1947;Diarmuid Ó Séaghdha#00/3005;Sebastian Padó#p/SebastianPado;Stan Szpakowicz#s/StanSzpakowicz		https://aclanthology.org/volumes/W11-09/
 acl	2012	r50	paper	Rediscovering ACL Discoveries Through the Lens of ACL Anthology Network Citing Sentences	Dragomir Radev#r/DragomirRRadev;Amjad Abu-Jbara#56/9768	conf/acl/RadevA12	https://aclanthology.org/W12-3201/
 acl	2012	r50	paper	Towards a Computational History of the ACL: 1980-2008	Ashton Anderson#21/8524;Dan Jurafsky#31/985;Daniel A. McFarland#77/8035	conf/acl/AndersonJM12	https://aclanthology.org/W12-3202/
 acl	2012	r50	paper	Discovering Factions in the Computational Linguistics Community	Yanchuan Sim#117/4046;Noah A. Smith#90/5204;David A. Smith#45/3159	conf/acl/SimSS12	https://aclanthology.org/W12-3203/

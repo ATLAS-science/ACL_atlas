@@ -1,4 +1,5 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:stan-szpakowicz-dblpsxstanszpakowicz,Stan Szpakowicz,,1,0,0,0,0,1,0,2004,2004,2004,1,13,high,one spelling of the name
 name:ahmed-a-mohamed,Ahmed A. Mohamed,,1,0,0,0,0,0,0,2004,2004,2004,2,3,high,one spelling of the name
 name:atefeh-farzindar-dblphdxeada,Atefeh Farzindar,,1,0,0,0,0,0,0,2004,2004,2004,1,6,high,one spelling of the name
 name:ben-hachey-dblphdxcdhd,Ben Hachey,,1,0,0,0,0,0,0,2004,2004,2004,1,7,high,one spelling of the name
@@ -33,7 +34,6 @@ name:richard-campbell-dblpjhxdgf,Richard Campbell,,1,0,0,0,0,0,0,2004,2004,2004,
 name:robert-p-futrelle-dblpfxrpfutrelle,Robert P. Futrelle,,1,0,0,0,0,0,0,2004,2004,2004,0,16,high,one spelling of the name
 name:sandra-carberry-dblpiexbbga,Sandra Carberry,,1,0,0,0,0,0,0,2004,2004,2004,4,0,high,one spelling of the name
 name:simon-corston-oliver-dblpjcxgbii,Simon Corston-Oliver,,1,0,0,0,0,0,0,2004,2004,2004,3,2,high,one spelling of the name
-name:stan-szpakowicz-dblpsxstanszpakowicz,Stan Szpakowicz,,1,0,0,0,0,0,0,2004,2004,2004,1,13,high,one spelling of the name
 name:stephanie-elzer-dblpjhxcdee,Stephanie Elzer,,1,0,0,0,0,0,0,2004,2004,2004,4,0,high,one spelling of the name
 name:terry-copeck-dblpjhxgddb,Terry Copeck,,1,0,0,0,0,0,0,2004,2004,2004,1,13,high,one spelling of the name
 name:tingting-he-dblpijxedgcyd,Tingting He,,1,0,0,0,0,0,0,2004,2004,2004,2,5,high,one spelling of the name
@@ -42,3 +42,4 @@ name:vasileios-hatzivassiloglou-dblpbfxebhf,Vasileios Hatzivassiloglou,,1,0,0,0,
 name:vincent-vandeghinste-dblpdbxfefb,Vincent Vandeghinste,,1,0,0,0,0,0,0,2004,2004,2004,1,14,high,one spelling of the name
 name:yi-pan,Yi Pan,,1,0,0,0,0,0,0,2004,2004,2004,1,14,high,one spelling of the name
 name:inderjeet-mani-dblphixbdda,Inderjeet Mani,,0,0,0,0,0,1,0,2004,2004,2004,0,-1,medium,"speaker or session chair only, known by name"
+name:marie-francine-moens-dblpmxmariefrancinemoens,Marie-Francine Moens,,0,0,0,0,0,1,0,2004,2004,2004,0,-1,medium,"speaker or session chair only, known by name"

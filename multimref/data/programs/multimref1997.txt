@@ -1,7 +1,6 @@
 # Multimedia Reference 1997, held with ACL 1997
 # source: https://aclanthology.org/volumes/W97-14/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Integration and Synchronization of Input Modes during Multimodal Human-Computer Interaction | Sharon Oviatt {Sharon Oviatt Dblpoxsharonloviatt}; Antonella DeAngeli {Antonella De Angeli Dblpgixeghd}; Karen Kuhn {Karen Kuhn Dblpdbxbhhi}
 Referring in Multimodal Systems: The Importance of User Expertise and System Features | Daniela Petrelli {Daniela Petrelli Dblpbdxchca}; Antonella De Angeli {Antonella De Angeli Dblpgixeghd}; Walter Gerbino {Walter Gerbino Dblpagxbej}; Giulia Cassano {Giulia Cassano Dblpajxdcc}
 Towards Generation of Fluent Referring Action in Multimodal Situations | Tsuneaki Kato {Tsuneaki Kato Dblpadxeced}; Yukiko I. Nakano {Yukiko I. Nakano Dblpcjxficd}
@@ -18,3 +17,5 @@ Constraints on the Use of Language, Gesture and Speech for Multimodal Dialogues 
 A Model for Multimodal Reference Resolution | Luis A. Pineda {Luis A. Pineda Dblppxluisalbertopineda}; E. Gabriela Garza {E. Gabriela Garza Dblpedxdicb}
 The CARTOON project : Towards Integration of Multimodal and Linguistic Analysis for Cartographic Applications | J.C. Martin {J.C. Martin Dblpfdxgbid}; X. Briffault; M.R. Goncalves; J. Vapillon
 Recognition of referring expressions | Stig W. Jorgensen {Stig W. Jorgensen Dblphcxfabi}
+@session Organizers |
+@talk Organizing committee | Elisabeth André {Elisabeth Andre Dblpaxeandre} [organizer]; Laurent Romary {Laurent Romary Dblpcbxecci} [organizer]; Thomas Rist {Thomas Rist Dblpibxccj} [organizer]

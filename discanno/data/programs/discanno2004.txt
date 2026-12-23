@@ -1,5 +1,5 @@
 # Discourse Annotation 2004, held with ACL 2004
-# source: https://aclanthology.org/volumes/W04-2/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W04-02/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # GAP: the ACL Anthology does not name the organizers.
 A Framework for Feature based Description of Low level Discourse | Laura Alonso Alemany {Laura Alonso Alemany Dblphixgjgg}; Ezequiel Andujar Hinojosa; Robert Sola Salvatierra

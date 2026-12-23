@@ -1,5 +1,5 @@
 # CLIIR 2006, held with ACL 2006
-# source: https://aclanthology.org/volumes/W06-8/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W06-08/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 Indonesian-Japanese CLIR Using Only Limited Resource | Ayu Purwarianti {Ayu Purwarianti Dblpbfxcfch}; Masatoshi Tsuchiya {Masatoshi Tsuchiya Dblpfbxbbjf}; Seiichi Nakagawa {Seiichi Nakagawa Dblpbhxbcbj}
 Hybrid Systems for Information Extraction and Question Answering | Rodolfo Delmonte {Rodolfo Delmonte Dblphcxcdbg}

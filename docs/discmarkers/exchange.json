@@ -15,7 +15,7 @@
    "year": 1998,
    "dates": "August 10-14, 1998",
    "place": "Montreal, Canada",
-   "web": "https://aclanthology.org/volumes/W98-3/",
+   "web": "https://aclanthology.org/volumes/W98-03/",
    "programme": true,
    "host": "acl"
   }
@@ -414,6 +414,42 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eduard-h-hovy-dblpehxcefe",
+   "name": "Eduard H. Hovy",
+   "aliases": [],
+   "dblp": [
+    "47/2454"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:leo-wanner-dblpgdxdjcc",
+   "name": "Leo Wanner",
+   "aliases": [],
+   "dblp": [
+    "63/3922"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:manfred-stede-dblpdaxfgff",
+   "name": "Manfred Stede",
+   "aliases": [],
+   "dblp": [
+    "30/5655"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -736,6 +772,40 @@
     {
      "id": "name:traci-curl",
      "as_printed": "Traci Curl"
+    }
+   ]
+  },
+  {
+   "id": "discmarkers1998:019",
+   "edition": 1,
+   "year": 1998,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "discmarkers1998:020",
+   "edition": 1,
+   "year": 1998,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:manfred-stede-dblpdaxfgff",
+     "as_printed": "Manfred Stede",
+     "role": "organizer"
+    },
+    {
+     "id": "name:leo-wanner-dblpgdxdjcc",
+     "as_printed": "Leo Wanner",
+     "role": "organizer"
+    },
+    {
+     "id": "name:eduard-h-hovy-dblpehxcefe",
+     "as_printed": "Eduard H. Hovy",
+     "role": "organizer"
     }
    ]
   }

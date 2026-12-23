@@ -12,3 +12,5 @@ edition,year,kind,title,people,session,track,programme
 1,1999,paper,Using Coreference Chains for Text Summarization,Saliha Azzam; Kevin Humphreys; Robert Gaizauskas,,,corefapp1999.txt
 1,1999,paper,Using Coreference for Question Answering,Thomas S. Morton,,,corefapp1999.txt
 1,1999,paper,"What is coreference, and what should coreference annotation be?",Kees van Deemter; Rodger Kibble,,,corefapp1999.txt
+1,1999,session,Organizers,,,,corefapp1999.txt
+1,1999,talk,Organizing committee,Amit Bagga (organizer); Breck Baldwin (organizer); Sara Shelton (organizer),Organizers,,corefapp1999.txt

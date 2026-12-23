@@ -34,6 +34,20 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:sanda-harabagiu-dblpfbxdief",
+   "name": "Sanda M. Harabagiu",
+   "aliases": [
+    "Sanda Harabagiu"
+   ],
+   "dblp": [
+    "51/3845"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:atsushi-fujii-dblpbexcbej",
    "name": "Atsushi Fujii",
    "aliases": [],
@@ -238,18 +252,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:sanda-harabagiu-dblpfbxdief",
-   "name": "Sanda Harabagiu",
-   "aliases": [],
-   "dblp": [
-    "51/3845"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:tetsuya-ishikawa-dblpeexhca",
    "name": "Tetsuya Ishikawa",
    "aliases": [],
@@ -272,6 +274,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-m-prager-dblpicxegfj",
+   "name": "John M. Prager",
+   "aliases": [],
+   "dblp": [
+    "82/4659"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yael-ravin-dblpigxcifd",
+   "name": "Yael Ravin",
+   "aliases": [],
+   "dblp": [
+    "86/2853"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -440,6 +466,40 @@
     {
      "id": "name:tetsuya-ishikawa-dblpeexhca",
      "as_printed": "Tetsuya Ishikawa"
+    }
+   ]
+  },
+  {
+   "id": "opendomqa2001:008",
+   "edition": 1,
+   "year": 2001,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "opendomqa2001:009",
+   "edition": 1,
+   "year": 2001,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:yael-ravin-dblpigxcifd",
+     "as_printed": "Yael Ravin",
+     "role": "organizer"
+    },
+    {
+     "id": "name:john-m-prager-dblpicxegfj",
+     "as_printed": "John M. Prager",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sanda-harabagiu-dblpfbxdief",
+     "as_printed": "Sanda M. Harabagiu",
+     "role": "organizer"
     }
    ]
   }

@@ -1,7 +1,6 @@
 # Concept to Speech 1997, held with ACL 1997
 # source: https://aclanthology.org/volumes/W97-12/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Probabilistic Model of Acoustic/Prosody/Concept Relationships for Speech Synthesis | Nanette M. Veilleux {Nanette M. Veilleux Dblpgbxhhca}
 Message-to-Speech: high quality speech generation for messaging and dialogue systems | P. Spyns {P. Spyns Dblpsxpeterspyns}; F. Deprez {F. Deprez Dblphdxjcej}; L. Van Tichelen {L. Van Tichelen Dblpbdixfhga}; B. Van Coile {B. Van Coile Dblpcixhbff}
 A compact Representation of prosodically relevant Knowledge in a Speech Dialogue System | Peter Poller {Peter Poller Dblpbjxdefd}
@@ -10,3 +9,5 @@ Can pitch accent type convey information status in yes-no questions? | Martine G
 Computing prosodic properties in a data-to-speech system | M. Theune {M. Theune Dblpabxegdf}; E. Klabbers; J. Odijk; J.R. de Pijper
 Semantic and Discourse Information for Text-to-Speech Intonation | Laurie Hiyakumoto {Laurie Hiyakumoto Dblpjhxbfih}; Scott Prevost {Scott Prevost Dblpggxgcba}; Justine Cassell {Justine Cassell Dblpgbxbgde}
 Looking for the Presence of Linguistic Concepts in the Prosody of Spoken Utterances | Gerit P. Sonntag {Gerit P. Sonntag Dblpefxhbhc}; Thomas Portele {Thomas Portele Dblpbbxbcjd}
+@session Organizers |
+@talk Organizing committee | Kai Alter {Kai Alter Dblphixgjji} [organizer]; Hannes Pirker {Hannes Pirker Dblpdfxfdfi} [organizer]; Wolfgang Finkler {Wolfgang Finkler Dblpddxechc} [organizer]

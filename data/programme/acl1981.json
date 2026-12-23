@@ -1,0 +1,88 @@
+{
+ "year": 1981,
+ "source": "https://aclanthology.org/P81-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Panel: Evaluation of Natural Language Interfaces to Database Systems",
+   "chairs": [
+    "Norman K. Sondheimer {Norman K. Sondheimer Dblpigxdici}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evaluation of Natural Language Interfaces to Database Systems: A Panel Discussion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Artificial Intelligence Corporation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Selective Planning of Interface Evaluations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Field Testing the Transformational Question Answering (TQA) System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What Makes Evaluation Hard?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluation of Natural Language Interfaces to Data Base Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transportable Natural-Language Interfaces to Databases",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel: Perspectives on Parsing Issues",
+   "chairs": [
+    "Jane J. Robinson {Jane J. Robinson Dblpjcxdcia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Perspectives on Parsing Issues",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Some Issues in Parsing and Natural Language Understanding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A View of Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Perspectives on Parsing Issues",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpigxdici": "86/3828",
+  "Dblpjcxdcia": "92/3280"
+ }
+}

@@ -10,6 +10,7 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alain-polguere-dblphjxbigg, dblp: "79/1866"}
   - {id: name:anna-maclachlan-dblpcaxefhi, dblp: "20/4578"}
   - {id: name:changning-huang-dblpfdxeaib, dblp: "53/4081"}
   - {id: name:cristina-barbero-dblpaexgjjd, dblp: "04/6993"}
@@ -28,6 +29,7 @@ info:
   - {id: name:pasi-tapanainen-dblpijxcefg, dblp: "89/2456"}
   - {id: name:shin-ichi-ando-dblpgexbggf, dblp: "64/1665"}
   - {id: name:susumu-akamine-dblphhxfefh, dblp: "77/5457"}
+  - {id: name:sylvain-kahane-dblpecxbcce, dblp: "42/1224"}
   - {id: name:timo-jarvinen-dblpaixehgj, dblp: "08/4769"}
   - {id: name:tom-b-y-lai-dblphdxegc, dblp: "73/462"}
   - {id: name:tomas-holan-dblpbaxdbed, dblp: "10/3143"}

@@ -27,7 +27,7 @@
 - {n: 19, year: 1981, dates: "June 29 - July 1, 1981", place: "Stanford, CA, USA", web: "https://aclanthology.org/events/acl-1981/", program: "acl1981.txt", checked: true}
 - {n: 20, year: 1982, dates: "June 16-18, 1982", place: "Toronto, Canada", web: "https://aclanthology.org/events/acl-1982/", program: "acl1982.txt", checked: true}
 - {n: 21, year: 1983, dates: "June 15-17, 1983", place: "Cambridge, MA, USA", web: "https://aclanthology.org/events/acl-1983/", program: "acl1983.txt", checked: true}
-- {n: 22, year: 1984, dates: "July 2-6, 1984", place: "Stanford, CA, USA", web: "https://aclanthology.org/events/acl-1984/", program: "acl1984.txt", checked: false}
+- {n: 22, year: 1984, dates: "July 2-6, 1984", place: "Stanford, CA, USA", web: "https://aclanthology.org/events/acl-1984/", program: "acl1984.txt", checked: true}
 - {n: 23, year: 1985, dates: "July 8-12, 1985", place: "Chicago, IL, USA", web: "https://aclanthology.org/events/acl-1985/", program: "acl1985.txt", checked: true}
 - {n: 24, year: 1986, dates: "July 10-13, 1986", place: "New York, NY, USA", web: "https://aclanthology.org/events/acl-1986/", program: "acl1986.txt", checked: true}
 - {n: 25, year: 1987, dates: "July 6-9, 1987", place: "Stanford, CA, USA", web: "https://aclanthology.org/events/acl-1987/", program: "acl1987.txt", checked: true}
@@ -40,12 +40,12 @@
 - {n: 32, year: 1994, dates: "June 27-30, 1994", place: "Las Cruces, NM, USA", web: "https://aclanthology.org/events/acl-1994/", program: "acl1994.txt", checked: true}
 - {n: 33, year: 1995, dates: "June 26-30, 1995", place: "Cambridge, MA, USA", web: "https://aclanthology.org/events/acl-1995/", program: "acl1995.txt", checked: true}
 - {n: 34, year: 1996, dates: "June 24-27, 1996", place: "Santa Cruz, CA, USA", web: "https://aclanthology.org/events/acl-1996/", program: "acl1996.txt", checked: true}
-- {n: 35, year: 1997, dates: "July 7-12, 1997", place: "Madrid, Spain", web: "https://aclanthology.org/events/acl-1997/", program: "acl1997.txt", checked: false}
+- {n: 35, year: 1997, dates: "July 7-12, 1997", place: "Madrid, Spain", web: "https://aclanthology.org/events/acl-1997/", program: "acl1997.txt", checked: true}
 - {n: 36, year: 1998, dates: "August 10-14, 1998", place: "Montreal, Canada", web: "https://aclanthology.org/events/acl-1998/", program: "acl1998.txt", checked: true}
 - {n: 37, year: 1999, dates: "June 20-26, 1999", place: "College Park, MD, USA", web: "https://aclanthology.org/events/acl-1999/", program: "acl1999.txt", checked: true}
 - {n: 38, year: 2000, dates: "October 1-8, 2000", place: "Hong Kong", web: "https://aclanthology.org/events/acl-2000/", program: "acl2000.txt", checked: true}
 - {n: 39, year: 2001, dates: "July 6-11, 2001", place: "Toulouse, France", web: "https://aclanthology.org/events/acl-2001/", program: "acl2001.txt", checked: false}
-- {n: 40, year: 2002, dates: "July 6-12, 2002", place: "Philadelphia, PA, USA", web: "https://aclanthology.org/events/acl-2002/", program: "acl2002.txt", checked: true}
+- {n: 40, year: 2002, dates: "July 7-12, 2002", place: "Philadelphia, PA, USA", web: "https://aclanthology.org/events/acl-2002/", program: "acl2002.txt", checked: true}
 - {n: 41, year: 2003, dates: "July 7-12, 2003", place: "Sapporo, Japan", web: "https://aclanthology.org/events/acl-2003/", program: "acl2003.txt", checked: true}
 - {n: 42, year: 2004, dates: "July 21-26, 2004", place: "Barcelona, Spain", web: "https://aclanthology.org/events/acl-2004/", program: "acl2004.txt", checked: true}
 - {n: 43, year: 2005, dates: "June 25-30, 2005", place: "Ann Arbor, MI, USA", web: "https://aclanthology.org/events/acl-2005/", program: "acl2005.txt", checked: true}

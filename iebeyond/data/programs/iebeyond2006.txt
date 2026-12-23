@@ -1,5 +1,5 @@
 # IE Beyond the Document 2006, held with ACL 2006
-# source: https://aclanthology.org/volumes/W06-2/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W06-02/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 Development of an Automatic Trend Exploration System using the MuST Data Collection | Masaki Murata {Masaki Murata Dblpijxcbff}; Koji Ichii {Koji Ichii Dblpbebxjiic}; Qing Ma {Qing Ma Dblpdaxeffg}; Tamotsu Shirado {Tamotsu Shirado Dblpbdxbdef}; Toshiyuki Kanamaru {Toshiyuki Kanamaru Dblpaexgfae}; Sachiyo Tsukawaki {Sachiyo Tsukawaki Dblpbchxgjcb}; Hitoshi Isahara {Hitoshi Isahara Dblpaixdgcd}
 Comparing Information Extraction Pattern Models | Mark Stevenson {Mark Stevenson Dblpgixgyb}; Mark A. Greenwood {Mark A. Greenwood Dblpefxfcbe}

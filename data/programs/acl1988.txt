@@ -2,6 +2,8 @@
 # source: https://aclanthology.org/events/acl-1988/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
 # the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://aclanthology.org/P88-1000.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 0 papers of the proceedings placed in their sessions, 6 talks only in the programme, 35 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 Adapting an English Morphological Analyzer for French | Roy J. Byrd {Roy J. Byrd Dblpecxegga}; Evelyne Tzoukermann {Evelyne Tzoukermann Dblpfaxdebc}
 Sentence Fragments Regular Structures | Marcia C. Linebarger {Marcia C. Linebarger Dblphjxfggb}; Deborah A. Dahl {Deborah A. Dahl Dblpcexfadc}; Lynette Hirschman {Lynette Hirschman Dblpgjxfieg}; Rebecca J. Passonneau {Rebecca J. Passonneau Dblpaexgjg}
 Multi-Level Plurals and Distributivity | Remko Scha {Remko Scha Dblpfaxcfeg}; David Stallard {David Stallard Dblphixebaf}
@@ -37,3 +39,12 @@ An Earley-Type Parsing Algorithm for Tree Adjoining Grammars | Yves Schabes {Yve
 A Definite Clause Version of Categorial Grammar | Remo Pareschi {Remo Pareschi Dblpdhxeaij}
 Combinatory Categorial Grammars: Generative Power and Relationship to Linear Context-Free Rewriting Systems | David J. Weir {David Weir Dblpaexdicc}; Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}
 Unification of Disjunctive Feature Descriptions | Andreas Eisele {Andreas Eisele Dblpbexcdeeyb}; Jochen Dorre {Jochen Dorre Dblpiaxfi}
+@session Invited Talks | 
+@invited Analogy and the Interpretation of Metaphor | Dedre Gentner {Dedre Gentner Dblpgdxgcaj}
+@session Presidential Address | 
+@talk Presidential Address | Alan Biermann {Alan Biermann Dblpbxawbiermann}
+@session Tutorials | 
+@talk Tutorial: Contemporary Syntactic Theories | Peter Sells {Peter Sells Dblpigxfefc}
+@talk Tutorial: Text Processing Systems | Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}; Lynette Hirschman {Lynette Hirschman Dblpgjxfieg}; Deborah Dahl {Deborah Dahl Dblpcbhxidjf}
+@talk Tutorial: Natural Language Generation | David McDonald {David D. McDonald Dblpecxdjedyc}
+@talk Tutorial: Efficient Parsing Algorithms | Masaru Tomita {Masaru Tomita Dblptxmasarutomita}

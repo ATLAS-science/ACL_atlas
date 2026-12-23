@@ -15,7 +15,7 @@
    "year": 1993,
    "dates": "June 22-26, 1993",
    "place": "Columbus, OH, USA",
-   "web": "https://aclanthology.org/volumes/W93-1/",
+   "web": "https://aclanthology.org/volumes/W93-01/",
    "programme": true,
    "host": "acl"
   }
@@ -480,6 +480,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:branimir-boguraev-dblpagxcibd",
+   "name": "Branimir Boguraev",
+   "aliases": [],
+   "dblp": [
+    "06/2813"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:james-pustejovsky-dblphfxfde",
+   "name": "James Pustejovsky",
+   "aliases": [],
+   "dblp": [
+    "75/534"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -786,6 +810,35 @@
     {
      "id": "name:milena-slavcheva-dblpcfxbja",
      "as_printed": "Milena Slavcheva"
+    }
+   ]
+  },
+  {
+   "id": "acqlex1993:015",
+   "edition": 1,
+   "year": 1993,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "acqlex1993:016",
+   "edition": 1,
+   "year": 1993,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:branimir-boguraev-dblpagxcibd",
+     "as_printed": "Branimir Boguraev",
+     "role": "organizer"
+    },
+    {
+     "id": "name:james-pustejovsky-dblphfxfde",
+     "as_printed": "James Pustejovsky",
+     "role": "organizer"
     }
    ]
   }

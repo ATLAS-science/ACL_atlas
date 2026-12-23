@@ -2,6 +2,8 @@
 # source: https://aclanthology.org/events/acl-1987/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
 # the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://aclanthology.org/P87-1000.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 0 papers of the proceedings placed in their sessions, 7 talks only in the programme, 34 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 Temporal Ontology in Natural Language | Marc Moens {Marc Moens Dblpcixbdcc}; Mark Steedman {Mark Steedman Dblpsxmarksteedman}
 A Compositional Semantics of Temporal Expressions in English | Erhard W. Hinrichs {Erhard Hinrichs Dblpffxfefd}
 Situations and Intervals | Rebecca J. Passonneau {Rebecca J. Passonneau Dblpaexgjg}
@@ -36,3 +38,14 @@ Expressing Concern | Marc Luria {Marc Luria Dblpiexgfjj}
 Incorporating Inheritance and Feature Structures Into a Logic Grammar Formalism | Harry H. Porter {Harry H. Porter Dblpafxffde}
 A Unification Method for Disjunctive Feature Descriptions | Robert T. Kasper {Robert T. Kasper Dblpghxdhdc}
 Revised Generalized Phrase Structure Grammar | Eric Sven Ristad {Eric Sven Ristad Dblpcaxbcai}
+@session Invited Talks | 
+@invited Recent Developments in Speech Act Theory | C. Raymond Perrault {C. Raymond Perrault Dblpebxebbe}
+@session Panels | 
+@panel After 25 Years, Directions for Natural Language Processing | Ralph Weischedel {Ralph M. Weischedel Dblpbfxehbe} [moderator]; Jaime Carbonell {Jaime Carbonell Dblpfgxddjf}; Barbara Grosz {Barbara J. Grosz Dblpgxbarbarajgrosz}; Mitch Marcus {Mitch Marcus Dblpijxciab}; Janet Pierrehumbert {Janet Pierrehumbert Dblpgaxfibe}
+@panel Forum: Evaluating Natural Language Systems | Dan Flickinger {Dan Flickinger Dblpbcxchac} [moderator]; Jerry Hobbs {Jerry R. Hobbs Dblpjjxfgeg} [moderator]
+@session Presidential Address | 
+@talk Presidential Address | William Mann {William C. Mann Dblpedxfjic}
+@session Tutorials | 
+@talk Tutorial: Evaluating Natural Language Interfaces | Madeleine Bates {Madeleine Bates Dblpidxegef}
+@talk Tutorial: Knowledge-Based Machine Translation | Jaime Carbonell {Jaime Carbonell Dblpfgxddjf}
+@talk Tutorial: The Form and Interpretation of English Intonation | Janet Pierrehumbert {Janet Pierrehumbert Dblpgaxfibe}

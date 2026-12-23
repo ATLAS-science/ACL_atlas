@@ -1,5 +1,5 @@
 # Balancing Act 1994, held with ACL 1994
-# source: https://aclanthology.org/volumes/W94-1/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W94-01/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 The Noisy Channel and the Braying Donkey | Roberto Basili {Roberto Basili Dblphjxcaaa}; Maria Teresa Pazienza {Maria Teresa Pazienza Dblpjixcahg}; Paola Velardi {Paola Velardi Dblpbcxciah}
 AMALGAM: Automatic Mapping Among Lexico-Grammatical Annotation Models | Eric Atwell {Eric Atwell Dblpaxericatwell}; John Hughes; Clive Souter {Clive Souter Dblpigxfjgh}

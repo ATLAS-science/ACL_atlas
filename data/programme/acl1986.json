@@ -1,0 +1,140 @@
+{
+ "year": 1986,
+ "source": "https://aclanthology.org/P86-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Papers",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Bringing Natural Language Processing to the Micro-Computer Market: The Story of Q&A",
+     "authors": [
+      "Gary Hendrix {Gary G. Hendrix Dblphjxfjbd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Forum on Connectionism",
+   "chairs": [
+    "Mark Y. Liberman {Mark Liberman Dblplxmarkliberman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Questions about Connectionist Models of Natural Language",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Language Learning in Massively-Parallel Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Connectionist Models for Natural Language Processing Program",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Forum on Machine Translation",
+   "chairs": [
+    "John S. White {John S. White Dblphgxdfff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "What Should Machine Translation Be?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Machine Translation will not Work",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Machine Translation already does Work",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Presidential Address",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Presidential Address",
+     "authors": [
+      "Ralph Weischedel {Ralph M. Weischedel Dblpbfxehbe}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Introduction to Computational Linguistics",
+     "authors": [
+      "Ralph Grishman {Ralph Grishman Dblpdcxdbhf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Natural Language Generation",
+     "authors": [
+      "Kathleen McKeown {Kathleen McKeown Dblpmxkathleenmckeown}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Structuring the Lexicon",
+     "authors": [
+      "Robert Ingria {Robert Ingria Dblpicxcjai}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Recent Developments in Syntactic Theory and Their Computational Import",
+     "authors": [
+      "Anthony Kroch {Anthony Kroch Dblpfjxfcic}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Current Approaches to Natural Language Semantics",
+     "authors": [
+      "Graeme Hirst {Graeme Hirst Dblphxgraemehirst}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Machine Translation",
+     "authors": [
+      "Sergei Nirenburg {Sergei Nirenburg Dblpcixfegf}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbfxehbe": "15/4714",
+  "Dblpcixfegf": "28/5465",
+  "Dblpdcxdbhf": "32/3175",
+  "Dblpfjxfcic": "59/5282",
+  "Dblphgxdfff": "76/3555",
+  "Dblphjxfjbd": "79/5913",
+  "Dblphxgraemehirst": "h/GraemeHirst",
+  "Dblpicxcjai": "82/2908",
+  "Dblplxmarkliberman": "l/MarkLiberman",
+  "Dblpmxkathleenmckeown": "m/KathleenMcKeown"
+ }
+}

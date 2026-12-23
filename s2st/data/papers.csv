@@ -17,3 +17,5 @@ edition,year,kind,title,people,session,track,programme
 1,2002,paper,Towards a Speech-to-Speech Machine Translation Quality Metric,Kurt Godden,,,s2st2002.txt
 1,2002,paper,A Multi-Perspective Evaluation of the NESPOLE! Speech-to-Speech Translation System,Alon Lavie; Florian Metze; Roldano Cattoni; Erica Costantini,,,s2st2002.txt
 1,2002,paper,The VI Framework Program in Europe: Some Thoughts About Speech to Speech Translation Research,Gianni Lazzari,,,s2st2002.txt
+1,2002,session,Organizers,,,,s2st2002.txt
+1,2002,talk,Organizing committee,Yuqing Gao (organizer); Alex Waibel (organizer),Organizers,,s2st2002.txt

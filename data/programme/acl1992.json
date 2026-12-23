@@ -1,0 +1,217 @@
+{
+ "year": 1992,
+ "source": "https://aclanthology.org/P92-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Natural Language Processing, Information Retrieval, and All That",
+     "authors": [
+      "Martin Kay {Martin Kay Dblpccxeead}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Reflections and Projections",
+     "authors": [
+      "Don Walker {Don Walker Dblpejxegjc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Statistics for Computational Linguists",
+     "authors": [
+      "William A. Gale {William A. Gale Dblpbcxeabb}",
+      "Joseph B. Kruskal {Joseph B. Kruskal Dblpgjxgjfb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Leading Issues in Tree Adjunction",
+     "authors": [
+      "Yves Schabes {Yves Schabes Dblpcexbfd}",
+      "Stuart Shieber {Stuart M. Shieber Dblpsxstuartmshieber}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Very Large Text Corpora: What You Can Do with Them, and How to Do It",
+     "authors": [
+      "Mark Liberman {Mark Liberman Dblplxmarkliberman}",
+      "Mitch Marcus {Mitch Marcus Dblpijxciab}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Tutorial: Situation Semantics",
+     "authors": [
+      "Keith Devlin {Keith Devlin Dblpidxegcd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Student Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Correcting Illegal NP Omissions Using Local Focus",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Some Problematic Cases of VP Ellipsis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding Natural Language Instructions: The Case of Purpose Clauses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding Repetition in Natural Language Instructions - The Semantics of Extent",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Intonation of Mono- and Di-Syllabic Words Within the Discourse Framework of Conversational Games",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Student Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Right Association Revisited",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An LR Category-Neutral Parser With Left Corner Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incremental Dependency Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Documentation Parser to Extract Software Test Conditions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Student Session 3",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Linguistic and Computational Analysis of the German “Third Construction”",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A CCG Approach to Free Word Order Languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Information States as First Class Citizens",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Student Session 4",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Spatial Lexicalization in the Translation of Prepositional Phrases",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Metonymy: Reassessment, Survey of Acceptability, and Its Treatment in a Machine Translation System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Basis for a Formalization of Linguistic Style",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Student Session 5",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Elaboration in Object Descriptions Through Examples",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Expression of Local Rhetorical Relations in Instructional Text",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generating a Specific Class of Metaphors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Student Session 6",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SEXTANT: Exploring Unexplored Contexts for Semantic Extraction From Syntactic Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Class-Based Approach to Lexical Discovery",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sense-Linking in a Machine Readable Dictionary",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbcxeabb": "12/4011",
+  "Dblpccxeead": "22/4403",
+  "Dblpcexbfd": "24/153",
+  "Dblpejxegjc": "49/4692",
+  "Dblpgjxgjfb": "69/6951",
+  "Dblpidxegcd": "83/4623",
+  "Dblpijxciab": "89/2801",
+  "Dblplxmarkliberman": "l/MarkLiberman",
+  "Dblpsxstuartmshieber": "s/StuartMShieber"
+ }
+}

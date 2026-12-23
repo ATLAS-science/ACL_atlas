@@ -1,7 +1,9 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
 name:kathleen-f-mccoy-dblpbebxdjcg,Kathleen F. McCoy,,2,0,0,0,0,0,0,1997,1997,1997,1,5,high,one spelling of the name
+name:ann-a-copestake-dblphdxfiab,Ann A. Copestake,Ann Copestake,1,0,0,0,0,1,0,1997,1997,1997,0,8,high,one spelling of the name
+name:sira-e-palazuelos-cagigas-dblpgbxchei,Sira E. Palazuelos-Cagigas,Sira Palazuelos-Cagigas,1,0,0,0,0,1,0,1997,1997,1997,5,0,high,one spelling of the name
+name:stefan-langer-dblphhxeabc,Stefan Langer,,1,0,0,0,0,1,0,1997,1997,1997,1,7,high,one spelling of the name
 name:alice-carlberger-dblpgdxjdbf,Alice Carlberger,,1,0,0,0,0,0,0,1997,1997,1997,5,0,high,one spelling of the name
-name:ann-copestake-dblphdxfiab,Ann Copestake,,1,0,0,0,0,0,0,1997,1997,1997,0,8,high,one spelling of the name
 name:eiji-sawamura-dblpcexfagc,Eiji Sawamura,,1,0,0,0,0,0,0,1997,1997,1997,4,1,high,one spelling of the name
 name:elisabeth-godbert-dblpcjbxggai,Elisabeth Godbert,,1,0,0,0,0,0,0,1997,1997,1997,3,2,high,one spelling of the name
 name:johan-carlberger-dblpjgxfdbb,Johan Carlberger,,1,0,0,0,0,0,0,1997,1997,1997,5,0,high,one spelling of the name
@@ -19,8 +21,6 @@ name:pascal-mouret-dblpchxcggf,Pascal Mouret,,1,0,0,0,0,0,0,1997,1997,1997,3,2,h
 name:portia-file,Portia File,,1,0,0,0,0,0,0,1997,1997,1997,1,6,high,one spelling of the name
 name:robert-pasero-dblpfixgghb,Robert Pasero,,1,0,0,0,0,0,0,1997,1997,1997,3,2,high,one spelling of the name
 name:santiago-aguilera-navarro-dblpgixjdaj,Santiago Aguilera Navarro,,1,0,0,0,0,0,0,1997,1997,1997,5,0,high,one spelling of the name
-name:sira-e-palazuelos-cagigas-dblpgbxchei,Sira E. Palazuelos-Cagigas,,1,0,0,0,0,0,0,1997,1997,1997,5,0,high,one spelling of the name
-name:stefan-langer-dblphhxeabc,Stefan Langer,,1,0,0,0,0,0,0,1997,1997,1997,1,7,high,one spelling of the name
 name:takahiro-wakao-dblpchxgifc,Takahiro Wakao,,1,0,0,0,0,0,0,1997,1997,1997,4,1,high,one spelling of the name
 name:terumasa-ehara-dblpaixbggf,Terumasa Ehara,,1,0,0,0,0,0,0,1997,1997,1997,4,1,high,one spelling of the name
 name:tina-magnuson,Tina Magnuson,,1,0,0,0,0,0,0,1997,1997,1997,5,0,high,one spelling of the name

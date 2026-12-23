@@ -318,6 +318,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:judith-l-klavans-dblpkxjudithklavans",
+   "name": "Judith L. Klavans",
+   "aliases": [],
+   "dblp": [
+    "k/JudithKlavans"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:julio-gonzalo-dblpfcxdffj",
+   "name": "Julio Gonzalo",
+   "aliases": [],
+   "dblp": [
+    "52/3559"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -518,6 +542,35 @@
     {
      "id": "name:weiguo-fan-dblpfxweiguofan",
      "as_printed": "Weiguo Fan"
+    }
+   ]
+  },
+  {
+   "id": "nlpir002000:010",
+   "edition": 1,
+   "year": 2000,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "nlpir002000:011",
+   "edition": 1,
+   "year": 2000,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:judith-l-klavans-dblpkxjudithklavans",
+     "as_printed": "Judith L. Klavans",
+     "role": "organizer"
+    },
+    {
+     "id": "name:julio-gonzalo-dblpfcxdffj",
+     "as_printed": "Julio Gonzalo",
+     "role": "organizer"
     }
    ]
   }

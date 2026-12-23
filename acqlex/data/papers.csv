@@ -14,3 +14,5 @@ edition,year,kind,title,people,session,track,programme
 1,1993,paper,Evaluation Techniques for Automatic Semantic Extraction: Comparing Syntactic and Window Based Approaches,Gregory Grefenstette,,,acqlex1993.txt
 1,1993,paper,Categorization and Standardizing Proper Nouns for Efficient Information Retrieval,Woojin Paik; Elizabeth Liddy; Edmund Yu; Mary McKenna,,,acqlex1993.txt
 1,1993,paper,The Long Journey from the Core to the Real Size of Large LDBs,Elena Paskaleva; Kiril Simov; Mariana Damova; Milena Slavcheva,,,acqlex1993.txt
+1,1993,session,Organizers,,,,acqlex1993.txt
+1,1993,talk,Organizing committee,Branimir Boguraev (organizer); James Pustejovsky (organizer),Organizers,,acqlex1993.txt

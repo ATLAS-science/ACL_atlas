@@ -1,12 +1,12 @@
 # ACL 1994
 # source: https://aclanthology.org/events/acl-1994/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
 # the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://aclanthology.org/P94-1000.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 12 papers of the proceedings placed in their sessions, 4 talks only in the programme, 40 papers of the proceedings not named in the programme (kept at the top), 1 papers of the programme not in the proceedings (left out)
 Discourse Obligations in Dialogue Processing | David R. Traum {David Traum Dblpeixcjdc}; James F. Allen {James F. Allen Dblpaxjfallen}
 Multi-Paragraph Segmentation Expository Text | Marti A. Hearst {Marti A. Hearst Dblphxmartiahearst}
 Priority Union and Generalization in Discourse Grammars | Claire Grover {Claire Grover Dblphixghdh}; Chris Brew {Chris Brew Dblpidxgghd}; Suresh Manandhar {Suresh Manandhar Dblpigxdgif}; Marc Moens {Marc Moens Dblpcixbdcc}
 Hidden Understanding Models of Natural Language | Scott Miller {Scott Miller Dblpbixbjif}; Robert Bobrow {Robert J. Bobrow Dblpijxchgg}; Robert Ingria {Robert Ingria Dblpicxcjai}; Richard Schwartz {Richard Schwartz Dblpfhxbgfi}
-@invited From Strings to Trees to Strings to Trees ... (Abstract) | Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}
 Intentions and Information in Discourse | Nicholas Asher {Nicholas Asher Dblpddxddia}; Alex Lascarides {Alex Lascarides Dblpbexbgdf}
 Generating Precondition Expressions in Instructional Text | Keith Vander Linden {Keith Vander Linden Dblpjjxfbea}
 Common Topics and Coherent Situations: Interpreting Ellipsis in the Context of Discourse Inference | Andrew Kehler {Andrew Kehler Dblpgbxgige}
@@ -38,12 +38,20 @@ A Corpus-based Approach to Automatic Compound Extraction | Keh-Yih Su {Keh-Yih S
 An Automatic Treebank Conversion Algorithm for Corpus Sharing | Jong-Nae Wang {Jong-Nae Wang Dblpeixbeg}; Jing-Shin Chang {Jing-Shin Chang Dblpfaxcabf}; Keh-Yih Su {Keh-Yih Su Dblpbcxji}
 An Attributive Logic of Set Descriptions and Set Operations | Suresh Manandhar {Suresh Manandhar Dblpigxdgif}
 Multiset-Valued Linear Index Grammars: Imposing Dominance Constraints on Derivations | Owen Rambow {Owen Rambow Dblpffxbdda}
-@invited Optimality Theory: Universal Grammar, Learning and Parsing Algorithms, and Connectionist Foundations (Abstract) | Paul Smolensky {Paul Smolensky Dblpeixbbaf}; Bruce Tesar {Bruce Tesar Dblpgexbbbd}
 Similarity-Based Estimation of Word Cooccurrence Probabilities | Ido Dagan {Ido Dagan Dblpjfxcie}; Fernando Pereira {Fernando Pereira Dblppxfernandocnpereira}; Lillian Lee {Lillian Lee Dblplxlillianlee}
 Acquiring Receptive Morphology: A Connectionist Model | Michael Gasser {Michael Gasser Dblpjexejji}
 Relating Complexity to Practical Performance in Parsing With Wide-Coverage Unification Grammars | John Carroll {John Carroll Dblpcxjohnacarroll}
 Detecting and Correcting Speech Repairs | Peter Heeman {Peter A. Heeman Dblpbixdjag}; James Allen {James F. Allen Dblpaxjfallen}
 A Computational View of the Cognitive Semantics of Spatial Prepositions | Patrick Olivier {Patrick Olivier Dblpgaxdjh}; Jun-ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}
+@session Invited Talks | 
+@invited From Strings to Trees to Strings to Trees ... (Abstract) | Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}
+@invited Optimality Theory: Universal Grammar, Learning and Parsing Algorithms, and Connectionist Foundations (Abstract) | Paul Smolensky {Paul Smolensky Dblpeixbbaf}; Bruce Tesar {Bruce Tesar Dblpgexbbbd}
+@session Tutorials | 
+@talk Tutorial: Computational Phonology | Steven Bird {Steven Bird Dblpaixddba}
+@talk Tutorial: Spoken Language Understanding Systems | Stephanie Seneff {Stephanie Seneff Dblpsxstephanieseneff}
+@talk Tutorial: Text Analysis Tools in Spoken-Language Processing | Richard Sproat {Richard Sproat Dblpiaxcdhb}; Michael Riley {Michael Riley Dblphdxjce}
+@talk Tutorial: Linguistics & Biology | David Searls {David Searls Dblpbjdxddhc}
+@session Student Sessions | 
 Reaping the Benefits of Interactive Syntax and Semantics | Kavi Mahesh {Kavi Mahesh Dblpjhxgagd}
 Graded Unification: A Framework for Interactive Processing | Albert Kim {Albert Kim Dblpgfxcgjc}
 An Integrated Heuristic Scheme for Partial Parse Evaluation | Alon Lavie {Alon Lavie Dblpgexcdgj}

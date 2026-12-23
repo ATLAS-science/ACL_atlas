@@ -1,0 +1,70 @@
+{
+ "year": 1985,
+ "source": "https://aclanthology.org/P85-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Papers",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "A Survey of Natural Language Research at Japan's Institute for New Generation Computing Technology",
+     "authors": [
+      "Fernando Pereira {Fernando Pereira Dblppxfernandocnpereira}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Knowledge and Language: A New Frontier",
+     "authors": [
+      "William Woods {William Woods Dblpccjxfbfg}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "The Structures of Discourse Structure",
+     "authors": [
+      "Barbara Grosz {Barbara J. Grosz Dblpgxbarbarajgrosz}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Questions and Responses",
+     "authors": [
+      "Bonnie Webber {Bonnie Webber Dblpjfxehdd}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Dictionaries of the Mind",
+     "authors": [
+      "George A. Miller {George A. Miller Dblpbixdfdd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Presidential Address",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Presidential Address",
+     "authors": [
+      "Madeleine Bates {Madeleine Bates Dblpidxegef}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbixdfdd": "18/3533",
+  "Dblpccjxfbfg": "229/5156",
+  "Dblpgxbarbarajgrosz": "g/BarbaraJGrosz",
+  "Dblpidxegef": "83/4645",
+  "Dblpjfxehdd": "95/4733",
+  "Dblppxfernandocnpereira": "p/FernandoCNPereira"
+ }
+}

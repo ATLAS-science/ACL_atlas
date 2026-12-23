@@ -1,7 +1,6 @@
 # Word Sense Disambiguation 2002, held with ACL 2002
-# source: https://aclanthology.org/volumes/W02-8/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W02-08/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 A Multilingual Approach to Disambiguate Prepositions and Case Suffixes | Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}; Mikel Lersundi {Mikel Lersundi Dblpeixcagc}; David Martinez {David Martinez Dblpacxfhhdyb}
 Digraph Analysis of Dictionary Preposition definition | Kenneth C. Litkowski {Kenneth C. Litkowski Dblpjexecdj}
 Under-specification and contextual variability of abstract | Alda Mari {Alda Mari Dblpaaxcbcj}
@@ -19,3 +18,5 @@ Evaluating the results of a memory-based word-expert approach to unrestricted wo
 Improving Subcategorization Acquisition with WSD | Judita Preiss {Judita Preiss Dblpcbxdhbc}; Anna Korhonen {Anna Korhonen Dblpbexgfdc}
 Lexical Substitution as a Task for WSD Evaluation | Diana McCarthy {Diana McCarthy Dblpejxbbce}
 Building a Sense Tagged Corpus with Open Mind Word Expert | Timothy Chklovski {Timothy Chklovski Dblpjfxgjjf}; Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}
+@session Organizers |
+@talk Organizing committee | Philip Edmonds {Philip Edmonds Dblpexphilipedmonds} [organizer]; Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea} [organizer]; Patrick Saint-Dizier {Patrick Saint-Dizier Dblpsxpatricksaintdizier} [organizer]

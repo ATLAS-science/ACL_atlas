@@ -1,10 +1,8 @@
 # ACL 1999
 # source: https://aclanthology.org/events/acl-1999/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
 # the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: no sessions or session chairs (the proceedings list the papers only).
-Untangling Text Data Mining | Marti A. Hearst {Marti A. Hearst Dblphxmartiahearst}
-Automatic Speech Recognition and Its Application to Information Extraction | Sadaoki Furui {Sadaoki Furui Dblphjxeag}
-@invited The Lexical Component of Natural Language Processing | George A. Miller {George A. Miller Dblpbixdfdd}
+# programme: https://aclanthology.org/P99-1000.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 13 papers of the proceedings placed in their sessions, 6 talks only in the programme, 70 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 Measures of Distributional Similarity | Lillian Lee {Lillian Lee Dblplxlillianlee}
 Distributional Similarity Models: Clustering vs. Nearest Neighbors | Lillian Lee {Lillian Lee Dblplxlillianlee}
 Discourse Relations: A Structural and Presuppositional Account Using Lexicalised TAG | Bonnie Webber {Bonnie Webber Dblpjfxehdd}; Alistair Knott {Alistair Knott Dblpfjxdjbf}; Matthew Stone {Matthew Stone Dblpfdxdaed}; Aravind Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}
@@ -73,6 +71,20 @@ Mining the Web for Bilingual Text | Philip Resnik {Philip Resnik Dblppxphilipres
 Estimators for Stochastic “Unification-Based” Grammars | Mark Johnson {Mark Johnson Dblphfxggdcyb}; Stuart Geman {Stuart Geman Dblphhxgijf}; Stephen Canon {Stephen Canon Dblpghxdcda}; Zhiyi Chi {Zhiyi Chi Dblpbgxfabi}; Stefan Riezler {Stefan Riezler Dblpddxcgdb}
 Relating Probabilistic Grammars and Automata | Steven Abney {Steven Abney Dblpjixfhfg}; David McAllester {David McAllester Dblpmxdavidamcallester}; Fernando Pereira {Fernando Pereira Dblppxfernandocnpereira}
 Information Fusion in the Context of Multi-Document Summarization | Regina Barzilay {Regina Barzilay Dblpbxreginabarzilay}; Kathleen R. McKeown {Kathleen McKeown Dblpmxkathleenmckeown}; Michael Elhadad {Michael Elhadad Dblpgjxbhee}
+A flexible distributed architecture for NLP system development and use | Freddy Y. Y. Choi {Freddy Y. Y. Choi Dblpjhxjgb}
+Modeling Filled Pauses in Medical Dictations | Sergey V. Pakhomov {Serguei Pakhomov Dblpffxbhad}
+@session Invited Talks | 
+@invited Untangling Text Data Mining | Marti A. Hearst {Marti A. Hearst Dblphxmartiahearst}
+@invited Automatic Speech Recognition and Its Application to Information Extraction | Sadaoki Furui {Sadaoki Furui Dblphjxeag}
+@invited The Lexical Component of Natural Language Processing | George A. Miller {George A. Miller Dblpbixdfdd}
+@session Tutorials | 
+@talk Tutorial: Computational Approaches to Gesture and Natural Language | Justine Cassell {Justine Cassell Dblpgbxbgde}
+@talk Tutorial: Lexicography for Computationalists | Adam Kilgarriff {Adam Kilgarriff Dblpagxfddi}; Michael Rundell {Michael Rundell Dblpcjxiagd}
+@talk Tutorial: Symbolic Machine Learning for Natural Language Processing | Raymond Mooney {Raymond Mooney Dblpmxraymondjmooney}; Claire Cardie {Claire Cardie Dblpcxclairecardie}
+@talk Tutorial: Models of Memory and Analogy for Natural Language Learning and Processing | Antal van den Bosch {Antal van den Bosch Dblpbxavdbosch}
+@talk Tutorial: Spoken Dialogue Systems | Bob Carpenter {Bob Carpenter Dblphaxefcg}; Jennifer Chu-Carroll {Jennifer Chu-Carroll Dblpgjxeejc}
+@talk Tutorial: Probabilistic Models for Artificial Intelligence | Michael Kearns {Michael S. Kearns Dblphixgifi}
+@session Student Session | 
 Improving Summaries by Revising Them | Inderjeet Mani {Inderjeet Mani Dblphixbdda}; Barbara Gates {Barbara Gates Dblpeexeja}; Eric Bloedorn {Eric Bloedorn Dblpagxfgbe}
 Designing a Task-Based Evaluation Methodology for a Spoken Machine Translation System | Kavita Thomas {Kavita Thomas Dblpfexeife}
 Robust, Finite-State Parsing for Spoken Language Understanding | Edward C. Kaiser {Edward C. Kaiser Dblpihxchj}
@@ -83,5 +95,3 @@ Using Linguistic Knowledge in Automatic Abstracting | Horacio Saggion {Horacio S
 Analysis of Syntax-Based Pronoun Resolution Methods | Joel R. Tetreault {Joel Tetreault Dblpeaxefbi}
 A Pylonic Decision-Tree Language Model- with Optimal Question Selection | Adrian Corduneanu {Adrian Corduneanu Dblpeexciej}
 An Unsupervised Model for Statistically Determining Coordinate Phrase Attachment | Miriam Goldberg {Miriam Goldberg Dblpgdxddeh}
-A flexible distributed architecture for NLP system development and use | Freddy Y. Y. Choi {Freddy Y. Y. Choi Dblpjhxjgb}
-Modeling Filled Pauses in Medical Dictations | Sergey V. Pakhomov {Serguei Pakhomov Dblpffxbhad}

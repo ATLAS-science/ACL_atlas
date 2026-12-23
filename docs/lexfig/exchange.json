@@ -22,6 +22,20 @@
  ],
  "people": [
   {
+   "id": "name:sheila-glasbey-dblpdhxegdh",
+   "name": "Sheila R. Glasbey",
+   "aliases": [
+    "Sheila Glasbey"
+   ],
+   "dblp": [
+    "37/4637"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:antonietta-alonge-dblpjfxji",
    "name": "Antonietta Alonge",
    "aliases": [],
@@ -92,18 +106,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:sheila-r-glasbey-dblpdhxegdh",
-   "name": "Sheila R. Glasbey",
-   "aliases": [],
-   "dblp": [
-    "37/4637"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:siaw-fong-chung-dblpgbxhehg",
    "name": "Siaw Fong Chung",
    "aliases": [],
@@ -150,6 +152,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:john-a-barnden-dblpbxjohnabarnden",
+   "name": "John A. Barnden",
+   "aliases": [],
+   "dblp": [
+    "b/JohnABarnden"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -244,7 +258,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:sheila-r-glasbey-dblpdhxegdh",
+     "id": "name:sheila-glasbey-dblpdhxegdh",
      "as_printed": "Sheila R. Glasbey"
     }
    ]
@@ -274,6 +288,35 @@
     {
      "id": "name:chiaki-ohkura",
      "as_printed": "Chiaki Ohkura"
+    }
+   ]
+  },
+  {
+   "id": "lexfig2003:008",
+   "edition": 1,
+   "year": 2003,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "lexfig2003:009",
+   "edition": 1,
+   "year": 2003,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:john-a-barnden-dblpbxjohnabarnden",
+     "as_printed": "John A. Barnden",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sheila-glasbey-dblpdhxegdh",
+     "as_printed": "Sheila Glasbey",
+     "role": "organizer"
     }
    ]
   }

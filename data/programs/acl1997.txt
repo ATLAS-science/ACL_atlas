@@ -1,77 +1,106 @@
 # ACL 1997
 # source: https://aclanthology.org/events/acl-1997/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
 # the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://aclanthology.org/P97-1000.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 73 papers of the proceedings placed in their sessions, 6 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Tutorials | 
+@talk Tutorial: Machine Learning of Natural Language | David Powers {David M. W. Powers Dblppxdavidmwpowers}
+@talk Tutorial: Information Retrieval from a Linguist's Perspective | Sebastian Goeser {Sebastian Goeser Dblpcixgbhe}; Gerda Ruge {Gerda Ruge Dblpcexcige}
+@talk Tutorial: Maximum Entropy Modeling for Natural Language | Eric Sven Ristad {Eric Sven Ristad Dblpcaxbcai}
+@talk Tutorial: Logical Approaches to Syntactic Theories | James Rogers {James Rogers Dblpjfxgbag}; Thomas Cornell {Thomas L. Cornell Dblpfbxgdi}
+@session Parsing | 
 Interleaving Universal Principles and Relational Constraints over Typed Feature Logic | Thilo Gotz {Thilo Gotz Dblphcxiig}; Detmar Meurers {Detmar Meurers Dblpmxwaltdetmarmeurers}
 Fast Context-Free Parsing Requires Fast Boolean Matrix Multiplication | Lillian Lee {Lillian Lee Dblplxlillianlee}
 Three Generative, Lexicalised Models for Statistical Parsing | Michael Collins {Michael Collins Dblpcjxbdeayb}
+@session Text Classification | 
 Expansion of Multi-Word Terms for Indexing and Retrieval Using Morphology and Syntax | Christian Jacquemin {Christian Jacquemin Dblphdxdgii}; Judith L. Klavans {Judith L. Klavans Dblpkxjudithklavans}; Evelyne Tzoukermann {Evelyne Tzoukermann Dblpfaxdebc}
 Automatic Detection of Text Genre | Brett Kessler {Brett Kessler Dblpacxcdbb}; Geoffrey Nunberg {Geoffrey Nunberg Dblpbjxhdg}; Hinrich Schutze {Hinrich Schuetze Dblpsxhinrichschutze}
 Document Classification Using a Finite Mixture Model | Hang Li {Hang Li Dblpidxffgaybb}; Kenji Yamanishi {Kenji Yamanishi Dblpiixfehj}
+@session Word Sense Disambiguation | 
 Combining Unsupervised Lexical Knowledge Methods for Word Sense Disambiguation | German Rigau {German Rigau Dblpggxbefg}; Jordi Atserias {Jordi Atserias Dblpcixfja}; Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}
 Similarity-Based Methods for Word Sense Disambiguation | Ido Dagan {Ido Dagan Dblpjfxcie}; Lillian Lee {Lillian Lee Dblplxlillianlee}; Fernando Pereira {Fernando Pereira Dblppxfernandocnpereira}
 Using Syntactic Dependency as Local Context to Resolve Word Sense Ambiguity | Dekang Lin {Dekang Lin Dblpfgxiai}
 Homonymy and Polysemy in Information Retrieval | Robert Krovetz {Robert Krovetz Dblphfxgge}
+@session Discourse | 
 Learning Features that Predict Cue Usage | Barbara Di Eugenio {Barbara Di Eugenio Dblpddxfdie}; Johanna D. Moore {Johanna D. Moore Dblpmxjohannadmoore}; Massimo Paolucci {Massimo Paolucci Dblpfexciac}
 Expectations in Incremental Discourse Processing | Dan Cristea {Dan Cristea Dblpfexgage}; Bonnie Webber {Bonnie Webber Dblpjfxehdd}
 The Rhetorical Parsing of Unrestricted Natural Language Texts | Daniel Marcu {Daniel Marcu Dblpafxfdcg}
 Centering in-the-Large: Computing Referential Discourse Segments | Udo Hahn {Udo Hahn Dblphxudohahn}; Michael Strube {Michael Strube Dblpsxmichaelstrubeb}
+@session Practical Aspects of Machine Translation | 
 Probing the Lexicon in Evaluating Commercial MT Systems | Martin Volk {Martin Volk Dblpdixgegf}
 Ambiguity Resolution for Machine Translation of Telegraphic Messages | Young-Suk Lee {Young-Suk Lee Dblpbgbxffidyb}; Clifford Weinstein {Clifford Weinstein Dblpjexjah}; Stephanie Seneff {Stephanie Seneff Dblpsxstephanieseneff}; Dinesh Tummala {Dinesh Tummala Dblpgfxecad}
 Machine Transliteration | Kevin Knight {Kevin Knight Dblphhxbgba}; Jonathan Graehl {Jonathan Graehl Dblpagxebhd}
+@session Lexicon | 
 Intergrating Symbolic and Statistical Representations: The Lexicon Pragmatics Interface | Ann Copestake {Ann Copestake Dblphdxfiab}; Alex Lascarides {Alex Lascarides Dblpbexbgdf}
 Negative Polarity Licensing at the Syntax-Semantics Interface | John Fry {John Fry Dblphixcf}
 Deriving Verbal and Compositonal Lexical Aspect for NLP Applications | Bonnie J. Dorr {Bonnie J. Dorr Dblpdxbonniejdorr}; Mari Broman Olsen {Mari Broman Olsen Dblpdexbiac}
+@session Statistics and Meaning | 
 A DOP Model for Semantic Interpretation | Remko Bonnema {Remko Bonnema Dblpagxeai}; Rens Bod {Rens Bod Dblpbhxbjij}; Remko Scha {Remko Scha Dblpfaxcfeg}
 Fertility Models for Statistical Natural Language Understanding | Stephen Della Pietra {Stephen A. Della Pietra Dblpbfxcajj}; Mark Epstein {Mark Epstein Dblpccxggac}; Salim Roukos {Salim Roukos Dblpabxbebh}; Todd Ward {Todd Ward Dblpjhxceij}
 Predicting the Semantic Orientation of Adjectives | Vasileios Hatzivassiloglou {Vasileios Hatzivassiloglou Dblpbfxebhf}; Kathleen R. McKeown {Kathleen McKeown Dblpmxkathleenmckeown}
 Independence Assumptions Considered Harmful | Alexander Franz {Alexander Franz Dblpiexedji}
+@session Generation | 
 Planning Reference Choices for Argumentative Teas | Xiaorong Huang {Xiaorong Huang Dblphjxegge}
 Sentence Planning as Description Using Tree Adjoining Grammar | Matthew Stone {Matthew Stone Dblpfdxdaed}; Christine Doran {Christine Doran Dblpjexcj}
 An Algorithm for Generating Referential Descriptions with Flexible Interfaces | Helmut Horacek {Helmut Horacek Dblpaaxfbai}
 Applying Explanation-based Learning to Control and Speeding-up Natural Language Generation | Gunter Neumann {Günter Neumann Dblpjexcfbj}
+@session Invited Talks | 
+@invited Rational Agency as the Basis for Natural Dialogue: The ARTIMIS Technology | David Sadek {David Sadek Dblpgcxbbad}
+@invited Current and Future EU Activities in the Field of Language Technologies | Nino Varile {Giovanni B. Varile Dblpiixeeib}
+@session Morphological Disambiguation | 
 Morphological Disambiguation by Voting Constraints | Kemal Oflazer {Kemal Oflazer Dblpjfxbdee}; Gokhan Tur {Gokhan Tur Dblpcexeegj}
 Mistake-Driven Mixture of Hierarchical Tag Context Trees | Masahiko Haruno {Masahiko Haruno Dblpifxghba}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
 A Flexible POS Tagger Using an Automatically Acquired Language Model | Lluis Marquez {Lluís Màrquez Dblpgcxd}; Lluis Padro {Lluis Padro Dblpfgxfheh}
 Comparing a Linguistic and a Stochastic Tagger | Christer Samuelsson {Christer Samuelsson Dblpaexchjj}; Atro Voutilainen {Atro Voutilainen Dblpdixbibg}
+@session Spoken and Multimodal Interaction | 
 Intonational Boundaries, Speech Repairs, and Discourse Markers: Modeling Spoken Dialog | Peter A. Heeman {Peter A. Heeman Dblpbixdjag}; James F. Allen {James F. Allen Dblpaxjfallen}
 Tracking Initiative in Collaborative Dialogue Interactions | Jennifer Chu-Carroll {Jennifer Chu-Carroll Dblpgjxeejc}; Michael K. Brown {Michael K. Brown Dblpefxdafb}
 PARADISE: A Framework for Evaluating Spoken Dialogue Agents | Marilyn A. Walker {Marilyn Walker Dblpwxmarilynawalker}; Diane J. Litman {Diane Litman Dblplxdianejlitman}; Candace A. Kamm {Candace A. Kamm Dblpghxgbai}; Alicia Abella {Alicia Abella Dblpagxbdie}
 Unification-based Multimodal Integration | Michael Johnston {Michael Johnston Dblphhxcfcj}; Philip R. Cohen {Philip R. Cohen Dblpgjxbhig}; David McGee {David McGee Dblpdaxdcd}; Sharon L. Oviatt {Sharon L. Oviatt Dblpoxsharonloviatt}; James A. Pittman {James A. Pittman Dblpdhxefib}; Ira Smith {Ira Smith Dblpgdxbcfg}
-A DP-based Search Using Monotone Alignments in Statistical Translation | Christoph Tillmann {Christoph Tillmann Dblpbexcda}; Stephan Vogel {Stephan Vogel Dblpbbxeaib}; Hermann Ney {Hermann Ney Dblpnxhermannney}; Alex Zubiaga {Alex Zubiaga Dblpdeexbbgd}
-An Alignment Method for Noisy Parallel Corpora based on Image Processing Techniques | Jason S. Chang {Jason S. Chang Dblpjdxgeb}; Mathis H. Chen {Mathis H. Chen Dblpihxgbh}
-A Portable Algorithm for Mapping Bitext Correspondence | I. Dan Melamed {I. Dan Melamed Dblpbgxdf}
-Efficient Generation in Primitive Optimality Theory | Jason Eisner {Jason Eisner Dblpdhxdcgd}
-A Trainable Rule-Based Algorithm for Word Segmentation | David D. Palmer {David D. Palmer Dblphexcghh}
-Compiling Regular Formalisms with Rule Features into Finite-State Automata | George Anton Kiraz {George Anton Kiraz Dblphfxcijb}
-The Complexity of Recognition of Linguistically Adequate Dependency Grammars | Peter Neuhaus {Peter Neuhaus Dblpfcxfaef}; Norbert Broker {Norbert Broker Dblpjixffjc}
-Maximal Incrementality in Linear Categorial Deduction | Mark Hepple {Mark Hepple Dblpadxbede}
-Automatic Extraction of Aspectual Information from a Monolingual Corpus | Akira Oishi {Akira Oishi Dblpaexcid}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
-A Comparison of Head Transducers and Transfer for a Limited Domain Translation Application | Hiyan Alshawi {Hiyan Alshawi Dblpcfxeeae}; Adam L. Buchsbaum {Adam L. Buchsbaum Dblpbxalbuchsbaum}; Fei Xia {Fei Xia Dblphjxbaibye}
-Decoding Algorithm in Statistical Machine Translation | Ye-Yi Wang {Ye-Yi Wang Dblpbdxbcci}; Alex Waibel {Alex Waibel Dblpaixcefg}
-A Model of Lexical Attraction and Repulsion | Doug Beeferman {Doug Beeferman Dblpfhxfgbh}; Adam Berger {Adam Berger Dblpajxddcc}; John Lafferty {John Lafferty Dblpegxgicd}
-Hierarchical Non-Emitting Markov Models | Eric Sven Ristad {Eric Sven Ristad Dblpcaxbcai}; Robert G. Thomas {Robert G. Thomas Dblpfexfccd}
-Efficient Construction of Underspecified Semantics under Massive Ambiguity | Jochen Dörre {Jochen Dorre Dblpiaxfi}
-A Theory of Parallelism and the Case of VP Ellipsis | Jerry R. Hobbs {Jerry R. Hobbs Dblpjjxfgeg}; Andrew Kehler {Andrew Kehler Dblpgbxgige}
-On Interpreting F-Structures as UDRSs | Josef van Genabith {Josef van Genabith Dblpicxdeeh}; Richard Crouch {Richard Crouch Dblpjgxchge}
-A Uniform Approach to Underspecification and Parallelism | Joachim Niehren {Joachim Niehren Dblpnxjniehren}; Manfred Pinkal {Manfred Pinkal Dblpgdxchcd}; Peter Ruhrberg {Peter Ruhrberg Dblpjhxcdbg}
-Co-Evolution of Language and of the Language Acquisition Device | Ted Briscoe {Ted Briscoe Dblpagxgccc}
-Paradigmatic Cascades: A Linguistically Sound Model of Pronunciation by Analogy | François Yvon {François Yvon Dblpafxchab}
-Memory-Based Learning: Using Similarity for Smoothing | Jakub Zavrel {Jakub Zavrel Dblpebxejfe}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}
-String Transformation Learning | Giorgio Satta {Giorgio Satta Dblpgjxggee}; John C. Henderson {John C. Henderson Dblpjfxccdf}
-Approximating Context-Free Grammars with a Finite-State Calculus | Edmund Grimley Evans {Edmund Grimley Evans Dblpadxfijf}
-Finite State Transducers Approximating Hidden Markov Models | Andre Kempe {Andre Kempe Dblphdxdcha}
-Representing Constraints with Automata | Frank Morawietz {Frank Morawietz Dblpfdxfcai}; Tom Cornell {Thomas L. Cornell Dblpfbxgdi}
-Retrieving Collocations by Co-Occurrences and Word Order Constraints | Sayori Shimohata {Sayori Shimohata Dblpcdxdcbc}; Toshiyuki Sugio {Toshiyuki Sugio Dblpjfxeich}; Junji Nagata {Junji Nagata Dblpgfxghef}
-Learning Parse and Translation Decisions from Examples with Rich Context | Ulf Hermjakob {Ulf Hermjakob Dblpiaxfdbh}; Raymond J. Mooney {Raymond Mooney Dblpmxraymondjmooney}
-A Word-to-Word Model of Translational Equivalence | I. Dan Melamed {I. Dan Melamed Dblpbgxdf}
+@session Student Session 1 | 
 A Structured Language Model | Ciprian Chelba {Ciprian Chelba Dblpcbxcfac}
 Incorporating Context Information for the Extraction of Terms | Katerina T. Frantzi {Katerina T. Frantzi Dblpbjxcicb}
 Knowledge Acquisition from Texts: Using an Automatic Clustering Method Based on Noun-Modifier Relationship | Houssem Assadi {Houssem Assadi Dblpgfxbia}
 Choosing the Word Most Typical in Context Using a Lexical Co-occurrence Network | Philip Edmonds {Philip Edmonds Dblpexphilipedmonds}
 Improving Translation through Contextual Information | Maite Taboada {Maite Taboada Dblphixffe}
+@session Statistical Machine Translation | 
+A DP-based Search Using Monotone Alignments in Statistical Translation | Christoph Tillmann {Christoph Tillmann Dblpbexcda}; Stephan Vogel {Stephan Vogel Dblpbbxeaib}; Hermann Ney {Hermann Ney Dblpnxhermannney}; Alex Zubiaga {Alex Zubiaga Dblpdeexbbgd}
+An Alignment Method for Noisy Parallel Corpora based on Image Processing Techniques | Jason S. Chang {Jason S. Chang Dblpjdxgeb}; Mathis H. Chen {Mathis H. Chen Dblpihxgbh}
+A Portable Algorithm for Mapping Bitext Correspondence | I. Dan Melamed {I. Dan Melamed Dblpbgxdf}
+@session Finite State Technologies | 
+Efficient Generation in Primitive Optimality Theory | Jason Eisner {Jason Eisner Dblpdhxdcgd}
+A Trainable Rule-Based Algorithm for Word Segmentation | David D. Palmer {David D. Palmer Dblphexcghh}
+Compiling Regular Formalisms with Rule Features into Finite-State Automata | George Anton Kiraz {George Anton Kiraz Dblphfxcijb}
+@session Student Session 2 | 
 Generative Power of CCGs with Generalized Type-Raised Categories | Nobo Komagata {Nobo Komagata Dblpajxdji}
 Representing Paraphrases Using Synchronous TAGs | Mark Dras {Mark Dras Dblpdxmarkdras}
 Contrastive accent in a data-to-speech system | Mariet Theune {Mariet Theune Dblpabxegdf}
 Towards resolution of bridging descriptions | Renata Vieira {Renata Vieira Dblpafxegf}; Simone Teufel {Simone Teufel Dblpgbxgece}
 Compositional Semantics of German Prefix Verbs | Maria Wolters {Maria Wolters Dblpbgxjfeg}
+@session Syntax and Morphology | 
+The Complexity of Recognition of Linguistically Adequate Dependency Grammars | Peter Neuhaus {Peter Neuhaus Dblpfcxfaef}; Norbert Broker {Norbert Broker Dblpjixffjc}
+Maximal Incrementality in Linear Categorial Deduction | Mark Hepple {Mark Hepple Dblpadxbede}
+Automatic Extraction of Aspectual Information from a Monolingual Corpus | Akira Oishi {Akira Oishi Dblpaexcid}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+@session Machine Translation and Language Modeling | 
+A Comparison of Head Transducers and Transfer for a Limited Domain Translation Application | Hiyan Alshawi {Hiyan Alshawi Dblpcfxeeae}; Adam L. Buchsbaum {Adam L. Buchsbaum Dblpbxalbuchsbaum}; Fei Xia {Fei Xia Dblphjxbaibye}
+Decoding Algorithm in Statistical Machine Translation | Ye-Yi Wang {Ye-Yi Wang Dblpbdxbcci}; Alex Waibel {Alex Waibel Dblpaixcefg}
+A Model of Lexical Attraction and Repulsion | Doug Beeferman {Doug Beeferman Dblpfhxfgbh}; Adam Berger {Adam Berger Dblpajxddcc}; John Lafferty {John Lafferty Dblpegxgicd}
+Hierarchical Non-Emitting Markov Models | Eric Sven Ristad {Eric Sven Ristad Dblpcaxbcai}; Robert G. Thomas {Robert G. Thomas Dblpfexfccd}
+@session Underspecification and Parallelism | 
+Efficient Construction of Underspecified Semantics under Massive Ambiguity | Jochen Dörre {Jochen Dorre Dblpiaxfi}
+A Theory of Parallelism and the Case of VP Ellipsis | Jerry R. Hobbs {Jerry R. Hobbs Dblpjjxfgeg}; Andrew Kehler {Andrew Kehler Dblpgbxgige}
+On Interpreting F-Structures as UDRSs | Josef van Genabith {Josef van Genabith Dblpicxdeeh}; Richard Crouch {Richard Crouch Dblpjgxchge}
+A Uniform Approach to Underspecification and Parallelism | Joachim Niehren {Joachim Niehren Dblpnxjniehren}; Manfred Pinkal {Manfred Pinkal Dblpgdxchcd}; Peter Ruhrberg {Peter Ruhrberg Dblpjhxcdbg}
+@session Learning, Analogy, and Evolution | 
+Co-Evolution of Language and of the Language Acquisition Device | Ted Briscoe {Ted Briscoe Dblpagxgccc}
+Paradigmatic Cascades: A Linguistically Sound Model of Pronunciation by Analogy | François Yvon {François Yvon Dblpafxchab}
+Memory-Based Learning: Using Similarity for Smoothing | Jakub Zavrel {Jakub Zavrel Dblpebxejfe}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}
+String Transformation Learning | Giorgio Satta {Giorgio Satta Dblpgjxggee}; John C. Henderson {John C. Henderson Dblpjfxccdf}
+@session Finite State Approximation | 
+Approximating Context-Free Grammars with a Finite-State Calculus | Edmund Grimley Evans {Edmund Grimley Evans Dblpadxfijf}
+Finite State Transducers Approximating Hidden Markov Models | Andre Kempe {Andre Kempe Dblphdxdcha}
+Representing Constraints with Automata | Frank Morawietz {Frank Morawietz Dblpfdxfcai}; Tom Cornell {Thomas L. Cornell Dblpfbxgdi}
+@session Machine Translation | 
+Retrieving Collocations by Co-Occurrences and Word Order Constraints | Sayori Shimohata {Sayori Shimohata Dblpcdxdcbc}; Toshiyuki Sugio {Toshiyuki Sugio Dblpjfxeich}; Junji Nagata {Junji Nagata Dblpgfxghef}
+Learning Parse and Translation Decisions from Examples with Rich Context | Ulf Hermjakob {Ulf Hermjakob Dblpiaxfdbh}; Raymond J. Mooney {Raymond Mooney Dblpmxraymondjmooney}
+A Word-to-Word Model of Translational Equivalence | I. Dan Melamed {I. Dan Melamed Dblpbgxdf}

@@ -15,7 +15,7 @@
    "year": 1997,
    "dates": "July 7-12, 1997",
    "place": "Madrid, Spain",
-   "web": "https://aclanthology.org/volumes/W97-5/",
+   "web": "https://aclanthology.org/volumes/W97-05/",
    "programme": true,
    "host": "acl"
   }
@@ -34,11 +34,13 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:alice-carlberger-dblpgdxjdbf",
-   "name": "Alice Carlberger",
-   "aliases": [],
+   "id": "name:ann-a-copestake-dblphdxfiab",
+   "name": "Ann A. Copestake",
+   "aliases": [
+    "Ann Copestake"
+   ],
    "dblp": [
-    "63/9315"
+    "73/5801"
    ],
    "orcid": "",
    "affiliations": [],
@@ -46,11 +48,37 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:ann-copestake-dblphdxfiab",
-   "name": "Ann Copestake",
+   "id": "name:sira-e-palazuelos-cagigas-dblpgbxchei",
+   "name": "Sira E. Palazuelos-Cagigas",
+   "aliases": [
+    "Sira Palazuelos-Cagigas"
+   ],
+   "dblp": [
+    "61/2748"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stefan-langer-dblphhxeabc",
+   "name": "Stefan Langer",
    "aliases": [],
    "dblp": [
-    "73/5801"
+    "77/4012"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:alice-carlberger-dblpgdxjdbf",
+   "name": "Alice Carlberger",
+   "aliases": [],
+   "dblp": [
+    "63/9315"
    ],
    "orcid": "",
    "affiliations": [],
@@ -258,30 +286,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:sira-e-palazuelos-cagigas-dblpgbxchei",
-   "name": "Sira E. Palazuelos-Cagigas",
-   "aliases": [],
-   "dblp": [
-    "61/2748"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:stefan-langer-dblphhxeabc",
-   "name": "Stefan Langer",
-   "aliases": [],
-   "dblp": [
-    "77/4012"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:takahiro-wakao-dblpchxgifc",
    "name": "Takahiro Wakao",
    "aliases": [],
@@ -440,7 +444,7 @@
    "session": "",
    "people": [
     {
-     "id": "name:ann-copestake-dblphdxfiab",
+     "id": "name:ann-a-copestake-dblphdxfiab",
      "as_printed": "Ann Copestake"
     }
    ]
@@ -534,6 +538,40 @@
     {
      "id": "name:monique-rolbert-dblphfxfegi",
      "as_printed": "Monique Rolbert"
+    }
+   ]
+  },
+  {
+   "id": "commaids1997:010",
+   "edition": 1,
+   "year": 1997,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "commaids1997:011",
+   "edition": 1,
+   "year": 1997,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:ann-a-copestake-dblphdxfiab",
+     "as_printed": "Ann A. Copestake",
+     "role": "organizer"
+    },
+    {
+     "id": "name:stefan-langer-dblphhxeabc",
+     "as_printed": "Stefan Langer",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sira-e-palazuelos-cagigas-dblpgbxchei",
+     "as_printed": "Sira Palazuelos-Cagigas",
+     "role": "organizer"
     }
    ]
   }

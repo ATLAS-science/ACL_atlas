@@ -1,5 +1,5 @@
 edition,year,kind,title,people,session,track,programme
-1,2001,paper,Human Language Technologies for Knowledge Management,Mark Maybury,,,hltkm2001.txt
+1,2001,paper,Human Language Technologies for Knowledge Management,Mark T. Maybury,,,hltkm2001.txt
 1,2001,paper,"Using HLT for Acquiring, Retrieving and Publishing Knowledge in AKT",Kalina Bontcheva; Christopher Brewster; Fabio Ciravegna; Hamish Cunningham; Louise Guthrie; Robert Gaizauskas; Yorick Wilks,,,hltkm2001.txt
 1,2001,paper,Identification of Relevant Terms to Support the Construction of Domain Ontologies,Paola Velardi; Michele Missikoff; Roberto Basili,,,hltkm2001.txt
 1,2001,paper,"Semi-Automatic Practical Ontology Construction by Using a Thesaurus, Computational Dictionaries, and Large Corpora",Sin-Jae Kang; Jong-Hyeok Lee,,,hltkm2001.txt
@@ -18,3 +18,5 @@ edition,year,kind,title,people,session,track,programme
 1,2001,invited,Knowledge Portals (invited talk),Steffen Staab,Talks and panels,,hltkm2001.txt
 1,2001,invited,Crosslingual Language Technologies for Knowledge Creation and Knowledge Sharing (invited talk),Hans Uszkoreit,Talks and panels,,hltkm2001.txt
 1,2001,invited,Invited Speaker - Supporting Organisational Learning through the Enrichment of Documents,J. B. Domingue,Talks and panels,,hltkm2001.txt
+1,2001,session,Organizers,,,,hltkm2001.txt
+1,2001,talk,Organizing committee,Mark T. Maybury (organizer); Niels Ole Bernsen (organizer); Steven Krauwer (organizer),Organizers,,hltkm2001.txt

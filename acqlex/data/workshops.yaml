@@ -10,4 +10,4 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 1993, dates: "June 22-26, 1993", place: "Columbus, OH, USA", web: "https://aclanthology.org/volumes/W93-1/", program: "acqlex1993.txt", checked: true, host: acl}
+- {n: 1, year: 1993, dates: "June 22-26, 1993", place: "Columbus, OH, USA", web: "https://aclanthology.org/volumes/W93-01/", program: "acqlex1993.txt", checked: true, host: acl}

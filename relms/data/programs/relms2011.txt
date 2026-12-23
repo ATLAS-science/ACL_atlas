@@ -1,5 +1,5 @@
 # RELMS 2011, held with ACL 2011
-# source: https://aclanthology.org/volumes/W11-9/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W11-09/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 Going Beyond Shallow Semantics | Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}
 Customizing an Information Extraction System to a New Domain | Mihai Surdeanu {Mihai Surdeanu Dblpbixdehj}; David McClosky {David McClosky Dblpebxbai}; Mason Smith {Mason Smith Dblpccdxcdac}; Andrey Gusev {Andrey Gusev Dblpbifxjgfd}; Christopher Manning {Christopher Manning Dblpmxchristopherdmanning}

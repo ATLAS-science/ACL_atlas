@@ -1,7 +1,6 @@
 # Open-Domain QA 2001, held with ACL 2001
 # source: https://aclanthology.org/volumes/W01-12/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Looking Under the Hood: Tools for Diagnosing Your Question Answering Engine | Eric Breck {Eric Breck Dblpbgxcedf}; Marc Light {Marc Light Dblpaixfjbc}; Gideon Mann {Gideon Mann Dblpmxgideonsmann}; Ellen Riloff {Ellen Riloff Dblprxeriloff}; Brianne Brown {Brianne Brown Dblpjgxdga}; Pranav Anand {Pranav Anand Dblpidxgeic}
 MAYA: A Fast Question-answering System Based on a Predictive Answer Indexer | Harksoo Kim {Harksoo Kim Dblphfxchje}; Kyungsun Kim {Kyungsun Kim Dblpijxgjfd}; Gary Geunbae Lee {Gary Geunbae Lee Dblplxgglee}; Jungyun Seo {Jungyun Seo Dblphaxejfi}
 Parsing and Question Classification for Question Answering | Ulf Hermjakob {Ulf Hermjakob Dblpiaxfdbh}
@@ -10,3 +9,5 @@ Towards Ontological Question Answering | Remi Zajac {Remi Zajac Dblpeexefbc}
 Answer Mining from On-Line Documents | Marius Pasca {Marius Pasca Dblpdbxdbgi}; Sanda Harabagiu {Sanda Harabagiu Dblpfbxdief}
 Terminological Variants for Document Selection and Question/Answer Matching | Olivier Ferret {Olivier Ferret Dblphjxggbc}; Brigitte Grau {Brigitte Grau Dblpbaxdcdh}; Martine Hurault-Plantet {Martine Hurault-Plantet Dblpiexbjji}; Gabriel Illouz {Gabriel Illouz Dblphhxeaca}; Christian Jacquemin {Christian Jacquemin Dblphdxdgii}
 Question Answering Using Encyclopedic Knowledge Generated from the Web | Atsushi Fujii {Atsushi Fujii Dblpbexcbej}; Tetsuya Ishikawa {Tetsuya Ishikawa Dblpeexhca}
+@session Organizers |
+@talk Organizing committee | Yael Ravin {Yael Ravin Dblpigxcifd} [organizer]; John M. Prager {John M. Prager Dblpicxegfj} [organizer]; Sanda M. Harabagiu {Sanda Harabagiu Dblpfbxdief} [organizer]

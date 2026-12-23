@@ -4,3 +4,5 @@ edition,year,kind,title,people,session,track,programme
 1,1998,paper,Speech Annotation by Multi-sensory Recording,Robert Luk,,,autotrans1998.txt
 1,1998,paper,"Grapheme-to-phoneme transcription rules for Spanish, with application to automatic speech recognition and synthesis",Patrizia Bonaventura; Fabio Giuliani; Juan Maria Garrido; Isabel Ortin,,,autotrans1998.txt
 1,1998,paper,The value of minimal prosodic information in spoken language corpora,Caroline Lyon; Jill Hewitt,,,autotrans1998.txt
+1,1998,session,Organizers,,,,autotrans1998.txt
+1,1998,talk,Organizing committee,Sabine Bergler (organizer),Organizers,,autotrans1998.txt

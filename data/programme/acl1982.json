@@ -1,0 +1,157 @@
+{
+ "year": 1982,
+ "source": "https://aclanthology.org/P82-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Panel: Natural-Language Access to Databases - Theoretical/Technical Issues",
+   "chairs": [
+    "Robert C. Moore {Robert C. Moore Dblpdbxjhj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Natural-Language Access to Databases–Theoretical/Technical Issues",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transportable Natural-Language Interfaces: Problems and Techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Theoretical/Technical Issues in Natural Language Access to Databases",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "English Words and Data Bases: How to Bridge the Gap",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Problems With Domain-Independent Natural Language Database Access Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Issues in Natural Language Access to Databases From a Logic Programming Perspective",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Solutions to Issues Depend on the Knowledge Representation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Natural Language Database Updates",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel: Reflections on 20 Years of the ACL",
+   "chairs": [
+    "Donald E. Walker {Donald E. Walker Dblpccxgaeg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reflections on 20 Years of the ACL: An Introduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Our Double Anniversary",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "2002: Another Score",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "My Term",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Society in Transition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Themes From 1972",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Twenty Years of Reflections",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ACL in 1977",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reflections on Twenty Years of the ACL",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Present",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel: Building Non-Normative Systems - The Search for Robustness",
+   "chairs": [
+    "Mitchell P. Marcus {Mitch Marcus Dblpijxciab}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Building Non-Normative Systems - The Search for Robustness: An Overview",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design Dimensions for Non-Normative Understanding Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scruffy Text Understanding: Design and Implementation of ‘Tolerant’ Understanders",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Linguistic Character of Non-Standard Input",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ill-Formed and Non-Standard Language Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "“Natural Language Texts Are Not Necessarily Grammatical and Unambiguous or Even Complete.”",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpccxgaeg": "22/6046",
+  "Dblpdbxjhj": "31/979",
+  "Dblpijxciab": "89/2801"
+ }
+}

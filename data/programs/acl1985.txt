@@ -1,7 +1,8 @@
 # ACL 1985
 # source: https://aclanthology.org/events/acl-1985/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
 # the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://aclanthology.org/P85-1000.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 1 papers of the proceedings placed in their sessions, 5 talks only in the programme, 39 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 Semantics of Temporal Queries and Temporal Data | Carole D. Hafner {Carole D. Hafner Dblphxcaroledhafner}
 Temporal Inferences in Medical Texts | Klaus K. Obermeier {Klaus K. Obermeier Dblpjaxddge}
 Tense, Aspect and the Cognitive Representation of Time | Kenneth Man-kam Yip {Kenneth Man-kam Yip Dblphexbjje}
@@ -39,6 +40,13 @@ Using an On-Line Dictionary to Find Rhyming Words and Pronunciations for Unknown
 Towards a Self-Extending Lexicon | Uri Zernik {Uri Zernik Dblpjdxbbef}; Michael G. Dyer {Michael G. Dyer Dblpdxmgdyer}
 Grammatical Analysis by Computer of the Lancaster-Oslo/Bergen (LOB) Corpus of British English Texts | Andrew David Beale {Andrew David Beale Dblpccxeghb}
 Extracting Semantic Hierarchies From a Large On-Line Dictionary | Martin S. Chodorow {Martin Chodorow Dblpeexjgc}; Roy J. Byrd {Roy J. Byrd Dblpecxegga}; George E. Heidorn {George E. Heidorn Dblpcjxgaha}
-Dictionaries of the Mind | George A. Miller {George A. Miller Dblpbixdfdd}
 The Use of Syntactic Clues in Discourse Processing | Nan Decker {Nan Decker Dblpgaxdbda}
 Grammar Viewed as a Functioning Part of a Cognitive System | Helen M. Gigley {Helen M. Gigley Dblphcxcba}
+@session Invited Papers | 
+@invited A Survey of Natural Language Research at Japan's Institute for New Generation Computing Technology | Fernando Pereira {Fernando Pereira Dblppxfernandocnpereira}
+@invited Knowledge and Language: A New Frontier | William Woods {William Woods Dblpccjxfbfg}
+@invited The Structures of Discourse Structure | Barbara Grosz {Barbara J. Grosz Dblpgxbarbarajgrosz}
+@invited Questions and Responses | Bonnie Webber {Bonnie Webber Dblpjfxehdd}
+@invited Dictionaries of the Mind | George A. Miller {George A. Miller Dblpbixdfdd}
+@session Presidential Address | 
+@talk Presidential Address | Madeleine Bates {Madeleine Bates Dblpidxegef}

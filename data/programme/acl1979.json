@@ -1,0 +1,186 @@
+{
+ "year": 1979,
+ "source": "https://aclanthology.org/P79-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Language Structure and Parsing",
+   "chairs": [
+    "Martin Kay {Martin Kay Dblpccxeead}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Syntactic Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards a Self-Extending Parser",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Word Expert Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Schank/Riesbeck vs. Norman/Rumelhart: What’s the Difference?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward a Computational Theory of Speech Perception",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ungrammaticality and Extra-Grammaticality in Natural Language Understanding Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generalized Augmented Transitiom Network Grammars for Generation From Semantic Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Knowledge Organization and Application",
+   "chairs": [
+    "Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Knowledge Organization and Application: Brief Comments on Papers in the Session",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Taxonomy, Descriptions, and Individuals in Natural Language Understanding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semantics of Conceptual Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Automatic Transformation of Class Membership Criteria",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Snapshot of KDS: A Knowledge Delivery System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Use of Object-Specific Knowledge In Natural Language Processing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reading With a Purpose",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dialogue",
+   "chairs": [
+    "Jane Robinson {Jane Robinson Dblpcdbxdbgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Discourse: Codes and Clues in Contexts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Paraphrasing Using Given and New Information in a Question-Answer System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Where Questions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Role Of Focussing in Interpretation of Pronouns",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Structure and Process of Talking About Doing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design for Dialogue Comprehension",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Plans, Inference, and Indirect Speech Acts",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [
+    "David G. Hays {David G. Hays Dblpggxdeai}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EUFID: A Friendly and Flexible Front-End for Data Management Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Application of Automated Language Understanding Techniques to the Generation of Data Base Elements",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Response Generation in Question - Answering Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Natural Language Input to a Computer-Based Glaucoma Consultation System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prospects for Computer-Assisted Dialect Adaption",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Powerful ideas in computational linquistics - Implications for problem solving, and education",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpccxeead": "22/4403",
+  "Dblpcdbxdbgd": "231/3163",
+  "Dblpggxdeai": "66/3408",
+  "Dblpjxaravindkjoshi": "j/AravindKJoshi"
+ }
+}

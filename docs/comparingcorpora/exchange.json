@@ -15,12 +15,24 @@
    "year": 2000,
    "dates": "October 1-8, 2000",
    "place": "Hong Kong",
-   "web": "https://aclanthology.org/volumes/W00-9/",
+   "web": "https://aclanthology.org/volumes/W00-09/",
    "programme": true,
    "host": "acl"
   }
  ],
  "people": [
+  {
+   "id": "name:tony-berber-sardinha-dblpbgxccca",
+   "name": "Tony Berber Sardinha",
+   "aliases": [],
+   "dblp": [
+    "16/2220"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
   {
    "id": "name:arnaud-gaudinat-dblpjexgbgi",
    "name": "Arnaud Gaudinat",
@@ -248,16 +260,16 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:tony-berber-sardinha-dblpbgxccca",
-   "name": "Tony Berber Sardinha",
+   "id": "name:adam-kilgarriff-dblpagxfddi",
+   "name": "Adam Kilgarriff",
    "aliases": [],
    "dblp": [
-    "16/2220"
+    "06/5338"
    ],
    "orcid": "",
    "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -398,6 +410,35 @@
     {
      "id": "name:george-carayannis-dblpihxhacj",
      "as_printed": "George Carayannis"
+    }
+   ]
+  },
+  {
+   "id": "comparingcorpora2000:006",
+   "edition": 1,
+   "year": 2000,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "comparingcorpora2000:007",
+   "edition": 1,
+   "year": 2000,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:adam-kilgarriff-dblpagxfddi",
+     "as_printed": "Adam Kilgarriff",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tony-berber-sardinha-dblpbgxccca",
+     "as_printed": "Tony Berber Sardinha",
+     "role": "organizer"
     }
    ]
   }

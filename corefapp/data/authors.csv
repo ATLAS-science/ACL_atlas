@@ -2,9 +2,9 @@ person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,jou
 name:hitoshi-isahara-dblpaixdgcd,Hitoshi Isahara,,2,0,0,0,0,0,0,1999,1999,1999,2,4,high,one spelling of the name
 name:makoto-nagao-dblpefxcbhc,Makoto Nagao,,2,0,0,0,0,0,0,1999,1999,1999,2,4,high,one spelling of the name
 name:masaki-murata-dblpijxcbff,Masaki Murata,,2,0,0,0,0,0,0,1999,1999,1999,2,4,high,one spelling of the name
-name:amit-bagga-dblpcdxdfbi,Amit Bagga,,1,0,0,0,0,0,0,1999,1999,1999,1,6,high,one spelling of the name
+name:amit-bagga-dblpcdxdfbi,Amit Bagga,,1,0,0,0,0,1,0,1999,1999,1999,1,6,high,one spelling of the name
+name:breck-baldwin-dblpiexdcif,Breck Baldwin,,1,0,0,0,0,1,0,1999,1999,1999,1,6,high,one spelling of the name
 name:antonio-ferrandez-dblprxantonioferrandezrodriguez,Antonio Ferrandez,,1,0,0,0,0,0,0,1999,1999,1999,2,2,high,one spelling of the name
-name:breck-baldwin-dblpiexdcif,Breck Baldwin,,1,0,0,0,0,0,0,1999,1999,1999,1,6,high,one spelling of the name
 name:eiichiro-sumita-dblpjfxfegf,Eiichiro Sumita,,1,0,0,0,0,0,0,1999,1999,1999,2,3,high,one spelling of the name
 name:fernando-cruz-dblpccgxjgbe,Fernando Cruz,,1,0,0,0,0,0,0,1999,1999,1999,3,0,high,one spelling of the name
 name:francisco-l-ferreras-dblpcaxdeec,Francisco L. Ferreras,,1,0,0,0,0,0,0,1999,1999,1999,3,0,high,one spelling of the name
@@ -29,3 +29,4 @@ name:thomas-s-morton-dblpeaxbfhd,Thomas S. Morton,,1,0,0,0,0,0,0,1999,1999,1999,
 name:yael-ravin-dblpigxcifd,Yael Ravin,,1,0,0,0,0,0,0,1999,1999,1999,1,9,high,one spelling of the name
 name:yasunori-yonamine-dblpccdxcfch,Yasunori Yonamine,,1,0,0,0,0,0,0,1999,1999,1999,3,1,high,one spelling of the name
 name:zunaid-kazi-dblphixebje,Zunaid Kazi,,1,0,0,0,0,0,0,1999,1999,1999,1,9,high,one spelling of the name
+name:sara-shelton,Sara Shelton,,0,0,0,0,0,1,0,1999,1999,1999,0,-1,medium,"speaker or session chair only, known by name"

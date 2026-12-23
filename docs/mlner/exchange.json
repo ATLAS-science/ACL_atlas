@@ -332,6 +332,64 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hajime-wada-dblpehxfgdg",
+   "name": "Hajime Wada",
+   "aliases": [],
+   "dblp": [
+    "47/5636"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joseph-pentheroudakis-dblpghxgjbd",
+   "name": "Joseph Pentheroudakis",
+   "aliases": [],
+   "dblp": [
+    "67/6913"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kevin-humphreys-dblpbexdg",
+   "name": "Kevin Humphreys",
+   "aliases": [],
+   "dblp": [
+    "14/36"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mari-broman-olsen-dblpdexbiac",
+   "name": "Mari Broman Olsen",
+   "aliases": [],
+   "dblp": [
+    "34/1802"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:robert-stumberger",
+   "name": "Robert Stumberger",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -526,6 +584,50 @@
     {
      "id": "name:bo-xu-dblpcgxbbjeyc",
      "as_printed": "Bo Xu"
+    }
+   ]
+  },
+  {
+   "id": "mlner2003:009",
+   "edition": 1,
+   "year": 2003,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "mlner2003:010",
+   "edition": 1,
+   "year": 2003,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:kevin-humphreys-dblpbexdg",
+     "as_printed": "Kevin Humphreys",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mari-broman-olsen-dblpdexbiac",
+     "as_printed": "Mari Broman Olsen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:joseph-pentheroudakis-dblpghxgjbd",
+     "as_printed": "Joseph Pentheroudakis",
+     "role": "organizer"
+    },
+    {
+     "id": "name:robert-stumberger",
+     "as_printed": "Robert Stumberger",
+     "role": "organizer"
+    },
+    {
+     "id": "name:hajime-wada-dblpehxfgdg",
+     "as_printed": "Hajime Wada",
+     "role": "organizer"
     }
    ]
   }

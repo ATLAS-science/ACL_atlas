@@ -11,6 +11,7 @@ different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
   - {id: name:brigitte-grau-dblpbaxdcdh, dblp: "10/3237"}
+  - {id: name:david-g-novick-dblphixdeib, dblp: "78/3481"}
   - {id: name:ismail-timimi-dblpgcxheag, dblp: "62/7406"}
   - {id: name:jean-baptiste-berthelin-dblpgcxbgec, dblp: "62/1642"}
   - {id: name:judith-l-klavans-dblpkxjudithklavans, dblp: "k/JudithKlavans"}

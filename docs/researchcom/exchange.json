@@ -15,7 +15,7 @@
    "year": 1997,
    "dates": "July 7-12, 1997",
    "place": "Madrid, Spain",
-   "web": "https://aclanthology.org/volumes/W97-9/",
+   "web": "https://aclanthology.org/volumes/W97-09/",
    "programme": true,
    "host": "acl"
   }
@@ -462,6 +462,30 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:claudia-leacock-dblpadxchhb",
+   "name": "Claudia Leacock",
+   "aliases": [],
+   "dblp": [
+    "03/2771"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jill-burstein-dblpbixgbgj",
+   "name": "Jill Burstein",
+   "aliases": [],
+   "dblp": [
+    "18/6169"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -710,6 +734,35 @@
     {
      "id": "name:hanne-erdman-thomsen-dblpedxehdd",
      "as_printed": "Hanne Erdman Thomsen"
+    }
+   ]
+  },
+  {
+   "id": "researchcom1997:010",
+   "edition": 1,
+   "year": 1997,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "researchcom1997:011",
+   "edition": 1,
+   "year": 1997,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:jill-burstein-dblpbixgbgj",
+     "as_printed": "Jill Burstein",
+     "role": "organizer"
+    },
+    {
+     "id": "name:claudia-leacock-dblpadxchhb",
+     "as_printed": "Claudia Leacock",
+     "role": "organizer"
     }
    ]
   }

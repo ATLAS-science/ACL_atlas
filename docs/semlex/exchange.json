@@ -15,12 +15,24 @@
    "year": 1996,
    "dates": "June 24-27, 1996",
    "place": "Santa Cruz, CA, USA",
-   "web": "https://aclanthology.org/volumes/W96-3/",
+   "web": "https://aclanthology.org/volumes/W96-03/",
    "programme": true,
    "host": "acl"
   }
  ],
  "people": [
+  {
+   "id": "name:evelyne-viegas-dblpaaxecdd",
+   "name": "Evelyne Viegas",
+   "aliases": [],
+   "dblp": [
+    "00/4233"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
   {
    "id": "name:ann-copestake-dblphdxfiab",
    "name": "Ann Copestake",
@@ -87,18 +99,6 @@
    "aliases": [],
    "dblp": [
     "209/4554"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:evelyne-viegas-dblpaaxecdd",
-   "name": "Evelyne Viegas",
-   "aliases": [],
-   "dblp": [
-    "00/4233"
    ],
    "orcid": "",
    "affiliations": [],
@@ -464,6 +464,30 @@
     {
      "id": "name:h-cem-bozsahin-dblpddxdeje",
      "as_printed": "H. Cem Bozsahin"
+    }
+   ]
+  },
+  {
+   "id": "semlex1996:011",
+   "edition": 1,
+   "year": 1996,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "semlex1996:012",
+   "edition": 1,
+   "year": 1996,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:evelyne-viegas-dblpaaxecdd",
+     "as_printed": "Evelyne Viegas",
+     "role": "organizer"
     }
    ]
   }

@@ -1,7 +1,8 @@
 # ACL 1993
 # source: https://aclanthology.org/events/acl-1993/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
 # the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://aclanthology.org/P93-1000.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 13 papers of the proceedings placed in their sessions, 4 talks only in the programme, 34 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 Char_align: A Program for Aligning Parallel Texts at the Character Level | Kenneth Ward Church {Kenneth Church Dblpcxkennethwardchurch}
 Aligning Sentences in Bilingual Corpora Using Lexical Information | Stanley F. Chen {Stanley F. Chen Dblphdxecac}
 An Algorithm for Finding Noun Phrase Correspondences in Bilingual Corpora | Julian Kupiec {Julian Kupiec Dblpbexgjij}
@@ -26,18 +27,25 @@ A Language-Independent Anaphora Resolution System for Understanding Multilingual
 Contextual Word Similarity and Estimation From Sparse Data | Ido Dagan {Ido Dagan Dblpjfxcie}; Shaul Marcus {Shaul Marcus Dblpgfxejef}; Shaul Markovitch {Shaul Markovitch Dblpmxshaulmarkovitch}
 Towards the Automatic Identification of Adjectival Scales: Clustering Adjectives According to Meaning | Vasileios Hatzivassiloglou {Vasileios Hatzivassiloglou Dblpbfxebhf}; Kathleen R. McKeown {Kathleen McKeown Dblpmxkathleenmckeown}
 Distributional Clustering of English Words | Fernando Pereira {Fernando Pereira Dblppxfernandocnpereira}; Naftali Tishby {Naftali Tishby Dblpadxcbhg}; Lillian Lee {Lillian Lee Dblplxlillianlee}
-@invited Transfers of Meaning | Geoffrey Nunberg {Geoffrey Nunberg Dblpbjxhdg}
 A Complete and Recursive Feature Theory | Rolf Backofen {Rolf Backofen Dblpbxrolfbackofen}; Gert Smolka {Gert Smolka Dblpsxgertsmolka}
 On the Decidability of Functional Uncertainty | Rolf Backofen {Rolf Backofen Dblpbxrolfbackofen}
 A Logical Semantics for Nonmonotonic Sorts | Mark A. Young {Mark A. Young Dblpcixfhfg}; Bill Rounds {William C. Rounds Dblprxwcrounds}
 F-PATR: Functional Constraints for Unification-Based Grammars | Kent Wittenburg {Kent Wittenburg Dblpwxkentwittenburg}
-@invited Quantificational Domains and Recursive Contexts | Barbara Partee {Barbara Partee Dblpcfxdjdj}
 Tailoring Lexical Choice to the User’s Vocabulary in Multimedia Explanation Generation | Kathleen McKeown {Kathleen McKeown Dblpmxkathleenmckeown}; Jacques Robin {Jacques Robin Dblprxjacquesrobin}; Michael Tanenblatt {Michael Tanenblatt Dblphixbjfd}
 Automatic Acquisition of a Large Sub Categorization Dictionary From Corpora | Christopher D. Manning {Christopher D. Manning Dblpmxchristopherdmanning}
 An Empirical Study on Thematic Knowledge Acquisition Based on Syntactic Clues and Heuristics | Rey-Long Liu {Rey-Long Liu Dblpffxcaid}; Von-wun Soo {Von-wun Soo Dblpafxfigh}
 Part-of-Speech Induction From Scratch | Hinrich Schütze {Hinrich Schuetze Dblpsxhinrichschutze}
 Automatic Grammar Induction and Parsing Free Text: A Transformation-Based Approach | Eric Brill {Eric Brill Dblpbixdghh}
 A Competition-Based Explanation of Syntactic Attachment Preferences and Garden Path Phenomena | Suzanne Stevenson {Suzanne Stevenson Dblpjjxeaab}
+@session Invited Talks | 
+@invited Transfers of Meaning | Geoffrey Nunberg {Geoffrey Nunberg Dblpbjxhdg}
+@invited Quantificational Domains and Recursive Contexts | Barbara Partee {Barbara Partee Dblpcfxdjdj}
+@session Tutorials | 
+@talk Tutorial: Brain and Language | Helen Gigley {Helen M. Gigley Dblphcxcba}; Steve Small {Steven L. Small Dblpcaxfiff}
+@talk Tutorial: Mathematics of Language: How to Measure the Complexity of Natural Languages | Alexis Manaster Ramer {Alexis Manaster-Ramer Dblpcixdbhj}; Wlodek Zadrozny {Wlodek Zadrozny Dblpeaxdcbc}
+@talk Tutorial: Multimedia and Multimodal Parsing | Kent Wittenburg {Kent Wittenburg Dblpwxkentwittenburg}
+@talk Tutorial: Natural Language Processing and Information Retrieval | David D. Lewis {David D. Lewis Dblplxdaviddlewis}; Elizabeth D. Liddy {Elizabeth D. Liddy Dblplxelizabethdliddy}
+@session Student Sessions | 
 A Flexible Approach to Cooperative Response Generation in Information-Seeking Dialogues | Liliana Ardissono {Liliana Ardissono Dblphdxbgcb}; Alessandro Lombardo {Alessandro Lombardo Dblpeaxgfgi}; Dario Sestero {Dario Sestero Dblpbjxcehf}
 Identifying Relevant Prior Explanations | James A. Rosenblum {James A. Rosenblum Dblpdgxehjg}
 Responding to User Queries in a Collaborative Environment | Jennifer Chu {Jennifer Chu-Carroll Dblpgjxeejc}

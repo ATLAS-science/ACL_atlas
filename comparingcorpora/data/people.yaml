@@ -10,6 +10,7 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adam-kilgarriff-dblpagxfddi, dblp: "06/5338"}
   - {id: name:arnaud-gaudinat-dblpjexgbgi, dblp: "94/6168"}
   - {id: name:chikashi-nobata-dblpdgxiid, dblp: "36/883"}
   - {id: name:chris-riddoch-dblpcfxgdjj, dblp: "25/6399"}

@@ -1,0 +1,483 @@
+{
+ "year": 2002,
+ "source": "https://aclanthology.org/P02-1000.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Probabilistic Models of Relational Data",
+     "authors": [
+      "Daphne Koller {Daphne Koller Dblpkxdaphnekoller}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Better Web Search, with and without Computational Linguistics",
+     "authors": [
+      "Peter Norvig {Peter Norvig Dblpnxpeternorvig}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Computational Methods",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parameter Estimation for Probabilistic Finite-State Transducers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sequential Conditional Generalized Iterative Scaling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Generation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generation as Dependency Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Machine-learned contexts for linguistic operations in German sentence realization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Question Answering",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance Issues and Error Analysis in an Open-Domain Question Answering System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning surface text patterns for a Question Answering System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Syntactic and Semantic Theory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "OT Syntax – Decidability of Generation-based Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Phonological Comprehension and the Compilation of Optimality Theory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generalized Encoding of Description Spaces and its Application to Typed Feature Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ellipsis Resolution with Underspecified Scope",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Coreference Resolution and Generation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Resolving Pronominal Reference to Abstract Entities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pronominalization in Generated Discourse and Dialogue",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generating Minimal Definite Descriptions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Machine Learning Approaches to Coreference Resolution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Specialized Parsing and Grammar Induction",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parsing non-recursive CFGs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active Learning for Statistical Natural Language Parsing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Generative Constituent-Context Model for Improved Grammar Induction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Simple Pattern-matching Algorithm for Recovering Empty Nodes and their Antecedents",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pronunciation Modeling for Improved Spelling Correction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Measuring Text Reuse",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semi-Supervised Maximum Entropy Based Approach to Acronym and Abbreviation Normalization in Medical Texts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GATE: an Architecture for Development of Robust HLT applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Language Modeling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving Language Model Size Reduction using Better Pruning Criteria",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring Asymmetric Clustering for Statistical Language Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Study on Richer Syntactic Dependencies for Structured Language Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Entropy Rate Constancy in Text",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Verb Meaning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Multilingual Paradigm for Automatic Verb Classification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verb Paraphrase based on Case Frame Alignment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inducing German Semantic Verb Classes from Purely Syntactic Subcategorisation Information",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Relations and Meaning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scaling Context Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Necessity of Parsing for Predicate Argument Recognition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Descent of Hierarchy, and Selection in Relational Semantics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Unsupervised Method for Word Sense Tagging using Parallel Corpora",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Beyond Standard CFG Parsing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "New Ranking Algorithms for Parsing and Tagging: Kernels over Discrete Structures, and the Voted Perceptron",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parsing the Wall Street Journal using a Lexical-Functional Grammar and Discriminative Estimation Techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic programming for parsing and estimation of stochastic unification-based grammars",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Markov Parsing: Lattice Rescoring with a Statistical Parser",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation and Evaluation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Discriminative Training and Maximum Entropy Models for Statistical Machine Translation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Decoder for Syntax-based Statistical MT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bleu: a Method for Automatic Evaluation of Machine Translation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Combinatory Categorial Grammar",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Coupling CCG and Hybrid Logic Dependency Semantics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Building Deep Dependency Structures using a Wide-Coverage CCG Parser",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generative Models for Statistical Parsing with Combinatory Categorial Grammar",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Bootstrapping",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Word Translation Disambiguation Using Bilingual Bootstrapping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Applying Co-Training to Reference Resolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bootstrapping",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Discourse and Dialogue",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Unsupervised Approach to Recognizing Discourse Relations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MATCH: An Architecture for Multimodal Dialogue Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What’s the Trouble: Automatically Identifying Problematic Dialogues in DARPA Communicator Dialogue Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Machine Translation Building Blocks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evaluating Translational Correspondence using Annotation Projection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Translating Named Entities Using Monolingual and Bilingual Resources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Similarity Scoring to Improve the Bilingual Dictionary for Sub-sentential Alignment",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Using the Web",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Thumbs Up or Thumbs Down? Semantic Orientation Applied to Unsupervised Classification of Reviews",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Is It the Right Answer? Exploiting Web Redundancy for Answer Validation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Shallow (and Deep) Parsing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Shallow Parsing on the Basis of Words Only: A Case Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Integrated Archictecture for Shallow and Deep Processing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Compression and Summarization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Noisy-Channel Model for Document Compression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From Single to Multi-document Summarization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supervised Ranking in Open-Domain Text Summarization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Named Entity Recognition",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Named Entity Recognition using an HMM-based Chunk Tagger",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Teaching a Weaker Classifier: Named Entity Recognition on Upper Case Text",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ranking Algorithms for Named Entity Extraction: Boosting and the VotedPerceptron",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Words and Below",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Revision Learning and its Application to Part-of-Speech Tagging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Empirical Study of Active Learning with Support Vector Machines forJapanese Word Segmentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memory-Based Learning of Morphology with Stochastic Transducers",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpkxdaphnekoller": "k/DaphneKoller",
+  "Dblpnxpeternorvig": "n/PeterNorvig"
+ }
+}

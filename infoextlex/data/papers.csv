@@ -12,3 +12,5 @@ edition,year,kind,title,people,session,track,programme
 1,1997,paper,An Experiment in Semantic Tagging using Hidden Markov Model Tagging,Frederique Segond; Anne Schiller; Gregory Grefenstette; Jean-Pierre Chanod,,,infoextlex1997.txt
 1,1997,paper,Using Semantic Similarity to Acquire Cooccurrence Restrictions from Corpora,Antonio Sanfilippo,,,infoextlex1997.txt
 1,1997,paper,Inferring Semantic Similarity from Distributional Evidence: an Analogy-based Approach to Word Sense Disambiguation,Stefano Federici; Simonetta Montemagni; Vito Pirrelli,,,infoextlex1997.txt
+1,1997,session,Organizers,,,,infoextlex1997.txt
+1,1997,talk,Organizing committee,Piek Vossen (organizer); Geert Adriaens (organizer); Nicoletta Calzolari (organizer); Antonio Sanfilippo (organizer); Yorick Wilks (organizer),Organizers,,infoextlex1997.txt

@@ -15,7 +15,7 @@
    "year": 1993,
    "dates": "June 22-26, 1993",
    "place": "Columbus, OH, USA",
-   "web": "https://aclanthology.org/volumes/W93-2/",
+   "web": "https://aclanthology.org/volumes/W93-02/",
    "programme": true,
    "host": "acl"
   }
@@ -27,6 +27,18 @@
    "aliases": [],
    "dblp": [
     "21/4267"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:owen-rambow-dblpffxbdda",
+   "name": "Owen Rambow",
+   "aliases": [],
+   "dblp": [
+    "55/1330"
    ],
    "orcid": "",
    "affiliations": [],
@@ -489,18 +501,6 @@
    "aliases": [],
    "dblp": [
     "51/5342"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:owen-rambow-dblpffxbdda",
-   "name": "Owen Rambow",
-   "aliases": [],
-   "dblp": [
-    "55/1330"
    ],
    "orcid": "",
    "affiliations": [],
@@ -1298,6 +1298,30 @@
     {
      "id": "name:horng-jyh-paul-wu",
      "as_printed": "Horng Jyh Paul Wu"
+    }
+   ]
+  },
+  {
+   "id": "intentdisc1993:040",
+   "edition": 1,
+   "year": 1993,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "intentdisc1993:041",
+   "edition": 1,
+   "year": 1993,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:owen-rambow-dblpffxbdda",
+     "as_printed": "Owen Rambow",
+     "role": "organizer"
     }
    ]
   }

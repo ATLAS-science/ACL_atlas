@@ -1,7 +1,6 @@
 # CVIR 1998, held with ACL 1998
-# source: https://aclanthology.org/volumes/W98-2/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W98-02/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 The Pausanian Notation: a method for representing the structure and the content of a hyperdocument | Nickolas Gouraros; Wendy Hall
 Intelligent Network News Reader with Visual User Interface | Hitoshi Isahara {Hitoshi Isahara Dblpaixdgcd}; Kiyotaka Uchimoto {Kiyotaka Uchimoto Dblpejxbggg}; Hiromi Ozaku {Hiromi Ozaku Dblpbfxccif}
 Coreference as the Foundations for Link Analysis over Free Text Databases | Breck Baldwin {Breck Baldwin Dblpiexdcif}
@@ -18,3 +17,5 @@ Multimodal Visualization of Geometrical Constructions | Valerie Bellynck {Valeri
 Navigating maps with little or no sight: An audio-tactile approach | R. Dan Jacobson
 Visualization by People without Vision | Vladimir Bulatov {Vladimir Bulatov Dblpaaxeijd}; John Gardner {John Gardner Dblpjixhcif}
 Integration of Speech and Vision in a small mobile robot | Dominique Estival {Dominique Estival Dblpdixgcai}
+@session Organizers |
+@talk Organizing committee | James Pustejovsky {James Pustejovsky Dblphfxfde} [organizer]; Mark T. Maybury {Mark Maybury Dblpbjxcec} [organizer]

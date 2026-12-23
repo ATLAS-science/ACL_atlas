@@ -15,7 +15,7 @@
    "year": 2002,
    "dates": "July 6-12, 2002",
    "place": "Philadelphia, PA, USA",
-   "web": "https://aclanthology.org/volumes/W02-8/",
+   "web": "https://aclanthology.org/volumes/W02-08/",
    "programme": true,
    "host": "acl"
   }
@@ -87,6 +87,30 @@
    "aliases": [],
    "dblp": [
     "d/WalterDaelemans"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrick-saint-dizier-dblpsxpatricksaintdizier",
+   "name": "Patrick Saint-Dizier",
+   "aliases": [],
+   "dblp": [
+    "s/PatrickSaintDizier"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rada-mihalcea-dblpmxradamihalcea",
+   "name": "Rada Mihalcea",
+   "aliases": [],
+   "dblp": [
+    "m/RadaMihalcea"
    ],
    "orcid": "",
    "affiliations": [],
@@ -322,30 +346,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:patrick-saint-dizier-dblpsxpatricksaintdizier",
-   "name": "Patrick Saint-Dizier",
-   "aliases": [],
-   "dblp": [
-    "s/PatrickSaintDizier"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:rada-mihalcea-dblpmxradamihalcea",
-   "name": "Rada Mihalcea",
-   "aliases": [],
-   "dblp": [
-    "m/RadaMihalcea"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:radu-florian-dblpjbxggd",
    "name": "Radu Florian",
    "aliases": [],
@@ -404,6 +404,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:philip-edmonds-dblpexphilipedmonds",
+   "name": "Philip Edmonds",
+   "aliases": [],
+   "dblp": [
+    "e/PhilipEdmonds"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -726,6 +738,40 @@
     {
      "id": "name:rada-mihalcea-dblpmxradamihalcea",
      "as_printed": "Rada Mihalcea"
+    }
+   ]
+  },
+  {
+   "id": "wsdfuture2002:017",
+   "edition": 1,
+   "year": 2002,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "wsdfuture2002:018",
+   "edition": 1,
+   "year": 2002,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:philip-edmonds-dblpexphilipedmonds",
+     "as_printed": "Philip Edmonds",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rada-mihalcea-dblpmxradamihalcea",
+     "as_printed": "Rada Mihalcea",
+     "role": "organizer"
+    },
+    {
+     "id": "name:patrick-saint-dizier-dblpsxpatricksaintdizier",
+     "as_printed": "Patrick Saint-Dizier",
+     "role": "organizer"
     }
    ]
   }

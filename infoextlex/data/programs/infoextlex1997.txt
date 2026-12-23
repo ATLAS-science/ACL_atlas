@@ -1,7 +1,6 @@
 # Extraction and Lexical Resources 1997, held with ACL 1997
-# source: https://aclanthology.org/volumes/W97-8/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W97-08/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Multilingual design of EuroWordNet | Piek Vossen {Piek Vossen Dblpvxpietvossen}; Pedro Diez-Orzas; Wim Peters {Wim Peters Dblpiexbgd}
 GermaNet - a Lexical-Semantic Net for German | Birgit Hamp; Helmut Feldweg {Helmut Feldweg Dblpeixgcjh}
 Extending a thesaurus by classifying words | Takenobu Tokunaga {Takenobu Tokunaga Dblpdfxegbe}; Atsushi Fujii {Atsushi Fujii Dblpbexcbej}; Naoyuki Sakurai {Naoyuki Sakurai Dblpcgxjdbg}; Hozumi Tanaka {Hozumi Tanaka Dblpgixhaah}
@@ -15,3 +14,5 @@ Subject and Object Dependency Extraction Using Finite-State Transducers | Salah 
 An Experiment in Semantic Tagging using Hidden Markov Model Tagging | Frederique Segond {Frederique Segond Dblpcexehjc}; Anne Schiller {Anne Schiller Dblpadxeeeg}; Gregory Grefenstette {Gregory Grefenstette Dblpegxjgi}; Jean-Pierre Chanod {Jean-Pierre Chanod Dblpfaxgjj}
 Using Semantic Similarity to Acquire Cooccurrence Restrictions from Corpora | Antonio Sanfilippo {Antonio Sanfilippo Dblpiexfaba}
 Inferring Semantic Similarity from Distributional Evidence: an Analogy-based Approach to Word Sense Disambiguation | Stefano Federici {Stefano Federici Dblpgexgfjg}; Simonetta Montemagni {Simonetta Montemagni Dblpifxbbhg}; Vito Pirrelli {Vito Pirrelli Dblpccxjcj}
+@session Organizers |
+@talk Organizing committee | Piek Vossen {Piek Vossen Dblpvxpietvossen} [organizer]; Geert Adriaens {Geert Adriaens Dblpdfxbegd} [organizer]; Nicoletta Calzolari {Nicoletta Calzolari Dblpjcxchfj} [organizer]; Antonio Sanfilippo {Antonio Sanfilippo Dblpiexfaba} [organizer]; Yorick Wilks {Yorick Wilks Dblpwxyorickwilks} [organizer]

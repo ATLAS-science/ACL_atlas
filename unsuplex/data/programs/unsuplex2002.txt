@@ -1,5 +1,5 @@
 # Unsupervised Lexical Acquisition 2002, held with ACL 2002
-# source: https://aclanthology.org/volumes/W02-9/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W02-09/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # GAP: the ACL Anthology does not name the organizers.
 Identification of Probable Real Words: An Entropy-based Approach | Youngja Park {Youngja Park Dblpgfxgeaa}

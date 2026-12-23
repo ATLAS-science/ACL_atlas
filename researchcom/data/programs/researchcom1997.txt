@@ -1,7 +1,6 @@
 # From Research to Applications 1997, held with ACL 1997
-# source: https://aclanthology.org/volumes/W97-9/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W97-09/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Reuse of a Proper Noun Recognition System in Commercial and Operational NLP Applications | Chinatsu Aone {Chinatsu Aone Dblphgxfjff}; John Maloney {John Maloney Dblpbhxgida}
 Developing a new grammar checker for English as a second language | Cornelia Tschichold {Cornelia Tschichold Dblpbcgxcbib}; Franck Bodmer {Franck Bodmer Dblpbcgxcbig}; Etienne Cornu {Etienne Cornu Dblpggxjchi}; Francois Grosjean {Francois Grosjean Dblpbcbxfiic}; Lysiane Grosjean {Lysiane Grosjean Dblpbcgxcbfh}; Natalie Kubler {Natalie Kubler Dblpbcgxcbfe}; Nicolas Lewy {Nicolas Lewy Dblpbcgxcbdf}; Corinne Tschumi {Corinne Tschumi Dblpbcgxcbif}
 Software Re-Use and Evolution in Text Generation Applications | Karen Kukich {Karen Kukich Dblpecxfebd}; Rebecca Passonneau {Rebecca Passonneau Dblpaexgjg}; Kathleen McKeown {Kathleen McKeown Dblpmxkathleenmckeown}; Dragomir Radev {Dragomir Radev Dblprxdragomirrradev}; Vasileios Hatzivassiloglou {Vasileios Hatzivassiloglou Dblpbfxebhf}; Hongyan Jing {Hongyan Jing Dblpjhxbcaf}
@@ -12,3 +11,5 @@ A Language Identification Application Built on the Java Client / Server Platform
 Practical Experience with Grammar Sharing in Multilingual NLP | Michael Gamon {Michael Gamon Dblpgxmichaelgamon}; Carmen Lozano {Carmen Lozano Dblpdaxjacj}; Jessie Pinkham {Jessie Pinkham Dblphgxdcjg}; Tom Reutter {Tom Reutter Dblpcjixhjfh}
 NLP and Industry: Transfer and Reuse of Technologies | Leo Obrst {Leo Obrst Dblphcxbff}; Krishna Nanda Jha
 Recycling Lingware in a Multilingual MT System | Manny Rayner {Manny Rayner Dblpaaxbghf}; David Carter {David Carter Dblpefxbcgf}; Ivan Bretan {Ivan Bretan Dblpijxfgad}; Robert Eklund {Robert Eklund Dblpdfxcega}; Mats Wiren {Mats Wiren Dblpffxejb}; Steffen Leo Hansen {Steffen Leo Hansen Dblpicxdhbi}; Sabine Kirchmeier-Andersen {Sabine Kirchmeier-Andersen Dblphixfddh}; Christina Philp {Christina Philp Dblpaaxdghb}; Finn Sorensen {Finn Sorensen Dblpihxegjb}; Hanne Erdman Thomsen {Hanne Erdman Thomsen Dblpedxehdd}
+@session Organizers |
+@talk Organizing committee | Jill Burstein {Jill Burstein Dblpbixgbgj} [organizer]; Claudia Leacock {Claudia Leacock Dblpadxchhb} [organizer]

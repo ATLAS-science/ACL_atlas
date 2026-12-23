@@ -1,9 +1,9 @@
 # ACL 1986
 # source: https://aclanthology.org/events/acl-1986/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
 # the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://aclanthology.org/P86-1000.pdf (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 7 papers of the proceedings placed in their sessions, 7 talks only in the programme, 34 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 Tutorial Abstracts | Ralph Grishman {Ralph Grishman Dblpdcxdbhf}
-@invited Bringing Natural Language Processing to the Microcomputer Market: The Story of Q&A | Gary G. Hendrix {Gary G. Hendrix Dblphjxfjbd}
 Time and Tense in English | Mary P. Harper {Mary Harper Dblphxmpharper}; Eugene Charniak {Eugene Charniak Dblpcxecharniak}
 Recovering Implicit Information | Martha S. Palmer {Martha Palmer Dblppxmarthastonepalmer}; Deborah A. Dahl {Deborah A. Dahl Dblpcexfadc}; Rebecca J. Schiffman {Rebecca J. Schiffman Dblpjjxjc}; Lynette Hirschman {Lynette Hirschman Dblpgjxfieg}; Marcia Linebarger {Marcia C. Linebarger Dblphjxfggb}; John Dowding {John Dowding Dblpbixdjdj}
 Semantic Acquisition In TELI: A Transportable, User-Customized Natural Language Processor | Bruce W. Ballard {Bruce W. Ballard Dblpfixccec}; Douglas E. Stumberger {Douglas E. Stumberger Dblpbhxeheg}
@@ -27,9 +27,6 @@ The Contribution of Parsing to Prosodic Phrasing in an Experimental Text-to-Spee
 Morphological Decomposition and Stress Assignment for Speech Synthesis | Kenneth Church {Kenneth Church Dblpcxkennethwardchurch}
 A Sentence Analysis Method for a Japanese Book Reading Machine for the Blind | Yutaka Ohyama {Yutaka Ohyama Dblpifxejaj}; Toshikazu Fukushima {Toshikazu Fukushima Dblpdaxbhef}; Tomoki Shutoh {Tomoki Shutoh Dblpgexbaghc}; Masamichi Shutoh {Masamichi Shutoh Dblpgaxbaghc}
 Japanese Prosodic Phrasing and Intonation Synthesis | Mary E. Beckman {Mary E. Beckman Dblpaixhbff}; Janet B. Pierrehumbert {Janet Pierrehumbert Dblpgaxfibe}
-Questions about Connectionist Models of Natural Language | Mark Liberman {Mark Liberman Dblplxmarkliberman}
-@invited Language Learning in Massively-Parallel Networks | Terrence J. Sejnowski {Terrence J. Sejnowski Dblpcgxcbjh}
-Connectionist Models for Natural Language Processing Program | David L. Waltz {David L. Waltz Dblpwxdavidlwaltz}
 Donnellan’s Distinction and a Computational Model of Reference | Amichai Kronfeld {Amichai Kronfeld Dblpbjxdjgf}
 The detection and representation of ambiguities of intension and description | Brenda Fawcett {Brenda Fawcett Dblpfexbaghc}; Graeme Hirst {Graeme Hirst Dblphxgraemehirst}
 A Property-Sharing Constraint in Centering | Megumi Kameyama {Megumi Kameyama Dblpbgxddad}
@@ -40,6 +37,22 @@ Commonsense Metaphysics and Lexical Semantics | Jerry R. Hobbs {Jerry R. Hobbs D
 A Terminological Simplification Transformation for Natural Language Question-Answering Systems | David G. Stallard {David Stallard Dblphixebaf}
 Some Uses of Higher-Order Logic in Computational Linguistics | Dale A. Miller {Dale A. Miller Dblpmxdalemiller}; Gopalan Nadathur {Gopalan Nadathur Dblpjfxgjja}
 A Logical Semantics for Feature Structures | Robert T. Kasper {Robert T. Kasper Dblpghxdhdc}
+@session Invited Papers | 
+@invited Bringing Natural Language Processing to the Microcomputer Market: The Story of Q&A | Gary G. Hendrix {Gary G. Hendrix Dblphjxfjbd}
+@session Forum on Connectionism | Mark Y. Liberman {Mark Liberman Dblplxmarkliberman}
+Questions about Connectionist Models of Natural Language | Mark Liberman {Mark Liberman Dblplxmarkliberman}
+@invited Language Learning in Massively-Parallel Networks | Terrence J. Sejnowski {Terrence J. Sejnowski Dblpcgxcbjh}
+Connectionist Models for Natural Language Processing Program | David L. Waltz {David L. Waltz Dblpwxdavidlwaltz}
+@session Forum on Machine Translation | John S. White {John S. White Dblphgxdfff}
 What Should Machine Translation Be? | John S. White {John S. White Dblphgxdfff}
 Machine Translation will not Work | Martin Kay {Martin Kay Dblpccxeead}
 Machine Translation already does Work | Margaret King {Margaret King Dblpiixbggb}
+@session Presidential Address | 
+@talk Presidential Address | Ralph Weischedel {Ralph M. Weischedel Dblpbfxehbe}
+@session Tutorials | 
+@talk Tutorial: Introduction to Computational Linguistics | Ralph Grishman {Ralph Grishman Dblpdcxdbhf}
+@talk Tutorial: Natural Language Generation | Kathleen McKeown {Kathleen McKeown Dblpmxkathleenmckeown}
+@talk Tutorial: Structuring the Lexicon | Robert Ingria {Robert Ingria Dblpicxcjai}
+@talk Tutorial: Recent Developments in Syntactic Theory and Their Computational Import | Anthony Kroch {Anthony Kroch Dblpfjxfcic}
+@talk Tutorial: Current Approaches to Natural Language Semantics | Graeme Hirst {Graeme Hirst Dblphxgraemehirst}
+@talk Tutorial: Machine Translation | Sergei Nirenburg {Sergei Nirenburg Dblpcixfegf}

@@ -4,6 +4,8 @@ edition,year,kind,title,people,session,track,programme
 1,2001,paper,Parsing and Question Classification for Question Answering,Ulf Hermjakob,,,opendomqa2001.txt
 1,2001,paper,A Statistical Method for Short Answer Extraction,Gideon Mann,,,opendomqa2001.txt
 1,2001,paper,Towards Ontological Question Answering,Remi Zajac,,,opendomqa2001.txt
-1,2001,paper,Answer Mining from On-Line Documents,Marius Pasca; Sanda Harabagiu,,,opendomqa2001.txt
+1,2001,paper,Answer Mining from On-Line Documents,Marius Pasca; Sanda M. Harabagiu,,,opendomqa2001.txt
 1,2001,paper,Terminological Variants for Document Selection and Question/Answer Matching,Olivier Ferret; Brigitte Grau; Martine Hurault-Plantet; Gabriel Illouz; Christian Jacquemin,,,opendomqa2001.txt
 1,2001,paper,Question Answering Using Encyclopedic Knowledge Generated from the Web,Atsushi Fujii; Tetsuya Ishikawa,,,opendomqa2001.txt
+1,2001,session,Organizers,,,,opendomqa2001.txt
+1,2001,talk,Organizing committee,Yael Ravin (organizer); John M. Prager (organizer); Sanda M. Harabagiu (organizer),Organizers,,opendomqa2001.txt

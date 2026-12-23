@@ -15,7 +15,7 @@
    "year": 2001,
    "dates": "July 6-11, 2001",
    "place": "Toulouse, France",
-   "web": "https://aclanthology.org/volumes/W01-9/",
+   "web": "https://aclanthology.org/volumes/W01-09/",
    "programme": true,
    "host": "acl"
   }
@@ -222,6 +222,18 @@
    "affiliations": [],
    "confidence": "high",
    "why": "one spelling of the name"
+  },
+  {
+   "id": "name:david-g-novick-dblphixdeib",
+   "name": "David G. Novick",
+   "aliases": [],
+   "dblp": [
+    "78/3481"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
@@ -374,6 +386,30 @@
     {
      "id": "name:olivier-ferret-dblphjxggbc",
      "as_printed": "Olivier Ferret"
+    }
+   ]
+  },
+  {
+   "id": "evaldial2001:008",
+   "edition": 1,
+   "year": 2001,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "evaldial2001:009",
+   "edition": 1,
+   "year": 2001,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:david-g-novick-dblphixdeib",
+     "as_printed": "David G. Novick",
+     "role": "organizer"
     }
    ]
   }

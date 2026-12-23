@@ -1,7 +1,6 @@
 # Reference Resolution 2004, held with ACL 2004
-# source: https://aclanthology.org/volumes/W04-7/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W04-07/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 Multi-Document Person Name Resolution | Michael Fleischman {Michael Fleischman Dblpdexdfda}; Eduard Hovy {Eduard Hovy Dblpehxcefe}
 Cross Document Co-Reference Resolution Applications for People in the Legal Domain | Christopher Dozier {Christopher Dozier Dblpedxfeja}; Thomas Zielund
 Event Clustering on Streaming News Using Co-Reference Chains and Event Words | June-Jei Kuo {June-Jei Kuo Dblphgxfada}; Hsin-Hsi Chen {Hsin-Hsi Chen Dblpiexdbda}
@@ -16,3 +15,5 @@ BioAR: Anaphora Resolution for Relating Protein Names to Proteome Database Entri
 Ellipsis Resolution by Controlled Default Unification for Multi-modal and Speech Dialog Systems | Michael Streit {Michael Streit Dblphexgeh}; HansUlrich Krieger {HansUlrich Krieger Dblpicxfbed}
 An Algorithm for Resolving Individual and Abstract Anaphora in Danish Texts and Dialogues | Costanza Navarretta {Costanza Navarretta Dblpcixhaba}
 Topic Identification in Chinese Based on Centering Model | Ching-Long Yeh {Ching-Long Yeh Dblpggxcdfi}; Yi-Chun Chen
+@session Organizers |
+@talk Organizing committee | Sanda M. Harabagiu {Sanda M. Harabagiu Dblpfbxdief} [organizer]; David Farwell {David Farwell Dblpadxcgdj} [organizer]

@@ -1,7 +1,6 @@
 # Computational Nominals 1998, held with ACL 1998
-# source: https://aclanthology.org/volumes/W98-6/ (read 2026-12-23)
+# source: https://aclanthology.org/volumes/W98-06/ (read 2026-12-23)
 # source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
-# GAP: the ACL Anthology does not name the organizers.
 The representation of syntactically unexpressed complements to Nouns | Ralf Naumann {Ralf Naumann Dblpcexfgba}
 A Dynamic Temporal Logic of Events, Intervals and States for Nominalization in Natural Language | Raft Naumann
 Representation and Processing of Chinese Nominals and Compounds | Evelyne Viegas {Evelyne Viegas Dblpaaxecdd}; Wanying Jin {Wanying Jin Dblpgcxjeg}; Ron Dolan; Stephen Beale {Stephen Beale Dblpchxeijb}
@@ -16,3 +15,5 @@ Tools for locating noun phrases with finite state transducers | Jean Senellart {
 Exemplar-Based Sense Modulation | Mohsen Rais-Ghasem {Mohsen Rais-Ghasem Dblpbefxccgg}; Jean-Pierre Corriveau {Jean-Pierre Corriveau Dblpjjxbbae}
 Nominal Metonymy Processing | Boyan Onyshkevych {Boyan Onyshkevych Dblpdexgfcg}
 The Role of Cardinality in Metonymic Extensions to Nouns | Helmut Horacek {Helmut Horacek Dblpaaxfbai}
+@session Organizers |
+@talk Organizing committee | Federica Busa {Federica Busa Dblpbbgxaabc} [organizer]; Inderjeet Mani {Inderjeet Mani Dblphixbdda} [organizer]; Patrick Saint-Dizier {Patrick Saint-Dizier Dblpsxpatricksaintdizier} [organizer]
