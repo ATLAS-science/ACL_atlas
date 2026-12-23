@@ -1,0 +1,15 @@
+# NLP4Prog 2021, held with ACL 2021
+# source: https://aclanthology.org/volumes/2021.nlp4prog-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Code to Comment Translation: A Comparative Study on Model Effectiveness & Errors | Junayed Mahmud {Junayed Mahmud Dblpcegxhcfa}; Fahim Faisal {Fahim Faisal Dblpcefxheij}; Raihan Islam Arnob {Raihan Islam Arnob Dblpchbxjeie}; Antonios Anastasopoulos {Antonios Anastasopoulos Dblpbeixjehj}; Kevin Moran {Kevin Moran Dblpbfbxhefd}
+ConTest: A Unit Test Completion Benchmark featuring Context | Johannes Villmow {Johannes Villmow Dblpcccxhaja}; Jonas Depoix; Adrian Ulges {Adrian Ulges Dblpajxhaeh}
+CommitBERT: Commit Message Generation Using Pre-Trained Programming Language Model | Tae Hwan Jung {Tae Hwan Jung Dblpchgxbdic}
+Time-Efficient Code Completion Model for the R Programming Language | Artem Popov {Artem Popov Dblpcajxjhci}; Dmitrii Orekhov; Denis Litvinov {Denis Litvinov Dblpdgexfdac}; Nikolay Korolev {Nikolay Korolev Dblpcfxffjf}; Gleb Morgachev
+CoTexT: Multi-task Learning with Code-Text Transformer | Long Phan {Long Phan Dblpcjexfddj}; Hieu Tran {Hieu Tran Dblpebxbbdfg}; Daniel Le {Daniel Le Dblpcjdxgjhb}; Hieu Nguyen {Hieu Nguyen Dblpddxfbic}; James Annibal; Alec Peltekian {Alec Peltekian Dblpcjdxgjhg}; Yanfang Ye {Yanfang Ye Dblpahxefaj}
+DIRECT : A Transformer-based Model for Decompiled Identifier Renaming | Vikram Nitin {Vikram Nitin Dblpcfcxfchh}; Anthony Saieva {Anthony Saieva Dblpchjxaagh}; Baishakhi Ray {Baishakhi Ray Dblphexbjgj}; Gail Kaiser {Gail Kaiser Dblpedhxcdih}
+Shellcode_IA32: A Dataset for Automatic Shellcode Generation | Pietro Liguori {Pietro Liguori Dblpcdaxcdii}; Erfan Al-Hossami {Erfan Al-Hossami Dblpcefxiidc}; Domenico Cotroneo {Domenico Cotroneo Dblpcxdomenicocotroneo}; Roberto Natella {Roberto Natella Dblpgdxibgg}; Bojan Cukic {Bojan Cukic Dblpahxbach}; Samira Shaikh {Samira Shaikh Dblpfjxbejg}
+Reading StackOverflow Encourages Cheating: Adding Question Text Improves Extractive Code Generation | Gabriel Orlanski {Gabriel Orlanski Dblpcjexgcig}; Alex Gittens {Alex Gittens Dblpccxbadfj}
+Text-to-SQL in the Wild: A Naturally-Occurring Dataset Based on Stack Exchange Data | Moshe Hazoom {Moshe Hazoom Dblpbdcxjggc}; Vibhor Malik {Vibhor Malik Dblpcjexiejb}; Ben Bogin {Ben Bogin Dblpcacxcade}
+Bag-of-Words Baselines for Semantic Code Search | Xinyu Zhang {Xinyu Zhang Dblpfixeficybi}; Ji Xin {Ji Xin Dblpcbixhcch}; Andrew Yates {Andrew Yates Dblpejxhbaj}; Jimmy Lin {Jimmy Lin Dblpaaxhhdj}
+@session Organizers |
+@talk Organizing committee | Royi Lachmy {Royi Lachmy Dblpcjfxjcjd} [organizer]; Ziyu Yao [organizer]; Greg Durrett {Greg Durrett Dblpgjxhjgi} [organizer]; Milos Gligoric {Milos Gligoric Dblpedxgabf} [organizer]; Junyi Jessy Li {Junyi Jessy Li Dblpbeixjffd} [organizer]; Ray Mooney {Ray Mooney Dblpmxraymondjmooney} [organizer]; Graham Neubig {Graham Neubig Dblpadxibff} [organizer]; Yu Su {Yu Su Dblpdixbahayb} [organizer]; Huan Sun {Huan Sun Dblpddxcjfcyb} [organizer]; Reut Tsarfaty {Reut Tsarfaty Dblpcbxdhbg} [organizer]

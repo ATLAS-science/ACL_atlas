@@ -1,0 +1,39 @@
+# ACL 1988
+# source: https://aclanthology.org/events/acl-1988/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
+# the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Adapting an English Morphological Analyzer for French | Roy J. Byrd {Roy J. Byrd Dblpecxegga}; Evelyne Tzoukermann {Evelyne Tzoukermann Dblpfaxdebc}
+Sentence Fragments Regular Structures | Marcia C. Linebarger {Marcia C. Linebarger Dblphjxfggb}; Deborah A. Dahl {Deborah A. Dahl Dblpcexfadc}; Lynette Hirschman {Lynette Hirschman Dblpgjxfieg}; Rebecca J. Passonneau {Rebecca J. Passonneau Dblpaexgjg}
+Multi-Level Plurals and Distributivity | Remko Scha {Remko Scha Dblpfaxcfeg}; David Stallard {David Stallard Dblphixebaf}
+The Interpretation of Relational Nouns | Jos de Bruin {Jos de Bruin Dblpcaxfcif}; Remko Scha {Remko Scha Dblpfaxcfeg}
+Quantifier Scoping in the SRI Core Language Engine | Douglas B. Moran {Douglas B. Moran Dblpfdxbifc}
+A General Computational Treatment of Comparatives for Natural Language Question Answering | Bruce W. Ballard {Bruce W. Ballard Dblpfixccec}
+Parsing and Interpreting Comparatives | Manny Rayner {Manny Rayner Dblpaaxbghf}; Amelie Banks {Amelie Banks Dblphfxdggh}
+Defining the Semantics of Verbal Modifiers in the Domain of Cooking Tasks | Robin F. Karlin {Robin F. Karlin Dblpgdxfaif}
+The Interpretation of Tense and Aspect in English | Mary Dalrymple {Mary Dalrymple Dblpdxmarydalrymple}
+An Integrated Framework for Semantic and Pragmatic Interpretation | Martha E. Pollack {Martha E. Pollack Dblppxmepollack}; Fernando C.N. Pereira {Fernando Pereira Dblppxfernandocnpereira}
+A Logic for Semantic Interpretation | Eugene Charniak {Eugene Charniak Dblpcxecharniak}; Robert Goldman {Robert Goldman Dblpjdxcecd}
+Interpretation as Abduction | Jerry R. Hobbs {Jerry R. Hobbs Dblpjjxfgeg}; Mark Stickel {Mark Stickel Dblpeexdehc}; Paul Martin {Paul Martin Dblpafxgaih}; Douglas Edwards {Douglas Edwards Dblpebxggaj}
+Project April --- A Progress Report | Robin Haigh {Robin Haigh Dblpjdxdbie}; Geoffrey Sampson {Geoffrey Sampson Dblphbxbaeb}; Eric Atwell {Eric Atwell Dblpaxericatwell}
+Discourse Deixis: Reference to Discourse Segments | Bonnie Lynn Webber {Bonnie Webber Dblpjfxehdd}
+Cues and control in Expert-Client Dialogues | Steve Whittaker {Steve Whittaker Dblpebxcbefyb}; Phil Stenton {Phil Stenton Dblpggxcdbd}
+A Computational Theory of Perspective and Reference in Narrative | Janyce M. Wiebe {Janyce Wiebe Dblpbgxeaab}; William J. Rapaport {William J. Rapaport Dblphexeeea}
+Parsing Japanese Honorifics in Unification-Based Grammar | Hiroyuki Maeda {Hiroyuki Maeda Dblphfxefhc}; Susumu Kato {Susumu Kato Dblpdexihb}; Kiyoshi Kogure {Kiyoshi Kogure Dblpibxbibe}; Hitoshi Iida {Hitoshi Iida Dblpebxfegf}
+Aspects of Clause Politeness in Japanese: An Extended Inquiry Semantics Treatment | John A. Bateman {John A. Bateman Dblpdcxccde}
+Experiences With an On-Line Translating Dialogue System | Seiji Miike {Seiji Miike Dblpdexcdfi}; Koichi Hasebe {Koichi Hasebe Dblpgcxcigi}; Harold Somers {Harold L. Somers Dblpbhxbfhg}; Shin-ya Amano {Shin-ya Amano Dblpahxdbhj}
+Planning Coherent Multisentential Text | Eduard H. Hovy {Eduard Hovy Dblpehxcefe}
+A Practical Nonmonotonic Theory for Reasoning about Speech Acts | Douglas Appelt {Douglas E. Appelt Dblphbxdghc}; Kurt Konolige {Kurt Konolige Dblpkxkurtkonolige}
+Two Types of Planning in Language Generation | Eduard H. Hovy {Eduard Hovy Dblpehxcefe}
+Assigning Intonational Features in Synthesized Spoken Directions | James Raymond Davis {James Raymond Davis Dblpahxffag}; Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg}
+Atomization in Grammar Sharing | Megumi Kameyama {Megumi Kameyama Dblpbgxddad}
+Syntactic Approaches to Automatic Book Indexing | Gerard Salton {G Salton Dblpsxgerardsalton}
+Lexicon and grammar in probabilistic tagging of written English | Andrew David Beale {Andrew David Beale Dblpccxeghb}
+Parsing vs. Text Processing in the Analysis of Dictionary Definitions | Thomas Ahlswede {Thomas Ahlswede Dblpbexbcg}; Martha Evens {Martha Evens Dblpexmarthawevens}
+Polynomial Learnability and Locality of Formal Grammars | Naoki Abe {Naoki Abe Dblpiixgeif}
+Conditional Descriptions in Functional Unification Grammar | Robert T. Kasper {Robert T. Kasper Dblpghxdhdc}
+Deductive Parsing With Multiple Levels of Representation | Mark Johnson {Mark Johnson Dblphfxggdcyb}
+Graph-structured Stack and Natural Language Parsing | Masaru Tomita {Masaru Tomita Dblptxmasarutomita}
+An Earley-Type Parsing Algorithm for Tree Adjoining Grammars | Yves Schabes {Yves Schabes Dblpcexbfd}; Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}
+A Definite Clause Version of Categorial Grammar | Remo Pareschi {Remo Pareschi Dblpdhxeaij}
+Combinatory Categorial Grammars: Generative Power and Relationship to Linear Context-Free Rewriting Systems | David J. Weir {David Weir Dblpaexdicc}; Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}
+Unification of Disjunctive Feature Descriptions | Andreas Eisele {Andreas Eisele Dblpbexcdeeyb}; Jochen Dorre {Jochen Dorre Dblpiaxfi}

@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alfredo-maldonado-guerra-dblpbdfxdcgb, dblp: "135/3261"}
+  - {id: name:anders-johannsen-dblpjexidea, dblp: "94/8340"}
+  - {id: name:anders-sogaard-dblpdaxchfg, dblp: "30/2756"}
+  - {id: name:anselmo-penas-dblpihxccih, dblp: "87/2287"}
+  - {id: name:chris-biemann-dblpcaxgbaa, dblp: "20/6100"}
+  - {id: name:christian-rishoj-dblpjfxidea, dblp: "95/8340"}
+  - {id: name:diana-mccarthy-dblpejxbbce, dblp: "49/1124"}
+  - {id: name:eugenie-giesbrecht-dblpdbxhcgd, dblp: "31/7263"}
+  - {id: name:eva-maria-vecchi-dblpbbhxeajc, dblp: "117/4092"}
+  - {id: name:fabio-massimo-zanzotto-dblpdcxhjh, dblp: "32/797"}
+  - {id: name:guillermo-garrido-dblpfjxiace, dblp: "59/8024"}
+  - {id: name:hector-martinez-dblpbcgxifga, dblp: "126/8560"}
+  - {id: name:lorenzo-dell-arciprete-dblpcbxibhi, dblp: "21/8178"}
+  - {id: name:marco-baroni-dblpibxdiii, dblp: "81/3888"}
+  - {id: name:martin-emms-dblpihxcaij, dblp: "87/2089"}
+  - {id: name:roberto-zamparelli-dblpacxfceh, dblp: "02/5247"}
+  - {id: name:santanu-pal-dblpfaxiecg, dblp: "50/8426"}
+  - {id: name:siva-reddy-dblpgexibfd, dblp: "64/8153"}
+  - {id: name:sivaju-bandyopadhyay-dblpaexcijh, dblp: "04/2897"}
+  - {id: name:spandana-gella-dblpbegxdjgi, dblp: "146/3968"}
+  - {id: name:suresh-manandhar-dblpigxdgif, dblp: "86/3685"}
+  - {id: name:tanik-saikh-dblpaaxjabj, dblp: "00/9019"}
+  - {id: name:tanmoy-chakraborty-dblpgfxcbdgyc, dblp: "65/2136-2"}
+  - {id: name:tapabrata-mondal-dblpgdxcdjj, dblp: "63/2399"}
+  - {id: name:ted-pedersen-dblphbxhja, dblp: "71/790"}
+  - {id: name:tim-van-de-cruys-dblpgbxdeea, dblp: "61/3440"}

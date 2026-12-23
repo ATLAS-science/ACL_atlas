@@ -1,0 +1,13 @@
+# Unsupervised Lexical Acquisition 2002, held with ACL 2002
+# source: https://aclanthology.org/volumes/W02-9/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Identification of Probable Real Words: An Entropy-based Approach | Youngja Park {Youngja Park Dblpgfxgeaa}
+Learning a Translation Lexicon from Monolingual Corpora | Philipp Koehn {Philipp Koehn Dblpiexefdi}; Kevin Knight {Kevin Knight Dblphhxbgba}
+Boosting automatic lexical acquisition with morphological information | Massimiliano Ciaramita {Massimiliano Ciaramita Dblpdbxjbg}
+Building a hyponymy lexicon with hierarchical structure | Sara Rydin {Sara Rydin Dblpcbdxjbac}
+Using Co-Composition for Acquiring Syntactic and Semantic Subcategorisation | Pablo Gamallo {Pablo Gamallo Dblpcjxbbjj}; Alexandre Agustini {Alexandre Agustini Dblpggxggjc}; Gabriel P. Lopes
+Learning Argument/Adjunct Dictinction for Basque | Izaskun Aldezabal {Izaskun Aldezabal Dblpdgxebbh}; Maxux Aranzabe {Maxux Aranzabe Dblpccxjih}; Koldo Gojenola {Koldo Gojenola Dblpicxdbgj}; Kepa Sarasola {Kepa Sarasola Dblpdgxgdfd}; Aitziber Atutxa {Aitziber Atutxa Dblpbbgxaceg}
+Semantically Motivated Subcategorization Acquisition | Anna Korhonen {Anna Korhonen Dblpbexgfdc}
+Improvements in Automatic Thesaurus Extraction | James R. Curran {James R. Curran Dblpjgxdgbh}; Marc Moens {Marc Moens Dblpcixbdcc}
+Acquiring Collocations for Lexical Choice between Near-Synonyms | Diana Zaiu Inkpen {Diana Zaiu Inkpen Dblpixdianainkpen}; Graeme Hirst {Graeme Hirst Dblphxgraemehirst}

@@ -1,0 +1,113 @@
+# The workshops, one a line: id, short name, full name, what it is about.
+# id	short	name	about
+reversgram	Reversible Grammar	Workshop on Reversible Grammar in Natural Language Processing	one and the same grammar used both to understand sentences and to make them
+lexsemkr	Lexical Semantics and Knowledge	SIGLEX Workshop on Lexical Semantics and Knowledge Representation	how the meaning of words can be written down so that a program can reason with it
+acqlex	Lexical Acquisition from Text	SIGLEX Workshop on the Acquisition of Lexical Knowledge from Text	how a program can learn words and their properties by reading texts
+intentdisc	Discourse Relations 1993	Workshop on Intentionality and Structure in Discourse Relations	how the sentences of a text hang together and what the writer wants to achieve
+balancing	Balancing Act	The Balancing Act: Combining Symbolic and Statistical Approaches to Language	joining rules written by hand with numbers counted in large texts
+semlex	Semantic Lexicons	SIGLEX Workshop on Breadth and Depth of Semantic Lexicons	dictionaries of word meanings for computers: many words or much detail
+slt97	Spoken Language Translation	Workshop on Spoken Language Translation	programs that translate what a person says aloud
+commaids	Communication Aids	Workshop on Natural Language Processing for Communication Aids	programs that help people who cannot speak or write easily
+isds	Interactive Spoken Dialog	Workshop on Interactive Spoken Dialog Systems: Bringing Speech and NLP Together in Real Applications	talking with a computer by voice, for example to ask for a train
+iscats	Scalable Summarization	Workshop on Intelligent Scalable Text Summarization	programs that make a short summary of a long text
+infoextlex	Extraction and Lexical Resources	Workshop on Automatic Information Extraction and Building of Lexical Semantic Resources for NLP Applications	pulling facts out of texts and using them to build dictionaries
+researchcom	From Research to Applications	Workshop From Research to Commercial Applications: Making NLP Work in Practice	what it takes to turn a laboratory language program into a product
+conceptspeech	Concept to Speech	Workshop on Concept to Speech Generation Systems	programs that find the words for a thought and say them aloud with the right melody
+anaphora97	Anaphora Resolution	Workshop on Operational Factors in Practical, Robust Anaphora Resolution for Unrestricted Texts	finding what words like "it" and "she" point to
+multimref	Multimedia Reference	Workshop on Referring Phenomena in a Multimedia Context and their Computational Treatment	how people point at things with words, gestures and pictures at once
+envgram	ENVGRAM	Workshop on Computational Environments for Grammar Development and Linguistic Engineering	tools that help linguists write large grammars for computers
+cvir	CVIR	Workshop on Content Visualization and Intermedia Representations	showing the content of a text as pictures, diagrams and maps
+discmarkers	Discourse Markers	Workshop on Discourse Relations and Discourse Markers	small words such as "but" and "because" that tie sentences together
+depgram	Dependency Grammars	Workshop on Processing of Dependency-Based Grammars	grammars that draw an arrow from each word to the word it depends on
+nominals	Computational Nominals	Workshop on the Computational Treatment of Nominals	understanding nouns and groups of nouns such as "stone bridge repair"
+wordnetuse	Usage of WordNet	Workshop on Usage of WordNet in Natural Language Processing Systems	putting WordNet, a large net of words joined by their meanings, to work
+autotrans	Partially Automated Transcription	Workshop on Partially Automated Techniques for Transcribing Naturally Occurring Continuous Speech	writing down live speech with some help of a computer
+discref	Discourse Structure and Reference	Workshop on the Relation of Discourse/Dialogue Structure and Reference	how the plan of a talk decides what "this" and "he" point to
+corefapp	Coreference and Its Applications	Workshop on Coreference and Its Applications	finding all the words of a text that name the same person or thing
+disctag	Discourse Tagging	Workshop Towards Standards and Tools for Discourse Tagging	common marks for the parts of a talk, for example "question" and "answer"
+cmlassess	Language Assessment	Workshop on Computer Mediated Language Assessment and Evaluation in Natural Language Processing	computers that check how well a person knows a language
+siglex99	SIGLEX 99	SIGLEX Workshop on Standardizing Lexical Resources	one common form for the dictionaries that programs use
+unsupnlp	Unsupervised Learning in NLP	Workshop on Unsupervised Learning in Natural Language Processing	learning a language from plain texts without marks made by people
+comparingcorpora	Comparing Corpora	The Workshop on Comparing Corpora	how to measure how much two collections of texts differ
+nlpir00	NLP and IR	Workshop on Recent Advances in Natural Language Processing and Information Retrieval	using the study of language to search in texts better
+evaldial	Evaluation of Dialogue Systems	Workshop on Evaluation Methodologies for Language and Dialogue Systems	how to measure whether a talking program is good
+hltkm	HLT and Knowledge Management	Workshop on Human Language Technology and Knowledge Management	finding and keeping what a company knows, with the help of language programs
+opendomqa	Open-Domain QA	Workshop on Open-Domain Question Answering	programs that find the answer to any question in a large pile of texts
+tempspatial	Temporal and Spatial Information	Workshop on Temporal and Spatial Information Processing	understanding words of time and place, such as "two days after" and "behind"
+ddmt	Data-Driven MT	Workshop on Data-Driven Methods in Machine Translation	translation programs that learn from texts translated by people
+sharingtools	Sharing Tools	Workshop on Sharing Tools and Resources for Research and Education	how researchers and teachers can share their programs and text collections
+autosum	Automatic Summarization	Workshop on Automatic Summarization	programs that make a short summary of a long text
+s2st	Speech-to-Speech Translation	Workshop on Speech-to-Speech Translation: Algorithms and Systems	you speak in one language and the computer speaks in another
+wsdfuture	Word Sense Disambiguation	SIGLEX Workshop on Word Sense Disambiguation: Recent Successes and Future Directions	choosing the right meaning of a word: a river bank or a bank with money
+unsuplex	Unsupervised Lexical Acquisition	SIGLEX Workshop on Unsupervised Lexical Acquisition	learning words and their meanings from plain texts without a teacher
+lexfig	Lexicon and Figurative Language	Workshop on the Lexicon and Figurative Language	sayings and pictures in speech, such as "to spill the beans"
+mlner	Multilingual Named Entities	Workshop on Multilingual and Mixed-language Named Entity Recognition	finding names of people and places in texts of many languages
+annomodel	Annotation Models	Workshop on Linguistic Annotation: Getting the Model Right	how to store marks made in texts so that every program can read them
+patentcorpus	Patent Corpus Processing	Workshop on Patent Corpus Processing	reading, searching and translating patents with a computer
+tsbo	Text Summarization Branches Out	Text Summarization Branches Out	new uses of programs that shorten texts, and how to measure them (the ROUGE measure was first shown here)
+discanno	Discourse Annotation	Workshop on Discourse Annotation	marking by hand how the sentences of a text are joined
+incparse	Incremental Parsing	Workshop on Incremental Parsing: Bringing Engineering and Cognition Together	building the structure of a sentence word by word, as people do
+refres	Reference Resolution	Workshop on Reference Resolution and Its Applications	finding what words like "it" and "the company" point to
+deeplexacq	Deep Lexical Acquisition	SIGLEX Workshop on Deep Lexical Acquisition	learning rich facts about words from texts, for large grammars
+aclsoftware	Software	Workshop on Software	well-made programs for the study of language
+semequiv	Semantic Equivalence	Workshop on Empirical Modeling of Semantic Equivalence and Entailment	deciding whether two sentences say the same, or whether one follows from the other
+feateng	Feature Engineering	Workshop on Feature Engineering for Machine Learning in Natural Language Processing	choosing what a learning program should look at in a text
+mtse	Evaluation Measures	Workshop on Intrinsic and Extrinsic Evaluation Measures for Machine Translation and/or Summarization	how to give a mark to a translation or a summary made by a computer (the METEOR measure was first shown here)
+lingdist	Linguistic Distances	Workshop on Linguistic Distances	how to measure how far apart two words, dialects or languages are
+iebeyond	IE Beyond the Document	Workshop on Information Extraction Beyond The Document	joining facts found in many texts into one picture
+sentsubj	Sentiment and Subjectivity	Workshop on Sentiment and Subjectivity in Text	telling opinions from facts, and praise from blame
+tfsumqa	Task-Focused Summarization and QA	Workshop on Task-Focused Summarization and Question Answering	short answers made of many texts for one concrete task
+cliir	CLIIR	Workshop on How Can Computational Linguistics Improve Information Retrieval?	whether knowledge of language makes a search engine better
+arte	ARTE	Workshop on Annotating and Reasoning about Time and Events	putting the events of a text in the right order of time
+deepling	Deep Linguistic Processing	Workshop on Deep Linguistic Processing	grammars that show the full meaning of a sentence, not only its shape
+rteworkshop	Textual Entailment	ACL-PASCAL Workshop on Textual Entailment and Paraphrasing	whether one sentence follows from another: from "Ann bought a car" follows "Ann has a car"
+speechgram	SPEECHGRAM	Workshop on Grammar-Based Approaches to Spoken Language Processing	using hand-written grammars to understand speech
+embodied	Embodied Language Processing	Workshop on Embodied Language Processing	language together with gestures, faces and bodies, of people and of robots
+pagerman	PaGe	Workshop on Parsing German	finding the structure of German sentences with a computer
+mobilelp	Mobile Language Processing	Workshop on Mobile Language Processing	language programs that must fit into a phone
+nlpir4dl	NLPIR4DL	Workshop on Text and Citation Analysis for Scholarly Digital Libraries	reading scientific papers and the links between them
+nlpling	NLP and Linguistics	Workshop on NLP and Linguistics: Finding the Common Ground	what engineers of language and linguists can learn from each other
+danlp	DANLP	Workshop on Domain Adaptation for Natural Language Processing	making a program trained on newspapers work on other texts, such as letters or medical notes
+companion	Companionable Dialogue	Workshop on Companionable Dialogue Systems	talking programs that keep a person company for a long time
+nespnlp	NeSp-NLP	Workshop on Negation and Speculation in Natural Language Processing	finding "not" and "perhaps" in a text and what they change
+disco	DiSCo	Workshop on Distributional Semantics and Compositionality	how the meaning of a phrase is built of the meanings of its words
+t2tgen	Text-To-Text Generation	Workshop on Monolingual Text-To-Text Generation	rewriting a text in the same language: shorter, simpler or in other words
+summgenres	Summarization for Genres	Workshop on Automatic Summarization for Different Genres, Media, and Languages	summaries of letters, talks and books, and not of news only
+relms	RELMS	Workshop on Relational Models of Semantics	the links of meaning between words, such as "cause" or "part of"
+r50	Rediscovering 50 Years	Special Workshop on Rediscovering 50 Years of Discoveries in Natural Language Processing	the history of the first 50 years of ACL, read out of its own papers
+smiae	SMIAE	Workshop on Speech and Multimodal Interaction in Assistive Environments	homes and helpers for old and disabled people that understand speech
+dssd	DSSD	Workshop on Detecting Structure in Scholarly Discourse	finding the claim, the method and the proof in a scientific paper
+semparse14	Semantic Parsing	Workshop on Semantic Parsing	turning a sentence into a formula that a computer can carry out
+ltcss	LACSS	Workshop on Language Technologies and Computational Social Science	learning about society from what people write
+sdpasm	Social Dynamics and Personal Attributes	Joint Workshop on Social Dynamics and Personal Attributes in Social Media	what posts in social networks tell about their writers and their groups
+framesem	Frame Semantics	Frame Semantics in NLP: A Workshop in Honor of Chuck Fillmore	the idea of Charles Fillmore that a word calls up a whole scene: "buy" brings a buyer, a seller and money
+illvi	ILLVI	Workshop on Interactive Language Learning, Visualization, and Interfaces	people and learning programs that work on language together
+keyphrase	Keyphrase Extraction	Workshop on Novel Computational Approaches to Keyphrase Extraction	choosing the few words that say what a text is about
+statfsm	StatFSM	Workshop on Statistical NLP and Weighted Automata	simple machines with states and weights that read and write sentences
+mrqa	MRQA	Workshop on Machine Reading for Question Answering	a program reads a page and answers questions about it
+relnln	Linguistic Structure in Neural NLP	Workshop on the Relevance of Linguistic Structure in Neural Architectures for NLP	whether neural networks still need grammar
+challengehml	Challenge-HML	Grand Challenge and Workshop on Human Multimodal Language	understanding words, voice and face together
+dlfl	Deep Learning and Formal Languages	Workshop on Deep Learning and Formal Languages: Building Bridges	what kinds of strict artificial languages a neural network can learn
+nliface	NLI	Workshop on Natural Language Interfaces	giving orders to a program in plain words instead of buttons
+dialdoc	DialDoc	Workshop on Document-grounded Dialogue and Conversational Question Answering	a talk with a program that takes its answers from given documents
+metanlp	MetaNLP	Workshop on Meta Learning and Its Applications to Natural Language Processing	learning how to learn: a program picks up a new language task from few examples
+nlp4prog	NLP4Prog	Workshop on Natural Language Processing for Programming	programs that write and explain computer code from plain words
+bigscience	BigScience	Workshop on Challenges & Perspectives in Creating Large Language Models	how hundreds of people built the open language model BLOOM together
+csrrnlp	CSRR	Workshop on Commonsense Representation and Reasoning	plain good sense for computers: a wet umbrella means that it rained
+lnls	LNLS	Workshop on Learning with Natural Language Supervision	teaching a program with explanations in words instead of labels
+nlppower	NLP Power!	Workshop on Efficient Benchmarking in NLP	fair and honest tests of language programs
+spanlp	Spa-NLP	Workshop on Semiparametric Methods in NLP: Decoupling Logic from Knowledge	language programs that look things up in a store of texts instead of keeping all in memory
+matchdata	MATCHING	Workshop on Matching From Unstructured and Structured Data	finding which records and texts speak of the same thing
+nlrse	NLRSE	Workshop on Natural Language Reasoning and Structured Explanations	programs that think step by step and show their steps
+hucllm	HuCLLM	Human-Centered Large Language Modeling Workshop	large language models made with the needs of people in mind
+langmol	Language + Molecules	Workshop on Language + Molecules	describing molecules in words and finding molecules by a description
+ml4al	ML4AL	Workshop on Machine Learning for Ancient Languages	reading Greek, Latin, cuneiform and other old writing with a computer
+l2m2	L2M2	Workshop on Large Language Model Memorization	what language models learn by heart from their texts, and why it matters
+llmsecnlp	LLMSEC	Workshop on NLP & LLM Security	attacks on language models and the defence against them
+magmar	MAGMaR	Workshop on Multimodal Augmented Generation via Multimodal Retrieval	answers built of found videos, pictures and texts
+xllm	XLLM	Joint Workshop on Large Language Models and Structure Modeling	language models together with trees, graphs and tables
+cdl	CDL	Workshop on Computational Developmental Linguistics	how children learn to speak, studied with computer models
+mellm	MeLLM	Workshop on Multilinguality in the Era of Large Language Models	language models that work equally well in many languages
+rag4reports	RAG4Reports	Workshop on Multilingual Report Generation via Retrieval Augmented Generation	long reports with exact sources, written by a program from texts of many languages
+stereacult	StereACuLT	Workshop on Stereotypes Across Cultures in Language Technologies	ready-made opinions about groups of people that programs pick up from texts
+surgellm	SURGeLLM	Workshop on Structured Understanding, Retrieval, and Generation in the LLM Era	language models that work with tables, databases and graphs

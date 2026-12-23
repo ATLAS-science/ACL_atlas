@@ -1,0 +1,23 @@
+# Text Summarization Branches Out 2004, held with ACL 2004
+# source: https://aclanthology.org/volumes/W04-10/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Extending Document Summarization to Information Graphics | Sandra Carberry {Sandra Carberry Dblpiexbbga}; Stephanie Elzer {Stephanie Elzer Dblpjhxcdee}; Nancy Green {Nancy Green Dblpfbxfdec}; Kathleen McCoy {Kathleen McCoy Dblpbebxdjcg}; Daniel Chester {Daniel Chester Dblpigxcdgd}
+The Effects of Human Variation in DUC Summarization Evaluation | Donna Harman {Donna Harman Dblphgxejci}; Paul Over {Paul Over Dblpjdxcgee}
+Paragraph-, Word- and Coherence-Based Approaches to Sentence Ranking: A Comparison of Algorithm and Human Performance | Florian Wolf {Florian Wolf Dblpbcxeegfyd}; Edward Gibson {Edward Gibson Dblpjdxfgej}
+Vocabulary Usage in Newswire Summaries | Terry Copeck {Terry Copeck Dblpjhxgddb}; Stan Szpakowicz {Stan Szpakowicz Dblpsxstanszpakowicz}
+Legal Text Summarization by Exploration of the Thematic Structure and Argumentative Roles | Atefeh Farzindar {Atefeh Farzindar Dblphdxeada}; Guy Lapalme {Guy Lapalme Dblpdgxdfjb}
+A Rhetorical Status Classifier for Legal Text Summarisation | Ben Hachey {Ben Hachey Dblphdxcdhd}; Claire Grover {Claire Grover Dblphixghdh}
+Task-Focused Summarization of Email | Simon Corston-Oliver {Simon Corston-Oliver Dblpjcxgbii}; Eric Ringger {Eric Ringger Dblpbjxfggg}; Michael Gamon {Michael Gamon Dblpgxmichaelgamon}; Richard Campbell {Richard Campbell Dblpjhxdgf}
+Hybrid Text Summarization: Combining External Relevance Measures with Structural Analysis | Gian Lorenzo Thione {Gian Lorenzo Thione Dblpfhxfgfe}; Martin van den Berg {Martin van den Berg Dblphjxdaja}; Livia Polanyi {Livia Polanyi Dblpjhxfcej}; Chris Culy {Chris Culy Dblpfhxgaic}
+Template-Filtered Headline Summarization | Liang Zhou {Liang Zhou Dblpibxehgb}; Eduard Hovy {Eduard Hovy Dblpehxcefe}
+Handling Figures in Document Summarization | Robert P. Futrelle {Robert P. Futrelle Dblpfxrpfutrelle}
+Automatic Evaluation of Summaries Using Document Graphs | Eugen Santos Jr.; Ahmed A. Mohamed; Qunhua Zhao {Qunhua Zhao Dblpahxeifi}
+ROUGE: A Package for Automatic Evaluation of Summaries | Chin-Yew Lin {Chin-Yew Lin Dblpgexgied}
+Evaluation Measures Considering Sentence Concatenation for Automatic Summarization by Sentence or Word Extraction | Chiori Hori {Chiori Hori Dblpcaxhej}; Tsutomu Hirao {Tsutomu Hirao Dblpgixgica}; Hideki Isozaki {Hideki Isozaki Dblpdaxbbab}
+Sentence Compression for Automated Subtitling: A Hybrid Approach | Vincent Vandeghinste {Vincent Vandeghinste Dblpdbxfefb}; Yi Pan
+Generic Sentence Fusion is an Ill-Defined Summarization Task | Hal Daume III {Hal Daume III Dblphhxcifg}; Daniel Marcu {Daniel Marcu Dblpafxfdcg}
+Event-Based Extractive Summarization | Elena Filatova {Elena Filatova Dblpfcxeeaj}; Vasileios Hatzivassiloglou {Vasileios Hatzivassiloglou Dblpbfxebhf}
+Chinese Text Summarization Based on Thematic Area Detection | Po Hu {Po Hu Dblpgcxbjcfyb}; Tingting He {Tingting He Dblpijxedgcyd}; Donghong Ji {Donghong Ji Dblpedxec}
+@session Talks and panels |
+@invited Invited Lecture: Narrative Summarization | Inderjeet Mani {Inderjeet Mani Dblphixbdda}

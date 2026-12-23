@@ -1,0 +1,13 @@
+# Companionable Dialogue 2010, held with ACL 2010
+# source: https://aclanthology.org/volumes/W10-27/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Episodic Memory for Companion Dialogue | Gregor Sieber {Gregor Sieber Dblpdjxhdgb}; Brigitte Krenn {Brigitte Krenn Dblpfdxbaj}
+MANA for the Ageing | David M W Powers {David M W Powers Dblppxdavidmwpowers}; Martin H Luerssen {Martin H Luerssen Dblpcexbeji}; Trent W Lewis {Trent W Lewis Dblphfxgjhe}; Richard E Leibbrandt {Richard E Leibbrandt Dblpchxbdjb}; Marissa Milne {Marissa Milne Dblpiexhjde}; John Pashalis; Kenneth Treharne {Kenneth Treharne Dblpgaxfhjj}
+Is a Companion a Distinctive Kind of Relationship with a Machine? | Yorick Wilks {Yorick Wilks Dblpwxyorickwilks}
+“Hello Emily, How Are You Today?” - Personalised Dialogue in a Toy to Engage Children | Carole Adam {Carole Adam Dblpaxcaroleadam}; Lawrence Cavedon {Lawrence Cavedon Dblpcxlacavedon}; Lin Padgham {Lin Padgham Dblppxlpadgham}
+A Robot in the Kitchen | Peter Wallis
+An Embodied Dialogue System with Personality and Emotions | Stasinos Konstantopoulos {Stasinos Konstantopoulos Dblpecxeahb}
+How Was Your Day? | Stephen Pulman {Stephen Pulman Dblpigxfjhi}; Johan Boye {Johan Boye Dblpbdxccej}; Marc Cavazza {Marc Cavazza Dblpijxccdb}; Cameron Smith {Cameron Smith Dblpjfxfcgh}; Raúl Santos de la Cámara {Raúl Santos de la Cámara Dblpeaxibhg}
+VCA: An Experiment with a Multiparty Virtual Chat Agent | Samira Shaikh {Samira Shaikh Dblpfjxbejg}; Tomek Strzalkowski {Tomek Strzalkowski Dblpsxtomekstrzalkowski}; Sarah Taylor {Sarah Taylor Dblpcgxhfje}; Nick Webb {Nick Webb Dblpiexdbbf}
+@session Organizers |
+@talk Organizing committee | Yorick Wilks {Yorick Wilks Dblpwxyorickwilks} [organizer]; Björn Gambäck {Björn Gambäck Dblpffxfadc} [organizer]; Morena Danieli {Morena Danieli Dblpcdxciff} [organizer]

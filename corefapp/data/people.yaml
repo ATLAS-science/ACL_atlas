@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:amit-bagga-dblpcdxdfbi, dblp: "23/3518"}
+  - {id: name:antonio-ferrandez-dblprxantonioferrandezrodriguez, dblp: "r/AntonioFerrandezRodriguez"}
+  - {id: name:breck-baldwin-dblpiexdcif, dblp: "84/3285"}
+  - {id: name:eiichiro-sumita-dblpjfxfegf, dblp: "95/5465"}
+  - {id: name:fernando-cruz-dblpccgxjgbe, dblp: "226/9614"}
+  - {id: name:francisco-l-ferreras-dblpcaxdeec, dblp: "20/3442"}
+  - {id: name:hiroshi-nakagawa-dblphbxcfhb, dblp: "71/2571"}
+  - {id: name:hitoshi-isahara-dblpaixdgcd, dblp: "08/3623"}
+  - {id: name:jesus-peral-dblphbxcbfc, dblp: "71/2152"}
+  - {id: name:kazuhide-yamamoto-dblpfcxbifa, dblp: "52/1850"}
+  - {id: name:kazunari-sugiyama-dblpfaxhaab, dblp: "50/7001"}
+  - {id: name:kees-van-deemter-dblpdaxeegf, dblp: "30/4465"}
+  - {id: name:kevin-humphreys-dblpbexdg, dblp: "14/36"}
+  - {id: name:koichi-yamada-dblphjxfbjc, dblp: "79/5192"}
+  - {id: name:koiti-hasida-dblphhxfiic, dblp: "77/5882"}
+  - {id: name:makoto-nagao-dblpefxcbhc, dblp: "45/2172"}
+  - {id: name:manuel-palomar-dblppxmanuelpalomar, dblp: "p/ManuelPalomar"}
+  - {id: name:marco-rocha-dblpccdxcdde, dblp: "223/2334"}
+  - {id: name:masaki-murata-dblpijxcbff, dblp: "89/2155"}
+  - {id: name:masao-utiyama-dblphgxfhef, dblp: "76/5745"}
+  - {id: name:michael-paul-dblpjexcfag, dblp: "94/2506"}
+  - {id: name:pedro-amo-dblpgaxihd, dblp: "60/873"}
+  - {id: name:robert-gaizauskas-dblpdixecif, dblp: "38/4285"}
+  - {id: name:rodger-kibble-dblpabxgafj, dblp: "01/6059"}
+  - {id: name:saliha-azzam-dblpcdxfijh, dblp: "23/5897"}
+  - {id: name:satumino-maldonado-dblpccdxcebb, dblp: "223/2411"}
+  - {id: name:thomas-s-morton-dblpeaxbfhd, dblp: "40/1573"}
+  - {id: name:yael-ravin-dblpigxcifd, dblp: "86/2853"}
+  - {id: name:yasunori-yonamine-dblpccdxcfch, dblp: "223/2527"}
+  - {id: name:zunaid-kazi-dblphixebje, dblp: "78/4194"}

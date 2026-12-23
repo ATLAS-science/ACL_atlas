@@ -1,0 +1,14 @@
+# Communication Aids 1997, held with ACL 1997
+# source: https://aclanthology.org/volumes/W97-5/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Pragmatics and AAC approaches to conversational goals | John Todman {John Todman Dblpbhxefaf}; Norman Alm {Norman Alm Dblpcjxbgd}
+Automatic Message Indexing and Full Text Retrieval for a Communication Aid | Stefan Langer {Stefan Langer Dblphhxeabc}; Marianne Hickey {Marianne Hickey Dblpihxghie}
+Simple NLP Techniques for Expanding Telegraphic Sentences | Kathleen F. McCoy {Kathleen F. McCoy Dblpbebxdjcg}
+Profet, A New Generation of Word Prediction: An Evaluation Study | Alice Carlberger {Alice Carlberger Dblpgdxjdbf}; Johan Carlberger {Johan Carlberger Dblpjgxfdbb}; Tina Magnuson; M. Sharon Hunnicutt; Sira E. Palazuelos-Cagigas {Sira E. Palazuelos-Cagigas Dblpgbxchei}; Santiago Aguilera Navarro {Santiago Aguilera Navarro Dblpgixjdaj}
+Word Prediction for Inflected Languages. Application to Basque Language | Nestor Garay-Vitoria {Nestor Garay-Vitoria Dblpgxnestorgarayvitoria}; Julio G. Abascal {Julio G. Abascal Dblpaxjulioabascal}
+Augmented and alternative NLP techniques for augmentative and alternative communication | Ann Copestake {Ann Copestake Dblphdxfiab}
+Using NLP in the design of a conversation aid for non-speaking children | Portia File; Leona Elder {Leona Elder Dblpfixejcc}
+A Tutor for Teaching English as a Second Language for Deaf Users of American Sign Language | Kathleen F. McCoy {Kathleen F. McCoy Dblpbebxdjcg}; Lisa N. Masterman {Lisa N. Masterman Dblpfexcdfa}
+Application of NLP technologyto production of closed-caption TV. programs in Japanese for the hearing impaired | Takahiro Wakao {Takahiro Wakao Dblpchxgifc}; Terumasa Ehara {Terumasa Ehara Dblpaixbggf}; Eiji Sawamura {Eiji Sawamura Dblpcexfagc}; Yoshiharu Abe {Yoshiharu Abe Dblpgcxjdaj}; Katsuhiko Shirai {Katsuhiko Shirai Dblpdjxiii}
+A software for language education and rehabilitation of autistic-like children | Elisabeth Godbert {Elisabeth Godbert Dblpcjbxggai}; Pascal Mouret {Pascal Mouret Dblpchxcggf}; Robert Pasero {Robert Pasero Dblpfixgghb}; Monique Rolbert {Monique Rolbert Dblphfxfegi}

@@ -1,0 +1,14 @@
+# Challenge-HML 2020, held with ACL 2020
+# source: https://aclanthology.org/volumes/2020.challengehml-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+A Transformer-based joint-encoding for Emotion Recognition and Sentiment Analysis | Jean-Benoit Delbrouck {Jean-Benoit Delbrouck Dblpbjixbedc}; Noé Tits {Noé Tits Dblpccaxfghb}; Mathilde Brousmiche {Mathilde Brousmiche Dblpcfexieii}; Stéphane Dupont {Stéphane Dupont Dblpdfxgjb}
+A Multi-modal Approach to Fine-grained Opinion Mining on Video Reviews | Edison Marrese-Taylor {Edison Marrese-Taylor Dblpbdhxgijj}; Cristian Rodriguez; Jorge Balazs {Jorge Balazs Dblpbggxhdbb}; Stephen Gould {Stephen Gould Dblpijxbfgj}; Yutaka Matsuo {Yutaka Matsuo Dblpmxymatsuo}
+Multilogue-Net: A Context-Aware RNN for Multi-modal Emotion Detection and Sentiment Analysis in Conversation | Aman Shenoy {Aman Shenoy Dblpcfjxbaja}; Ashish Sardana {Ashish Sardana Dblpcfjxbggd}
+Low Rank Fusion based Transformers for Multimodal Sequences | Saurav Sahay {Saurav Sahay Dblpbixeaha}; Eda Okur {Eda Okur Dblpbiexcaad}; Shachi H Kumar {Shachi H Kumar Dblpbgexhdaj}; Lama Nachman {Lama Nachman Dblpgfxddef}
+Unsupervised Online Grounding of Natural Language during Human-Robot Interactions | Oliver Roesler {Oliver Roesler Dblpcdhxiecd}
+Leveraging Multimodal Behavioral Analytics for Automated Job Interview Performance Assessment and Feedback | Anumeha Agrawal {Anumeha Agrawal Dblpcegxabij}; Rosa Anil George {Rosa Anil George Dblpcegxadgg}; Selvan Sunitha Ravi {Selvan Sunitha Ravi Dblpcghxfacd}; Sowmya Kamath S {Sowmya Kamath S Dblpbcjxbcga}; Anand Kumar {Anand Kumar Dblpicxbifb}
+Audio-Visual Understanding of Passenger Intents for In-Cabin Conversational Agents | Eda Okur {Eda Okur Dblpbiexcaad}; Shachi H Kumar {Shachi H Kumar Dblpbgexhdaj}; Saurav Sahay {Saurav Sahay Dblpbixeaha}; Lama Nachman {Lama Nachman Dblpgfxddef}
+AI Sensing for Robotics using Deep Learning based Visual and Language Modeling | Yuvaram Singh; Kameshwar Rao JV {Kameshwar Rao JV Dblpdcexdaja}
+Exploring Weaknesses of VQA Models through Attribution Driven Insights | Shaunak Halbe {Shaunak Halbe Dblpcghxccji}
+@session Organizers |
+@talk Organizing committee | Amir Zadeh {Amir Zadeh Dblpbfaxfaba} [organizer]; Louis-Philippe Morency {Louis-Philippe Morency Dblpdbxhdj} [organizer]; Paul Pu Liang {Paul Pu Liang Dblpcahxjhej} [organizer]; Soujanya Poria {Soujanya Poria Dblpbbgxejae} [organizer]

@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Compositional Morpheme Embeddings with Affixes as Functions and Stems as Arguments,Daniel Edmiston; Karl Stratos,,,relnln2018.txt
+1,2018,paper,Unsupervised Source Hierarchies for Low-Resource Neural Machine Translation,Anna Currey; Kenneth Heafield,,,relnln2018.txt
+1,2018,paper,Latent Tree Learning with Differentiable Parsers: Shift-Reduce Parsing and Chart Parsing,Jean Maillard; Stephen Clark,,,relnln2018.txt
+1,2018,paper,Syntax Helps ELMo Understand Semantics: Is Syntax Still Relevant in a Deep Neural Architecture for SRL?,Emma Strubell; Andrew McCallum,,,relnln2018.txt
+1,2018,paper,Subcharacter Information in Japanese Embeddings: When Is It Worth It?,Marzena Karpinska; Bofang Li; Anna Rogers; Aleksandr Drozd,,,relnln2018.txt
+1,2018,paper,A neural parser as a direct classifier for head-final languages,Hiroshi Kanayama; Masayasu Muraoka; Ryosuke Kohita,,,relnln2018.txt
+1,2018,paper,Syntactic Dependency Representations in Neural Relation Classification,Farhad Nooralahzadeh; Lilja Øvrelid,,,relnln2018.txt
+1,2018,session,Organizers,,,,relnln2018.txt
+1,2018,talk,Organizing committee,Georgiana Dinu (organizer); Miguel Ballesteros (organizer); Avirup Sil (organizer); Sam Bowman (organizer); Wael Hamza (organizer); Anders Sogaard (organizer); Tahira Naseem (organizer); Yoav Goldberg (organizer),Organizers,,relnln2018.txt

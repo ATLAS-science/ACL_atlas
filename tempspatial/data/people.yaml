@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrea-setzer-dblphixccj, dblp: "78/229"}
+  - {id: name:anne-le-draoulec-dblpbcgxiiib, dblp: "126/8881"}
+  - {id: name:arjan-egges-dblpcgxbaf, dblp: "26/105"}
+  - {id: name:azucena-montes-rendon-dblpbhxebf, dblp: "17/415"}
+  - {id: name:beth-sundheim-dblpfhxecij, dblp: "57/4289"}
+  - {id: name:christopher-habel-dblphxchristopherhabel, dblp: "h/ChristopherHabel"}
+  - {id: name:chunfa-yuan-dblpgdxbcdj, dblp: "63/1239"}
+  - {id: name:cornelia-zelinsky-wibbelt-dblpjcxedjj, dblp: "92/4399"}
+  - {id: name:eduard-hovy-dblpehxcefe, dblp: "47/2454"}
+  - {id: name:elena-filatova-dblpfcxeeaj, dblp: "52/4409"}
+  - {id: name:fabio-pianesi-dblpejxchec, dblp: "49/2742"}
+  - {id: name:fabrizio-arosio-dblpcgexdjhh, dblp: "264/3977"}
+  - {id: name:frank-schilder-dblpcbxcebj, dblp: "21/2419"}
+  - {id: name:george-wilson-dblpbfjxcggi, dblp: "159/2668"}
+  - {id: name:graham-katz-dblpgfxcbfd, dblp: "65/2153"}
+  - {id: name:inderjeet-mani-dblphixbdda, dblp: "78/1330"}
+  - {id: name:jean-pierre-descles-dblpjgxdcgi, dblp: "96/3268"}
+  - {id: name:kam-fai-wong-dblpwxkamfaiwong, dblp: "w/KamFaiWong"}
+  - {id: name:laure-vieu-dblpajxgfgj, dblp: "09/6569"}
+  - {id: name:lisa-ferro-dblpfbxgef, dblp: "51/645"}
+  - {id: name:myriam-bras-dblpahxbacj, dblp: "07/1029"}
+  - {id: name:nikolai-vazov-dblpgixbbdc, dblp: "68/1132"}
+  - {id: name:pierre-nugues-dblpgdxcgef, dblp: "63/2645"}
+  - {id: name:robert-gaizauskas-dblpdixecif, dblp: "38/4285"}
+  - {id: name:sylvain-dupuy-dblpfixfhef, dblp: "58/5745"}
+  - {id: name:telmo-moia-dblpbegxebdd, dblp: "146/4133"}
+  - {id: name:vincent-legendre-dblpfaxfdj, dblp: "50/539"}
+  - {id: name:wenjie-li-dblpddxdjjjyc, dblp: "33/3999-2"}

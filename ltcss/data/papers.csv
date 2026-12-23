@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,"Is It All in the Phrasing? Computational Explorations in How We Say What We Say, and Why It Matters",Lillian Lee,,,ltcss2014.txt
+1,2014,paper,Creating and Destroying Party Brands,Justin Grimmer,,,ltcss2014.txt
+1,2014,paper,Sociolinguistics for Computational Social Science,Sali Tagliamonte,,,ltcss2014.txt
+1,2014,paper,Location and Language Use in Social Media,Ed Chi,,,ltcss2014.txt
+1,2014,paper,Overview of the 2014 NLP Unshared Task in PoliInformatics,Noah A. Smith; Claire Cardie; Anne Washington; John Wilkerson,,,ltcss2014.txt
+1,2014,paper,Context-based Natural Language Processing for GIS-based Vague Region Visualization,Wei Chen,,,ltcss2014.txt
+1,2014,paper,Extracting Socioeconomic Patterns from the News: Modelling Text and Outlet Importance Jointly,Vasileios Lampos; Daniel Preoţiuc-Pietro; Sina Samangooei; Douwe Gelling; Trevor Cohn,,,ltcss2014.txt
+1,2014,paper,Fact Checking: Task definition and dataset construction,Andreas Vlachos; Sebastian Riedel,,,ltcss2014.txt
+1,2014,paper,Finding Eyewitness Tweets During Crises,Fred Morstatter; Nichola Lubold; Heather Pon-Barry; Jürgen Pfeffer; Huan Liu,,,ltcss2014.txt
+1,2014,paper,Inducing Information Structures for Data-driven Text Analysis,Andrew Salway; Samia Touileb; Endre Tvinnereim,,,ltcss2014.txt
+1,2014,paper,"Information density, Heaps’ Law, and perception of factiness in news",Miriam Boon,,,ltcss2014.txt
+1,2014,paper,Measuring the Public Accountability of New Modes of Governance,Bruno Wueest; Gerold Schneider; Michael Amsler,,,ltcss2014.txt
+1,2014,paper,Optimizing Features in Active Machine Learning for Complex Qualitative Content Analysis,Jasy Suet Yan Liew; Nancy McCracken; Shichun Zhou; Kevin Crowston,,,ltcss2014.txt
+1,2014,paper,Power of Confidence: How Poll Scores Impact Topic Dynamics in Political Debates,Vinodkumar Prabhakaran; Ashima Arora; Owen Rambow,,,ltcss2014.txt
+1,2014,paper,Predicting Fine-grained Social Roles with Selectional Preferences,Charley Beller; Craig Harman; Benjamin Van Durme,,,ltcss2014.txt
+1,2014,paper,Predicting Party Affiliations from European Parliament Debates,Bjørn Høyland; Jean-François Godbout; Emanuele Lapponi; Erik Velldal,,,ltcss2014.txt
+1,2014,paper,Temporal Analysis of Language through Neural Language Models,Yoon Kim; Yi-I Chiu; Kentaro Hanaki; Darshan Hegde; Slav Petrov,,,ltcss2014.txt
+1,2014,paper,Using Simple NLP Tools to Trace the Globalization of the Art World,Mohamed AlTantawy; Alix Rule; Owen Rambow; Zhongyu Wang; Rupayan Basu,,,ltcss2014.txt
+1,2014,paper,Issue Framing as a Generalizable Phenomenon,Amber Boydstun,,,ltcss2014.txt
+1,2014,paper,"“I Want to Talk About, Again, My Record On Energy ...”: Modeling Agendas and Framing in Political Debates and Other Conversations",Philip Resnik,,,ltcss2014.txt
+1,2014,session,Organizers,,,,ltcss2014.txt
+1,2014,talk,Organizing committee,Cristian Danescu-Niculescu-Mizil (organizer); Jacob Eisenstein (organizer); Kathleen McKeown (organizer); Noah A. Smith (organizer),Organizers,,ltcss2014.txt

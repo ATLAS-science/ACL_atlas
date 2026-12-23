@@ -1,0 +1,16 @@
+# Text-To-Text Generation 2011, held with ACL 2011
+# source: https://aclanthology.org/volumes/W11-16/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Learning to Simplify Sentences Using Wikipedia | Will Coster {Will Coster Dblpagxjhgi}; David Kauchak {David Kauchak Dblphbxghec}
+Web-based Validation for Contextual Targeted Paraphrasing | Houda Bouamor {Houda Bouamor Dblpdixhbdf}; Aurélien Max {Aurélien Max Dblpejxficc}; Gabriel Illouz {Gabriel Illouz Dblphhxeaca}; Anne Vilnat {Anne Vilnat Dblphjxbage}
+An Unsupervised Alignment Algorithm for Text Simplification Corpus Construction | Stefan Bott {Stefan Bott Dblpbbgxahgd}; Horacio Saggion {Horacio Saggion Dblpdgxcgii}
+Comparing Phrase-based and Syntax-based Paraphrase Generation | Sander Wubben {Sander Wubben Dblpijxjabj}; Erwin Marsi {Erwin Marsi Dblpehxeehc}; Antal van den Bosch {Antal van den Bosch Dblpbxavdbosch}; Emiel Krahmer {Emiel Krahmer Dblpgbxdcdg}
+Text Specificity and Impact on Quality of News Summaries | Annie Louis {Annie Louis Dblpjixehaj}; Ani Nenkova {Ani Nenkova Dblpfixijg}
+Towards Strict Sentence Intersection: Decoding and Evaluation Strategies | Kapil Thadani {Kapil Thadani Dblpigxechi}; Kathleen McKeown {Kathleen McKeown Dblpmxkathleenmckeown}
+Learning to Fuse Disparate Sentences | Micha Elsner {Micha Elsner Dblpfcxedba}; Deepak Santhanam {Deepak Santhanam Dblpcbhxfdca}
+Framework for Abstractive Summarization using Text-to-Text Generation | Pierre-Etienne Genest {Pierre-Etienne Genest Dblpbbhxeadi}; Guy Lapalme {Guy Lapalme Dblpdgxdfjb}
+Creating Disjunctive Logical Forms from Aligned Sentences for Grammar-Based Paraphrase Generation | Scott Martin {Scott Martin Dblpfjxbcca}; Michael White {Michael White Dblphgxghgdyb}
+Paraphrastic Sentence Compression with a Character-based Metric: Tightening without Deletion | Courtney Napoles {Courtney Napoles Dblpfexbaeij}; Chris Callison-Burch {Chris Callison-Burch Dblphixbeai}; Juri Ganitkevitch {Juri Ganitkevitch Dblpddxbabg}; Benjamin Van Durme {Benjamin Van Durme Dblpagxehhf}
+Evaluating Sentence Compression: Pitfalls and Suggested Remedies | Courtney Napoles {Courtney Napoles Dblpfexbaeij}; Benjamin Van Durme {Benjamin Van Durme Dblpagxehhf}; Chris Callison-Burch {Chris Callison-Burch Dblphixbeai}
+@session Organizers |
+@talk Organizing committee | Katja Filippova {Katja Filippova Dblpcexfaci} [organizer]; Stephen Wan {Stephen Wan Dblpwxstephenwan} [organizer]

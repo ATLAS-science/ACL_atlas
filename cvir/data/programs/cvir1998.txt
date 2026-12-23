@@ -1,0 +1,20 @@
+# CVIR 1998, held with ACL 1998
+# source: https://aclanthology.org/volumes/W98-2/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+The Pausanian Notation: a method for representing the structure and the content of a hyperdocument | Nickolas Gouraros; Wendy Hall
+Intelligent Network News Reader with Visual User Interface | Hitoshi Isahara {Hitoshi Isahara Dblpaixdgcd}; Kiyotaka Uchimoto {Kiyotaka Uchimoto Dblpejxbggg}; Hiromi Ozaku {Hiromi Ozaku Dblpbfxccif}
+Coreference as the Foundations for Link Analysis over Free Text Databases | Breck Baldwin {Breck Baldwin Dblpiexdcif}
+Texplore- exploring expository texts via hierarchical representation | Yaakov Yaari {Yaakov Yaari Dblpjhxffjf}
+Visualization for Large Collections of Multimedia Information | Dave Himmel
+“I just played that a minute ago!:” Designing User Interfaces for Audio Navigation | Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg}; John Choi {John Choi Dblpcfxdfef}; Christine Nakatani {Christine Nakatani Dblpehxeheg}; Steve Whittaker {Steve Whittaker Dblpebxcbefyb}
+Interactive Multimedia Navigation | Mihai Nadin {Mihai Nadin Dblpidxhfb}; Clemens Lango {Clemens Lango Dblpifxcgaj}
+Semantic Visualization | Penny Chase {Penny Chase Dblpbdcxfhgh}; Ray D’Amore; Nahum Gershon {Nahum Gershon Dblpdaixhihh}; Rod Holland {Rod Holland Dblpibxejad}; Rob Hyland {Rob Hyland Dblpiixfifj}; Inderjeet Mani {Inderjeet Mani Dblphixbdda}; Mark Maybury {Mark Maybury Dblpbjxcec}; Andy Merlino; Jim Rayson
+Integrated generation of graphics and text- a corpus study | Marc Corio; Guy Lapalme {Guy Lapalme Dblpdgxdfjb}
+A Media-Independent Content Language for Integrated Text and Graphics Generation | Nancy Green {Nancy Green Dblpfbxfdec}; Giuseppe Carenini {Giuseppe Carenini Dblpdaxdjje}; Stephan Kerpedjiev {Stephan Kerpedjiev Dblpjhxge}; Steven Roth {Steven Roth Dblpbegxdadi}; Johanna Moore {Johanna Moore Dblpmxjohannadmoore}
+How to build a (quite general) linguistic diagram editor | Jo Calder {Jo Calder Dblpejxbjfj}
+Visualization of Protocols of the Parsing and Semantic Interpretation Steps in a Machine Translation System | Ulrich Germann {Ulrich Germann Dblphixecj}
+Multimodal Visualization of Geometrical Constructions | Valerie Bellynck {Valerie Bellynck Dblpcjxdahh}
+Navigating maps with little or no sight: An audio-tactile approach | R. Dan Jacobson
+Visualization by People without Vision | Vladimir Bulatov {Vladimir Bulatov Dblpaaxeijd}; John Gardner {John Gardner Dblpjixhcif}
+Integration of Speech and Vision in a small mobile robot | Dominique Estival {Dominique Estival Dblpdixgcai}

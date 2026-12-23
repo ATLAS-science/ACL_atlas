@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alberto-lavelli-dblpiixgccc, dblp: "88/6222"}
+  - {id: name:anoop-sarkar-dblpsxanoopsarkar, dblp: "s/AnoopSarkar"}
+  - {id: name:axel-theofilidis-dblpeixbdbi, dblp: "48/1318"}
+  - {id: name:b-srinivas-dblpjexdfga, dblp: "94/3560"}
+  - {id: name:beth-hockey-dblpffxcgbc, dblp: "55/2612"}
+  - {id: name:christine-doran-dblpjexcj, dblp: "94/29"}
+  - {id: name:daniela-petrelli-dblpbdxchca, dblp: "13/2720"}
+  - {id: name:david-carter-dblpefxbcgf, dblp: "45/1265"}
+  - {id: name:fabio-ciravegna-dblpfaxghe, dblp: "50/674"}
+  - {id: name:fabio-pianesi-dblpejxchec, dblp: "49/2742"}
+  - {id: name:gerald-penn-dblpdhxbfdb, dblp: "37/1531"}
+  - {id: name:gerard-sabah-dblpgjxcjgb, dblp: "69/2961"}
+  - {id: name:gertjan-van-noord-dblpajxebed, dblp: "09/4143"}
+  - {id: name:giampaolo-mazzini-dblpajxibfi, dblp: "09/8158"}
+  - {id: name:gosse-bouma-dblpbxgossebouma, dblp: "b/GosseBouma"}
+  - {id: name:john-bateman-dblpdcxccde, dblp: "32/2234"}
+  - {id: name:joseph-rosenzweig-dblpgjxcbic, dblp: "69/2182"}
+  - {id: name:karim-chibout-dblpfjxcj, dblp: "59/29"}
+  - {id: name:lena-stromback-dblpsxlenastromback, dblp: "s/LenaStromback"}
+  - {id: name:luca-dini-dblpahxgiab, dblp: "07/6801"}
+  - {id: name:manabu-okumura-dblphjxbcf, dblp: "79/125"}
+  - {id: name:martin-volk-dblpdixgegf, dblp: "38/6465"}
+  - {id: name:renate-henschel-dblphcxehac, dblp: "72/4702"}
+  - {id: name:ronald-m-kaplan-dblpgbxfhgi, dblp: "61/5768"}
+  - {id: name:thanaruk-theeramunkong-dblpfhxfdei, dblp: "57/5348"}
+  - {id: name:thilo-gotz-dblphcxiig, dblp: "72/886"}
+  - {id: name:walt-detmar-meurers-dblpmxwaltdetmarmeurers, dblp: "m/WaltDetmarMeurers"}
+  - {id: name:xavier-briffault-dblpccxbafd, dblp: "22/1053"}

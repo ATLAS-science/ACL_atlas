@@ -1,0 +1,55 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,DialDoc 2021 Shared Task: Goal-Oriented Document-grounded Dialogue Modeling,Song Feng,,,dialdoc2021.txt
+1,2021,paper,SeqDialN: Sequential Visual Dialog Network in Joint Visual-Linguistic Representation Space,Liu Yang; Fanqi Meng; Xiao Liu; Ming-Kuang Daniel Wu; Vicent Ying; James Xu,,,dialdoc2021.txt
+1,2021,paper,A Template-guided Hybrid Pointer Network for Knowledge-based Task-oriented Dialogue Systems,Dingmin Wang; Ziyao Chen; Wanwei He; Li Zhong; Yunzhe Tao; Min Yang,,,dialdoc2021.txt
+1,2021,paper,Automatic Learning Assistant in Telugu,Meghana Bommadi; Shreya Terupally; Radhika Mamidi,,,dialdoc2021.txt
+1,2021,paper,Combining Open Domain Question Answering with a Task-Oriented Dialog System,Jan Nehring; Nils Feldhus; Harleen Kaur; Akhyar Ahmed,,,dialdoc2021.txt
+1,2021,paper,CAiRE in DialDoc21: Data Augmentation for Information Seeking Dialogue System,Yan Xu; Etsuko Ishii; Genta Indra Winata; Zhaojiang Lin; Andrea Madotto; Zihan Liu; Peng Xu; Pascale Fung,,,dialdoc2021.txt
+1,2021,paper,Technical Report on Shared Task in DialDoc21,Jiapeng Li; Mingda Li; Longxuan Ma; Wei-Nan Zhang; Ting Liu,,,dialdoc2021.txt
+1,2021,paper,Cascaded Span Extraction and Response Generation for Document-Grounded Dialog,Nico Daheim; David Thulke; Christian Dugast; Hermann Ney,,,dialdoc2021.txt
+1,2021,paper,Ensemble ALBERT and RoBERTa for Span Prediction in Question Answering,Sony Bachina; Spandana Balumuri; Sowmya Kamath S,,,dialdoc2021.txt
+1,2021,paper,Summary-Oriented Question Generation for Informational Queries,Xusen Yin; Li Zhou; Kevin Small; Jonathan May,,,dialdoc2021.txt
+1,2021,paper,Document-Grounded Goal-Oriented Dialogue Systems on Pre-Trained Language Model with Diverse Input Representation,Boeun Kim; Dohaeng Lee; Sihyung Kim; Yejin Lee; Jin-Xia Huang; Oh-Woog Kwon; Harksoo Kim,,,dialdoc2021.txt
+1,2021,paper,Team JARS: DialDoc Subtask 1 - Improved Knowledge Identification with Supervised Out-of-Domain Pretraining,Sopan Khosla; Justin Lovelace; Ritam Dutt; Adithya Pratapa,,,dialdoc2021.txt
+1,2021,paper,Building Goal-oriented Document-grounded Dialogue Systems,Xi Chen; Faner Lin; Yeju Zhou; Kaixin Ma; Jonathan Francis; Eric Nyberg; Alessandro Oltramari,,,dialdoc2021.txt
+1,2021,paper,Agenda Pushing in Email to Thwart Phishing,Hyundong Cho; Genevieve Bartlett; Marjorie Freedman,,,dialdoc2021.txt
+1,2021,paper,Can I Be of Further Assistance? Using Unstructured Knowledge Access to Improve Task-oriented Conversational Modeling,Di Jin; Seokhwan Kim; Dilek Hakkani-Tur,,,dialdoc2021.txt
+1,2021,session,Organizers,,,,dialdoc2021.txt
+1,2021,talk,Organizing committee,Song Feng (organizer); Siva Reddy (organizer); Malihe Alikhani (organizer); He He (organizer); Yangfeng Ji (organizer); Mohit Iyyer (organizer); Zhou Yu (organizer),Organizers,,dialdoc2021.txt
+2,2022,paper,MSAMSum: Towards Benchmarking Multi-lingual Dialogue Summarization,Xiachong Feng; Xiaocheng Feng; Bing Qin,,,dialdoc2022.txt
+2,2022,paper,UniDS: A Unified Dialogue System for Chit-Chat and Task-oriented Dialogues,Xinyan Zhao; Bin He; Yasheng Wang; Yitong Li; Fei Mi; Yajiao Liu; Xin Jiang; Qun Liu; Huanhuan Chen,,,dialdoc2022.txt
+2,2022,paper,Low-Resource Adaptation of Open-Domain Generative Chatbots,Greyson Gerhard-Young; Raviteja Anantha; Srinivas Chappidi; Bjorn Hoffmeister,,,dialdoc2022.txt
+2,2022,paper,Pseudo Ambiguous and Clarifying Questions Based on Sentence Structures Toward Clarifying Question Answering System,Yuya Nakano; Seiya Kawano; Koichiro Yoshino; Katsuhito Sudoh; Satoshi Nakamura,,,dialdoc2022.txt
+2,2022,paper,Parameter-Efficient Abstractive Question Answering over Tables or Text,Vaishali Pal; Evangelos Kanoulas; Maarten de Rijke,,,dialdoc2022.txt
+2,2022,paper,Conversation- and Tree-Structure Losses for Dialogue Disentanglement,Tianda Li; Jia-Chen Gu; Zhen-Hua Ling; Quan Liu,,,dialdoc2022.txt
+2,2022,paper,Conversational Search with Mixed-Initiative - Asking Good Clarification Questions backed-up by Passage Retrieval,Yosi Mass; Doron Cohen; Asaf Yehudai; David Konopnicki,,,dialdoc2022.txt
+2,2022,paper,Graph-combined Coreference Resolution Methods on Conversational Machine Reading Comprehension with Pre-trained Language Model,Zhaodong Wang; Kazunori Komatani,,,dialdoc2022.txt
+2,2022,paper,Construction of Hierarchical Structured Knowledge-based Recommendation Dialogue Dataset and Dialogue System,Takashi Kodama; Ribeka Tanaka; Sadao Kurohashi,,,dialdoc2022.txt
+2,2022,paper,Retrieval-Free Knowledge-Grounded Dialogue Response Generation with Adapters,Yan Xu; Etsuko Ishii; Samuel Cahyawijaya; Zihan Liu; Genta Indra Winata; Andrea Madotto; Dan Su; Pascale Fung,,,dialdoc2022.txt
+2,2022,paper,G4: Grounding-guided Goal-oriented Dialogues Generation with Multiple Documents,Shiwei Zhang; Yiyang Du; Guanzhong Liu; Zhao Yan; Yunbo Cao,,,dialdoc2022.txt
+2,2022,paper,UGent-T2K at the 2nd DialDoc Shared Task: A Retrieval-Focused Dialog System Grounded in Multiple Documents,Yiwei Jiang; Amir Hadifar; Johannes Deleu; Thomas Demeester; Chris Develder,,,dialdoc2022.txt
+2,2022,paper,"Grounded Dialogue Generation with Cross-encoding Re-ranker, Grounding Span Prediction, and Passage Dropout",Kun Li; Tianhua Zhang; Liping Tang; Junan Li; Hongyuan Lu; Xixin Wu; Helen Meng,,,dialdoc2022.txt
+2,2022,paper,A Knowledge storage and semantic space alignment Method for Multi-documents dialogue generation,Minjun Zhu; Bin Li; Yixuan Weng; Fei Xia,,,dialdoc2022.txt
+2,2022,paper,Improving Multiple Documents Grounded Goal-Oriented Dialog Systems via Diverse Knowledge Enhanced Pretrained Language Model,Yunah Jang; Dongryeol Lee; Hyung Joo Park; Taegwan Kang; Hwanhee Lee; Hyunkyung Bae; Kyomin Jung,,,dialdoc2022.txt
+2,2022,paper,Docalog: Multi-document Dialogue System using Transformer-based Span Retrieval,Sayed Hesam Alavian; Ali Satvaty; Sadra Sabouri; Ehsaneddin Asgari; Hossein Sameti,,,dialdoc2022.txt
+2,2022,paper,R3 : Refined Retriever-Reader pipeline for Multidoc2dial,Srijan Bansal; Suraj Tripathi; Sumit Agarwal; Sireesh Gururaja; Aditya Srikanth Veerubhotla; Ritam Dutt; Teruko Mitamura; Eric Nyberg,,,dialdoc2022.txt
+2,2022,paper,DialDoc 2022 Shared Task: Open-Book Document-grounded Dialogue Modeling,Song Feng; Siva Patel; Hui Wan,,,dialdoc2022.txt
+2,2022,paper,TRUE: Re-evaluating Factual Consistency Evaluation,Or Honovich; Roee Aharoni; Jonathan Herzig; Hagai Taitelbaum; Doron Kukliansy; Vered Cohen; Thomas Scialom; Idan Szpektor; Avinatan Hassidim; Yossi Matias,,,dialdoc2022.txt
+2,2022,paper,Handling Comments in Documents through Interactions,Elnaz Nouri; Carlos Toxtli,,,dialdoc2022.txt
+2,2022,paper,Task2Dial: A Novel Task and Dataset for Commonsense-enhanced Task-based Dialogue Grounded in Documents,Carl Strathearn; Dimitra Gkatzia,,,dialdoc2022.txt
+2,2022,session,Organizers,,,,dialdoc2022.txt
+2,2022,talk,Organizing committee,Song Feng (organizer); Hui Wan (organizer); Caixia Yuan (organizer); Han Yu (organizer),Organizers,,dialdoc2022.txt
+3,2023,paper,Cross-lingual Data Augmentation for Document-grounded Dialog Systems in Low Resource Languages,Qi Gou; Zehua Xia; Wenzhe Du,,,dialdoc2023.txt
+3,2023,paper,MoQA: Benchmarking Multi-Type Open-Domain Question Answering,Howard Yen; Tianyu Gao; Jinhyuk Lee; Danqi Chen,,,dialdoc2023.txt
+3,2023,paper,Exploration of multilingual prompts in document-grounded dialogue,Xiaocheng Zhang; Huang Qing; Fu Lin,,,dialdoc2023.txt
+3,2023,paper,Position Matters! Empirical Study of Order Effect in Knowledge-grounded Dialogue,Hsuan Su; Shachi H. Kumar; Sahisnu Mazumder; Wenda Chen; Ramesh Manuvinakurike; Eda Okur; Saurav Sahay; Lama Nachman; Shang-Tse Chen; Hung-yi Lee,,,dialdoc2023.txt
+3,2023,paper,Enhancing Multilingual Document-Grounded Dialogue Using Cascaded Prompt-Based Post-Training Models,Jun Liu; Shuang Cheng; Zineng Zhou; Yang Gu; Jian Ye; Haiyong Luo,,,dialdoc2023.txt
+3,2023,paper,Enhanced Training Methods for Multiple Languages,Hai Li; Yang Li,,,dialdoc2023.txt
+3,2023,paper,SLDT: Sequential Latent Document Transformer for Multilingual Document-based Dialogue,Zhanyu Ma; Zeming Liu; Jian Ye,,,dialdoc2023.txt
+3,2023,paper,A Dialogue System for Assessing Activities of Daily Living: Improving Consistency with Grounded Knowledge,Zhecheng Sheng; Raymond Finzel; Michael Lucke; Sheena Dufresne; Maria Gini; Serguei Pakhomov,,,dialdoc2023.txt
+3,2023,paper,C-PMI: Conditional Pointwise Mutual Information for Turn-level Dialogue Evaluation,Liliang Ren; Mankeerat Sidhu; Qi Zeng; Revanth Gangi Reddy; Heng Ji; ChengXiang Zhai,,,dialdoc2023.txt
+3,2023,paper,"ConvRGX: Recognition, Generation, and Extraction for Self-trained Conversational Question Answering",Tianhua Zhang; Liping Tang; Wei Fang; Hongyin Luo; Xixin Wu; Helen Meng; James Glass,,,dialdoc2023.txt
+3,2023,paper,Language-Agnostic Transformers and Assessing ChatGPT-Based Query Rewriting for Multilingual Document-Grounded QA,Srinivas Gowriraj; Soham Dinesh Tiwari; Mitali Potnis; Srijan Bansal; Teruko Mitamura; Eric Nyberg,,,dialdoc2023.txt
+3,2023,paper,Follow the Knowledge: Structural Biases and Artefacts in Knowledge Grounded Dialog Datasets,Ehsan Lotfi; Maxime De Bruyn; Jeska Buhmann; Walter Daelemans,,,dialdoc2023.txt
+3,2023,session,Organizers,,,,dialdoc2023.txt
+3,2023,talk,Organizing committee,Roee Aharoni (organizer); Nouha Dziri (organizer); Song Feng (organizer); Yongbin Li (organizer); Yu Li (organizer); Hui Wan (organizer),Organizers,,dialdoc2023.txt

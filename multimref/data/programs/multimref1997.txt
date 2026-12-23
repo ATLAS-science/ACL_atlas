@@ -1,0 +1,20 @@
+# Multimedia Reference 1997, held with ACL 1997
+# source: https://aclanthology.org/volumes/W97-14/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Integration and Synchronization of Input Modes during Multimodal Human-Computer Interaction | Sharon Oviatt {Sharon Oviatt Dblpoxsharonloviatt}; Antonella DeAngeli {Antonella De Angeli Dblpgixeghd}; Karen Kuhn {Karen Kuhn Dblpdbxbhhi}
+Referring in Multimodal Systems: The Importance of User Expertise and System Features | Daniela Petrelli {Daniela Petrelli Dblpbdxchca}; Antonella De Angeli {Antonella De Angeli Dblpgixeghd}; Walter Gerbino {Walter Gerbino Dblpagxbej}; Giulia Cassano {Giulia Cassano Dblpajxdcc}
+Towards Generation of Fluent Referring Action in Multimodal Situations | Tsuneaki Kato {Tsuneaki Kato Dblpadxeced}; Yukiko I. Nakano {Yukiko I. Nakano Dblpcjxficd}
+Hypertext and Deixis | Dan Loehr {Dan Loehr Dblpedxbfcg}
+Multimodal References in GEORAL TACTILE | Jacques Siroux {Jacques Siroux Dblpjbxbgdf}; Marc Guyomard {Marc Guyomard Dblpcixdija}; Franck Multon {Franck Multon Dblpiaxdahc}; Christophe Remondeau {Christophe Remondeau Dblpjbxdiic}
+Active and Passive Gestures - Problems with the Resolution of Deictic and Elliptic Expressions in a Multimodal System | Michael Streit {Michael Streit Dblphexgeh}
+Scene Direction Based Reference In Drama Scenes | Hiroshi Nakagawa {Hiroshi Nakagawa Dblphbxcfhb}; Yoshitomo Yaginuma {Yoshitomo Yaginuma Dblpdcxbaai}; Masao Sakauchi {Masao Sakauchi Dblpsxmasaosakauchi}
+Generating Referential Descriptions in Multimedia Environments | Helmut Horacek {Helmut Horacek Dblpaaxfbai}
+Planning Referential Acts for Animated Presentation Agents | Elisabeth Andre {Elisabeth Andre Dblpaxeandre}; Thomas Rist {Thomas Rist Dblpibxccj}
+Exploiting Image Descriptions for the Generation of Referring Expressions | Knut Hartmann {Knut Hartmann Dblpbexffce}; Jochen Schopp
+Referring to Displays in Multimodal Interfaces | Daqing He {Daqing He Dblpebxbde}; Graeme Ritchie {Graeme Ritchie Dblpadxbigd}; John Lee {John Lee Dblpbhixijaa}
+A Syndetic Approach to Referring Phenomena in Multimodal Interaction | Giorgio P. Faconti {Giorgio P. Faconti Dblpfxgiorgiopfaconti}; Mieke Massink {Mieke Massink Dblphjxbhce}
+Constraints on the Use of Language, Gesture and Speech for Multimodal Dialogues | Bertrand Gaiffe {Bertrand Gaiffe Dblpihxggfi}; Laurent Romary {Laurent Romary Dblpcbxecci}
+A Model for Multimodal Reference Resolution | Luis A. Pineda {Luis A. Pineda Dblppxluisalbertopineda}; E. Gabriela Garza {E. Gabriela Garza Dblpedxdicb}
+The CARTOON project : Towards Integration of Multimodal and Linguistic Analysis for Cartographic Applications | J.C. Martin {J.C. Martin Dblpfdxgbid}; X. Briffault; M.R. Goncalves; J. Vapillon
+Recognition of referring expressions | Stig W. Jorgensen {Stig W. Jorgensen Dblphcxfabi}

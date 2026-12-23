@@ -1,0 +1,16 @@
+# Deep Lexical Acquisition 2005, held with ACL 2005
+# source: https://aclanthology.org/volumes/W05-10/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Data Homogeneity and Semantic Role Tagging in Chinese | Oi Yee Kwong {Oi Yee Kwong Dblpfbxfbj}; Benjamin K. Tsou {Benjamin K. Tsou Dblptxbenjamenyayintsou}
+Verb Subcategorization Kernels for Automatic Semantic Labeling | Alessandro Moschitti {Alessandro Moschitti Dblpfexcbea}; Roberto Basili {Roberto Basili Dblphjxcaaa}
+Identifying Concept Attributes Using a Classifier | Massimo Poesio {Massimo Poesio Dblpgaxgdde}; Abdulrahman Almuhareb {Abdulrahman Almuhareb Dblpdhxcjjb}
+Automatically Learning Qualia Structures from the Web | Philipp Cimiano {Philipp Cimiano Dblpbcxbjid}; Johanna Wenderoth {Johanna Wenderoth Dblpagxeifd}
+Automatically Distinguishing Literal and Figurative Usages of Highly Polysemous Verbs | Afsaneh Fazly {Afsaneh Fazly Dblpiexbjgj}; Ryan North {Ryan North Dblpafxdgbe}; Suzanne Stevenson {Suzanne Stevenson Dblpjjxeaab}
+Automatic Extraction of Idioms using Graph Analysis and Asymmetric Lexicosyntactic Patterns | Dominic Widdows {Dominic Widdows Dblpihxebbd}; Beate Dorow {Beate Dorow Dblpgbxdhid}
+Frame Semantic Enhancement of Lexical-Semantic Resources | Rebecca Green {Rebecca Green Dblpjixcggi}; Bonnie Dorr {Bonnie Dorr Dblpdxbonniejdorr}
+Bootstrapping Deep Lexical Resources: Resources for Courses | Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}
+Morphology vs. Syntax in Adjective Class Acquisition | Gemma Boleda {Gemma Boleda Dblpedxcbhi}; Toni Badia {Toni Badia Dblpdfxggej}; Sabine Schulte im Walde {Sabine Schulte im Walde Dblpbbxfia}
+Automatic Acquisition of Bilingual Rules for Extraction of Bilingual Word Pairs from Parallel Corpora | Hiroshi Echizen-ya {Hiroshi Echizen-ya Dblpdhxcdhj}; Kenji Araki {Kenji Araki Dblpacxceed}; Yoshio Momouchi {Yoshio Momouchi Dblpjbxgbdc}
+Approximate Searching for Distributional Similarity | James Gorman {James Gorman Dblphexcdd}; James Curran {James Curran Dblpjgxdgbh}
+@session Organizers |
+@talk Organizing committee | Timothy Baldwin {Timothy Baldwin Dblpgfxeigd} [organizer]; Anna Korhonen {Anna Korhonen Dblpbexgfdc} [organizer]; Aline Villavicencio {Aline Villavicencio Dblpvxalinevillavicencio} [organizer]

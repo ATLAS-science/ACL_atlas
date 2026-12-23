@@ -1,0 +1,12 @@
+# Mobile Language Processing 2008, held with ACL 2008
+# source: https://aclanthology.org/volumes/W08-8/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+A Multimodal Home Entertainment Interface via a Mobile Device | Alexander Gruenstein {Alexander Gruenstein Dblphhxcaca}; Bo-June Paul Hsu {Bo-June Paul Hsu Dblpbcxeijb}; James Glass {James Glass Dblpdhxgfia}; Stephanie Seneff {Stephanie Seneff Dblpsxstephanieseneff}; Lee Hetherington; Scott Cyphers {Scott Cyphers Dblpihxghad}; Ibrahim Badr {Ibrahim Badr Dblpdexggch}; Chao Wang; Sean Liu {Sean Liu Dblpajxfabh}
+A Wearable Headset Speech-to-Speech Translation System | Kriste Krstovski {Kriste Krstovski Dblpafxccgj}; Michael Decerbo {Michael Decerbo Dblpghxidg}; Rohit Prasad {Rohit Prasad Dblphbxbdjh}; David Stallard {David Stallard Dblphixebaf}; Shirin Saleem {Shirin Saleem Dblpdaxfbca}; Premkumar Natarajan {Premkumar Natarajan Dblpeaxcdgc}
+Information extraction using finite state automata and syllable n-grams in a mobile environment | Choong-Nyoung Seon {Choong-Nyoung Seon Dblpbfxdfaa}; Harksoo Kim {Harksoo Kim Dblphfxchje}; Jungyun Seo {Jungyun Seo Dblphaxejfi}
+Small Statistical Models by Random Feature Mixing | Kuzman Ganchev {Kuzman Ganchev Dblpedxfddj}; Mark Dredze {Mark Dredze Dblpdbxfegi}
+Mixture Pruning and Roughening for Scalable Acoustic Models | David Huggins-Daines {David Huggins-Daines Dblpicxefii}; Alexander I. Rudnicky {Alexander I. Rudnicky Dblpcjxfeab}
+Assistive Mobile Communication Support | Sonya Nikolova {Sonya Nikolova Dblpcfxgjha}; Xiaojuan Ma {Xiaojuan Ma Dblpagxefdayb}
+A Distributed Database for Mobile NLP Applications | Petr Homola {Petr Homola Dblpbexgddg}
+@session Organizers |
+@talk Organizing committee | Barbara Rosario {Barbara Rosario Dblpgjxcgib} [organizer]; Tim Paek {Tim Paek Dblpjexeihj} [organizer]

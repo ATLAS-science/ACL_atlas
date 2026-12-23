@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adam-meyers-dblpjexhfba, dblp: "94/7510"}
+  - {id: name:alexandra-klein-dblpdaxdbeb, dblp: "30/3141"}
+  - {id: name:boyan-onyshkevych-dblpdexgfcg, dblp: "34/6526"}
+  - {id: name:catherine-macleod-dblpfcxfga, dblp: "52/560"}
+  - {id: name:evelyne-viegas-dblpaaxecdd, dblp: "00/4233"}
+  - {id: name:harald-trost-dblpacxgdcg, dblp: "02/6326"}
+  - {id: name:helmut-horacek-dblpaaxfbai, dblp: "00/5108"}
+  - {id: name:hua-cheng-dblpcfxghdeyb, dblp: "25/6734-1"}
+  - {id: name:janet-hitzeman-dblpehxif, dblp: "47/85"}
+  - {id: name:jean-pierre-corriveau-dblpjjxbbae, dblp: "99/1104"}
+  - {id: name:jean-senellart-dblpcfxcejh, dblp: "25/2497"}
+  - {id: name:johannes-matiasek-dblpjgxhig, dblp: "96/786"}
+  - {id: name:john-goldsmith-dblpeixfcjh, dblp: "48/5297"}
+  - {id: name:kees-van-deemter-dblpdaxeegf, dblp: "30/4465"}
+  - {id: name:leslie-barrett-dblpdcxdacj, dblp: "32/3029"}
+  - {id: name:makoto-nagao-dblpefxcbhc, dblp: "45/2172"}
+  - {id: name:masaki-murata-dblpijxcbff, dblp: "89/2155"}
+  - {id: name:michael-o-donnell-dblpgcxfbgg, dblp: "62/5166"}
+  - {id: name:mohsen-rais-ghasem-dblpbefxccgg, dblp: "145/2266"}
+  - {id: name:nina-wacholder-dblpjhxbbeb, dblp: "97/1141"}
+  - {id: name:ralf-naumann-dblpcexfgba, dblp: "24/5610"}
+  - {id: name:ralph-grishman-dblpdcxdbhf, dblp: "32/3175"}
+  - {id: name:richard-power-dblpbdxehdg, dblp: "13/4736"}
+  - {id: name:roman-yangarber-dblpfgxefic, dblp: "56/4582"}
+  - {id: name:ruth-reeves-dblpbbgxaebg, dblp: "116/0416"}
+  - {id: name:sadao-kurohashi-dblpecxcbej, dblp: "42/2149"}
+  - {id: name:stephen-beale-dblpchxeijb, dblp: "27/4891"}
+  - {id: name:tom-reutter-dblpcjixhjfh, dblp: "298/7957"}
+  - {id: name:wanying-jin-dblpgcxjeg, dblp: "62/946"}

@@ -1,0 +1,18 @@
+# Computational Nominals 1998, held with ACL 1998
+# source: https://aclanthology.org/volumes/W98-6/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+The representation of syntactically unexpressed complements to Nouns | Ralf Naumann {Ralf Naumann Dblpcexfgba}
+A Dynamic Temporal Logic of Events, Intervals and States for Nominalization in Natural Language | Raft Naumann
+Representation and Processing of Chinese Nominals and Compounds | Evelyne Viegas {Evelyne Viegas Dblpaaxecdd}; Wanying Jin {Wanying Jin Dblpgcxjeg}; Ron Dolan; Stephen Beale {Stephen Beale Dblpchxeijb}
+Using NOMLEX to Produce Nominalization Patterns for Information Extraction | Adam Meyers {Adam Meyers Dblpjexhfba}; Catherine Macleod {Catherine Macleod Dblpfcxfga}; Roman Yangarber {Roman Yangarber Dblpfgxefic}; Ralph Grishman {Ralph Grishman Dblpdcxdbhf}; Leslie Barrett {Leslie Barrett Dblpdcxdacj}; Ruth Reeves {Ruth Reeves Dblpbbgxaebg}
+Construction of Japanese Nominal Semantic Dictionary using “A NO B” Phrases in Corpora | Sadao Kurohashi {Sadao Kurohashi Dblpecxcbej}; Masaki Murata {Masaki Murata Dblpijxcbff}; Yasunori Yata; Mitsunobu Shimada; Makoto Nagao {Makoto Nagao Dblpefxcbhc}
+The treatment of noun phrase queries in a natural language database access system | Alexandra Klein {Alexandra Klein Dblpdaxdbeb}; Johannes Matiasek {Johannes Matiasek Dblpjgxhig}; Harald Trost {Harald Trost Dblpacxgdcg}
+Integrating Referring and Informing in NP Planning | Michael O’Donnell {Michael O’Donnell Dblpgcxfbgg}; Hua Cheng {Hua Cheng Dblpcfxghdeyb}; Janet Hitzeman {Janet Hitzeman Dblpehxif}
+Coreference in Knowledge Editing | Kees van Deemter {Kees van Deemter Dblpdaxeegf}; Richard Power {Richard Power Dblpbdxehdg}
+Automatic Collection and Analysis of GermanCompounds | John Goldsmith {John Goldsmith Dblpeixfcjh}; Tom Reutter {Tom Reutter Dblpcjixhjfh}
+Simplex NPs Clustered by Head: A Method for Identifying Significant Topics Within a Document | Nina Wacholder {Nina Wacholder Dblpjhxbbeb}
+Tools for locating noun phrases with finite state transducers | Jean Senellart {Jean Senellart Dblpcfxcejh}
+Exemplar-Based Sense Modulation | Mohsen Rais-Ghasem {Mohsen Rais-Ghasem Dblpbefxccgg}; Jean-Pierre Corriveau {Jean-Pierre Corriveau Dblpjjxbbae}
+Nominal Metonymy Processing | Boyan Onyshkevych {Boyan Onyshkevych Dblpdexgfcg}
+The Role of Cardinality in Metonymic Extensions to Nouns | Helmut Horacek {Helmut Horacek Dblpaaxfbai}

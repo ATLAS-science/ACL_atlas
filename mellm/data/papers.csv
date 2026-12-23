@@ -1,0 +1,34 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Lost in Dialect: The Annotation Gap in Multilingual LLM Safety,Wajdi Zaghouani,,,mellm2026.txt
+1,2026,paper,Evidence-Augmented Generation Reasoning for Extremely Low-Resource Language Decipherment,Xiaoyu Zhu; Long Yuan; Rui Qi; Jinan Xu,,,mellm2026.txt
+1,2026,paper,Improving Korean-English Cross-Lingual Retrieval: A Data-Centric Study of Language Composition and Model Merging,Youngjoon Jang; Junyoung Son; Taemin Lee; Seongtae Hong; Hyeonseok Moon; Seungyoon Lee; Andrew Matteson; Heuiseok Lim,,,mellm2026.txt
+1,2026,paper,Query-Synergy: Leveraging High-Resource Languages for Improving Retrieval Performance Across Multiple Languages,Seongtae Hong; Jungseob Lee; Hyeonseok Moon; Seungyoon Lee; Youngjoon Jang; Heuiseok Lim,,,mellm2026.txt
+1,2026,paper,Kyrgyz Text Normalization: A Comparative Study of Neural and Rule-Based Approaches,Zarina Uvalieva; Bektemir Kumarbai Uulu; Adilet Metinov; Tynchtykbek Tashbaltaev; Nurtilek Alibekov,,,mellm2026.txt
+1,2026,paper,MultiHaluDet: Multilingual Hallucination Detection via LLM Hidden State Probing,Riasad Alvi; Nurul Labib Sayeedi; Md. Faiyaz Abdullah Sayeedi,,,mellm2026.txt
+1,2026,paper,MFMDQwen: Multilingual Financial Misinformation Detection Based on Large Language Model,Zhiwei Liu; Yuyan Wang; Yuechen Jiang; Yupeng Cao; Tianlei Zhu; Xiaorui Guo; Zhiyang Deng; Zhiyuan Yao; Xiao-Yang Liu; Jimin Huang; Sophia Ananiadou,,,mellm2026.txt
+1,2026,paper,Multilingual Chain-of-Thought Compression via Cross-Lingual Distillation,Jiarui Wan; Songming Zhang; Yufeng Chen,,,mellm2026.txt
+1,2026,paper,"When Retrieval Hurts: Evidence Utilization, Script Fidelity, and Knowledge Conflicts in Multilingual RAG",Varalekshmy M Mohan; Swathi Jayakumar; Gadha Saji Menon; Sachin Kurup; Veena G; Vani Kanjirangat,,,mellm2026.txt
+1,2026,paper,DIMAS-OMOP: A Deliberative Intelligence-Based Multi-Agent System for Chinese Medical Text Standardization toward OMOP,Hanlin Lv; Xiao Wang; Kesong Wu; Lei Li; Lei Wang,,,mellm2026.txt
+1,2026,paper,Beyond Accuracy: A Structured Error Analysis of Multilingual LLMs on Marathi Script Variation and Syntax,Tejas Patil; Barnali Chetia,,,mellm2026.txt
+1,2026,paper,"Cross-Lingual Sentiment Misalignment: Auditing Multilingual Language Models for Inversion Risk, Dialectal Representation, and Affective Stability",Nusrat Jahan Lia; Shubhashis Roy Dipta,,,mellm2026.txt
+1,2026,paper,GAIA-v2-LILT: Multilingual Adaptation of Agent Benchmark beyond Translation,Yunsu Kim; Kaden Uhlig; Joern Wuebker,,,mellm2026.txt
+1,2026,paper,Do Thoughts Depth Affect Multilingual Reasoning?,Linjian Yang; Xinyan Wang; Kunpeng Liu,,,mellm2026.txt
+1,2026,paper,On the Limits of Model Merging for Multilinguality in Pre-Training,Seth Aycock; Fedor Vitiugin; Aleksandr Umnov; Christof Monz; Khalil Sima’an,,,mellm2026.txt
+1,2026,paper,mmPISA-bench: Do LLMs Reason Equally Well Across 43 Languages?,Yerzhan Sapenov; Jaromir Savelka,,,mellm2026.txt
+1,2026,paper,Cross-Lingual Bias in Large Language Models: A Comparative Analysis of English and Swahili,Ruolei Zhang; Teddy Njuguna; Yue Feng,,,mellm2026.txt
+1,2026,paper,Polyglot-Lion: Efficient Multilingual ASR for Singapore via Balanced Fine-Tuning of Qwen3-ASR,Quy-Anh Dang; Chris Ngo,,,mellm2026.txt
+1,2026,paper,The Multilingual Curse at the Retrieval Layer: Evidence from Amharic,Yosef Worku Alemneh; Kidist Amde Mekonnen; Maarten de Rijke,,,mellm2026.txt
+1,2026,paper,ShahiEmotion: A Benchmark Dataset for Punjabi Shahmukhi Emotion Detection,Usman Nawaz; Muhammad Junaid Iqbal; Tahir Alyas; Muhammad Asaf; Shumayla Yaqoob; Usman Ahmed Raza; Muhammad Amin Nadim; Aftab Rafique; Faisal Rehman,,,mellm2026.txt
+1,2026,paper,Evaluating Multilingual Tokenization under Worst-N Parity-Aware BPE,Vani Kanjirangat; David Kletz; Tanja Samardzic; Ljiljana Dolamic; Fabio Rinaldi,,,mellm2026.txt
+1,2026,paper,MLingualFC: Evaluating Jailbreak Vulnerabilities in Multilingual Vision-Language Models,Rishabh Makwana; Mamta Mamta; Deeksha Varshney; Oana Cocarascu,,,mellm2026.txt
+1,2026,paper,P3B3: A Multi-Turn Conversational Benchmark for Measuring European and Brazilian Portuguese Variety Bias in LLMs,Rafael Ferreira; Inês Vieira; Inês Calvo; James Furtado; Iago Paulo; Diogo Glória-Silva; Diogo Tavares; David Semedo; Joao Magalhaes,,,mellm2026.txt
+1,2026,paper,SN-WER: Script-Normalized WER for Multi-Script Indic ASR Evaluation,Priyaranjan Pattnayak,,,mellm2026.txt
+1,2026,paper,Causal Localization of the English Pivot in LLaVA: Mechanistic VLM Analysis and Training-Free Multilingual Steering,Abrar Zahin Raihan; Aurchi Chowdhury,,,mellm2026.txt
+1,2026,paper,Multilingual Disparities in LLM-Based Safety Judgments: Evidence from Brand Safety Applications,Songjiang Liu; Riley Grossman; Mike Smith; Cristian Borcea; Yi Chen,,,mellm2026.txt
+1,2026,paper,Benchmarking Byte-Pair Encoding Tokenizers on Different Languages with Bits per Byte,Soham Chowdhury; Warren Woolf,,,mellm2026.txt
+1,2026,paper,Where Privacy Risk Lives in English-Source Multilingual RAG: A Stage-Decomposed Audit Across Five Query Languages,Yanhang Li; Zhichao Fan; Zexin Zhuang,,,mellm2026.txt
+1,2026,paper,The Broken Telephone Changes Tone: Examining Nuanced Linguistic Cues in LLM Chains-of-Translation,Quang Minh Nguyen; Maida Aizaz; Braahmi Padmakumar,,,mellm2026.txt
+1,2026,paper,Group-Merger: A LoRA-based Framework for Multilingual Continual Learning,Weijian yi; Hongliang Li; Jinan Xu,,,mellm2026.txt
+1,2026,paper,When English Isn’t the Best Teacher: Source Language Effects in Cross-Lingual In-Context Learning,Fred Philippy; Siwen Guo; Jacques Klein; Tegawendé F. Bissyandé,,,mellm2026.txt
+1,2026,session,Organizers,,,,mellm2026.txt
+1,2026,talk,Organizing committee,Kaiyu Huang (organizer); Fengran Mo (organizer); Pinzhen Chen (organizer); Meng Jiang (organizer),Organizers,,mellm2026.txt

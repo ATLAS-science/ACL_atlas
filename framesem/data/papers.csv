@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,FrameNet: A Knowledge Base for Natural Language Processing,Collin F. Baker,,,framesem2014.txt
+1,2014,paper,The Case for Empiricism (With and Without Statistics),Kenneth Church,,,framesem2014.txt
+1,2014,paper,"Case, Constructions, FrameNet, and the Deep Lexicon",Jerry Hobbs,,,framesem2014.txt
+1,2014,paper,"SemLink+: FrameNet, VerbNet and Event Ontologies",Martha Palmer; Claire Bonial; Diana McCarthy,,,framesem2014.txt
+1,2014,paper,FrameNet and Linked Data,Nancy Ide,,,framesem2014.txt
+1,2014,paper,Bridging Text and Knowledge with Frames,Srini Narayanan,,,framesem2014.txt
+1,2014,paper,Statistical Models for Frame-Semantic Parsing,Dipanjan Das,,,framesem2014.txt
+1,2014,paper,Using Frame Semantics in Natural Language Processing,Apoorv Agarwal; Daniel Bauer; Owen Rambow,,,framesem2014.txt
+1,2014,paper,Who Evoked that Frame? Some Thoughts on Context Effects and Event Types,Katrin Erk,,,framesem2014.txt
+1,2014,paper,The Role of Adverbs in Sentiment Analysis,Eduard Dragut; Christiane Fellbaum,,,framesem2014.txt
+1,2014,session,Organizers,,,,framesem2014.txt
+1,2014,talk,Organizing committee,Miriam R. L. Petruck (organizer); Gerard de Melo (organizer),Organizers,,framesem2014.txt

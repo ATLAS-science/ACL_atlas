@@ -1,0 +1,32 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:andrea-setzer-dblphixccj,Andrea Setzer,,1,0,0,0,0,0,0,2001,2001,2001,1,5,high,one spelling of the name
+name:anne-le-draoulec-dblpbcgxiiib,Anne Le Draoulec,,1,0,0,0,0,0,0,2001,2001,2001,2,4,high,one spelling of the name
+name:arjan-egges-dblpcgxbaf,Arjan Egges,,1,0,0,0,0,0,0,2001,2001,2001,3,1,high,one spelling of the name
+name:azucena-montes-rendon-dblpbhxebf,Azucena Montes-Rendon,,1,0,0,0,0,0,0,2001,2001,2001,2,2,high,one spelling of the name
+name:beth-sundheim-dblpfhxecij,Beth Sundheim,,1,0,0,0,0,0,0,2001,2001,2001,3,0,high,one spelling of the name
+name:christopher-habel-dblphxchristopherhabel,Christopher Habel,,1,0,0,0,0,0,0,2001,2001,2001,1,6,high,one spelling of the name
+name:chunfa-yuan-dblpgdxbcdj,Chunfa Yuan,,1,0,0,0,0,0,0,2001,2001,2001,2,3,high,one spelling of the name
+name:cornelia-zelinsky-wibbelt-dblpjcxedjj,Cornelia Zelinsky-Wibbelt,,1,0,0,0,0,0,0,2001,2001,2001,0,9,high,one spelling of the name
+name:didier-maillat,Didier Maillat,,1,0,0,0,0,0,0,2001,2001,2001,0,10,high,one spelling of the name
+name:eduard-hovy-dblpehxcefe,Eduard Hovy,,1,0,0,0,0,0,0,2001,2001,2001,1,7,high,one spelling of the name
+name:elena-filatova-dblpfcxeeaj,Elena Filatova,,1,0,0,0,0,0,0,2001,2001,2001,1,7,high,one spelling of the name
+name:ewa-gwiazdecka,Ewa Gwiazdecka,,1,0,0,0,0,0,0,2001,2001,2001,2,2,high,one spelling of the name
+name:fabrizio-arosio-dblpcgexdjhh,Fabrizio Arosio,,1,0,0,0,0,0,0,2001,2001,2001,1,8,high,one spelling of the name
+name:frank-schilder-dblpcbxcebj,Frank Schilder,,1,0,0,0,0,0,0,2001,2001,2001,1,6,high,one spelling of the name
+name:george-wilson-dblpbfjxcggi,George Wilson,,1,0,0,0,0,0,0,2001,2001,2001,3,0,high,one spelling of the name
+name:graham-katz-dblpgfxcbfd,Graham Katz,,1,0,0,0,0,0,0,2001,2001,2001,1,8,high,one spelling of the name
+name:inderjeet-mani-dblphixbdda,Inderjeet Mani,,1,0,0,0,0,0,0,2001,2001,2001,3,0,high,one spelling of the name
+name:jean-pierre-descles-dblpjgxdcgi,Jean-Pierre Desclés,,1,0,0,0,0,0,0,2001,2001,2001,2,2,high,one spelling of the name
+name:kam-fai-wong-dblpwxkamfaiwong,Kam-Fai Wong,,1,0,0,0,0,0,0,2001,2001,2001,2,3,high,one spelling of the name
+name:laure-vieu-dblpajxgfgj,Laure Vieu,,1,0,0,0,0,0,0,2001,2001,2001,2,4,high,one spelling of the name
+name:lisa-ferro-dblpfbxgef,Lisa Ferro,,1,0,0,0,0,0,0,2001,2001,2001,3,0,high,one spelling of the name
+name:myriam-bras-dblpahxbacj,Myriam Bras,,1,0,0,0,0,0,0,2001,2001,2001,2,4,high,one spelling of the name
+name:nikolai-vazov-dblpgixbbdc,Nikolai Vazov,,1,0,0,0,0,0,0,2001,2001,2001,0,11,high,one spelling of the name
+name:pierre-nugues-dblpgdxcgef,Pierre Nugues,,1,0,0,0,0,0,0,2001,2001,2001,3,1,high,one spelling of the name
+name:robert-gaizauskas-dblpdixecif,Robert Gaizauskas,,1,0,0,0,0,0,0,2001,2001,2001,1,5,high,one spelling of the name
+name:sylvain-dupuy-dblpfixfhef,Sylvain Dupuy,,1,0,0,0,0,0,0,2001,2001,2001,3,1,high,one spelling of the name
+name:telmo-moia-dblpbegxebdd,Telmo Móia,,1,0,0,0,0,0,0,2001,2001,2001,0,12,high,one spelling of the name
+name:viktor-pekar,Viktor Pekar,,1,0,0,0,0,0,0,2001,2001,2001,0,13,high,one spelling of the name
+name:vincent-legendre-dblpfaxfdj,Vincent Legendre,,1,0,0,0,0,0,0,2001,2001,2001,3,1,high,one spelling of the name
+name:wenjie-li-dblpddxdjjjyc,Wenjie Li,,1,0,0,0,0,0,0,2001,2001,2001,2,3,high,one spelling of the name
+name:fabio-pianesi-dblpejxchec,Fabio Pianesi,,0,0,0,0,0,1,0,2001,2001,2001,0,-1,medium,"speaker or session chair only, known by name"

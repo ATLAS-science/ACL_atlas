@@ -1,0 +1,12 @@
+# Keyphrase Extraction 2015, held with ACL 2015
+# source: https://aclanthology.org/volumes/W15-36/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Keywords, phrases, clauses and sentences: topicality, indicativeness and informativeness at scales | Min-Yen Kan {Min-Yen Kan Dblpkxminyenkan}
+Technical Term Extraction Using Measures of Neology | Christopher Norman {Christopher Norman Dblpcaexcggj}; Akiko Aizawa {Akiko Aizawa Dblpgdxbgaa}
+Counting What Counts: Decompounding for Keyphrase Extraction | Nicolai Erbs {Nicolai Erbs Dblpdfxjhgj}; Pedro Bispo Santos {Pedro Bispo Santos Dblpbeixefaa}; Torsten Zesch {Torsten Zesch Dblpdjxeaec}; Iryna Gurevych {Iryna Gurevych Dblpifxgcab}
+The Web as an Implicit Training Set: Application to Noun Compounds Syntax and Semantics | Preslav Nakov {Preslav Nakov Dblpbjxbjeh}
+Reducing Over-generation Errors for Automatic Keyphrase Extraction using Integer Linear Programming | Florian Boudin {Florian Boudin Dblpfexchgc}
+TwittDict: Extracting Social Oriented Keyphrase Semantics from Twitter | Suppawong Tuarob {Suppawong Tuarob Dblpiexbbfbe}; Wanghuan Chu {Wanghuan Chu Dblpbgaxgiah}; Dong Chen; Conrad Tucker {Conrad Tucker Dblpcejxdbcf}
+Identification and Classification of Emotional Key Phrases from Psychological Texts | Apurba Paul {Apurba Paul Dblpcbcxbhjh}; Dipankar Das
+@session Organizers |
+@talk Organizing committee | Sujatha Das Gollapalli {Sujatha Das Gollapalli Dblpadxghac} [organizer]; Cornelia Caragea {Cornelia Caragea Dblpgjxggia} [organizer]; Xiaoli Li [organizer]; C. Lee Giles {C. Lee Giles Dblpgxcleegiles} [organizer]

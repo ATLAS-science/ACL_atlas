@@ -1,0 +1,32 @@
+# ACL 1979
+# source: https://aclanthology.org/events/acl-1979/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
+# the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Syntactic Processing | Martin Kay {Martin Kay Dblpccxeead}
+Towards a Self-Extending Parser | Jaime G. Carbonell {Jaime Carbonell Dblpfgxddjf}
+Word Expert Parsing | Steven L. Small {Steven L. Small Dblpcaxfiff}
+Schank/Riesbeck vs. Norman/Rumelhart: What’s the Difference? | Marc Eisenstadt {Marc Eisenstadt Dblpgdxcegh}
+Toward a Computational Theory of Speech Perception | Jonathan Allen {Jonathan Allen Dblpedxdc}
+Ungrammaticality and Extra-Grammaticality in Natural Language Understanding Systems | Stan C. Kwasny {Stan C. Kwasny Dblpacxdacb}; Norman K. Sondheimer {Norman K. Sondheimer Dblpigxdici}
+Generalized Augmented Transitiom Network Grammars for Generation From Semantic Networks | Stuart C. Shapiro {Stuart C. Shapiro Dblpsxstuartcshapiro}
+Knowledge Organization and Application: Brief Comments on Papers in the Session | Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}
+Taxonomy, Descriptions, and Individuals in Natural Language Understanding | Ronald J. Brachman {Ronald J. Brachman Dblpbxrjbrachman}
+Semantics of Conceptual Graphs | John F. Sowa {John F. Sowa Dblpsxjohnfsowa}
+On the Automatic Transformation of Class Membership Criteria | Barbara C. Sangster {Barbara C. Sangster Dblpadxffjg}
+A Snapshot of KDS: A Knowledge Delivery System | James A. Moore {James A. Moore Dblpffxfjie}; William C. Mann {William C. Mann Dblpedxfjic}
+The Use of Object-Specific Knowledge In Natural Language Processing | Mark H. Burstein {Mark H. Burstein Dblpbcxhdh}
+Reading With a Purpose | Michael Lebowitz {Michael Lebowitz Dblpegxgfig}
+Discourse: Codes and Clues in Contexts | Jane J. Robinson {Jane J. Robinson Dblpjcxdcia}
+Paraphrasing Using Given and New Information in a Question-Answer System | Kathleen R. McKeown {Kathleen McKeown Dblpmxkathleenmckeown}
+Where Questions | Benny Shanon {Benny Shanon Dblpgexfgdd}
+The Role Of Focussing in Interpretation of Pronouns | Candace L. Sidner {Candace L. Sidner Dblpifxgahe}
+The Structure and Process of Talking About Doing | James A. Levin {James A. Levin Dblpjaxghij}; Edwin L. Hutchins {Edwin L. Hutchins Dblpfaxdgbi}
+Design for Dialogue Comprehension | William C. Mann {William C. Mann Dblpedxfjic}
+Plans, Inference, and Indirect Speech Acts | James F. Allen {James F. Allen Dblpaxjfallen}
+Applications | David G. Hays {David G. Hays Dblpggxdeai}
+EUFID: A Friendly and Flexible Front-End for Data Management Systems | Marjorie Templeton {Marjorie Templeton Dblpibxgdia}
+An Application of Automated Language Understanding Techniques to the Generation of Data Base Elements | Georgette Silva {Georgette Silva Dblpfexedeh}; Christine Montgomery {Christine Montgomery Dblpgdxjcb}; Don Dwiggins {Don Dwiggins Dblpbjxedig}
+Response Generation in Question - Answering Systems | Ralph Grishman {Ralph Grishman Dblpdcxdbhf}
+Natural Language Input to a Computer-Based Glaucoma Consultation System | Victor B. Ciesielski {Victor B. Ciesielski Dblphcxece}
+Prospects for Computer-Assisted Dialect Adaption | David J. Weber {David J. Weber Dblphhxfaac}; William C. Mann {William C. Mann Dblpedxfjic}
+Powerful ideas in computational linquistics - Implications for problem solving, and education | Gerhard Fischer {Gerhard Fischer Dblpfxgerhardfischer}

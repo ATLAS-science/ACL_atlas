@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2002,paper,A Multilingual Approach to Disambiguate Prepositions and Case Suffixes,Eneko Agirre; Mikel Lersundi; David Martinez,,,wsdfuture2002.txt
+1,2002,paper,Digraph Analysis of Dictionary Preposition definition,Kenneth C. Litkowski,,,wsdfuture2002.txt
+1,2002,paper,Under-specification and contextual variability of abstract,Alda Mari,,,wsdfuture2002.txt
+1,2002,paper,Defining and Representing Preposition Senses: a preliminary analysis,Emmanuelle Cannesson; Patrick Saint-Dizier,,,wsdfuture2002.txt
+1,2002,paper,A Study of Polysemy and Sense Proximity in the Senseval-2 Test Suite,Irina Chugur; Julio Gonzalo; Felisa Verdejo,,,wsdfuture2002.txt
+1,2002,paper,Assessing System Agreement and Instance Difficulty in the Lexical,Ted Pedersen,,,wsdfuture2002.txt
+1,2002,paper,Sense Information for Disambiguation: Confluence of Supervised and Unsupervised Methods,Kenneth C. Litkowski,,,wsdfuture2002.txt
+1,2002,paper,Sense Discrimination with Parallel Corpora,Nancy Ide; Tomaz Erjavec; Dan Tufis,,,wsdfuture2002.txt
+1,2002,paper,Dutch Word Sense Disambiguation: Optimizing the Localness of Context,Antal van den Bosch; Iris Hendrickx; Veronique Hoste; Walter Daelemans,,,wsdfuture2002.txt
+1,2002,paper,Unsupervised Italian Word Sense Disambiguation using WordNets and Unlabeled Corpora,Radu Florian; Richard Wicentowski,,,wsdfuture2002.txt
+1,2002,paper,Combining Heterogeneous Classifiers for Word Sense Disambiguation,Dan Klein; Kristina Toutanova; H. Tolga Ilhan; Sepandar D. Kamvar; Christopher D. Manning,,,wsdfuture2002.txt
+1,2002,paper,Evaluating the Effectiveness of Ensembles of Decision Trees,Ted Pedersen,,,wsdfuture2002.txt
+1,2002,paper,Combining Contextual Features for Word Sense Disambiguation,Hoa Trang Dang; Martha Palmer,,,wsdfuture2002.txt
+1,2002,paper,Evaluating the results of a memory-based word-expert approach to unrestricted word sense disambiguation,Veronique Hoste; Walter Daelemans; Iris Hendrickx; Antal van den Bosch,,,wsdfuture2002.txt
+1,2002,paper,Improving Subcategorization Acquisition with WSD,Judita Preiss; Anna Korhonen,,,wsdfuture2002.txt
+1,2002,paper,Lexical Substitution as a Task for WSD Evaluation,Diana McCarthy,,,wsdfuture2002.txt
+1,2002,paper,Building a Sense Tagged Corpus with Open Mind Word Expert,Timothy Chklovski; Rada Mihalcea,,,wsdfuture2002.txt

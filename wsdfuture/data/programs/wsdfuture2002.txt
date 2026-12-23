@@ -1,0 +1,21 @@
+# Word Sense Disambiguation 2002, held with ACL 2002
+# source: https://aclanthology.org/volumes/W02-8/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+A Multilingual Approach to Disambiguate Prepositions and Case Suffixes | Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}; Mikel Lersundi {Mikel Lersundi Dblpeixcagc}; David Martinez {David Martinez Dblpacxfhhdyb}
+Digraph Analysis of Dictionary Preposition definition | Kenneth C. Litkowski {Kenneth C. Litkowski Dblpjexecdj}
+Under-specification and contextual variability of abstract | Alda Mari {Alda Mari Dblpaaxcbcj}
+Defining and Representing Preposition Senses: a preliminary analysis | Emmanuelle Cannesson {Emmanuelle Cannesson Dblpbicxiijh}; Patrick Saint-Dizier {Patrick Saint-Dizier Dblpsxpatricksaintdizier}
+A Study of Polysemy and Sense Proximity in the Senseval-2 Test Suite | Irina Chugur {Irina Chugur Dblpbhxcifb}; Julio Gonzalo {Julio Gonzalo Dblpfcxdffj}; Felisa Verdejo {Felisa Verdejo Dblpvxmfelisaverdejo}
+Assessing System Agreement and Instance Difficulty in the Lexical | Ted Pedersen {Ted Pedersen Dblphbxhja}
+Sense Information for Disambiguation: Confluence of Supervised and Unsupervised Methods | Kenneth C. Litkowski {Kenneth C. Litkowski Dblpjexecdj}
+Sense Discrimination with Parallel Corpora | Nancy Ide {Nancy Ide Dblpixnancyide}; Tomaz Erjavec {Tomaz Erjavec Dblpgjxfbaf}; Dan Tufis {Dan Tufis Dblpcixcjec}
+Dutch Word Sense Disambiguation: Optimizing the Localness of Context | Antal van den Bosch {Antal van den Bosch Dblpbxavdbosch}; Iris Hendrickx {Iris Hendrickx Dblpdfxcdda}; Veronique Hoste {Veronique Hoste Dblphxveroniquehoste}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}
+Unsupervised Italian Word Sense Disambiguation using WordNets and Unlabeled Corpora | Radu Florian {Radu Florian Dblpjbxggd}; Richard Wicentowski {Richard Wicentowski Dblpaexdhjb}
+Combining Heterogeneous Classifiers for Word Sense Disambiguation | Dan Klein {Dan Klein Dblpjdxgaifyb}; Kristina Toutanova {Kristina Toutanova Dblpcfxbfca}; H. Tolga Ilhan {H. Tolga Ilhan Dblpcbdxdeef}; Sepandar D. Kamvar {Sepandar D. Kamvar Dblpfdxfaae}; Christopher D. Manning {Christopher D. Manning Dblpmxchristopherdmanning}
+Evaluating the Effectiveness of Ensembles of Decision Trees | Ted Pedersen {Ted Pedersen Dblphbxhja}
+Combining Contextual Features for Word Sense Disambiguation | Hoa Trang Dang {Hoa Trang Dang Dblpacxbdfg}; Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}
+Evaluating the results of a memory-based word-expert approach to unrestricted word sense disambiguation | Veronique Hoste {Veronique Hoste Dblphxveroniquehoste}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}; Iris Hendrickx {Iris Hendrickx Dblpdfxcdda}; Antal van den Bosch {Antal van den Bosch Dblpbxavdbosch}
+Improving Subcategorization Acquisition with WSD | Judita Preiss {Judita Preiss Dblpcbxdhbc}; Anna Korhonen {Anna Korhonen Dblpbexgfdc}
+Lexical Substitution as a Task for WSD Evaluation | Diana McCarthy {Diana McCarthy Dblpejxbbce}
+Building a Sense Tagged Corpus with Open Mind Word Expert | Timothy Chklovski {Timothy Chklovski Dblpjfxgjjf}; Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}

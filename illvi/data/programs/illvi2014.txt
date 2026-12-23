@@ -1,0 +1,17 @@
+# ILLVI 2014, held with ACL 2014
+# source: https://aclanthology.org/volumes/W14-31/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+MiTextExplorer: Linked brushing and mutual information for exploratory text data analysis | Brendan O’Connor {Brendan O’Connor Dblpbaxbeib}
+Interactive Learning of Spatial Knowledge for Text to 3D Scene Generation | Angel Chang {Angel Chang Dblpegxbaeij}; Manolis Savva {Manolis Savva Dblpcbxjjce}; Christopher Manning {Christopher Manning Dblpmxchristopherdmanning}
+Dynamic Wordclouds and Vennclouds for Exploratory Data Analysis | Glen Coppersmith {Glen Coppersmith Dblpafxjfhi}; Erin Kelly {Erin Kelly Dblpdgbxdfja}
+Active Learning with Constrained Topic Model | Yi Yang {Yi Yang Dblpddxeifeyec}; Shimei Pan {Shimei Pan Dblppxshimeipan}; Doug Downey {Doug Downey Dblpfhxfdgd}; Kunpeng Zhang {Kunpeng Zhang Dblpiixcbhcyb}
+GLANCE Visualizes Lexical Phenomena for Language Learning | Mei-Hua Chen {Mei-Hua Chen Dblpgjxjhgj}; Shih-Ting Huang {Shih-Ting Huang Dblpecxhbbb}; Ting-Hui Kao {Ting-Hui Kao Dblpbhxbbece}; Hsun-wen Chiu {Hsun-wen Chiu Dblpbeaxdcbe}; Tzu-Hsi Yen {Tzu-Hsi Yen Dblpbchxdjcb}
+SPIED: Stanford Pattern based Information Extraction and Diagnostics | Sonal Gupta {Sonal Gupta Dblpebxdeag}; Christopher Manning {Christopher Manning Dblpmxchristopherdmanning}
+Interactive Exploration of Asynchronous Conversations: Applying a User-centered Approach to Design a Visual Text Analytic System | Enamul Hoque {Enamul Hoque Dblpecixgedi}; Giuseppe Carenini {Giuseppe Carenini Dblpdaxdjje}; Shafiq Joty {Shafiq Joty Dblpgcxcahi}
+MUCK: A toolkit for extracting and visualizing semantic dimensions of large text collections | Rebecca Weiss {Rebecca Weiss Dblpbfjxajda}
+Design of an Active Learning System with Human Correction for Content Analysis | Nancy McCracken {Nancy McCracken Dblpfexeiei}; Jasy Suet Yan Liew {Jasy Suet Yan Liew Dblphdxjfjh}; Kevin Crowston {Kevin Crowston Dblpjhxgjdc}
+LDAvis: A method for visualizing and interpreting topics | Carson Sievert {Carson Sievert Dblpbhcxggdg}; Kenneth Shirley {Kenneth Shirley Dblpbebxjjje}
+Hiearchie: Visualization for Hierarchical Topic Models | Alison Smith {Alison Smith Dblpcdaxeiec}; Timothy Hawes {Timothy Hawes Dblpcfxhdic}; Meredith Myers
+Concurrent Visualization of Relationships between Words and Topics in Topic Models | Alison Smith {Alison Smith Dblpcdaxeiec}; Jason Chuang {Jason Chuang Dblpadxjbdi}; Yuening Hu {Yuening Hu Dblpggxjhgj}; Jordan Boyd-Graber {Jordan Boyd-Graber Dblpfhxfjfa}; Leah Findlater {Leah Findlater Dblpjgxcjih}
+@session Organizers |
+@talk Organizing committee | Jason Chuang {Jason Chuang Dblpadxjbdi} [organizer]; Spence Green {Spence Green Dblpaaxjabe} [organizer]; Marti Hearst {Marti Hearst Dblphxmartiahearst} [organizer]; Jeffrey Heer {Jeffrey Heer Dblpchxefai} [organizer]; Philipp Koehn {Philipp Koehn Dblpiexefdi} [organizer]

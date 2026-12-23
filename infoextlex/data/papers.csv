@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,1997,paper,Multilingual design of EuroWordNet,Piek Vossen; Pedro Diez-Orzas; Wim Peters,,,infoextlex1997.txt
+1,1997,paper,GermaNet - a Lexical-Semantic Net for German,Birgit Hamp; Helmut Feldweg,,,infoextlex1997.txt
+1,1997,paper,Extending a thesaurus by classifying words,Takenobu Tokunaga; Atsushi Fujii; Naoyuki Sakurai; Hozumi Tanaka,,,infoextlex1997.txt
+1,1997,paper,Formal redundancy and consistency checking rules for the lexicai database WordNet 1.5,Dietrich H. Fischer,,,infoextlex1997.txt
+1,1997,paper,Lexical Discrimination with the Italian Version of WordNet,Alessandro Artale; Bernardo Magnini; Carlo Strapparava,,,infoextlex1997.txt
+1,1997,paper,Integrating a Lexical Database and a Training Collection for Text Categorization,Jose Maria Gomez-Hidalgo; Manuel de Buenaga Rodriguez,,,infoextlex1997.txt
+1,1997,paper,Integration of Hand-Crafted and Statistical Resources in Measuring Word Similarity,Atsushi Fujii; Toshihiro Hasegawa; Takenobu Tokunaga,,,infoextlex1997.txt
+1,1997,paper,Word Sense Disambiguation for Acquisition of Selectional Preferences,Diana McCarthy,,,infoextlex1997.txt
+1,1997,paper,The Use of Lexical Semantics in Information Extraction,Joyce Yue Chai; Alan W. Biermann,,,infoextlex1997.txt
+1,1997,paper,Subject and Object Dependency Extraction Using Finite-State Transducers,Salah Ait-Mokhtar; Jean-Pierre Chanod,,,infoextlex1997.txt
+1,1997,paper,An Experiment in Semantic Tagging using Hidden Markov Model Tagging,Frederique Segond; Anne Schiller; Gregory Grefenstette; Jean-Pierre Chanod,,,infoextlex1997.txt
+1,1997,paper,Using Semantic Similarity to Acquire Cooccurrence Restrictions from Corpora,Antonio Sanfilippo,,,infoextlex1997.txt
+1,1997,paper,Inferring Semantic Similarity from Distributional Evidence: an Analogy-based Approach to Word Sense Disambiguation,Stefano Federici; Simonetta Montemagni; Vito Pirrelli,,,infoextlex1997.txt

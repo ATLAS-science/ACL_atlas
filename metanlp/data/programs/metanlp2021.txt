@@ -1,0 +1,14 @@
+# MetaNLP 2021, held with ACL 2021
+# source: https://aclanthology.org/volumes/2021.metanlp-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Meta-Reinforcement Learning for Mastering Multiple Skills and Generalizing across Environments in Text-based Games | Zhenjie Zhao {Zhenjie Zhao Dblpbefxgaja}; Mingfei Sun; Xiaojuan Ma {Xiaojuan Ma Dblpagxefdayb}
+Soft Layer Selection with Meta-Learning for Zero-Shot Cross-Lingual Transfer | Weijia Xu {Weijia Xu Dblpgixeiig}; Batool Haider {Batool Haider Dblpcgexaaig}; Jason Krone {Jason Krone Dblpcbfxdicg}; Saab Mansour {Saab Mansour Dblpadxiafd}
+Zero-Shot Compositional Concept Learning | Guangyue Xu {Guangyue Xu Dblpeexieje}; Parisa Kordjamshidi {Parisa Kordjamshidi Dblphdxdecd}; Joyce Chai {Joyce Chai Dblpcxjoyceychai}
+Multi-Pair Text Style Transfer for Unbalanced Data via Task-Adaptive Meta-Learning | Xing Han {Xing Han Dblpafxcbed}; Jessica Lundin {Jessica Lundin Dblpcafxijjb}
+On the cross-lingual transferability of multilingual prototypical models across NLU tasks | Oralie Cattan {Oralie Cattan Dblpcefxadab}; Sophie Rosset {Sophie Rosset Dblpeaxdaai}; Christophe Servan {Christophe Servan Dblpjjxhice}
+Meta-Learning for Few-Shot Named Entity Recognition | Cyprien de Lichy {Cyprien de Lichy Dblpcfaxjheg}; Hadrien Glaude {Hadrien Glaude Dblpbbjxhcdi}; William Campbell {William Campbell Dblphixbad}
+Multi-accent Speech Separation with One Shot Learning | Kuan Po Huang {Kuan Po Huang Dblpchjxcjgg}; Yuan-Kuei Wu {Yuan-Kuei Wu Dblpcffxfdjc}; Hung-yi Lee {Hung-Yi Lee Dblpibxiafg}
+Semi-supervised Meta-learning for Cross-domain Few-shot Intent Classification | Yue Li; Jiong Zhang
+Meta-learning for Classifying Previously Unseen Data Source into Previously Unseen Emotional Categories | Gaël Guibon {Gaël Guibon Dblpbjjxfcaa}; Matthieu Labeau {Matthieu Labeau Dblpbfcxeajf}; Hélène Flamein {Hélène Flamein Dblpchjxjccg}; Luce Lefeuvre {Luce Lefeuvre Dblpbhaxhjfi}; Chloé Clavel {Chloé Clavel Dblpfaxchgi}
+@session Organizers |
+@talk Organizing committee | Hung-Yi Lee {Hung-Yi Lee Dblpibxiafg} [organizer]; Mitra Mohtarami {Mitra Mohtarami Dblphhxheaf} [organizer]; Shang-Wen Li {Shang-Wen Li Dblpdfxjcdcyb} [organizer]; Di Jin [organizer]; Mandy Korpusik {Mandy Korpusik Dblpbgaxiigh} [organizer]; Shuyan Dong {Shuyan Dong Dblpbdcxdjdc} [organizer]; Ngoc Thang Vu {Ngoc Thang Vu Dblpbaxjcdb} [organizer]; Dilek Hakkani-Tur {Dilek Hakkani-Tur Dblphxdilekzhakkanitur} [organizer]

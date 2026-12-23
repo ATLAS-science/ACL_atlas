@@ -1,0 +1,15 @@
+# DiSCo 2011, held with ACL 2011
+# source: https://aclanthology.org/volumes/W11-13/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+(Linear) Maps of the Impossible: Capturing Semantic Anomalies in Distributional Space | Eva Maria Vecchi {Eva Maria Vecchi Dblpbbhxeajc}; Marco Baroni {Marco Baroni Dblpibxdiii}; Roberto Zamparelli {Roberto Zamparelli Dblpacxfceh}
+Distributed Structures and Distributional Meaning | Fabio Massimo Zanzotto {Fabio Massimo Zanzotto Dblpdcxhjh}; Lorenzo Dell’Arciprete {Lorenzo Dell’Arciprete Dblpcbxibhi}
+Two Multivariate Generalizations of Pointwise Mutual Information | Tim Van de Cruys {Tim Van de Cruys Dblpgbxdeea}
+Distributional Semantics and Compositionality 2011: Shared Task Description and Results | Chris Biemann {Chris Biemann Dblpcaxgbaa}; Eugenie Giesbrecht {Eugenie Giesbrecht Dblpdbxhcgd}
+Shared Task System Description: Frustratingly Hard Compositionality Prediction | Anders Johannsen {Anders Johannsen Dblpjexidea}; Hector Martinez {Hector Martinez Dblpbcgxifga}; Christian Rishøj {Christian Rishøj Dblpjfxidea}; Anders Søgaard {Anders Søgaard Dblpdaxchfg}
+Identifying Collocations to Measure Compositionality: Shared Task System Description | Ted Pedersen {Ted Pedersen Dblphbxhja}
+Shared Task System Description: Measuring the Compositionality of Bigrams using Statistical Methodologies | Tanmoy Chakraborty {Tanmoy Chakraborty Dblpgfxcbdgyc}; Santanu Pal {Santanu Pal Dblpfaxiecg}; Tapabrata Mondal {Tapabrata Mondal Dblpgdxcdjj}; Tanik Saikh {Tanik Saikh Dblpaaxjabj}; Sivaju Bandyopadhyay {Sivaju Bandyopadhyay Dblpaexcijh}
+Detecting Compositionality Using Semantic Vector Space Models Based on Syntactic Context. Shared Task System Description | Guillermo Garrido {Guillermo Garrido Dblpfjxiace}; Anselmo Peñas {Anselmo Peñas Dblpihxccih}
+Measuring the Compositionality of Collocations via Word Co-occurrence Vectors: Shared Task System Description | Alfredo Maldonado-Guerra {Alfredo Maldonado-Guerra Dblpbdfxdcgb}; Martin Emms {Martin Emms Dblpihxcaij}
+Exemplar-Based Word-Space Model for Compositionality Detection: Shared Task System Description | Siva Reddy {Siva Reddy Dblpgexibfd}; Diana McCarthy {Diana McCarthy Dblpejxbbce}; Suresh Manandhar {Suresh Manandhar Dblpigxdgif}; Spandana Gella {Spandana Gella Dblpbegxdjgi}
+@session Organizers |
+@talk Organizing committee | Chris Biemann {Chris Biemann Dblpcaxgbaa} [organizer]; Eugenie Giesbrecht {Eugenie Giesbrecht Dblpdbxhcgd} [organizer]

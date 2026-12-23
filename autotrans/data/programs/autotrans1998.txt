@@ -1,0 +1,9 @@
+# Partially Automated Transcription 1998, held with ACL 1998
+# source: https://aclanthology.org/volumes/W98-8/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Recognition of spontaneous speech | Peter Stubley {Peter Stubley Dblpbexbagfa}
+Towards Multimodal Spoken Language Corpora: TransTool and SyncTool | Joakim Nivre {Joakim Nivre Dblpnxjoakimnivre}; Jens Allwood {Jens Allwood Dblpbcxfff}; Jenny Holm; Dario Lopez-Kasten
+Speech Annotation by Multi-sensory Recording | Robert Luk {Robert Luk Dblpdifxjdjb}
+Grapheme-to-phoneme transcription rules for Spanish, with application to automatic speech recognition and synthesis | Patrizia Bonaventura {Patrizia Bonaventura Dblpggxbcai}; Fabio Giuliani; Juan Maria Garrido {Juan Maria Garrido Dblpbbgxaebd}; Isabel Ortin
+The value of minimal prosodic information in spoken language corpora | Caroline Lyon {Caroline Lyon Dblpahxgceh}; Jill Hewitt {Jill Hewitt Dblpcaxjdba}

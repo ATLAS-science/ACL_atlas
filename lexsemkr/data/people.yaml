@@ -1,0 +1,50 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ann-copestake-dblphdxfiab, dblp: "73/5801"}
+  - {id: name:b-t-s-atkins-dblpejxffij, dblp: "49/5589"}
+  - {id: name:bonnie-j-dorr-dblpdxbonniejdorr, dblp: "d/BonnieJDorr"}
+  - {id: name:boyan-a-onyshkevych-dblpdexgfcg, dblp: "34/6526"}
+  - {id: name:eiji-yokota-dblpicxgcdb, dblp: "82/6231"}
+  - {id: name:frank-rinaldo-dblpcbxbdhh, dblp: "21/1377"}
+  - {id: name:gerrit-burkert-dblphfxgdhj, dblp: "75/6379"}
+  - {id: name:ingrid-meyer-dblpjexdefc, dblp: "94/3452"}
+  - {id: name:james-h-martin-dblpfgxdddb, dblp: "56/3331"}
+  - {id: name:james-pustejovsky-dblphfxfde, dblp: "75/534"}
+  - {id: name:joanne-dardaine-dblpaaxdehg, dblp: "00/3476"}
+  - {id: name:john-f-sowa-dblpsxjohnfsowa, dblp: "s/JohnFSowa"}
+  - {id: name:john-s-white-dblphgxdfff, dblp: "76/3555"}
+  - {id: name:judith-markowitz-dblpiexecde, dblp: "84/4234"}
+  - {id: name:kathleen-dahlgren-dblpgexbaha, dblp: "64/1070"}
+  - {id: name:lori-levin-dblpchxcigd, dblp: "27/2863"}
+  - {id: name:margi-rinaldo-dblpiixdgc, dblp: "88/362"}
+  - {id: name:martha-evens-dblpexmarthawevens, dblp: "e/MarthaWEvens"}
+  - {id: name:martha-palmer-dblppxmarthastonepalmer, dblp: "p/MarthaStonePalmer"}
+  - {id: name:melissa-macpherson-dblpabxgcjd, dblp: "01/6293"}
+  - {id: name:michael-herweg-dblpgfxecba, dblp: "65/4210"}
+  - {id: name:nicholas-ostler-dblphcxgja, dblp: "72/690"}
+  - {id: name:nicoletta-calzolari-dblpjcxchfj, dblp: "92/2759"}
+  - {id: name:peter-anick-dblpbeixdffb, dblp: "148/3551"}
+  - {id: name:peter-forster-dblpbfxfjhf, dblp: "15/5975"}
+  - {id: name:peter-gerstl-dblpigxgaac, dblp: "86/6002"}
+  - {id: name:piek-vossen-dblpvxpietvossen, dblp: "v/PietVossen"}
+  - {id: name:richmond-h-thomason-dblpfaxccgi, dblp: "50/2268"}
+  - {id: name:robert-e-mercer-dblpmxrobertemercer, dblp: "m/RobertEMercer"}
+  - {id: name:robert-strutz-dblpcfxebe, dblp: "25/414"}
+  - {id: name:sabine-bergler-dblpbxsabinebergler, dblp: "b/SabineBergler"}
+  - {id: name:sergei-nirenburg-dblpcixfegf, dblp: "28/5465"}
+  - {id: name:stephen-helmreich-dblpgdxbgcb, dblp: "63/1621"}
+  - {id: name:sun-m-li-dblpgdxcjcc, dblp: "63/2922"}
+  - {id: name:ted-briscoe-dblpagxgccc, dblp: "06/6222"}
+  - {id: name:tomoymhi-matsukawa-dblpccxfbbh, dblp: "22/5117"}
+  - {id: name:willem-meijs-dblpgbxggbj, dblp: "61/6619"}
+  - {id: name:yu-fen-huang-dblpfbxegbc, dblp: "51/4612"}

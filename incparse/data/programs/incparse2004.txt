@@ -1,0 +1,17 @@
+# Incremental Parsing 2004, held with ACL 2004
+# source: https://aclanthology.org/volumes/W04-3/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Competence and Performance Grammar in Incremental Processing | Vincenzo Lombardo {Vincenzo Lombardo Dblpdcxdfii}; Alessandro Mazzei {Alessandro Mazzei Dblpeaxbijj}; Patrick Sturt {Patrick Sturt Dblpjexbfch}
+Stochastically Evaluating the Validity of Partial Parse Trees in Incremental Parsing | Yoshihide Kato {Yoshihide Kato Dblpaaxdbj}; Shigeki Matsubara {Shigeki Matsubara Dblpeexeddb}; Yasuyoshi Inagaki {Yasuyoshi Inagaki Dblpcdxejaa}
+Efficient Incremental Beam-Search Parsing with Generative and Discriminative Models | Brian Roark {Brian Roark Dblpajxceg}
+Incremental Parsing with Reference Interaction | Scott C. Stoness {Scott C. Stoness Dblpgixfjde}; Joel Tetreault {Joel Tetreault Dblpeaxefbi}; James Allen {James Allen Dblpaxjfallen}
+Lookahead in Deterministic Left-Corner Parsing | James Henderson {James Henderson Dblphxjameshenderson}
+An Efficient Algorithm to Induce Minimum Average Lookahead Grammars for Incremental LR Parsing | Dekai Wu {Dekai Wu Dblpgixdeif}; Yihai Shen {Yihai Shen Dblpifxjchj}
+A Statistical Constraint Dependency Grammar (CDG) Parser | Wen Wang {Wen Wang Dblpcjxegiayb}; Mary P. Harper {Mary P. Harper Dblphxmpharper}
+Incrementality in Deterministic Dependency Parsing | Joakim Nivre {Joakim Nivre Dblpnxjoakimnivre}
+The Information-Processing Difficulty of Incremental Parsing | John Hale {John Hale Dblphgxcabh}
+Incrementality in Syntactic Processing: Computational Models and Experimental Evidence | Patrick Sturt {Patrick Sturt Dblpjexbfch}
+Dynamic Dependency Parsing | Michael Daum
+Incremental Parsing, or Incremental Grammar? | Matthew Purver {Matthew Purver Dblpagxdbia}; Ruth Kempson {Ruth Kempson Dblpegxeafa}
+Modeling Sentence Processing in ACT-R | Shravan Vasishth {Shravan Vasishth Dblpdbxchai}; Richard L. Lewis {Richard L. Lewis Dblpbcxfja}

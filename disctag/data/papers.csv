@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,1999,paper,Annotation Graphs as a Framework for Multidimensional Linguistic Data Analysis,Steven Bird; Mark Liberman,,,disctag1999.txt
+1,1999,paper,The MATE Annotation Workbench: User Requirements,Jean Carletta; Amy Isard,,,disctag1999.txt
+1,1999,paper,Argumentation Mark-Up: A Proposal,Jean-Francois Delannoy,,,disctag1999.txt
+1,1999,paper,Evaluation of Annotation Schemes for Japanese Discourse Japanese Discourse Tagging Working Group,A. Ichikawa; M. Araki; Y. Horiuchi; M. Ishizaki; S. Itabashi; W. Itoh; H Kashioka; K. Kato; H. Kikuchi; H. Koiso; T. Kumagai; A. Kurematsu; K. Maekawa; S. Nakazato; M. Tamoto; S. Tutiya; Y. Yamashita; W. Yoshimura,,,disctag1999.txt
+1,1999,paper,Standardisation Efforts on the Level of Dialogue Act in the MATE Project,Marion Klein,,,disctag1999.txt
+1,1999,paper,Tagging of Speech Acts and Dialogue Games in Spanish Call Home,Lori Levin; Klaus Ries; Ann Thyme-Gobbel; Alon Lavie,,,disctag1999.txt
+1,1999,paper,Experiments in Constructing a Corpus of Discourse Trees,Daniel Marcu; Estibaliz Amorrortu; Magdalena Romera,,,disctag1999.txt
+1,1999,paper,Tagging Psychotherapeutic Interviews for Linguistic Analysis,Jon David Patrick,,,disctag1999.txt
+1,1999,paper,The MATE meta-scheme for coreference in dialogues in multiple languages,M. Poesio; F. Bruneseaux; L. Romary,,,disctag1999.txt
+1,1999,paper,A recognition-based meta-scheme for dialogue acts annotation,Claudia Soria; Vito Pirrelli,,,disctag1999.txt
+1,1999,paper,Discourse-level argumentation in scientific articles: human and automatic annotation,Simone Teufel; Marc Moens,,,disctag1999.txt
+1,1999,paper,A mark up language for tagging discourse and annotating documents in context sensitive interpretation environments,Graziella Tonfoni,,,disctag1999.txt
+1,1999,paper,A Two-level Approach to Coding Dialogue for Discourse Structure: Activities of the 1998 DRI Working Group on Higher-level Structures,David R. Traum; Christine H. Nakatani,,,disctag1999.txt
+1,1999,paper,Automatically Extracting Grounding Tags from BF Tags,Teresa Zollo; Mark Core,,,disctag1999.txt

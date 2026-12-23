@@ -1,0 +1,26 @@
+# Interactive Spoken Dialog 1997, held with ACL 1997
+# source: https://aclanthology.org/volumes/W97-6/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Evaluating Interactive Dialogue Systems: Extending Component Evaluation to Integrated System Evaluation | Marilyn A. Walker {Marilyn A. Walker Dblpwxmarilynawalker}; Diane J. Litman {Diane J. Litman Dblplxdianejlitman}; Candace A. Kamm {Candace A. Kamm Dblpghxgbai}; Alicia Abella {Alicia Abella Dblpagxbdie}
+A Generic Template to evaluate integrated components in spoken dialogue systems | Gavin E. Churcher {Gavin E. Churcher Dblpgexccch}; Eric S. Atwell {Eric S. Atwell Dblpaxericatwell}; Clive Souter {Clive Souter Dblpigxfjgh}
+GENERALITY AND OBJECTIVITY Central Issues in Putting a Dialogue Evaluation Tool into Practical Use | Laila Dybkjaer; Niels Ole Bernsen {Niels Ole Bernsen Dblpbxnielsolebernsen}; Hans Dybkjaer
+An Object-Oriented Model for the Design of Cross-Domain Dialogue Systems | Ian M. O’Neill {Ian M. O’Neill Dblpabxeegg}; Michael F. McTear {Michael F. McTear Dblpjbxdhdh}
+Automatic Lexicon Enhancement by Means of Corpus Tagging | Frederic Bechet {Frederic Bechet Dblpfexejee}; Thierry Spriet {Thierry Spriet Dblphexdbea}; Marc El-Beze {Marc El-Beze Dblpcgxcibb}
+Clarification Dialogues as Measure to Increase Robustness in a Spoken Dialogue System | Elisabeth Maier {Elisabeth Maier Dblpcbxecgh}; Norbert Reithinger {Norbert Reithinger Dblpadxbgch}; Jan Alexandersson {Jan Alexandersson Dblpeaxfib}
+Performance Measures for the Next Generation of Spoken Natural Language Dialog Systems | Ronnie W. Smith {Ronnie W. Smith Dblpegxccfd}
+A practical Message-to-Speech strategy for dialogue systems | P. Spyns {P. Spyns Dblpsxpeterspyns}; F. Deprez {F. Deprez Dblphdxjcej}; L. Van Tichelen {L. Van Tichelen Dblpbdixfhga}; B. Van Coile {B. Van Coile Dblpcixhbff}
+Turn off the Radio and Call Again: How Acoustic Clues can Improve Dialogue Management | Christian Lieske {Christian Lieske Dblpgixbbdf}
+Context Modeling for Language and Speech Generation | Kees van Deemter {Kees van Deemter Dblpdaxeegf}
+Planning Efficient Mixed Initiative Dialogue | Eli Hagen {Eli Hagen Dblphexfdah}
+A Robust Dialogue System with Spontaneous Speech Understanding and Cooperative Response | Toshihiko Itoh {Toshihiko Itoh Dblpadxefjb}; Akihiro Denda {Akihiro Denda Dblpcbdxfegj}; Satoru Kogure {Satoru Kogure Dblpadxjbj}; Seiichi Nakagawa {Seiichi Nakagawa Dblpbhxbcbj}
+The “Casual Cashmere Diaper Bag”: Constraining Speech Recognition Using Examples | Paul Martin {Paul Martin Dblpjcxceecyj}
+Grammatical analysis in the OVIS spoken-dialogue system | Mark-Jan Nederhof {Mark-Jan Nederhof Dblpidxbgf}; Gosse Bouma {Gosse Bouma Dblpbxgossebouma}; Rob Koeling {Rob Koeling Dblpaixfdge}; Gertjan van Noord {Gertjan van Noord Dblpajxebed}
+Filtering Errors and Repairing Linguistic Anomalies for Spoken Dialogue Systems | David Roussel {David Roussel Dblpgjxgdha}; Ariane Halber {Ariane Halber Dblphgxjddc}
+How to obey the 7 commandments for spoken dialogue? | Emiel Krahmer {Emiel Krahmer Dblpgbxdcdg}; Jan Landsbergen {Jan Landsbergen Dblpjhxfcai}; Xavier Pouteau {Xavier Pouteau Dblpdaxicj}
+Towards a PURE Spoken Dialogue System for Information Access | Rajeev Agarwal {Rajeev Agarwal Dblpccxdgdb}
+A Programmable Multi-Blackboard Architecture for Dialogue Processing Systems | Matthias Denecke {Matthias Denecke Dblpbbxfeea}
+Corpus-Based Information Presentation for a Spoken Public Transport Information System | M.M.M. Rats {M.M.M. Rats Dblpdaxjdde}; R.J. van Vark {R.J. van Vark Dblpidxbide}; J.P.M. de Vreught {J.P.M. de Vreught Dblpahxcich}
+Dialogue Strategies for Improving the Usability of Telephone Human-Machine Communication | Morena Danieli {Morena Danieli Dblpcdxciff}; Elisabetta Gerbino {Elisabetta Gerbino Dblpadxgbcc}; Loreta M. Moisa {Loreta M. Moisa Dblpjcxeegf}
+Speech-Graphics Dialogue Systems | Alan W. Biermann {Alan W. Biermann Dblpbxawbiermann}; Michael S. Fulkerson {Michael S. Fulkerson Dblphfxfgga}; Greg A. Keim {Greg A. Keim Dblpdjxjbh}
+@session Organizers |
+@talk Organizing committee | Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg} [organizer]; Candace A. Kamm {Candace A. Kamm Dblpghxgbai} [organizer]; Marilyn A. Walker {Marilyn A. Walker Dblpwxmarilynawalker} [organizer]

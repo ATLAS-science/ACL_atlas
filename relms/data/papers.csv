@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Going Beyond Shallow Semantics,Martha Palmer,,,relms2011.txt
+1,2011,paper,Customizing an Information Extraction System to a New Domain,Mihai Surdeanu; David McClosky; Mason Smith; Andrey Gusev; Christopher Manning,,,relms2011.txt
+1,2011,paper,Extraction of Semantic Word Relations in Turkish from Dictionary Definitions,Şerbetçi Ayşe; Orhan Zeynep; Pehlivan İlknur,,,relms2011.txt
+1,2011,paper,Identifying Event-Sentiment Association using Lexical Equivalence and Co-reference Approaches,Anup Kolya; Dipankar Das; Asif Ekbal; Sivaji Bandyopadhyay,,,relms2011.txt
+1,2011,paper,VigNet: Grounding Language in Graphics using Frame Semantics,Bob Coyne; Daniel Bauer; Owen Rambow,,,relms2011.txt
+1,2011,paper,Transition-based Semantic Role Labeling Using Predicate Argument Clustering,Jinho D. Choi; Martha Palmer,,,relms2011.txt
+1,2011,paper,Using Grammar Rule Clusters for Semantic Relation Classification,Emily Jamison,,,relms2011.txt
+1,2011,paper,Desperately Seeking Implicit Arguments in Text,Sara Tonelli; Rodolfo Delmonte,,,relms2011.txt
+1,2011,paper,A Joint Model of Implicit Arguments for Nominal Predicates,Matthew Gerber; Joyce Chai; Robert Bart,,,relms2011.txt
+1,2011,paper,Incorporating Coercive Constructions into a Verb Lexicon,Claire Bonial; Susan Windisch Brown; Jena D. Hwang; Christopher Parisien; Martha Palmer; Suzanne Stevenson,,,relms2011.txt
+1,2011,session,Organizers,,,,relms2011.txt
+1,2011,talk,Organizing committee,Su Nam Kim (organizer); Zornitsa Kozareva (organizer); Preslav Nakov (organizer); Diarmuid Ó Séaghdha (organizer); Sebastian Padó (organizer); Stan Szpakowicz (organizer),Organizers,,relms2011.txt

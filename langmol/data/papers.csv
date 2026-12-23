@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,L+M-24: Building a Dataset for Language+Molecules @ ACL 2024,Carl Edwards; Qingyun Wang; Lawrence Zhao; Heng Ji,,,langmol2024.txt
+1,2024,paper,Could Chemical Language Models benefit from Message Passing,Jiaqing Xie; Ziheng Chi,,,langmol2024.txt
+1,2024,paper,ALMol: Aligned Language-Molecule Translation LLMs through Offline Preference Contrastive Optimisation,Dimitris Gkoumas,,,langmol2024.txt
+1,2024,paper,Evaluating Extrapolation Ability of Large Language Model in Chemical Domain,Taehun Cha; Donghun Lee,,,langmol2024.txt
+1,2024,paper,Design Proteins Using Large Language Models: Enhancements and Comparative Analyses,Kamyar Zeinalipour; Neda Jamshidi; Monica Bianchini; Marco Maggini; Marco Gori,,,langmol2024.txt
+1,2024,paper,"Enhanced BioT5+ for Molecule-Text Translation: A Three-Stage Approach with Data Distillation, Diverse Training, and Voting Ensemble",Qizhi Pei; Lijun Wu; Kaiyuan Gao; Jinhua Zhu; Rui Yan,,,langmol2024.txt
+1,2024,paper,ChatMol Copilot: An Agent for Molecular Modeling and Computation Powered by LLMs,Jinyuan Sun; Auston Li; Yifan Deng; Jiabo Li,,,langmol2024.txt
+1,2024,paper,SciMind: A Multimodal Mixture-of-Experts Model for Advancing Pharmaceutical Sciences,Zhaoping Xiong; Xintao Fang; Haotian Chu; Xiaozhe Wan; Liwei Liu; Yameng Li; Wenkai Xiang; Mingyue Zheng,,,langmol2024.txt
+1,2024,paper,Knowledge Graph Extraction from Total Synthesis Documents,Andres M Bran; Zlatko Jončev; Philippe Schwaller,,,langmol2024.txt
+1,2024,paper,NLPeople at L+M-24 Shared Task: An Ensembled Approach for Molecule Captioning from SMILES,Shinnosuke Tanaka; Carol Mak; Flaviu Cipcigan; James Barry; Mohab Elkaref; Movina Moses; Vishnudev Kuruvanthodi; Geeth De Mel,,,langmol2024.txt
+1,2024,paper,Knowlab’s Submission to L+M Shared Task: All you need is continued pretraining of chemistry texts even for molecule captioning,Yunsoo Kim; Honghan Wu,,,langmol2024.txt
+1,2024,paper,Mol2Lang-VLM: Vision- and Text-Guided Generative Pre-trained Language Models for Advancing Molecule Captioning through Multimodal Fusion,Duong Thanh Tran; Nhat Truong Pham; Nguyen Doan Hieu Nguyen; Balachandran Manavalan,,,langmol2024.txt
+1,2024,paper,DNA Language Model and Interpretable Graph Neural Network Identify Genes and Pathways Involved in Rare Diseases,Ali Saadat; Jacques Fellay,,,langmol2024.txt
+1,2024,paper,Repurformer: Transformers for Repurposing-Aware Molecule Generation,Changhun Lee; Gyumin Lee,,,langmol2024.txt
+1,2024,paper,Lang2Mol-Diff: A Diffusion-Based Generative Model for Language-to-Molecule Translation Leveraging SELFIES Representation,Nguyen Doan Hieu Nguyen; Nhat Truong Pham; Duong Thanh Tran; Balachandran Manavalan,,,langmol2024.txt
+1,2024,session,Organizers,,,,langmol2024.txt
+1,2024,talk,Organizing committee,Carl Edwards (organizer); Qingyun Wang (organizer); Manling Li (organizer); Lawrence Zhao (organizer); Tom Hope (organizer); Heng Ji (organizer),Organizers,,langmol2024.txt

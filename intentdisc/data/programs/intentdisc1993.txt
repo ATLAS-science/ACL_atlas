@@ -1,0 +1,44 @@
+# Discourse Relations 1993 1993, held with ACL 1993
+# source: https://aclanthology.org/volumes/W93-2/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Rhetorical Relations: Necessary But Not Sufficient | Sandra Carberry {Sandra Carberry Dblpiexbbga}; Jennifer Chu {Jennifer Chu Dblpgjxeejc}; Nancy Green {Nancy Green Dblpfbxfdec}; Lynn Lambert {Lynn Lambert Dblpaixfcch}
+Rhetoric and Intentions in Discourse | Robert Dale {Robert Dale Dblpjcxfjed}
+Knowledge, Intention, Rhetoric: Levels of Variation in Multilingual Instructions | Judy Delin {Judy Delin Dblpcbexbdig}; Donia Scott {Donia Scott Dblpiexbdd}; Tony Hartley {Tony Hartley Dblpcixdbfd}
+Speaker’s Intentions and Beliefs in Negative Imperatives | Barbara Di Eugenio {Barbara Di Eugenio Dblpddxfdie}
+A Goal-Based Grammar of Rhetoric | Chrysanne DiMarco {Chrysanne DiMarco Dblpbgxbidg}; Graeme Hirst {Graeme Hirst Dblphxgraemehirst}; Marzena Makuta-Giluk
+An Algorithm for High-Level Organization of Multi-Paragraph Texts | Robert Granville {Robert Granville Dblpecxddid}
+Planning for Intentions with Rhetorical Relations | Susan Haller {Susan Haller Dblpifxchdd}
+Structuring Two-Medium Dialog for Learning Language and Other Things | Henry Hamburger {Henry Hamburger Dblphcxejcj}; Dan Tufis {Dan Tufis Dblpcixcjec}; Raza Hashim {Raza Hashim Dblpecxgfi}
+From Planning to Actions: Realizing Intentions by Rhetorical Means | Helmut Horacek {Helmut Horacek Dblpaaxfbai}
+In Defense of Syntax: Informational, Intentional, and Rhetorical Structures in Discourse | Eduard Hovy {Eduard Hovy Dblpehxcefe}
+Observations and Directions in Text Structure | John Hughes; Kathleen McCoy {Kathleen McCoy Dblpbebxdjcg}
+“Act promptly, make your god happy”: Representation and Rhetorical Relations in Natural Language Generation | Margaret Hundleby {Margaret Hundleby Dblpbdxbeag}
+Using Cue Phrases to Determine Rhetorical Relations | Alistair Knott {Alistair Knott Dblpfjxdjbf}
+Towards Stratification of RST | Tanya Korelsky {Tanya Korelsky Dblpeixbfid}; Richard Kittredge {Richard Kittredge Dblpeixdggh}
+Domain-Dependent and Domain-Independent Rhetorical Relations | Jong-Gyun Lim {Jong-Gyun Lim Dblpidxcgbc}
+Empirical Evidence for Intention-Based Discourse Segmentation | Diane J. Litman {Diane J. Litman Dblplxdianejlitman}; Rebecca J. Passonneau {Rebecca J. Passonneau Dblpaexgjg}
+The Need for Intentionally-Based Approaches to Language | Karen Lochbaum {Karen Lochbaum Dblphjxchge}
+Intentions in Bilingual Dialogue Processing | Susann LuperFoy {Susann LuperFoy Dblpaexbdjj}
+The Representation of Interdependencies between Communicative Goals and Rhetorical Relations in the Framework of Multimedia Document Generation | Elisabeth Maier {Elisabeth Maier Dblpcbxecgh}
+On Structure and Intention | Mark Maybury {Mark Maybury Dblpbjxcec}
+Textual Constraints, Rhetorical RElations and Communicative Goals and Rhetorical Relations in the Framework of Multimedia Document Generation | Elisabeth Maier {Elisabeth Maier Dblpcbxecgh}
+Assumption Underlying Discourse Relations: Which Ones are Really There and Where are They? | Marie Meteer {Marie Meteer Dblpejxdbae}
+How Could Rhetorical Relations Be Used in Machine Translation? | Ruslan Mitkov {Ruslan Mitkov Dblpeexdedf}
+On the Necessity of Intentions and the Usefulness of Rhetorical Relations: A Position Paper | Vibhu Mittal {Vibhu Mittal Dblpcbxfbbh}; Cecile Paris {Cecile Paris Dblppxcparis}
+Investigating Discourse Relations | Megan Moser {Megan Moser Dblpjexdihg}; Johanna Moore {Johanna Moore Dblpmxjohannadmoore}
+Intentions, Information, and Inference: Two Rhetorical Questions | Jon Oberlander {Jon Oberlander Dblpegxfhhj}
+Rhetoric as Knowledge | Owen Rambow {Owen Rambow Dblpffxbdda}
+Intentions, Rhetoric, or Discourse Relations ? A Case from Multilingual Document Generation | Dietmar Rosner {Dietmar Rosner Dblprxdrosner}
+A Model of Speech Act Planner Adapted to Multiagent Universes | Daniel Rousseau {Daniel Rousseau Dblpdexjfb}; Guy Lapalme {Guy Lapalme Dblpdgxdfjb}; Bernard Moulin {Bernard Moulin Dblpmxbernardmoulin}
+On the Cognitive and Text-Analytic Status of Coherence Relations | Ted Sanders {Ted Sanders Dblpbdbxdged}
+Domain Structure, Rhetorical Structure, and Text Structure | Penelope Sibun {Penelope Sibun Dblpcjxfidc}
+On Discourse Relations, Rhetorical Relations and Rhetoric | Candace Sidner {Candace Sidner Dblpifxgahe}
+Summarising as a Lever for Studying Large-Scale Discourse Structure | Karen Sparck Jones {Karen Sparck Jones Dblpjxkarensparckjones}
+The Multifaceted Organization of Discourse | Dan Suthers {Dan Suthers Dblpidxfhce}
+Rhetorical Relations, Action and Intentionality in Conversation | David Traum {David Traum Dblpeixcjdc}
+Intentionality in a Topical Approach of Discourse Structure | Jan van Kuppevelt {Jan van Kuppevelt Dblpiaxbbcfh}
+Rhetorical Relations in Instructional Text Generation | Keith Vander Linden {Keith Vander Linden Dblpjjxfbea}
+Information and Deliberation in Discourse | Marilyn Walker {Marilyn Walker Dblpwxmarilynawalker}
+Issues in Linguistic Segmentation | Janyce Wiebe {Janyce Wiebe Dblpbgxeaab}
+Closing the Gap Between Discourse Structure and Communicative Intention | Horng Jyh Paul Wu

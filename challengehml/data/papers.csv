@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Getting the subtext without the text: Scalable multimodal sentiment classification from visual and acoustic modalities,Nathaniel Blanchard; Daniel Moreira; Aparna Bharati; Walter Scheirer,,,challengehml2018.txt
+1,2018,paper,Recognizing Emotions in Video Using Multimodal DNN Feature Fusion,Jennifer Williams; Steven Kleinegesse; Ramona Comanescu; Oana Radu,,,challengehml2018.txt
+1,2018,paper,Multimodal Relational Tensor Network for Sentiment and Emotion Classification,Saurav Sahay; Shachi H Kumar; Rui Xia; Jonathan Huang; Lama Nachman,,,challengehml2018.txt
+1,2018,paper,Convolutional Attention Networks for Multimodal Emotion Recognition from Speech and Text Data,Woo Yong Choi; Kyu Ye Song; Chan Woo Lee,,,challengehml2018.txt
+1,2018,paper,Sentiment Analysis using Imperfect Views from Spoken Language and Acoustic Modalities,Imran Sheikh; Sri Harsha Dumpala; Rupayan Chakraborty; Sunil Kumar Kopparapu,,,challengehml2018.txt
+1,2018,paper,Polarity and Intensity: the Two Aspects of Sentiment Analysis,Leimin Tian; Catherine Lai; Johanna Moore,,,challengehml2018.txt
+1,2018,paper,ASR-based Features for Emotion Recognition: A Transfer Learning Approach,Noé Tits; Kevin El Haddad; Thierry Dutoit,,,challengehml2018.txt
+1,2018,paper,Seq2Seq2Sentiment: Multimodal Sequence to Sequence Models for Sentiment Analysis,Hai Pham; Thomas Manzini; Paul Pu Liang; Barnabás Poczós,,,challengehml2018.txt
+1,2018,paper,DNN Multimodal Fusion Techniques for Predicting Video Sentiment,Jennifer Williams; Ramona Comanescu; Oana Radu; Leimin Tian,,,challengehml2018.txt
+1,2018,session,Organizers,,,,challengehml2018.txt
+1,2018,talk,Organizing committee,Amir Zadeh (organizer); Paul Pu Liang (organizer); Louis-Philippe Morency (organizer); Soujanya Poria (organizer); Erik Cambria (organizer); Stefan Scherer (organizer),Organizers,,challengehml2018.txt
+2,2020,paper,A Transformer-based joint-encoding for Emotion Recognition and Sentiment Analysis,Jean-Benoit Delbrouck; Noé Tits; Mathilde Brousmiche; Stéphane Dupont,,,challengehml2020.txt
+2,2020,paper,A Multi-modal Approach to Fine-grained Opinion Mining on Video Reviews,Edison Marrese-Taylor; Cristian Rodriguez; Jorge Balazs; Stephen Gould; Yutaka Matsuo,,,challengehml2020.txt
+2,2020,paper,Multilogue-Net: A Context-Aware RNN for Multi-modal Emotion Detection and Sentiment Analysis in Conversation,Aman Shenoy; Ashish Sardana,,,challengehml2020.txt
+2,2020,paper,Low Rank Fusion based Transformers for Multimodal Sequences,Saurav Sahay; Eda Okur; Shachi H Kumar; Lama Nachman,,,challengehml2020.txt
+2,2020,paper,Unsupervised Online Grounding of Natural Language during Human-Robot Interactions,Oliver Roesler,,,challengehml2020.txt
+2,2020,paper,Leveraging Multimodal Behavioral Analytics for Automated Job Interview Performance Assessment and Feedback,Anumeha Agrawal; Rosa Anil George; Selvan Sunitha Ravi; Sowmya Kamath S; Anand Kumar,,,challengehml2020.txt
+2,2020,paper,Audio-Visual Understanding of Passenger Intents for In-Cabin Conversational Agents,Eda Okur; Shachi H Kumar; Saurav Sahay; Lama Nachman,,,challengehml2020.txt
+2,2020,paper,AI Sensing for Robotics using Deep Learning based Visual and Language Modeling,Yuvaram Singh; Kameshwar Rao JV,,,challengehml2020.txt
+2,2020,paper,Exploring Weaknesses of VQA Models through Attribution Driven Insights,Shaunak Halbe,,,challengehml2020.txt
+2,2020,session,Organizers,,,,challengehml2020.txt
+2,2020,talk,Organizing committee,Amir Zadeh (organizer); Louis-Philippe Morency (organizer); Paul Pu Liang (organizer); Soujanya Poria (organizer),Organizers,,challengehml2020.txt

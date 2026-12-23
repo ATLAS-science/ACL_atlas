@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Sequential Neural Networks as Automata,William Merrill,,,dlfl2019.txt
+1,2019,paper,Grammatical Sequence Prediction for Real-Time Neural Semantic Parsing,Chunyang Xiao; Christoph Teichmann; Konstantine Arkoudas,,,dlfl2019.txt
+1,2019,paper,Relating RNN Layers with the Spectral WFA Ranks in Sequence Modelling,Farhana Ferdousi Liza; Marek Grzes,,,dlfl2019.txt
+1,2019,paper,Multi-Element Long Distance Dependencies: Using SPk Languages to Explore the Characteristics of Long-Distance Dependencies,Abhijit Mahalunkar; John Kelleher,,,dlfl2019.txt
+1,2019,paper,LSTM Networks Can Perform Dynamic Counting,Mirac Suzgun; Yonatan Belinkov; Stuart Shieber; Sebastian Gehrmann,,,dlfl2019.txt
+1,2019,session,Organizers,,,,dlfl2019.txt
+1,2019,talk,Organizing committee,Jason Eisner (organizer); Matthias Gallé (organizer); Jeffrey Heinz (organizer); Ariadna Quattoni (organizer); Guillaume Rabusseau (organizer),Organizers,,dlfl2019.txt

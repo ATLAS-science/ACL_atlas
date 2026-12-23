@@ -1,0 +1,29 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abhijit-mahalunkar-dblpcbhxbgjh, dblp: "217/1697"}
+  - {id: name:ariadna-quattoni-dblphhxdiji, dblp: "77/3898"}
+  - {id: name:christoph-teichmann-dblpbggxbhdi, dblp: "166/1738"}
+  - {id: name:chunyang-xiao-dblpbgjxdccb, dblp: "169/3221"}
+  - {id: name:farhana-ferdousi-liza-dblpbiexfdhf, dblp: "184/5375"}
+  - {id: name:guillaume-rabusseau-dblpbedxhdch, dblp: "143/7327"}
+  - {id: name:jason-eisner-dblpdhxdcgd, dblp: "37/3263"}
+  - {id: name:jeffrey-heinz-dblpegxfchj, dblp: "46/5279"}
+  - {id: name:john-kelleher-dblpiexgcfe, dblp: "84/6254"}
+  - {id: name:konstantine-arkoudas-dblpidxfagi, dblp: "83/5068"}
+  - {id: name:marek-grzes-dblpibxghfj, dblp: "81/6759"}
+  - {id: name:matthias-galle-dblpjjxhjah, dblp: "99/7907"}
+  - {id: name:mirac-suzgun-dblpcdaxdeha, dblp: "230/3470"}
+  - {id: name:sebastian-gehrmann-dblpbdbxbdhi, dblp: "131/1378"}
+  - {id: name:stuart-shieber-dblpsxstuartmshieber, dblp: "s/StuartMShieber"}
+  - {id: name:william-merrill-dblpbjxdfbc, dblp: "19/3512"}
+  - {id: name:yonatan-belinkov-dblpbdgxihaf, dblp: "136/8705"}

@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,paper,Extending Document Summarization to Information Graphics,Sandra Carberry; Stephanie Elzer; Nancy Green; Kathleen McCoy; Daniel Chester,,,tsbo2004.txt
+1,2004,paper,The Effects of Human Variation in DUC Summarization Evaluation,Donna Harman; Paul Over,,,tsbo2004.txt
+1,2004,paper,"Paragraph-, Word- and Coherence-Based Approaches to Sentence Ranking: A Comparison of Algorithm and Human Performance",Florian Wolf; Edward Gibson,,,tsbo2004.txt
+1,2004,paper,Vocabulary Usage in Newswire Summaries,Terry Copeck; Stan Szpakowicz,,,tsbo2004.txt
+1,2004,paper,Legal Text Summarization by Exploration of the Thematic Structure and Argumentative Roles,Atefeh Farzindar; Guy Lapalme,,,tsbo2004.txt
+1,2004,paper,A Rhetorical Status Classifier for Legal Text Summarisation,Ben Hachey; Claire Grover,,,tsbo2004.txt
+1,2004,paper,Task-Focused Summarization of Email,Simon Corston-Oliver; Eric Ringger; Michael Gamon; Richard Campbell,,,tsbo2004.txt
+1,2004,paper,Hybrid Text Summarization: Combining External Relevance Measures with Structural Analysis,Gian Lorenzo Thione; Martin van den Berg; Livia Polanyi; Chris Culy,,,tsbo2004.txt
+1,2004,paper,Template-Filtered Headline Summarization,Liang Zhou; Eduard Hovy,,,tsbo2004.txt
+1,2004,paper,Handling Figures in Document Summarization,Robert P. Futrelle,,,tsbo2004.txt
+1,2004,paper,Automatic Evaluation of Summaries Using Document Graphs,Eugen Santos Jr.; Ahmed A. Mohamed; Qunhua Zhao,,,tsbo2004.txt
+1,2004,paper,ROUGE: A Package for Automatic Evaluation of Summaries,Chin-Yew Lin,,,tsbo2004.txt
+1,2004,paper,Evaluation Measures Considering Sentence Concatenation for Automatic Summarization by Sentence or Word Extraction,Chiori Hori; Tsutomu Hirao; Hideki Isozaki,,,tsbo2004.txt
+1,2004,paper,Sentence Compression for Automated Subtitling: A Hybrid Approach,Vincent Vandeghinste; Yi Pan,,,tsbo2004.txt
+1,2004,paper,Generic Sentence Fusion is an Ill-Defined Summarization Task,Hal Daume III; Daniel Marcu,,,tsbo2004.txt
+1,2004,paper,Event-Based Extractive Summarization,Elena Filatova; Vasileios Hatzivassiloglou,,,tsbo2004.txt
+1,2004,paper,Chinese Text Summarization Based on Thematic Area Detection,Po Hu; Tingting He; Donghong Ji,,,tsbo2004.txt
+1,2004,session,Talks and panels,,,,tsbo2004.txt
+1,2004,invited,Invited Lecture: Narrative Summarization,Inderjeet Mani,Talks and panels,,tsbo2004.txt

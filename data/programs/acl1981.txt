@@ -1,0 +1,40 @@
+# ACL 1981
+# source: https://aclanthology.org/events/acl-1981/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
+# the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A Practical Comparison of Parsing Strategies | Jonathan Slocum {Jonathan Slocum Dblpacxfbdh}
+Computational Complexity and Lexical Functional Grammar | Robert C. Berwick {Robert C. Berwick Dblpccxcchb}
+Corepresentational Grammar and Parsing English Comparatives | Karen Ryan {Karen Ryan Dblpcfxbgee}
+Performance Comparison of Component Algorithms for the Phonemicization of Orthography | Jared Bernstein {Jared Bernstein Dblpdexdibb}; Larry Nessly {Larry Nessly Dblpghxbaghc}
+PHONY: A Heuristic Phonological Analyzer | Lee A. Becker {Lee A. Becker Dblpfjxcjae}
+@panel Evaluation of Natural Language Interfaces to Database Systems: A Panel Discussion | Norman K. Sondheimer {Norman K. Sondheimer Dblpigxdici}
+Artificial Intelligence Corporation | J. Norwood Crout {J. Norwood Crout Dblphdxbaghc}
+Selective Planning of Interface Evaluations | William C. Mann {William C. Mann Dblpedxfjic}
+Field Testing the Transformational Question Answering (TQA) System | S. R. Petrick {S. R. Petrick Dblphcxbaghc}
+What Makes Evaluation Hard? | Harry Tennant {Harry R. Tennant Dblpcexdhg}
+Evaluation of Natural Language Interfaces to Data Base Systems | Bozena Henisz Thompson {Bozena Henisz Thompson Dblpfaxgadh}
+Two Discourse Generators | William C. Mann {William C. Mann Dblpedxfjic}
+A Grammar and a Lexicon for a Text-Production System | Christian M.I.M. Matthiessen {Christian M.I.M. Matthiessen Dblpfbxbaghc}
+Language Production: the Source of the Dictionary | David D. McDonald {David D. McDonald Dblpecxdjedyc}
+Analogies in Spontaneous Discourse | Rachel Reichman {Rachel Reichman Dblpibxfbac}
+Investigation of Processing Strategies for the Structural Analysis of Arguments | Robin Cohen {Robin Cohen Dblpcexeeb}
+What’s Necessary to Hide?: Modeling Action Verbs | James F. Allen {James F. Allen Dblpaxjfallen}
+A Rule-based Conversation Participant | Robert E. Frederking {Robert E. Frederking Dblpaaxeieh}
+Search and Inference Strategies in Pronoun Resolution: An Experimental Study | Kate Ehrlich {Kate Ehrlich Dblphexhabj}
+Perspectives on Parsing Issues | Jane J. Robinson {Jane J. Robinson Dblpjcxdcia}
+Some Issues in Parsing and Natural Language Understanding | Robert J. Bobrow {Robert J. Bobrow Dblpijxchgg}; Bonnie L. Webber {Bonnie Webber Dblpjfxehdd}
+Parsing | Ralph Grishman {Ralph Grishman Dblpdcxdbhf}
+A View of Parsing | Ronald M. Kaplan {Ronald M. Kaplan Dblpgbxfhgi}
+Perspectives on Parsing Issues (Riesbeck) | Christopher K. Riesbeck {Christopher K. Riesbeck Dblpagxegib}
+Presupposition and Implicature in Model-Theoretic Pragmatics | Douglas B. Moran {Douglas B. Moran Dblpfdxbifc}
+Some Computational Aspects of Situation Semantics | Jon Barwise {Jon Barwise Dblpbxkjbarwise}
+A Situation Semantics Approach to the Analysis of Speech Acts | David Andreoff Evans {David Andreoff Evans Dblpgjxbaghc}
+Problems in Logical Form | Robert C. Moore {Robert C. Moore Dblpdbxjhj}
+A Case for Rule-Driven Semantic Processing | Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}
+A Taxonomy for English Nouns and Verbs | Robert A. Amsler {Robert A. Amsler Dblpdaxdgid}
+Interpreting Natural Language Database Updates | S. Jerrold Kaplan {S. Jerrold Kaplan Dblpfgxdejg}; Jim Davidson {Jim Davidson Dblphaxbaghc}
+Dynamic Strategy Selection in Flexible Parsing | Jaime G. Carbonell {Jaime Carbonell Dblpfgxddjf}; Philip J. Hayes {Philip J. Hayes Dblphjxffbh}
+A Construction-Specific approach to Focused Interaction in Flexible Parsing | Philip J. Hayes {Philip J. Hayes Dblphjxffbh}
+Controlled Transformational Sentence Generation | Madeleine Bates {Madeleine Bates Dblpidxegef}; Robert Ingria {Robert Ingria Dblpicxcjai}
+Transportable Natural-Language Interfaces to Databases | Gary G. Hendrix {Gary G. Hendrix Dblphjxfjbd}; William H. Lewis {William H. Lewis Dblpgbxbaghc}
+Chart Parsing and Rule Schemata in PSG | Henry Thompson {Henry Thompson Dblpjixcdai}

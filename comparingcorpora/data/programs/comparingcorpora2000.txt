@@ -1,0 +1,10 @@
+# Comparing Corpora 2000, held with ACL 2000
+# source: https://aclanthology.org/volumes/W00-9/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Comparing Corpora using Frequency Profiling | Paul Rayson {Paul Rayson Dblpjgxfhdg}; Roger Garside {Roger Garside Dblpbcxij}
+Comparing corpora with WordSmith Tools: How large must the reference corpus be? | Tony Berber Sardinha {Tony Berber Sardinha Dblpbgxccca}
+Comparing corpora and lexical ambiguity | Patrick Ruch {Patrick Ruch Dblphaxehgh}; Arnaud Gaudinat {Arnaud Gaudinat Dblpjexgbgi}
+Comparison between Tagged Corpora for the Named Entity Task | Chikashi Nobata {Chikashi Nobata Dblpdgxiid}; Nigel Collier {Nigel Collier Dblpjaxcgbj}; Jun’ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}
+Verb Subcategorization Frequency Differences between Business- News and Balanced Corpora: The Role of Verb Sense | Douglas Roland {Douglas Roland Dblpijxcdaf}; Daniel Jurafsky {Daniel Jurafsky Dblpdbxjif}; Lise Menn {Lise Menn Dblpgexhbja}; Susanne Gahl {Susanne Gahl Dblpffxdbje}; Elezabeth Elder; Chris Riddoch {Chris Riddoch Dblpcfxgdjj}
+Discriminating the registers and styles in the Modern Greek language | George Tambouratzis {George Tambouratzis Dblpgexchge}; Stella Markantonatou {Stella Markantonatou Dblpehxgfbf}; Nikolaos Hairetakis {Nikolaos Hairetakis Dblpccxggfi}; Marina Vassiliou {Marina Vassiliou Dblpbbxfbah}; Dimitrios Tambouratzis {Dimitrios Tambouratzis Dblpijxbbdfg}; George Carayannis {George Carayannis Dblpihxhacj}

@@ -1,0 +1,17 @@
+# StereACuLT 2026, held with ACL 2026
+# source: https://aclanthology.org/volumes/2026.stereacult-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+CrowS-Pairs-NL: A Benchmark to Evaluate Dutch Stereotype Bias in LLMs | Jens van der Weide; Dong Nguyen; Marianne Schaaphok {Marianne Schaaphok Dblpdcaxhjfg}; Roos M. Bakker {Roos M. Bakker Dblpdbixheag}
+Lost in Translation: Cross-Cultural Bias in LLM-Assisted Medical Symptom Interpretation | Yuting Tian {Yuting Tian Dblpbijxfajj}; Salar Khaleghzadegan {Salar Khaleghzadegan Dblpciixjgdc}; Benjamin Huh; Yash Raj {Yash Raj Dblpdaixhejc}; Gena Heng
+Exploratory As-Analyzed No-Detection of Culturally-Marked Predicate-Triggered PII Amplification in a Synthetic-English RAG Probe: A Predicate-Resource-Confounded Audit | Yanhang Li {Yanhang Li Dblpedhxicjd}; Zhichao Fan {Zhichao Fan Dblpbchxdbah}; Zexin Zhuang {Zexin Zhuang Dblpedhxijjh}
+Controlling Cross-Lingual Answer Distributions in Language Models: Enabling Transfer of Factual Preferences | Lukas Ellinger {Lukas Ellinger Dblpebdxchci}; Alexander Manev {Alexander Manev Dblpeecxjbdc}; Georg Groh {Georg Groh Dblpajxfddf}
+Counterfactual Auditing of Cross-Cultural Variation in LLM-Generated Medical Advice | Hyunwoo Yoo {Hyunwoo Yoo Dblpdgfxdfia}; Gail Rosen {Gail Rosen Dblpibxidfd}
+Stereotyped by Silence: How LLMs Erase Northeast Indian Languages Through Omission and Orthographic Corruption | Badal Nyalang {Badal Nyalang Dblpedfxigac}
+Whose Pragmatics? Cultural Grounding as a Bottleneck for Stereotype Detection in Egyptian Arabic Social Media | Samar A. Assem
+Measuring Semantic Flow Without Direction: A Rhizomatic Protocol for Stereotype Translation in Cross-Cultural Language Technology | Gustavo Aviña Cerecer
+Signals Are Not States: Neuro-Symbolic Safeguards for Culturally Aware Classroom AI | Sina Bagheri Nezhad {Sina Bagheri Nezhad Dblpdfixjhed}
+AmchiBias: Measuring Stereotypical Bias in Goan Identity Groups with a Minimal Pair Dataset in English and Konkani | Michelle Barbosa {Michelle Barbosa Dblpeeaxbcab}; Sebastian Padó {Sebastian Padó Dblppxsebastianpado}; Franziska Weeber {Franziska Weeber Dblpdajxffei}
+Translation Is Not Representation: English-Hub Routing in Cross-Lingual Bias Benchmarks | Hak Hyun Kim; Benjamin Huh
+IndicSteer: Inference-Time Safety Steering for Indic LLMs | Ruhaib Muhammad; Saahas Vijayalakshmi Rajaram; Suriya Priyan Durairaj
+@session Organizers |
+@talk Organizing committee | Weicheng Ma {Weicheng Ma Dblpbchxdbaa} [organizer]; Soroush Vosoughi {Soroush Vosoughi Dblpabxbhaj} [organizer]; Nabeel Gillani {Nabeel Gillani Dblpbbixcgdb} [organizer]; Rolando Coto-Solano {Rolando Coto-Solano Dblpbjjxifdi} [organizer]

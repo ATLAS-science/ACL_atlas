@@ -1,0 +1,12 @@
+# CSRR 2022, held with ACL 2022
+# source: https://aclanthology.org/volumes/2022.csrr-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Identifying relevant common sense information in knowledge graphs | Guy Aglionby {Guy Aglionby Dblpcecxeheb}; Simone Teufel {Simone Teufel Dblpgbxgece}
+Cloze Evaluation for Deeper Understanding of Commonsense Stories in Indonesian | Fajri Koto {Fajri Koto Dblpbgaxaabj}; Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}; Jey Han Lau {Jey Han Lau Dblpdcxjabe}
+Psycholinguistic Diagnosis of Language Models’ Commonsense Reasoning | Yan Cong {Yan Cong Dblpbhexhedc}
+Bridging the Gap between Recognition-level Pre-training and Commonsensical Vision-language Tasks | Yue Wan {Yue Wan Dblpcfhxehcc}; Yueen Ma {Yueen Ma Dblpceaxchff}; Haoxuan You {Haoxuan You Dblpcbaxcgci}; Zhecan Wang {Zhecan Wang Dblpbghxecfb}; Shih-Fu Chang {Shih-Fu Chang Dblpcxshihfuchang}
+Materialized Knowledge Bases from Commonsense Transformers | Tuan-Phong Nguyen {Tuan-Phong Nguyen Dblpbjdxaddg}; Simon Razniewski {Simon Razniewski Dblpeixbabec}
+Knowledge-Augmented Language Models for Cause-Effect Relation Classification | Pedram Hosseini {Pedram Hosseini Dblpbjixjjah}; David A. Broniatowski {David A. Broniatowski Dblpadxiihi}; Mona Diab {Mona Diab Dblpbfxedaf}
+CURIE: An Iterative Querying Approach for Reasoning About Situations | Dheeraj Rajagopal {Dheeraj Rajagopal Dblpbchxabjd}; Aman Madaan {Aman Madaan Dblpbdixbaed}; Niket Tandon {Niket Tandon Dblpcjxjjcd}; Yiming Yang {Yiming Yang Dblpcfxbgggyc}; Shrimai Prabhumoye {Shrimai Prabhumoye Dblpcadxibgj}; Abhilasha Ravichander {Abhilasha Ravichander Dblpbhaxehjf}; Peter Clark {Peter Clark Dblpdexbbie}; Eduard H Hovy {Eduard H Hovy Dblpehxcefe}
+@session Organizers |
+@talk Organizing committee | Antoine Bosselut {Antoine Bosselut Dblpbiexdhec} [organizer]; Xiang Li [organizer]; Bill Yuchen Lin {Bill Yuchen Lin Dblpbjaxefbi} [organizer]; Vered Shwartz {Vered Shwartz Dblpbggxcadi} [organizer]; Bodhisattwa Prasad Majumder {Bodhisattwa Prasad Majumder Dblpbdixgbhh} [organizer]; Yash Kumar Lal {Yash Kumar Lal Dblpcahxiagj} [organizer]; Rachel Rudinger {Rachel Rudinger Dblpbdgxihea} [organizer]; Xiang Ren {Xiang Ren Dblpdgxdgayb} [organizer]; Niket Tandon {Niket Tandon Dblpcjxjjcd} [organizer]; Vilém Zouhar {Vilém Zouhar Dblpcfexbidc} [organizer]

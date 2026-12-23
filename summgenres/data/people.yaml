@@ -1,0 +1,34 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ani-nenkova-dblpfixijg, dblp: "58/896"}
+  - {id: name:benjamin-van-durme-dblpagxehhf, dblp: "06/4775"}
+  - {id: name:byung-gyu-ahn-dblpaaxbdad, dblp: "00/1303"}
+  - {id: name:carolyn-penstein-rose-dblprxcarolynpensteinrose, dblp: "r/CarolynPensteinRose"}
+  - {id: name:charles-greenbacker-dblpgdxjabi, dblp: "63/9018"}
+  - {id: name:chris-callison-burch-dblphixbeai, dblp: "78/1408"}
+  - {id: name:claire-cardie-dblpcxclairecardie, dblp: "c/ClaireCardie"}
+  - {id: name:david-c-uthus-dblpajxcjhb, dblp: "09/2971"}
+  - {id: name:david-w-aha-dblpcfxffh, dblp: "25/557"}
+  - {id: name:eugene-charniak-dblpcxecharniak, dblp: "c/ECharniak"}
+  - {id: name:hoa-dang-dblpacxbdfg, dblp: "02/1356"}
+  - {id: name:julia-hirschberg-dblphxjuliahirschberg, dblp: "h/JuliaHirschberg"}
+  - {id: name:karolina-owczarzak-dblphaxcech, dblp: "70/2427"}
+  - {id: name:kathleen-mccoy-dblpbebxdjcg, dblp: "141/3926"}
+  - {id: name:kiran-gvr-dblpedxihib, dblp: "43/8781"}
+  - {id: name:lu-wang-dblpejxdiaayi, dblp: "49/3800-8"}
+  - {id: name:nitin-agarwal-dblphcxbdjf, dblp: "72/1395"}
+  - {id: name:ravi-shankar-reddy-dblpcjxjhgj, dblp: "29/9769"}
+  - {id: name:rebecca-mason-dblpbbgxagbd, dblp: "116/0613"}
+  - {id: name:sandra-carberry-dblpiexbbga, dblp: "84/1160"}
+  - {id: name:stephanie-elzer-dblpjhxcdee, dblp: "97/2344"}
+  - {id: name:yang-liu-dblpfbxdhbaye, dblp: "51/3710-4"}

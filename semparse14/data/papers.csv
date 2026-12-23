@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,Learning a Lexicon for Broad-coverage Semantic Parsing,James Allen,,,semparse142014.txt
+1,2014,paper,Semantic Parsing using Distributional Semantics and Probabilistic Logic,Islam Beltagy; Katrin Erk; Raymond Mooney,,,semparse142014.txt
+1,2014,paper,Large-scale CCG Induction from the Groningen Meaning Bank,Sebastian Beschke; Yang Liu; Wolfgang Menzel,,,semparse142014.txt
+1,2014,paper,Semantic Parsing for Text to 3D Scene Generation,Angel Chang; Manolis Savva; Christopher Manning,,,semparse142014.txt
+1,2014,paper,A Deep Architecture for Semantic Parsing,Edward Grefenstette; Phil Blunsom; Nando de Freitas; Karl Moritz Hermann,,,semparse142014.txt
+1,2014,paper,Combining Formal and Distributional Models of Temporal and Intensional Semantics,Mike Lewis; Mark Steedman,,,semparse142014.txt
+1,2014,paper,Cooking with Semantics,Jonathan Malmaud; Earl Wagner; Nancy Chang; Kevin Murphy,,,semparse142014.txt
+1,2014,paper,Representing Caused Motion in Embodied Construction Grammar,Ellen K. Dodge; Miriam R. L. Petruck,,,semparse142014.txt
+1,2014,paper,Low-Dimensional Embeddings of Logic,Tim Rocktäschel; Matko Bosnjak; Sameer Singh; Sebastian Riedel,,,semparse142014.txt
+1,2014,paper,Software Requirements: A new Domain for Semantic Parsers,Michael Roth; Themistoklis Diamantopoulos; Ewan Klein; Andreas Symeonidis,,,semparse142014.txt
+1,2014,paper,From Treebank Parses to Episodic Logic and Commonsense Inference,Lenhart Schubert,,,semparse142014.txt
+1,2014,paper,On maximum spanning DAG algorithms for semantic DAG parsing,Natalie Schluter,,,semparse142014.txt
+1,2014,paper,Intermediary Semantic Representation through Proposition Structures,Gabriel Stanovsky; Jessica Ficler; Ido Dagan; Yoav Goldberg,,,semparse142014.txt
+1,2014,paper,Efficient Logical Inference for Semantic Processing,Ran Tian; Yusuke Miyao; Takuya Matsuzaki,,,semparse142014.txt
+1,2014,paper,Towards README-EVAL : Interpreting README File Instructions,James White,,,semparse142014.txt
+1,2014,paper,Freebase QA: Information Extraction or Semantic Parsing?,Xuchen Yao; Jonathan Berant; Benjamin Van Durme,,,semparse142014.txt
+1,2014,session,Organizers,,,,semparse142014.txt
+1,2014,talk,Organizing committee,Yoav Artzi (organizer); Tom Kwiatkowski (organizer); Jonathan Berant (organizer),Organizers,,semparse142014.txt

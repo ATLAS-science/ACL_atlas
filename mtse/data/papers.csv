@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2005,paper,A Methodology for Extrinsic Evaluation of Text Summarization: Does ROUGE Correlate?,Bonnie Dorr; Christof Monz; Stacy President; Richard Schwartz; David Zajic,,,mtse2005.txt
+1,2005,paper,On the Subjectivity of Human Authored Summaries,BalaKrishna Kolluru; Yoshihiko Gotoh,,,mtse2005.txt
+1,2005,paper,Preprocessing and Normalization for Automatic Evaluation of Machine Translation,Gregor Leusch; Nicola Ueffing; David Vilar; Hermann Ney,,,mtse2005.txt
+1,2005,paper,Syntactic Features for Evaluation of Machine Translation,Ding Liu; Daniel Gildea,,,mtse2005.txt
+1,2005,paper,Evaluating Automatic Summaries of Meeting Recordings,Gabriel Murray; Steve Renals; Jean Carletta; Johanna Moore,,,mtse2005.txt
+1,2005,paper,Evaluating Summaries and Answers: Two Sides of the Same Coin?,Jimmy Lin; Dina Demner-Fushman,,,mtse2005.txt
+1,2005,paper,Evaluating DUC 2004 Tasks with the QARLA Framework,Enrique Amigó; Julio Gonzalo; Anselmo Peñas; Felisa Verdejo,,,mtse2005.txt
+1,2005,paper,On Some Pitfalls in Automatic Evaluation and Significance Testing for MT,Stefan Riezler; John T. Maxwell,,,mtse2005.txt
+1,2005,paper,METEOR: An Automatic Metric for MT Evaluation with Improved Correlation with Human Judgments,Satanjeev Banerjee; Alon Lavie,,,mtse2005.txt
+1,2005,session,Organizers,,,,mtse2005.txt
+1,2005,talk,Organizing committee,Jade Goldstein (organizer); Alon Lavie (organizer); Chin-Yew Lin (organizer); Clare Voss (organizer),Organizers,,mtse2005.txt

@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,paper,The stages of event extraction,David Ahn,,,arte2006.txt
+1,2006,paper,Local Semantics in the Interpretation of Temporal Expressions,Robert Dale; Paweł Mazur,,,arte2006.txt
+1,2006,paper,Automatic Dating of Documents and Temporal Text Classification,Angelo Dalli; Yorick Wilks,,,arte2006.txt
+1,2006,paper,A Pilot Study on Acquiring Metric Temporal Constraints for Events,Inderjeet Mani; Ben Wellner,,,arte2006.txt
+1,2006,paper,Evaluating Knowledge-based Approaches to the Multilingual Extension of a Temporal Expression Normalizer,Matteo Negri; Estela Saquete; Patricio Martínez-Barco; Rafael Muñoz,,,arte2006.txt
+1,2006,paper,Extending TimeML with Typical Durations of Events,Feng Pan; Rutu Mulkar; Jerry R. Hobbs,,,arte2006.txt
+1,2006,paper,Marking Time in Developmental Biology: Annotating Developmental Events and their Links with Molecular Events,Gail Sinclair; Bonnie Webber; Duncan Davidson,,,arte2006.txt
+1,2006,session,Organizers,,,,arte2006.txt
+1,2006,talk,Organizing committee,Branimir Boguraev (organizer); Rafael Muñoz (organizer); James Pustejovsky (organizer),Organizers,,arte2006.txt

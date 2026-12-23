@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:akira-shimazu-dblphdxbahg, dblp: "73/1076"}
+  - {id: name:alistair-knott-dblpfjxdjbf, dblp: "59/3915"}
+  - {id: name:aravind-k-joshi-dblpjxaravindkjoshi, dblp: "j/AravindKJoshi"}
+  - {id: name:barbara-fox-dblpfexfjib, dblp: "54/5981"}
+  - {id: name:bonnie-lynn-webber-dblpjfxehdd, dblp: "95/4733"}
+  - {id: name:brigitte-grote-dblpbaxcdfd, dblp: "10/2353"}
+  - {id: name:chi-lu-dblpdbxdjfj, dblp: "31/3959"}
+  - {id: name:claudia-soria-dblpjfxdbhj, dblp: "95/3179"}
+  - {id: name:corinne-rossari-dblpbgxggej, dblp: "16/6649"}
+  - {id: name:daniel-jurafsky-dblpdbxjif, dblp: "31/985"}
+  - {id: name:daniel-marcu-dblpafxfdcg, dblp: "05/5326"}
+  - {id: name:elizabeth-shriberg-dblpfdxcgii, dblp: "53/2688"}
+  - {id: name:frank-schilder-dblpcbxcebj, dblp: "21/2419"}
+  - {id: name:giacomo-ferrari-dblpigxgafi, dblp: "86/6058"}
+  - {id: name:hans-brandt-pook-dblpicxfffa, dblp: "82/5550"}
+  - {id: name:jacques-jayez-dblpigxbgcc, dblp: "86/1622"}
+  - {id: name:jill-burstein-dblpbixgbgj, dblp: "18/6169"}
+  - {id: name:karen-kukich-dblpecxfebd, dblp: "42/5413"}
+  - {id: name:kathleen-dahlgren-dblpgexbaha, dblp: "64/1070"}
+  - {id: name:kerstin-fischer-dblpfdxghh, dblp: "53/677"}
+  - {id: name:laurence-danlos-dblpbfxcbfe, dblp: "15/2154"}
+  - {id: name:liesbeth-degand-dblphcxfifg, dblp: "72/5856"}
+  - {id: name:marie-paule-pery-woodley-dblpfixfegj, dblp: "58/5469"}
+  - {id: name:martin-chodorow-dblpeexjgc, dblp: "44/962"}
+  - {id: name:masahito-kawamori-dblphgxfcde, dblp: "76/5234"}
+  - {id: name:nigel-ward-dblphfxcbda, dblp: "75/2130"}
+  - {id: name:simon-h-corston-oliver-dblpjcxgbii, dblp: "92/6188"}
+  - {id: name:simone-teufel-dblpgbxgece, dblp: "61/6424"}
+  - {id: name:susanne-wolff-dblpeexjaj, dblp: "44/909"}
+  - {id: name:takeshi-kawabata-dblpjjxfefg, dblp: "99/5456"}
+  - {id: name:tsuneaki-kato-dblpadxeced, dblp: "03/4243"}
+  - {id: name:yukiko-i-nakano-dblpcjxficd, dblp: "29/5823"}

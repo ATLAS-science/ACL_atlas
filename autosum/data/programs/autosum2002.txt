@@ -1,0 +1,10 @@
+# Automatic Summarization 2002, held with ACL 2002
+# source: https://aclanthology.org/volumes/W02-4/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Using maximum entropy for sentence extraction | Miles Osborne {Miles Osborne Dblpjaxcfje}
+Selecting sentences for multidocument summaries using randomized local search | Michael White {Michael White Dblphgxghgdyb}; Claire Cardie {Claire Cardie Dblpcxclairecardie}
+Using a text engineering framework to build an extendable and portable IE-based summarisation system | Diana Maynard {Diana Maynard Dblpgjxehgh}; Kalina Bontcheva {Kalina Bontcheva Dblpbxkalinabontcheva}; Horacio Saggion {Horacio Saggion Dblpdgxcgii}; Hamish Cunningham {Hamish Cunningham Dblpabxbbje}; Oana Hamza {Oana Hamza Dblpgaxbjbh}
+Revisions that improve cohesion in multi-document summaries: a preliminary study | Jahna C. Otterbacher {Jahna C. Otterbacher Dblpeaxdhcf}; Dragomir R. Radev {Dragomir R. Radev Dblprxdragomirrradev}; Airong Luo {Airong Luo Dblpiexgceb}
+Using summaries in document retrieval | Mark Wasson {Mark Wasson Dblpfhxffah}
+Manual and automatic evaluation of summaries | Chin-Yew Lin {Chin-Yew Lin Dblpgexgied}; Eduard Hovy {Eduard Hovy Dblpehxcefe}

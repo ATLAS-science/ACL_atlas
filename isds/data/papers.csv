@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,1997,paper,Evaluating Interactive Dialogue Systems: Extending Component Evaluation to Integrated System Evaluation,Marilyn A. Walker; Diane J. Litman; Candace A. Kamm; Alicia Abella,,,isds1997.txt
+1,1997,paper,A Generic Template to evaluate integrated components in spoken dialogue systems,Gavin E. Churcher; Eric S. Atwell; Clive Souter,,,isds1997.txt
+1,1997,paper,GENERALITY AND OBJECTIVITY Central Issues in Putting a Dialogue Evaluation Tool into Practical Use,Laila Dybkjaer; Niels Ole Bernsen; Hans Dybkjaer,,,isds1997.txt
+1,1997,paper,An Object-Oriented Model for the Design of Cross-Domain Dialogue Systems,Ian M. O’Neill; Michael F. McTear,,,isds1997.txt
+1,1997,paper,Automatic Lexicon Enhancement by Means of Corpus Tagging,Frederic Bechet; Thierry Spriet; Marc El-Beze,,,isds1997.txt
+1,1997,paper,Clarification Dialogues as Measure to Increase Robustness in a Spoken Dialogue System,Elisabeth Maier; Norbert Reithinger; Jan Alexandersson,,,isds1997.txt
+1,1997,paper,Performance Measures for the Next Generation of Spoken Natural Language Dialog Systems,Ronnie W. Smith,,,isds1997.txt
+1,1997,paper,A practical Message-to-Speech strategy for dialogue systems,P. Spyns; F. Deprez; L. Van Tichelen; B. Van Coile,,,isds1997.txt
+1,1997,paper,Turn off the Radio and Call Again: How Acoustic Clues can Improve Dialogue Management,Christian Lieske,,,isds1997.txt
+1,1997,paper,Context Modeling for Language and Speech Generation,Kees van Deemter,,,isds1997.txt
+1,1997,paper,Planning Efficient Mixed Initiative Dialogue,Eli Hagen,,,isds1997.txt
+1,1997,paper,A Robust Dialogue System with Spontaneous Speech Understanding and Cooperative Response,Toshihiko Itoh; Akihiro Denda; Satoru Kogure; Seiichi Nakagawa,,,isds1997.txt
+1,1997,paper,The “Casual Cashmere Diaper Bag”: Constraining Speech Recognition Using Examples,Paul Martin,,,isds1997.txt
+1,1997,paper,Grammatical analysis in the OVIS spoken-dialogue system,Mark-Jan Nederhof; Gosse Bouma; Rob Koeling; Gertjan van Noord,,,isds1997.txt
+1,1997,paper,Filtering Errors and Repairing Linguistic Anomalies for Spoken Dialogue Systems,David Roussel; Ariane Halber,,,isds1997.txt
+1,1997,paper,How to obey the 7 commandments for spoken dialogue?,Emiel Krahmer; Jan Landsbergen; Xavier Pouteau,,,isds1997.txt
+1,1997,paper,Towards a PURE Spoken Dialogue System for Information Access,Rajeev Agarwal,,,isds1997.txt
+1,1997,paper,A Programmable Multi-Blackboard Architecture for Dialogue Processing Systems,Matthias Denecke,,,isds1997.txt
+1,1997,paper,Corpus-Based Information Presentation for a Spoken Public Transport Information System,M.M.M. Rats; R.J. van Vark; J.P.M. de Vreught,,,isds1997.txt
+1,1997,paper,Dialogue Strategies for Improving the Usability of Telephone Human-Machine Communication,Morena Danieli; Elisabetta Gerbino; Loreta M. Moisa,,,isds1997.txt
+1,1997,paper,Speech-Graphics Dialogue Systems,Alan W. Biermann; Michael S. Fulkerson; Greg A. Keim,,,isds1997.txt
+1,1997,session,Organizers,,,,isds1997.txt
+1,1997,talk,Organizing committee,Julia Hirschberg (organizer); Candace A. Kamm (organizer); Marilyn A. Walker (organizer),Organizers,,isds1997.txt

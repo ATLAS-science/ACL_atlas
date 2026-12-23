@@ -1,0 +1,26 @@
+edition,year,kind,title,people,session,track,programme
+1,1991,paper,Knowledge representation and knowledge of words,Richmond H. Thomason,,,lexsemkr1991.txt
+1,1991,paper,Syntax-Driven and Ontology-Driven Lexical Semantics,Sergei Nirenburg; Lori Levin,,,lexsemkr1991.txt
+1,1991,paper,Knowledge Management for Terminology-Intensive Applications: Needs and Tools,Ingrid Meyer,,,lexsemkr1991.txt
+1,1991,paper,Interpretation without Semantics,Stephen Helmreich,,,lexsemkr1991.txt
+1,1991,paper,Logical Structures in the Lexicon,John F. Sowa,,,lexsemkr1991.txt
+1,1991,paper,Conventional Metaphor and the Lexicon,James H. Martin,,,lexsemkr1991.txt
+1,1991,paper,Representation of Semantic Knowledge with Term Subsumption Languages,Gerrit Burkert; Peter Forster,,,lexsemkr1991.txt
+1,1991,paper,Predictable Meaning Shift: Some Linguistic Properties of Lexical Implication Rules,Nicholas Ostler; B.T.S. Atkins,,,lexsemkr1991.txt
+1,1991,paper,Lexical Operations in a Unification-based Framework,Ann Copestake; Ted Briscoe,,,lexsemkr1991.txt
+1,1991,paper,Lexical Structures for Linguistic Inference,Peter Anick; Sabine Bergler,,,lexsemkr1991.txt
+1,1991,paper,In So Many Words Knowledge as a Lexical Phenomenon,Willem Meijs; Piek Vossen,,,lexsemkr1991.txt
+1,1991,paper,Redefining the “Level” of the “Word”,Melissa Macpherson,,,lexsemkr1991.txt
+1,1991,paper,Lexical and World Knowledge: Theoretical and Applied Viewpoints,John S. White,,,lexsemkr1991.txt
+1,1991,paper,Aspectual Requirements of Temporal Connectives: Evidence For A Two-Level Approach to Semantics,Michael Herweg,,,lexsemkr1991.txt
+1,1991,paper,A model for the interaction of lexical and non-lexical knowledge in the determination of word meaning,Peter Gerstl,,,lexsemkr1991.txt
+1,1991,paper,For the Lexicon That Has Everything,Martha Evens; Joanne Dardaine; Yu-Fen Huang; Sun M. Li; Judith Markowitz; Frank Rinaldo; Margi Rinaldo; Robert Strutz,,,lexsemkr1991.txt
+1,1991,paper,Acquiring and representing semantic information in a Lexical Knowledge Base,Nicoletta Calzolari,,,lexsemkr1991.txt
+1,1991,paper,General Lexical Representation for an Effect Predicate,Martha Palmer,,,lexsemkr1991.txt
+1,1991,paper,Development of the Concept Dictionary Implementation of Lexical Knowledge,Tomoymhi Matsukawa; Eiji Yokota,,,lexsemkr1991.txt
+1,1991,paper,Presuppositions and Default Reasoning: A Study in Lexical Pragmatics,Robert E. Mercer,,,lexsemkr1991.txt
+1,1991,paper,"Lexicon, Ontology and Text Meaning",Boyan A. Onyshkevych,,,lexsemkr1991.txt
+1,1991,paper,A Two-Level Knowledge Representation for Machine Translation: Lexical Semantics and Tense/Aspect,Bonnie J. Dorr,,,lexsemkr1991.txt
+1,1991,paper,The Autonomy of Shallow Lexical Knowledge,Kathleen Dahlgren,,,lexsemkr1991.txt
+1,1991,session,Organizers,,,,lexsemkr1991.txt
+1,1991,talk,Organizing committee,James Pustejovsky (organizer); Sabine Bergler (organizer),Organizers,,lexsemkr1991.txt

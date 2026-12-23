@@ -1,0 +1,35 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:martha-palmer-dblppxmarthastonepalmer,Martha Palmer,,3,0,0,0,0,0,0,2011,2011,2011,6,0,high,one spelling of the name
+name:andrey-gusev-dblpbifxjgfd,Andrey Gusev,,1,0,0,0,0,0,0,2011,2011,2011,4,1,high,one spelling of the name
+name:anup-kolya-dblpfgxieca,Anup Kolya,,1,0,0,0,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:asif-ekbal-dblpbbxdfja,Asif Ekbal,,1,0,0,0,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:bob-coyne-dblpjexhehf,Bob Coyne,,1,0,0,0,0,0,0,2011,2011,2011,2,3,high,one spelling of the name
+name:christopher-manning-dblpmxchristopherdmanning,Christopher Manning,,1,0,0,0,0,0,0,2011,2011,2011,4,1,high,one spelling of the name
+name:christopher-parisien-dblpiexcgi,Christopher Parisien,,1,0,0,0,0,0,0,2011,2011,2011,5,0,high,one spelling of the name
+name:claire-bonial-dblpeaxibfh,Claire Bonial,,1,0,0,0,0,0,0,2011,2011,2011,5,0,high,one spelling of the name
+name:daniel-bauer-dblpidxghbcyc,Daniel Bauer,,1,0,0,0,0,0,0,2011,2011,2011,2,3,high,one spelling of the name
+name:david-mcclosky-dblpebxbai,David McClosky,,1,0,0,0,0,0,0,2011,2011,2011,4,1,high,one spelling of the name
+name:dipankar-das-dblpeixdbiayb,Dipankar Das,,1,0,0,0,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:emily-jamison-dblpbbfxfagi,Emily Jamison,,1,0,0,0,0,0,0,2011,2011,2011,0,7,high,one spelling of the name
+name:jena-d-hwang-dblpidxbajaf,Jena D. Hwang,,1,0,0,0,0,0,0,2011,2011,2011,5,0,high,one spelling of the name
+name:jinho-d-choi-dblpbhxibfg,Jinho D. Choi,,1,0,0,0,0,0,0,2011,2011,2011,1,0,high,one spelling of the name
+name:joyce-chai-dblpcxjoyceychai,Joyce Chai,,1,0,0,0,0,0,0,2011,2011,2011,2,4,high,one spelling of the name
+name:mason-smith-dblpccdxcdac,Mason Smith,,1,0,0,0,0,0,0,2011,2011,2011,4,1,high,one spelling of the name
+name:matthew-gerber-dblpddxeaaj,Matthew Gerber,,1,0,0,0,0,0,0,2011,2011,2011,2,4,high,one spelling of the name
+name:mihai-surdeanu-dblpbixdehj,Mihai Surdeanu,,1,0,0,0,0,0,0,2011,2011,2011,4,1,high,one spelling of the name
+name:orhan-zeynep-dblpjdxdfif,Orhan Zeynep,,1,0,0,0,0,0,0,2011,2011,2011,2,5,high,one spelling of the name
+name:owen-rambow-dblpffxbdda,Owen Rambow,,1,0,0,0,0,0,0,2011,2011,2011,2,3,high,one spelling of the name
+name:pehlivan-ilknur-dblpccdxcdeb,Pehlivan İlknur,,1,0,0,0,0,0,0,2011,2011,2011,2,5,high,one spelling of the name
+name:robert-bart-dblpbbhxeafe,Robert Bart,,1,0,0,0,0,0,0,2011,2011,2011,2,4,high,one spelling of the name
+name:rodolfo-delmonte-dblphcxcdbg,Rodolfo Delmonte,,1,0,0,0,0,0,0,2011,2011,2011,1,6,high,one spelling of the name
+name:sara-tonelli-dblpcaxbdji,Sara Tonelli,,1,0,0,0,0,0,0,2011,2011,2011,1,6,high,one spelling of the name
+name:sivaji-bandyopadhyay-dblpaexcijh,Sivaji Bandyopadhyay,,1,0,0,0,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:susan-windisch-brown-dblpegxibfg,Susan Windisch Brown,,1,0,0,0,0,0,0,2011,2011,2011,5,0,high,one spelling of the name
+name:suzanne-stevenson-dblpjjxeaab,Suzanne Stevenson,,1,0,0,0,0,0,0,2011,2011,2011,5,0,high,one spelling of the name
+name:serbetci-ayse-dblpccdxcdjj,Şerbetçi Ayşe,,1,0,0,0,0,0,0,2011,2011,2011,2,5,high,one spelling of the name
+name:diarmuid-o-seaghdha-dblpaaxdaaf,Diarmuid Ó Séaghdha,,0,0,0,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"
+name:preslav-nakov-dblpbjxbjeh,Preslav Nakov,,0,0,0,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"
+name:sebastian-pado-dblppxsebastianpado,Sebastian Padó,,0,0,0,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"
+name:stan-szpakowicz-dblpsxstanszpakowicz,Stan Szpakowicz,,0,0,0,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"
+name:su-nam-kim-dblppxsunamkim,Su Nam Kim,,0,0,0,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"
+name:zornitsa-kozareva-dblpgdxfdcb,Zornitsa Kozareva,,0,0,0,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"

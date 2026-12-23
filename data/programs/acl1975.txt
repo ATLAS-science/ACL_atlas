@@ -1,0 +1,39 @@
+# ACL 1975
+# source: https://aclanthology.org/volumes/J75-4/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
+# the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no session chairs (the proceedings do not name them).
+@session Language Understanding Systems |
+PEDAGLOT and Understanding Natural Language Processing | William Fabens {William Fabens Dblphdxeedd}
+A General System for Semantic Analysis of English and its Use in Drawing Maps from Directions | Jerry R. Hobbs {Jerry R. Hobbs Dblpjjxfgeg}
+An Adaptive Natural Language Parser | Perry L. Miller {Perry L. Miller Dblpbgxdefj}
+Conceptual Grammar | William A. Martin {W. A. Martin Dblpcaxfbei}
+Semantic-Based Parsing and a Natural-Language Interface for Interactive Data Management | John F. Burger {John F. Burger Dblpfbxdhgg}; Antonio Leal; Arie Shoshani {Arie Shoshani Dblpsxarieshoshani}
+PHLIQA 1: Multilevel Semantics in Question Answering | P. Medema; W. J. Bronnenberg; H. C. Bunt {H. C. Bunt Dblphfxgcfb}; S. P. J. Landsbergen {S. P. J. Landsbergen Dblpjhxfcai}; R. J. H. Scha {Remko Scha Dblpfaxcfeg}; W. J. Schoenmakers; E. P. C. van Utteren
+@session Language Generation Systems |
+A Framework for Writing Generation Grammars for Interactive Computer Programs | David McDonald {David D. McDonald Dblpecxdjedyc}
+Incremental Sentence Processing | Rodger Knaus
+A Lexical Process Model of Nominal Compounding in English | James R. Rhyne {James R. Rhyne Dblpgbxebef}
+Generation as Parsing from a Network into a Linear String | Stuart C. Shapiro {Stuart C. Shapiro Dblpsxstuartcshapiro}
+Speech Generation from Semantic Nets | Jonathan Slocum {Jonathan Slocum Dblpacxfbdh}
+Using Planning Structures to Generate Stories | James R. Meehan {James R. Meehan Dblpbgxbfei}
+@session Parsing, Syntax, and Semantics |
+Syntactic Processing in the BBN Speech Understanding System | Madeline Bates {Madeleine Bates Dblpidxegef}
+System Integration and Control in a Speech Understanding System | William H. Paxton {William H. Paxton Dblpecxfeab}; Ann E. Robinson {Ann E. Robinson Dblpdaxeai}
+A Tuneable Performance Grammar | Jane J. Robinson {Jane J. Robinson Dblpjcxdcia}
+Semantic Processing for Speech Understanding | Gary G. Hendrix {Gary G. Hendrix Dblphjxfjbd}
+SPS: A Formalism for Semantic Interpretation and its Use in Processing Prepositions that Reference Space | Norman K. Sondheimer {Norman K. Sondheimer Dblpigxdici}; Doyt Perry {Doyt Perry Dblpjaxedch}
+The Nature and Computational Use of a Meaning Representation for Word Concepts | Nick Cercone {Nick Cercone Dblpcxnickcercone}
+@session Modeling Discourse and World Knowledge I |
+Establishing Context in Task-Oriented Dialogs | Barbara G. Deutsch {Barbara G. Deutsch Dblpcfxgeih}
+Discourse Models and Language Comprehension | Bertram C. Bruce {Bertram C. Bruce Dblpjgxffcg}
+Judging the Coherency of Discourse | Brian Phillips {Brian Phillips Dblpdcxfice}
+An Approach to the Organization of Mundane World Knowledge: The Generation and Management of Scripts | R. E. Cullingford
+The Conceptual Description of Physical Activities | Norman Badler {Norman Badler Dblpbxnibadler}
+A Frame Analysis of American Sign Language | Judy Anne Kegl {Judy Anne Kegl Dblpcbgxfdej}; Nancy Chinchor {Nancy Chinchor Dblpffxgbj}
+@session Modeling Discourse and World Knowledge II, and Text Analysis |
+Contextual Reference Resolution | David Klappholz {David Klappholz Dblpkxdavidklappholz}; Abe Lockman {Abe Lockman Dblphcxfija}
+How Does a System Know When to Stop Inferencing? | Stan Rosenschein {Stan Rosenschein Dblpeaxcheh}
+Developing a Computer System to Handle Inherently Variable Linguistic Data | D. Beckles; L. Carrington; G. Warner; C. Borely; H. Knight; P. Aquing; J. Marquez
+A Natural Language Processing Package | David Brill {David Brill Dblpibxfaec}; Beatrice T. Oshika {Beatrice T. Oshika Dblpjhxfcec}
+On the Role of Words and Phrases in Automatic Text Analysis | G Salton {G Salton Dblpsxgerardsalton}
+Grammatical Compression in Notes and Records: Analysis and Computation | Barbara B. Anderson; Naomi Sager {Naomi Sager Dblpgaxdbbc}

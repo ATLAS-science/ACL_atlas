@@ -1,0 +1,27 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: acl                        # short id, lower case; ids of papers start with it ("acl2025:004")
+short: ACL
+name: Annual Meeting of the Association for Computational Linguistics (ACL)
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/ACL_atlas
+site: https://atlas-science.github.io/ACL_atlas/
+intro: >-
+  Every circle is a person who took part in ACL (the Annual Meeting of the Association for Computational Linguistics), the
+  best known yearly conference on computers and human language: programs that translate, answer questions, find
+  facts in texts or talk with people. For example, a translation program sees millions of sentences together with their
+  translations and learns to translate a new sentence by itself.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at ACL.
+  The papers come from the ACL Anthology, the open library of the society; dblp, the computer science bibliography, gives
+  every author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Missing: the papers of the meetings of 1964-1974 and 1976-1978, which had no printed proceedings; the programmes (sessions,
+  session chairs and most invited talks) of 1979-2002 and 2021; the sessions of the papers of 2022 and 2024-2026; the session
+  chairs of 2003, 2008, 2013, 2014, 2020 and 2023.
+talks_note: >-
+  Invited talks, tutorials, panels and session chairs are shown with a label and counted apart from the papers; choose what
+  to see in the list “Show”.

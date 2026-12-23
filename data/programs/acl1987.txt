@@ -1,0 +1,38 @@
+# ACL 1987
+# source: https://aclanthology.org/events/acl-1987/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
+# the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Temporal Ontology in Natural Language | Marc Moens {Marc Moens Dblpcixbdcc}; Mark Steedman {Mark Steedman Dblpsxmarksteedman}
+A Compositional Semantics of Temporal Expressions in English | Erhard W. Hinrichs {Erhard Hinrichs Dblpffxfefd}
+Situations and Intervals | Rebecca J. Passonneau {Rebecca J. Passonneau Dblpaexgjg}
+JETR: A Robust Machine Translation System | Rika Yoshii {Rika Yoshii Dblpfbxfedj}
+An Environment for Acquiring Semantic Information | Damaris M. Ayuso {Damaris M. Ayuso Dblpjexbadj}; Varda Shaked {Varda Shaked Dblpgexdebf}; Ralph M. Weischedel {Ralph M. Weischedel Dblpbfxehbe}
+Grammatical and Ungrammatical Structures in User-Adviser Dialogues: Evidence for Sufficiency of Restricted Languages in Natural Language Interfaces to Advisory Systems | Raymonde Guindon {Raymonde Guindon Dblpdixceig}; Kelly Shuldberg {Kelly Shuldberg Dblpjcxbaghc}; Joyce Conner {Joyce Conner Dblphbxbaghc}
+An Attribute-Grammar Implementation of Government-binding Theory | Nelson Correa {Nelson Correa Dblpjgxbjic}
+Getting Idioms Into a Lexicon Based Parser’s Head | Oliviero Stock {Oliviero Stock Dblpsxolivierostock}
+Phrasal Analysis of Long Noun Sequences | Yigal Arens {Yigal Arens Dblpaxyigalarens}; John J. Granacki {John J. Granacki Dblpgaxgbfj}; Alice C. Parker {Alice C. Parker Dblpffxedea}
+Constituent-Based Morphological Parsing: A New Approach to the Problem of Word-Recognition | Richard Sproat {Richard Sproat Dblpiaxcdhb}; Barbara Brunson {Barbara Brunson Dblpabxbaghd}
+Predictive Combinators: A Method for Efficient Processing of Combinatory Categorial Grammars | Kent Wittenburg {Kent Wittenburg Dblpwxkentwittenburg}
+A Lazy way to Chart-Parse with Categorial Grammars | Remo Pareschi {Remo Pareschi Dblpdhxeaij}; Mark Steedman {Mark Steedman Dblpsxmarksteedman}
+A Logical Version of Functional Grammar | William C. Rounds {William C. Rounds Dblprxwcrounds}; Alexis Manaster-Ramer {Alexis Manaster-Ramer Dblpcixdbhj}
+Functional Unification Grammar Revisited | Kathleen R. McKeown {Kathleen McKeown Dblpmxkathleenmckeown}; Cecile L. Paris {Cecile Paris Dblppxcparis}
+Characterizing Structural Descriptions Produced by Various Grammatical Formalisms | K. Vijay-Shanker {K. Vijay-Shanker Dblpgaxgabj}; David J. Weir {David Weir Dblpaexdicc}; Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}
+On the Succinctness Properties of Unordered Context-Free Grammars | M. Drew Moshier {M. Drew Moshier Dblpccxjj}; William C. Rounds {William C. Rounds Dblprxwcrounds}
+Context-Freeness of the Language Accepted by Marcus’ Parser | R Nozohoor-Farshi {R Nozohoor-Farshi Dblpeexcjad}
+Semantic Structure Analysis of Japanese Noun Phrases With Adnominal Particles | Akira Shimazu {Akira Shimazu Dblphdxbahg}; Shozo Naito {Shozo Naito Dblpjjxgbhj}; Hirosato Nomura {Hirosato Nomura Dblpcfxddej}
+Nominalizations in PUNDIT | Deborah A. Dahl {Deborah A. Dahl Dblpcexfadc}; Martha S. Palmer {Martha Palmer Dblppxmarthastonepalmer}; Rebecca J. Passonneau {Rebecca J. Passonneau Dblpaexgjg}
+Toward Treating English Nominals Correctly | Richard W. Sproat {Richard Sproat Dblpiaxcdhb}; Mark Y. Liberman {Mark Liberman Dblplxmarkliberman}
+The Interpretation of Tense in Discourse | Bonnie Lynn Webber {Bonnie Webber Dblpjfxehdd}
+A Centering Approach to Pronouns | Susan E. Brennan {Susan E. Brennan Dblpbxsbrennan}; Marilyn W. Friedman {Marilyn W. Friedman Dblpigxbaghc}; Carl J. Pollard {Carl Pollard Dblpgixficg}
+Now Let’s Talk About Now; Identifying Cue Phrases Intonationally | Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg}; Diane Litman {Diane Litman Dblplxdianejlitman}
+On the Acquisition of Lexical Entries: The Perceptual Origin of Thematic Relations | James Pustejovsky {James Pustejovsky Dblphfxfde}
+The Logical Analysis of Lexical Ambiguity | David Stallard {David Stallard Dblphixebaf}
+FLUSH: A Flexible Lexicon Design | David J. Besemer {David J. Besemer Dblphfxbaghc}; Paul S. Jacobs {Paul S. Jacobs Dblpgfxedje}
+The Derivation of a Grammatically Indexed Lexicon from the Longman Dictionary of Contemporary English | Bran Boguraev {B.K. Boguraev Dblpagxcibd}; Ted Briscoe {Ted Briscoe Dblpagxgccc}; John Carroll {John Carroll Dblpcxjohnacarroll}; David Carter {David Carter Dblpefxbcgf}; Claire Grover {Claire Grover Dblphixghdh}
+Lexical Selection in the Process of Language Generation | James Pustejovsky {James Pustejovsky Dblphfxfde}; Sergei Nirenburg {Sergei Nirenburg Dblpcixfegf}
+Constraints on the Generation of Adjunct Clauses | Alison K. Huettner {Alison K. Huettner Dblpggxbfgh}; Marie M. Vaughan {Marie M. Vaughan Dblpgdxbaghc}; David D. McDonald {David D. McDonald Dblpecxdjedyc}
+A Model For Generating Better Explanations | Peter van Beek {Peter van Beek Dblpbxpetervanbeek}
+Expressing Concern | Marc Luria {Marc Luria Dblpiexgfjj}
+Incorporating Inheritance and Feature Structures Into a Logic Grammar Formalism | Harry H. Porter {Harry H. Porter Dblpafxffde}
+A Unification Method for Disjunctive Feature Descriptions | Robert T. Kasper {Robert T. Kasper Dblpghxdhdc}
+Revised Generalized Phrase Structure Grammar | Eric Sven Ristad {Eric Sven Ristad Dblpcaxbcai}

@@ -1,0 +1,20 @@
+# Discourse Annotation 2004, held with ACL 2004
+# source: https://aclanthology.org/volumes/W04-2/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+A Framework for Feature based Description of Low level Discourse | Laura Alonso Alemany {Laura Alonso Alemany Dblphixgjgg}; Ezequiel Andujar Hinojosa; Robert Sola Salvatierra
+COOPML: Towards Annotating Cooperative Discourse | Farah Benamara {Farah Benamara Dblpgdxbcjj}; Veronique Moriceau {Veronique Moriceau Dblpecxgdid}; Patrick Saint-Dizier {Patrick Saint-Dizier Dblpsxpatricksaintdizier}
+Using a Probabilistic Model of Discourse Relations to Investigate Word Order Variation | Cassandre Creswell {Cassandre Creswell Dblpdbxgica}
+On the Use of Automatic Tools for Large-scale Semantic Analyses of Causal Connectives | Liesbeth Degand {Liesbeth Degand Dblphcxfifg}; Wilbert Spooren {Wilbert Spooren Dblpbfjxaaei}; Yves Bestgen {Yves Bestgen Dblpbjxcfee}
+Korean Null Pronouns: Classification and Annotation | Na-Rae Han {Na-Rae Han Dblpafxcjgd}
+Discourse-level Annotation for Investigating Information Structure | Ivana Kruijff-Korbayova {Ivana Kruijff-Korbayova Dblpjcxgeeh}; Geert-Jan M. Kruijff {Geert-Jan M. Kruijff Dblpcixdjbd}
+Text Type Structure and Logical Document Structure | Hagen Langer {Hagen Langer Dblphbxdaje}; Harald Lungen {Harald Lungen Dblpibxgebh}; Petra Saskia Bayerl {Petra Saskia Bayerl Dblphjxgjai}
+Temporal Discourse Models for Narrative Structure | Inderjeet Mani {Inderjeet Mani Dblphixbdda}; James Pustejovsky {James Pustejovsky Dblphfxfde}
+Exploiting Semantic Information for Manual Anaphoric Annotation in Cast3LB Corpus | Borja Navarro {Borja Navarro Dblpecxfacf}; Ruben Izquierdo {Ruben Izquierdo Dblpiaxcehc}; Maximiliano Saiz-Noeda {Maximiliano Saiz-Noeda Dblpiixjji}
+Discourse Annotation and Semantic Annotation in the GNOME corpus | Massimo Poesio {Massimo Poesio Dblpgaxgdde}
+Sentential Structure and Discourse Parsing | Livia Polanyi {Livia Polanyi Dblpjhxfcej}; Chris Culy {Chris Culy Dblpfhxgaic}; Martin van den Berg {Martin van den Berg Dblphjxdaja}; Gian Lorenzo Thione {Gian Lorenzo Thione Dblpfhxfgfe}; David Ahn {David Ahn Dblpjixeged}
+Annotation and Data Mining of the Penn Discourse TreeBank | Rashmi Prasad {Rashmi Prasad Dblpcaxfjfj}; Eleni Miltsakaki {Eleni Miltsakaki Dblpjixfhfi}; Aravind Joshi {Aravind Joshi Dblpjxaravindkjoshi}; Bonnie Webber {Bonnie Webber Dblpjfxehdd}
+The Potsdam Commentary Corpus | Manfred Stede {Manfred Stede Dblpdaxfgff}
+Discourse Annotation in the Monroe Corpus | Joel Tetreault {Joel Tetreault Dblpeaxefbi}; Mary Swift {Mary Swift Dblpddxbefc}; Preethum Prithviraj; Myroslava Dzikovska {Myroslava Dzikovska Dblpgdxdia}; James Allen {James Allen Dblpaxjfallen}
+LiveTree: An Integrated Workbench for Discourse Processing | Gian Lorenzo Thione {Gian Lorenzo Thione Dblpfhxfgfe}; Martin van den Berg {Martin van den Berg Dblphjxdaja}; Chris Culy {Chris Culy Dblpfhxgaic}; Livia Polanyi {Livia Polanyi Dblpjhxfcej}
+Animacy Encoding in English: Why and How | Annie Zaenen {Annie Zaenen Dblpcexcibh}; Jean Carletta {Jean Carletta Dblpghxfdec}; Gregory Garretson {Gregory Garretson Dblpcehxchjg}; Joan Bresnan {Joan Bresnan Dblpafxfgaj}; Andrew Koontz-Garboden; Tatiana Nikitina {Tatiana Nikitina Dblpbbgxacga}; M. Catherine O’Connor; Tom Wasow {Tom Wasow Dblpjfxhabd}

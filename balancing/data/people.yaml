@@ -1,0 +1,37 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alex-waibel-dblpaixcefg, dblp: "08/2456"}
+  - {id: name:andrew-fordham-dblpbdxbbgh, dblp: "13/1167"}
+  - {id: name:aravind-k-joshi-dblpjxaravindkjoshi, dblp: "j/AravindKJoshi"}
+  - {id: name:b-srinivas-dblpjexdfga, dblp: "94/3560"}
+  - {id: name:beatrice-daille-dblpegxccf, dblp: "46/225"}
+  - {id: name:carolyn-penstein-rose-dblprxcarolynpensteinrose, dblp: "r/CarolynPensteinRose"}
+  - {id: name:clive-souter-dblpigxfjgh, dblp: "86/5967"}
+  - {id: name:david-d-mcdonald-dblpecxdjedyc, dblp: "42/3943-2"}
+  - {id: name:eric-atwell-dblpaxericatwell, dblp: "a/EricAtwell"}
+  - {id: name:herbert-gish-dblpaaxebdj, dblp: "00/4139"}
+  - {id: name:hiyan-alshawi-dblpcfxeeae, dblp: "25/4404"}
+  - {id: name:lance-a-ramshaw-dblpacxhgh, dblp: "02/767"}
+  - {id: name:maria-teresa-pazienza-dblpjixcahg, dblp: "98/2076"}
+  - {id: name:marie-meteer-dblpejxdbae, dblp: "49/3104"}
+  - {id: name:mary-mcgee-wood-dblpigxdfdd, dblp: "86/3533"}
+  - {id: name:matthew-crocker-dblpcxmatthewwcrocker, dblp: "c/MatthewWCrocker"}
+  - {id: name:mitchell-p-marcus-dblpijxciab, dblp: "89/2801"}
+  - {id: name:neil-c-rowe-dblprxneilcrowe, dblp: "r/NeilCRowe"}
+  - {id: name:paola-velardi-dblpbcxciah, dblp: "12/2807"}
+  - {id: name:patti-price-dblpfdxcece, dblp: "53/2424"}
+  - {id: name:roberto-basili-dblphjxcaaa, dblp: "79/2000"}
+  - {id: name:robin-clark-dblpjgxgfei, dblp: "96/6548"}
+  - {id: name:shyam-kapur-dblpehxgcb, dblp: "47/621"}
+  - {id: name:stephen-d-richardson-dblpiaxfdci, dblp: "80/5328"}
+  - {id: name:vasileios-hatzivassiloglou-dblpbfxebhf, dblp: "15/4175"}

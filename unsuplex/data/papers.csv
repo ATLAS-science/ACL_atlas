@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2002,paper,Identification of Probable Real Words: An Entropy-based Approach,Youngja Park,,,unsuplex2002.txt
+1,2002,paper,Learning a Translation Lexicon from Monolingual Corpora,Philipp Koehn; Kevin Knight,,,unsuplex2002.txt
+1,2002,paper,Boosting automatic lexical acquisition with morphological information,Massimiliano Ciaramita,,,unsuplex2002.txt
+1,2002,paper,Building a hyponymy lexicon with hierarchical structure,Sara Rydin,,,unsuplex2002.txt
+1,2002,paper,Using Co-Composition for Acquiring Syntactic and Semantic Subcategorisation,Pablo Gamallo; Alexandre Agustini; Gabriel P. Lopes,,,unsuplex2002.txt
+1,2002,paper,Learning Argument/Adjunct Dictinction for Basque,Izaskun Aldezabal; Maxux Aranzabe; Koldo Gojenola; Kepa Sarasola; Aitziber Atutxa,,,unsuplex2002.txt
+1,2002,paper,Semantically Motivated Subcategorization Acquisition,Anna Korhonen,,,unsuplex2002.txt
+1,2002,paper,Improvements in Automatic Thesaurus Extraction,James R. Curran; Marc Moens,,,unsuplex2002.txt
+1,2002,paper,Acquiring Collocations for Lexical Choice between Near-Synonyms,Diana Zaiu Inkpen; Graeme Hirst,,,unsuplex2002.txt

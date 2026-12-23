@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Raison d’être of the benchmark dataset: A Survey of Current Practices of Benchmark Dataset Sharing Platforms,Jaihyun Park; Sullam Jeoung,,,nlppower2022.txt
+1,2022,paper,Towards Stronger Adversarial Baselines Through Human-AI Collaboration,Wencong You; Daniel Lowd,,,nlppower2022.txt
+1,2022,paper,Benchmarking for Public Health Surveillance tasks on Social Media with a Domain-Specific Pretrained Language Model,Usman Naseem; Byoung Chan Lee; Matloob Khushi; Jinman Kim; Adam Dunn,,,nlppower2022.txt
+1,2022,paper,Why only Micro-F1? Class Weighting of Measures for Relation Classification,David Harbecke; Yuxuan Chen; Leonhard Hennig; Christoph Alt,,,nlppower2022.txt
+1,2022,paper,Automatically Discarding Straplines to Improve Data Quality for Abstractive News Summarization,Amr Keleg; Matthias Lindemann; Danyang Liu; Wanqiu Long; Bonnie L. Webber,,,nlppower2022.txt
+1,2022,paper,A global analysis of metrics used for measuring performance in natural language processing,Kathrin Blagec; Georg Dorffner; Milad Moradi; Simon Ott; Matthias Samwald,,,nlppower2022.txt
+1,2022,paper,Beyond Static models and test sets: Benchmarking the potential of pre-trained models across tasks and languages,Kabir Ahuja; Sandipan Dandapat; Sunayana Sitaram; Monojit Choudhury,,,nlppower2022.txt
+1,2022,paper,Checking HateCheck: a cross-functional analysis of behaviour-aware learning for hate speech detection,Pedro Henrique Luz de Araujo; Benjamin Roth,,,nlppower2022.txt
+1,2022,paper,Language Invariant Properties in Natural Language Processing,Federico Bianchi; Debora Nozza; Dirk Hovy,,,nlppower2022.txt
+1,2022,paper,DACT-BERT: Differentiable Adaptive Computation Time for an Efficient BERT Inference,Cristobal Eyzaguirre; Felipe del Rio; Vladimir Araujo; Alvaro Soto,,,nlppower2022.txt
+1,2022,paper,Benchmarking Post-Hoc Interpretability Approaches for Transformer-based Misogyny Detection,Giuseppe Attanasio; Debora Nozza; Eliana Pastor; Dirk Hovy,,,nlppower2022.txt
+1,2022,paper,Characterizing the Efficiency vs. Accuracy Trade-off for Long-Context NLP Models,Phyllis Ang; Bhuwan Dhingra; Lisa Wu Wills,,,nlppower2022.txt
+1,2022,session,Organizers,,,,nlppower2022.txt
+1,2022,talk,Organizing committee,Tatiana Shavrina (organizer); Vladislav Mikhailov (organizer); Valentin Malykh (organizer); Ekaterina Artemova (organizer); Oleg Serikov (organizer); Vitaly Protasov (organizer),Organizers,,nlppower2022.txt

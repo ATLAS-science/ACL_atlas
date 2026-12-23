@@ -1,0 +1,23 @@
+# HLT and Knowledge Management 2001, held with ACL 2001
+# source: https://aclanthology.org/volumes/W01-10/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Human Language Technologies for Knowledge Management | Mark Maybury {Mark Maybury Dblpbjxcec}
+Using HLT for Acquiring, Retrieving and Publishing Knowledge in AKT | Kalina Bontcheva {Kalina Bontcheva Dblpbxkalinabontcheva}; Christopher Brewster {Christopher Brewster Dblphgxcg}; Fabio Ciravegna {Fabio Ciravegna Dblpfaxghe}; Hamish Cunningham {Hamish Cunningham Dblpabxbbje}; Louise Guthrie {Louise Guthrie Dblpahxdiha}; Robert Gaizauskas {Robert Gaizauskas Dblpdixecif}; Yorick Wilks {Yorick Wilks Dblpwxyorickwilks}
+Identification of Relevant Terms to Support the Construction of Domain Ontologies | Paola Velardi {Paola Velardi Dblpbcxciah}; Michele Missikoff {Michele Missikoff Dblpmxmmissikoff}; Roberto Basili {Roberto Basili Dblphjxcaaa}
+Semi-Automatic Practical Ontology Construction by Using a Thesaurus, Computational Dictionaries, and Large Corpora | Sin-Jae Kang {Sin-Jae Kang Dblpcaxghdf}; Jong-Hyeok Lee {Jong-Hyeok Lee Dblpefxid}
+The Form is the Substance: Classification of Genres in Text | Nigel Dewdney {Nigel Dewdney Dblpcbdxjbbd}; Carol VanEss-Dykema {Carol VanEss-Dykema Dblpaexgefa}; Richard MacMillan {Richard MacMillan Dblpcbdxjajg}
+Document Fusion for Comprehensive Event Description | Christof Monz {Christof Monz Dblpmxchristofmonz}
+Gathering Knowledge for a Question Answering System from Heterogeneous Information Sources | Boris Katz {Boris Katz Dblpkxboriskatz}; Jimmy Lin {Jimmy Lin Dblpaaxhhdj}; Sue Felshin {Sue Felshin Dblpbbxgjhi}
+GIST-IT: Combining Linguistic and Machine Learning Techniques for Email Summarization | Evelyne Tzoukermann {Evelyne Tzoukermann Dblpfaxdebc}; Smaranda Muresan {Smaranda Muresan Dblpeexha}; Judith L. Klavans {Judith L. Klavans Dblpkxjudithklavans}
+What are the points? What are the stances? Decanting for Question-driven Retrieval and Executive Summarization | Jean-François Delannoy {Jean-François Delannoy Dblpjaxefja}
+Multilingual Authoring: the NAMIC Approach | Roberto Basili {Roberto Basili Dblphjxcaaa}; Maria Teresa Pazienza {Maria Teresa Pazienza Dblpjixcahg}; Fabio Massimo Zanzotto {Fabio Massimo Zanzotto Dblpdcxhjh}; Roberta Catizone {Roberta Catizone Dblpjhxgahh}; Andrea Setzer {Andrea Setzer Dblphixccj}; Nick Webb {Nick Webb Dblpiexdbbf}; Yorick Wilks {Yorick Wilks Dblpwxyorickwilks}; Lluís Padró {Lluís Padró Dblpfgxfheh}; German Rigau {German Rigau Dblpggxbefg}
+Automatic Augmentation of Translation Dictionary with Database Terminologies In Multilingual Query Interpretation | Hodong Lee {Hodong Lee Dblpeexeggd}; Jong C. Park {Jong C. Park Dblphdxfdhg}
+Adapting and Extending Lexical Resources in a Dialogue System | Ana García-Serrano {Ana García-Serrano Dblpihxdbj}; Paloma Martínez {Paloma Martínez Dblpmxpalomamartinez}; Luis Rodrigo {Luis Rodrigo Dblpdfxdjfa}
+Component-Based Multimodal Dialog Interfaces for Mobile Knowledge Creation | Georg Niklfeld {Georg Niklfeld Dblpidxeegh}
+The Automatic Generation of Formal Annotations in a Multimedia Indexing and Searching Environment | Thierry Declerck {Thierry Declerck Dblpafxgbef}; Peter Wittenburg {Peter Wittenburg Dblphjxbjah}; Hamish Cunningham {Hamish Cunningham Dblpabxbbje}
+Human Language Technology and Knowledge Management - Final Roadmap Session | Niels Ole Bernsen {Niels Ole Bernsen Dblpbxnielsolebernsen}
+@session Talks and panels |
+@invited Knowledge Portals (invited talk) | Steffen Staab {Steffen Staab Dblpsxsteffenstaab}
+@invited Crosslingual Language Technologies for Knowledge Creation and Knowledge Sharing (invited talk) | Hans Uszkoreit {Hans Uszkoreit Dblpdexfhcf}
+@invited Invited Speaker - Supporting Organisational Learning through the Enrichment of Documents | J. B. Domingue {J. B. Domingue Dblpjjxgjfi}

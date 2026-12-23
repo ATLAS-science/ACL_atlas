@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:arul-menezes-dblpijxcigj, dblp: "89/2869"}
+  - {id: name:benoit-lavoie-dblpbbxfagb, dblp: "11/5061"}
+  - {id: name:eiichiro-sumita-dblpjfxfegf, dblp: "95/5465"}
+  - {id: name:federico-prat-dblpbaxdb, dblp: "10/31"}
+  - {id: name:franz-josef-och-dblpfexbef, dblp: "54/145"}
+  - {id: name:hermann-ney-dblpnxhermannney, dblp: "n/HermannNey"}
+  - {id: name:hitoshi-isahara-dblpaixdgcd, dblp: "08/3623"}
+  - {id: name:jessie-pinkham-dblphgxdcjg, dblp: "76/3296"}
+  - {id: name:kaoru-yamamoto-dblpcixdbga, dblp: "28/3160"}
+  - {id: name:kenji-suzuki-dblpjjxfeeb, dblp: "99/5441"}
+  - {id: name:kiyotaka-uchimoto-dblpejxbggg, dblp: "49/1666"}
+  - {id: name:mark-jan-nederhof-dblpidxbgf, dblp: "83/165"}
+  - {id: name:masaaki-nagata-dblpbgxdfca, dblp: "16/3520"}
+  - {id: name:masaki-murata-dblpijxcbff, dblp: "89/2155"}
+  - {id: name:michael-white-dblphgxghgdyb, dblp: "76/6763-1"}
+  - {id: name:mihoko-kitamura-dblpccxeiag, dblp: "22/4806"}
+  - {id: name:monica-corston-oliver-dblpcbdxffjf, dblp: "213/5595"}
+  - {id: name:nicola-ueffing-dblpiixdjdi, dblp: "88/3938"}
+  - {id: name:qing-ma-dblpdaxeffg, dblp: "30/4556"}
+  - {id: name:robert-c-moore-dblpdbxjhj, dblp: "31/979"}
+  - {id: name:sonja-niessen-dblpbjxffgg, dblp: "19/5566"}
+  - {id: name:stephen-d-richardson-dblpiaxfdci, dblp: "80/5328"}
+  - {id: name:tanya-korelsky-dblpeixbfid, dblp: "48/1583"}
+  - {id: name:teruka-saito-dblpcbdxfgdh, dblp: "213/5637"}
+  - {id: name:ulrich-germann-dblphixecj, dblp: "78/429"}
+  - {id: name:william-b-dolan-dblpbdxeig, dblp: "13/486"}
+  - {id: name:yuji-matsumoto-dblpbbxegbj, dblp: "11/4619"}

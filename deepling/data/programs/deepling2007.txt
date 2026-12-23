@@ -1,0 +1,25 @@
+# Deep Linguistic Processing 2007, held with ACL 2007
+# source: https://aclanthology.org/volumes/W07-12/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Multi-Component Tree Adjoining Grammars, Dependency Graph Models, and Linguistic Analyses | Joan Chen-Main {Joan Chen-Main Dblpbfcxcfhh}; Aravind Joshi {Aravind Joshi Dblpjxaravindkjoshi}
+Perceptron Training for a Wide-Coverage Lexicalized-Grammar Parser | Stephen Clark {Stephen Clark Dblpbcxddg}; James Curran {James Curran Dblpjgxdgbh}
+Filling Statistics with Linguistics – Property Design for the Disambiguation of German LFG Parses | Martin Forst {Martin Forst Dblpedxejfh}
+Exploiting Semantic Information for HPSG Parse Selection | Sanae Fujita {Sanae Fujita Dblpfbxfbjj}; Francis Bond {Francis Bond Dblpgbxbiai}; Stephan Oepen {Stephan Oepen Dblpdgxfehh}; Takaaki Tanaka {Takaaki Tanaka Dblpdfxchfc}
+Deep Grammars in a Tree Labeling Approach to Syntax-based Statistical Machine Translation | Mark Hopkins {Mark Hopkins Dblpjexfbgf}; Jonas Kuhn {Jonas Kuhn Dblpdcxechb}
+Question Answering based on Semantic Roles | Michael Kaisser {Michael Kaisser Dblphhxbgci}; Bonnie Webber {Bonnie Webber Dblpjfxehdd}
+Deep Linguistic Processing for Spoken Dialogue Systems | James Allen {James Allen Dblpaxjfallen}; Myroslava Dzikovska {Myroslava Dzikovska Dblpgdxdia}; Mehdi Manshadi {Mehdi Manshadi Dblpcjxdbaf}; Mary Swift {Mary Swift Dblpddxbefc}
+Self- or Pre-Tuning? Deep Linguistic Processing of Language Variants | António Branco {António Branco Dblpfbxbgfe}; Francisco Costa {Francisco Costa Dblpbexehc}
+Pruning the Search Space of a Hand-Crafted Parsing System with a Probabilistic Parser | Aoife Cahill {Aoife Cahill Dblpadxedec}; Tracy Holloway King {Tracy Holloway King Dblpfjxghic}; John T. Maxwell III {John T. Maxwell III Dblphbxbidi}
+Semantic Composition with (Robust) Minimal Recursion Semantics | Ann Copestake {Ann Copestake Dblphdxfiab}
+A Task-based Comparison of Information Extraction Pattern Models | Mark Greenwood {Mark Greenwood Dblpefxfcbe}; Mark Stevenson {Mark Stevenson Dblpgixgyb}
+Creating a Systemic Functional Grammar Corpus from the Penn Treebank | Matthew Honnibal {Matthew Honnibal Dblphjxibhh}; James R. Curran {James Curran Dblpjgxdgbh}
+Verb Valency Semantic Representation for Deep Linguistic Processing | Aleš Horák {Aleš Horák Dblpjaxbdha}; Karel Pala {Karel Pala Dblpedxbjec}; Marie Duží {Marie Duží Dblphjxgija}; Pavel Materna {Pavel Materna Dblphexeidd}
+The Spanish Resource Grammar: Pre-processing Strategy and Lexical Acquisition | Montserrat Marimon {Montserrat Marimon Dblpiaxdfif}; Núria Bel {Núria Bel Dblpabxeehe}; Sergio Espeja {Sergio Espeja Dblpbfxdghg}; Natalia Seghezzi {Natalia Seghezzi Dblpbchxfeed}
+Extracting a Verb Lexicon for Deep Parsing from FrameNet | Mark McConville {Mark McConville Dblpjhxcfih}; Myroslava O. Dzikovska {Myroslava Dzikovska Dblpgdxdia}
+Fips, A “Deep” Linguistic Multilingual Parser | Eric Wehrli {Eric Wehrli Dblphexeibg}
+Partial Parse Selection for Robust Deep Processing | Yi Zhang {Yi Zhang Dblpgexgfeeyd}; Valia Kordoni {Valia Kordoni Dblpcdxghib}; Erin Fitzgerald {Erin Fitzgerald Dblpjjxfije}
+Validation and Regression Testing for a Cross-linguistic Grammar Resource | Emily M. Bender {Emily M. Bender Dblpffxfgdi}; Laurie Poulson {Laurie Poulson Dblpdaxjabd}; Scott Drellishak {Scott Drellishak Dblpjjxjabb}; Chris Evans {Chris Evans Dblpccxcgfb}
+Local Ambiguity Packing and Discontinuity in German | Berthold Crysmann {Berthold Crysmann Dblpgexbddj}
+The Corpus and the Lexicon: Standardising Deep Lexical Acquisition Evaluation | Yi Zhang {Yi Zhang Dblpgexgfeeyd}; Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}; Valia Kordoni {Valia Kordoni Dblpcdxghib}
+@session Organizers |
+@talk Organizing committee | Timothy Baldwin {Timothy Baldwin Dblpgfxeigd} [organizer]; Mark Dras {Mark Dras Dblpdxmarkdras} [organizer]; Julia Hockenmaier {Julia Hockenmaier Dblpgexceei} [organizer]; Tracy Holloway King {Tracy Holloway King Dblpfjxghic} [organizer]; Gertjan van Noord {Gertjan van Noord Dblpajxebed} [organizer]

@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2005,paper,A Novel Machine Learning Approach for the Identification of Named Entity Relations,Tianfang Yao; Hans Uszkoreit,,,feateng2005.txt
+1,2005,paper,Feature Engineering and Post-Processing for Temporal Expression Recognition Using Conditional Random Fields,Sisay Fissaha Adafre; Maarten de Rijke,,,feateng2005.txt
+1,2005,paper,Temporal Feature Modification for Retrospective Categorization,Robert Liebscher; Richard K. Belew,,,feateng2005.txt
+1,2005,paper,Using Semantic and Syntactic Graphs for Call Classification,Dilek Hakkani-Tür; Gokhan Tur; Ananlada Chotimongkol,,,feateng2005.txt
+1,2005,paper,Feature-Based Segmentation of Narrative Documents,David Kauchak; Francine Chen,,,feateng2005.txt
+1,2005,paper,Identifying Non-Referential it: A Machine Learning Approach Incorporating Linguistically Motivated Patterns,Adriane Boyd; Whitney Gegg-Harrison; Donna Byron,,,feateng2005.txt
+1,2005,paper,Engineering of Syntactic Features for Shallow Semantic Parsing,Alessandro Moschitti; Bonaventura Coppola; Daniele Pighin; Roberto Basili,,,feateng2005.txt
+1,2005,paper,Automatic Identification of Sentiment Vocabulary: Exploiting Low Association with Known Sentiment Terms,Michael Gamon; Anthony Aue,,,feateng2005.txt
+1,2005,paper,Studying Feature Generation from Various Data Representations for Answer Extraction,Dan Shen; Geert-Jan M. Kruijff; Dietrich Klakow,,,feateng2005.txt
+1,2005,session,Organizers,,,,feateng2005.txt
+1,2005,talk,Organizing committee,Eric Ringger (organizer),Organizers,,feateng2005.txt

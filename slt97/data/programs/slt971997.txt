@@ -1,0 +1,19 @@
+# Spoken Language Translation 1997, held with ACL 1997
+# source: https://aclanthology.org/volumes/W97-4/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Discourse particles and routine formulas in spoken language translation | Manfred Stede {Manfred Stede Dblpdaxfgff}; Birte Schmitz {Birte Schmitz Dblpfcxihf}
+A Dialogue Analysis Model with Statistical Speech Act Processing for Dialogue Machine Translation | Jae-won Lee {Jae-won Lee Dblpcixecjc}; Gil Chang Kim {Gil Chang Kim Dblpdaxdhda}
+Towards Translating Spoken Language Pragmatics in an Analogical Framework | Keiko Horiguchi {Keiko Horiguchi Dblpfexj}
+Correct parts extraction from speech recognition results using semantic distance calculation, and its application to speech translation | Yumi Wakita {Yumi Wakita Dblpacxjdbd}; Jun Kawai {Jun Kawai Dblpchxcdef}
+A Formal Basis for Spoken Language Translation by Analogy | Keiko Horiguchi {Keiko Horiguchi Dblpfexj}
+Dealing with Multilinguality in a Spoken Language Query Translator | Pascale Fung {Pascale Fung Dblpcjxebih}; Bertram Shi {Bertram Shi Dblpdhxfgca}; Dekai Wu {Dekai Wu Dblpgixdeif}; Lain Wai Bun; Wong Shuen Kong
+Using Categories in the EUTRANS System | J. C. Amengual; J. M. Benedí {J. M. Benedí Dblpaexcbcj}; F. Casacuberta {F. Casacuberta Dblpcxfcasacuberta}; A. Castaño; A. Castellanos; D. Llorens; A. Marzal; F. Prat {F. Prat Dblpbaxdb}; E. Vidal {E. Vidal Dblpdjxdhfi}; J. M. Vilar {J. M. Vilar Dblpfcxfd}
+English-to-Mandarin Speech Translation with Head Transducers | Hiyan Alshawi {Hiyan Alshawi Dblpcfxeeae}
+Interactive Speech Translation in the DIPLOMAT Project | Robert Frederking {Robert Frederking Dblpaaxeieh}; Alexander Rudnicky {Alexander Rudnicky Dblpcjxfeab}; Christopher Hogan {Christopher Hogan Dblpdaxdfdi}
+Expanding the Domain of a Multi-lingual Speech-to-Speech Translation System | Alon Lavie {Alon Lavie Dblpgexcdgj}; Lori Levin {Lori Levin Dblpchxcigd}; Puming Zhan {Puming Zhan Dblpahxedbe}; Maite Taboada {Maite Taboada Dblphixffe}; Donna Gates {Donna Gates Dblpdjxhji}; Mirella Lapata {Mirella Lapata Dblpfjxghab}; Cortis Clark {Cortis Clark Dblpcfcxbdab}; Matthew Broadhead {Matthew Broadhead Dblpdfxe}; Alex Waibel {Alex Waibel Dblpaixcefg}
+Translation Methodology in the Spoken Language Translator: An Evaluation | David Carter {David Carter Dblpefxbcgf}; Ralph Becket {Ralph Becket Dblpeixbhic}; Manny Rayner {Manny Rayner Dblpaaxbghf}; Robert Eklund {Robert Eklund Dblpdfxcega}; Catriona MacDermid {Catriona MacDermid Dblphcxcdja}; Mats Wirén {Mats Wirén Dblpffxejb}; Sabine Kirchmeier-Andersen {Sabine Kirchmeier-Andersen Dblphixfddh}; Christina Philp {Christina Philp Dblpaaxdghb}
+Six Issues in Speech Translation | Mark Seligman {Mark Seligman Dblpihxcigj}
+Combining Situated Reasoning with Semantic Transfer Minimally | Tsutomu Fujinami {Tsutomu Fujinami Dblpehxbffa}
+A Polish-to-English Text-to-text Translation System Based on an Electronic Dictionary | Krzysztof Jassem {Krzysztof Jassem Dblpgcxbibb}
+Spoken Language Translation with the ITSVox System | Eric Wehrli {Eric Wehrli Dblphexeibg}; Jean-Luc Cochard {Jean-Luc Cochard Dblphdxfdba}

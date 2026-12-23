@@ -1,0 +1,25 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:alejandro-buendia-dblpccfxeheg,Alejandro Buendia,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:alexey-tarasov-dblpgdxiiif,Alexey Tarasov,,1,0,0,0,0,0,0,2020,2020,2020,0,4,high,one spelling of the name
+name:anthony-colas-dblpdgbxbchc,Anthony Colas,,1,0,0,0,0,0,0,2020,2020,2020,4,1,high,one spelling of the name
+name:chris-quirk-dblpgdxhbid,Chris Quirk,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:doo-soon-kim-dblpddxecch,Doo Soon Kim,,1,0,0,0,0,0,0,2020,2020,2020,4,1,high,one spelling of the name
+name:franck-dernoncourt-dblpbdcxeaed,Franck Dernoncourt,,1,0,0,0,0,0,0,2020,2020,2020,4,1,high,one spelling of the name
+name:h-jagadish-dblpjxhvjagadish,H. Jagadish,,1,0,0,0,0,0,0,2020,2020,2020,4,2,high,one spelling of the name
+name:hoang-nguyen,Hoang Nguyen,,1,0,0,0,0,0,0,2020,2020,2020,1,3,high,one spelling of the name
+name:kun-qian,Kun Qian,,1,0,0,0,0,0,0,2020,2020,2020,4,2,high,one spelling of the name
+name:liqun-shao-dblpbjaxdgbh,Liqun Shao,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:manon-knoertzer-dblpcghxccfg,Manon Knoertzer,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:moumita-sinha-dblpbfbxcbfd,Moumita Sinha,,1,0,0,0,0,0,0,2020,2020,2020,4,1,high,one spelling of the name
+name:nikita-bhutani-dblpbiixjahd,Nikita Bhutani,,1,0,0,0,0,0,0,2020,2020,2020,4,2,high,one spelling of the name
+name:sahitya-mantravadi-dblpcghxcdhg,Sahitya Mantravadi,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:sandro-cavallari-dblpbiixgaif,Sandro Cavallari,,1,0,0,0,0,0,0,2020,2020,2020,1,3,high,one spelling of the name
+name:soundar-srinivasan-dblpbhdxjbda,Soundar Srinivasan,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:tom-manzini-dblpbhexibie,Tom Manzini,,1,0,0,0,0,0,0,2020,2020,2020,6,0,high,one spelling of the name
+name:trung-bui-dblpbiaxagdc,Trung Bui,,1,0,0,0,0,0,0,2020,2020,2020,4,1,high,one spelling of the name
+name:xinyi-zheng,Xinyi Zheng,,1,0,0,0,0,0,0,2020,2020,2020,4,2,high,one spelling of the name
+name:yunyao-li,Yunyao Li,,1,0,0,0,0,0,0,2020,2020,2020,4,2,high,one spelling of the name
+name:ahmed-hassan-awadallah-dblpbehxjbei,Ahmed Hassan Awadallah,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:huan-sun-dblpddxcjfcyb,Huan Sun,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:scott-wen-tau-yih-dblpahxhbcj,Scott Wen-tau Yih,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"
+name:yu-su-dblpdixbahayb,Yu Su,,0,0,0,0,0,1,0,2020,2020,2020,0,-1,medium,"speaker or session chair only, known by name"

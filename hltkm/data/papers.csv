@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2001,paper,Human Language Technologies for Knowledge Management,Mark Maybury,,,hltkm2001.txt
+1,2001,paper,"Using HLT for Acquiring, Retrieving and Publishing Knowledge in AKT",Kalina Bontcheva; Christopher Brewster; Fabio Ciravegna; Hamish Cunningham; Louise Guthrie; Robert Gaizauskas; Yorick Wilks,,,hltkm2001.txt
+1,2001,paper,Identification of Relevant Terms to Support the Construction of Domain Ontologies,Paola Velardi; Michele Missikoff; Roberto Basili,,,hltkm2001.txt
+1,2001,paper,"Semi-Automatic Practical Ontology Construction by Using a Thesaurus, Computational Dictionaries, and Large Corpora",Sin-Jae Kang; Jong-Hyeok Lee,,,hltkm2001.txt
+1,2001,paper,The Form is the Substance: Classification of Genres in Text,Nigel Dewdney; Carol VanEss-Dykema; Richard MacMillan,,,hltkm2001.txt
+1,2001,paper,Document Fusion for Comprehensive Event Description,Christof Monz,,,hltkm2001.txt
+1,2001,paper,Gathering Knowledge for a Question Answering System from Heterogeneous Information Sources,Boris Katz; Jimmy Lin; Sue Felshin,,,hltkm2001.txt
+1,2001,paper,GIST-IT: Combining Linguistic and Machine Learning Techniques for Email Summarization,Evelyne Tzoukermann; Smaranda Muresan; Judith L. Klavans,,,hltkm2001.txt
+1,2001,paper,What are the points? What are the stances? Decanting for Question-driven Retrieval and Executive Summarization,Jean-François Delannoy,,,hltkm2001.txt
+1,2001,paper,Multilingual Authoring: the NAMIC Approach,Roberto Basili; Maria Teresa Pazienza; Fabio Massimo Zanzotto; Roberta Catizone; Andrea Setzer; Nick Webb; Yorick Wilks; Lluís Padró; German Rigau,,,hltkm2001.txt
+1,2001,paper,Automatic Augmentation of Translation Dictionary with Database Terminologies In Multilingual Query Interpretation,Hodong Lee; Jong C. Park,,,hltkm2001.txt
+1,2001,paper,Adapting and Extending Lexical Resources in a Dialogue System,Ana García-Serrano; Paloma Martínez; Luis Rodrigo,,,hltkm2001.txt
+1,2001,paper,Component-Based Multimodal Dialog Interfaces for Mobile Knowledge Creation,Georg Niklfeld,,,hltkm2001.txt
+1,2001,paper,The Automatic Generation of Formal Annotations in a Multimedia Indexing and Searching Environment,Thierry Declerck; Peter Wittenburg; Hamish Cunningham,,,hltkm2001.txt
+1,2001,paper,Human Language Technology and Knowledge Management - Final Roadmap Session,Niels Ole Bernsen,,,hltkm2001.txt
+1,2001,session,Talks and panels,,,,hltkm2001.txt
+1,2001,invited,Knowledge Portals (invited talk),Steffen Staab,Talks and panels,,hltkm2001.txt
+1,2001,invited,Crosslingual Language Technologies for Knowledge Creation and Knowledge Sharing (invited talk),Hans Uszkoreit,Talks and panels,,hltkm2001.txt
+1,2001,invited,Invited Speaker - Supporting Organisational Learning through the Enrichment of Documents,J. B. Domingue,Talks and panels,,hltkm2001.txt

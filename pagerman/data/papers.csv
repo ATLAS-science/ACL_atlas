@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2008,paper,Lexicalised Parsing of German V2,Yo Sato,,,pagerman2008.txt
+1,2008,paper,Parse Selection with a German HPSG Grammar,Berthold Crysmann,,,pagerman2008.txt
+1,2008,paper,Part-of-Speech Tagging with a Symbolic Full Parser: Using the TIGER Treebank to Evaluate Fips,Yves Scherrer,,,pagerman2008.txt
+1,2008,paper,Revisiting the Impact of Different Annotation Schemes on PCFG Parsing: A Grammatical Dependency Evaluation,Adriane Boyd; Detmar Meurers,,,pagerman2008.txt
+1,2008,paper,Parsing German with Latent Variable Grammars,Slav Petrov; Dan Klein,,,pagerman2008.txt
+1,2008,paper,Parsing Three German Treebanks: Lexicalized and Unlexicalized Baselines,Anna Rafferty; Christopher D. Manning,,,pagerman2008.txt
+1,2008,paper,A Dependency-Driven Parser for German Dependency and Constituency Representations,Johan Hall; Joakim Nivre,,,pagerman2008.txt
+1,2008,paper,The PaGe 2008 Shared Task on Parsing German,Sandra Kübler,,,pagerman2008.txt
+1,2008,session,Organizers,,,,pagerman2008.txt
+1,2008,talk,Organizing committee,Sandra Kübler (organizer); Gerald Penn (organizer),Organizers,,pagerman2008.txt

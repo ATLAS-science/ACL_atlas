@@ -1,0 +1,14 @@
+# Challenge-HML 2018, held with ACL 2018
+# source: https://aclanthology.org/volumes/W18-33/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Getting the subtext without the text: Scalable multimodal sentiment classification from visual and acoustic modalities | Nathaniel Blanchard {Nathaniel Blanchard Dblpbefxhhcj}; Daniel Moreira {Daniel Moreira Dblpbfcxjdij}; Aparna Bharati {Aparna Bharati Dblpbebxcaif}; Walter Scheirer {Walter Scheirer Dblpiaxejaa}
+Recognizing Emotions in Video Using Multimodal DNN Feature Fusion | Jennifer Williams; Steven Kleinegesse {Steven Kleinegesse Dblpccixjdeb}; Ramona Comanescu {Ramona Comanescu Dblpddaxcedj}; Oana Radu {Oana Radu Dblpedexdadi}
+Multimodal Relational Tensor Network for Sentiment and Emotion Classification | Saurav Sahay {Saurav Sahay Dblpbixeaha}; Shachi H Kumar {Shachi H Kumar Dblpbgexhdaj}; Rui Xia {Rui Xia Dblpfaxdcgc}; Jonathan Huang {Jonathan Huang Dblpffxcecb}; Lama Nachman {Lama Nachman Dblpgfxddef}
+Convolutional Attention Networks for Multimodal Emotion Recognition from Speech and Text Data | Woo Yong Choi; Kyu Ye Song {Kyu Ye Song Dblpcbfxfecd}; Chan Woo Lee
+Sentiment Analysis using Imperfect Views from Spoken Language and Acoustic Modalities | Imran Sheikh {Imran Sheikh Dblpbhcxafba}; Sri Harsha Dumpala {Sri Harsha Dumpala Dblpbeixjifb}; Rupayan Chakraborty {Rupayan Chakraborty Dblpajxigbi}; Sunil Kumar Kopparapu {Sunil Kumar Kopparapu Dblpejxgcdj}
+Polarity and Intensity: the Two Aspects of Sentiment Analysis | Leimin Tian {Leimin Tian Dblpbeexgjba}; Catherine Lai {Catherine Lai Dblpgfxeaa}; Johanna Moore {Johanna Moore Dblpmxjohannadmoore}
+ASR-based Features for Emotion Recognition: A Transfer Learning Approach | Noé Tits {Noé Tits Dblpccaxfghb}; Kevin El Haddad {Kevin El Haddad Dblpbggxgfee}; Thierry Dutoit {Thierry Dutoit Dblphjxcfgj}
+Seq2Seq2Sentiment: Multimodal Sequence to Sequence Models for Sentiment Analysis | Hai Pham {Hai Pham Dblpcexfead}; Thomas Manzini {Thomas Manzini Dblpbhexibie}; Paul Pu Liang {Paul Pu Liang Dblpcahxjhej}; Barnabás Poczós {Barnabás Poczós Dblpbfxeicj}
+DNN Multimodal Fusion Techniques for Predicting Video Sentiment | Jennifer Williams; Ramona Comanescu {Ramona Comanescu Dblpddaxcedj}; Oana Radu {Oana Radu Dblpedexdadi}; Leimin Tian {Leimin Tian Dblpbeexgjba}
+@session Organizers |
+@talk Organizing committee | Amir Zadeh {Amir Zadeh Dblpbfaxfaba} [organizer]; Paul Pu Liang {Paul Pu Liang Dblpcahxjhej} [organizer]; Louis-Philippe Morency {Louis-Philippe Morency Dblpdbxhdj} [organizer]; Soujanya Poria {Soujanya Poria Dblpbbgxejae} [organizer]; Erik Cambria {Erik Cambria Dblpiaxhecb} [organizer]; Stefan Scherer {Stefan Scherer Dblpgaxfddg} [organizer]

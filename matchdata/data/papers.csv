@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Text-To-KG Alignment: Comparing Current Methods on Classification Tasks,Sondre Wold; Lilja Øvrelid; Erik Velldal,,,matchdata2023.txt
+1,2023,paper,Identifying Quantifiably Verifiable Statements from Text,Pegah Jandaghi; Jay Pujara,,,matchdata2023.txt
+1,2023,paper,Toward Consistent and Informative Event-Event Temporal Relation Extraction,Xiaomeng Jin; Haoyang Wen; Xinya Du; Heng Ji,,,matchdata2023.txt
+1,2023,paper,COFFEE: A Contrastive Oracle-Free Framework for Event Extraction,Meiru Zhang; Yixuan Su; Zaiqiao Meng; Zihao Fu; Nigel Collier,,,matchdata2023.txt
+1,2023,paper,Corpus-Based Task-Specific Relation Discovery,Karthik Venkat Ramanan,,,matchdata2023.txt
+1,2023,paper,On the Surprising Effectiveness of Name Matching Alone in Autoregressive Entity Linking,Elliot Schumacher; James Mayfield; Mark Dredze,,,matchdata2023.txt
+1,2023,paper,Knowledge-Augmented Language Model Prompting for Zero-Shot Knowledge Graph Question Answering,Jinheon Baek; Alham Fikri Aji; Amir Saffari,,,matchdata2023.txt
+1,2023,paper,Knowledge Base Completion for Long-Tail Entities,Lihu Chen; Simon Razniewski; Gerhard Weikum,,,matchdata2023.txt
+1,2023,paper,CoSiNES: Contrastive Siamese Network for Entity Standardization,Jiaqing Yuan; Michele Merler; Mihir Choudhury; Raju Pavuluri; Munindar Singh; Maja Vukovic,,,matchdata2023.txt
+1,2023,session,Organizers,,,,matchdata2023.txt
+1,2023,talk,Organizing committee,Estevam Hruschka (organizer); Tom Mitchell (organizer); Sajjadur Rahman (organizer); Dunja Mladenić (organizer); Marko Grobelnik (organizer),Organizers,,matchdata2023.txt

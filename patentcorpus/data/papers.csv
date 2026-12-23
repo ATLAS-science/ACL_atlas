@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2003,paper,A Patent Document Retrieval System Addressing Both Semantic and Syntactic Properties,Liang Chen; Naoyuki Tokuda; Hisahiro Adachi,,,patentcorpus2003.txt
+1,2003,paper,Intelligent Patent Analysis through the Use of a Neural Network: Experiment of Multi-Viewpoint Analysis with the MultiSOM Model,Jean-Charles Lamirel; Shadi Al Shehabi; Martial Hoffmann; Claire Francois,,,patentcorpus2003.txt
+1,2003,paper,Overview of Patent Retrieval Task at NTCIR-3,Makoto Iwayama; Atsushi Fujii; Noriko Kando; Akihiko Takano,,,patentcorpus2003.txt
+1,2003,paper,Pseudo Relevance Feedback Method based on Taylor Expansion of Retrieval Function in NTCIR-3 Patent Retrieval Task,Kazuaki Kishida,,,patentcorpus2003.txt
+1,2003,paper,Term Distillation in Patent Retrieval,Hideo Itoh; Hiroko Mano; Yasushi Ogawa,,,patentcorpus2003.txt
+1,2003,paper,Can Text Analysis Tell us Something about Technology Progress?,Khurshid Ahmad; AbdulMohsen Al-Thubaity,,,patentcorpus2003.txt
+1,2003,paper,Patent Claim Processing for Readability - Structure Analysis and Term Explanation,Akihiro Shinmori; Manabu Okumura; Yuzo Marukawa; Makoto Iwayama,,,patentcorpus2003.txt
+1,2003,paper,Natural Language Analysis of Patent Claims,Svetlana Sheremetyeva,,,patentcorpus2003.txt

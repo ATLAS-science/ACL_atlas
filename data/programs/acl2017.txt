@@ -1,0 +1,552 @@
+# ACL 2017
+# source: https://aclanthology.org/events/acl-2017/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
+# the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://github.com/acl-org/acl-2017 (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 346 papers of the proceedings placed in their sessions, 24 talks only in the programme, 6 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Invited Talks | 
+@invited Squashing Computational Linguistics | Noah A. Smith {Noah A. Smith Dblpjaxfcae}
+@invited Translating from Multiple Modalities to Text and Back | Mirella Lapata {Mirella Lapata Dblpfjxghab}
+@session Information Extraction 1 | Zornitsa Kozareva {Zornitsa Kozareva Dblpgdxfdcb}
+Adversarial Multi-task Learning for Text Classification | Pengfei Liu {Pengfei Liu Dblpdexddibyd}; Xipeng Qiu {Xipeng Qiu Dblpgjxbdjf}; Xuanjing Huang {Xuanjing Huang Dblpafxghdfyb}
+Neural End-to-End Learning for Computational Argumentation Mining | Steffen Eger {Steffen Eger Dblpgjxjchb}; Johannes Daxenberger {Johannes Daxenberger Dblpbchxaaid}; Iryna Gurevych {Iryna Gurevych Dblpifxgcab}
+Neural Symbolic Machines: Learning Semantic Parsers on Freebase with Weak Supervision | Chen Liang {Chen Liang Dblpdfxdccb}; Jonathan Berant {Jonathan Berant Dblpdbxibhi}; Quoc Le {Quoc Le Dblpcjxgbgg}; Kenneth D. Forbus {Kenneth D. Forbus Dblpfxkdforbus}; Ni Lao {Ni Lao Dblpicxcid}
+Neural Relation Extraction with Multi-lingual Attention | Yankai Lin {Yankai Lin Dblpbgbxaaabyb}; Zhiyuan Liu {Zhiyuan Liu Dblpfdxdcefyb}; Maosong Sun {Maosong Sun Dblpjfxdcjb}
+Classifying Temporal Relations by Bidirectional LSTM over Dependency Paths | Fei Cheng {Fei Cheng Dblpagxffjbyc}; Yusuke Miyao {Yusuke Miyao Dblpdexegh}
+@session Semantics 1 | Preslav Nakov {Preslav Nakov Dblpbjxbjeh}
+Learning Structured Natural Language Representations for Semantic Parsing | Jianpeng Cheng {Jianpeng Cheng Dblpbfexghiiyb}; Siva Reddy {Siva Reddy Dblpgexibfd}; Vijay Saraswat {Vijay Saraswat Dblpsxvijayasaraswat}; Mirella Lapata {Mirella Lapata Dblpfjxghab}
+Morph-fitting: Fine-Tuning Word Vector Spaces with Simple Language-Specific Rules | Ivan Vulić {Ivan Vulić Dblphhxjhgi}; Nikola Mrkšić {Nikola Mrkšić Dblpbgexfgjd}; Roi Reichart {Roi Reichart Dblpjgxfecj}; Diarmuid Ó Séaghdha {Diarmuid Ó Séaghdha Dblpaaxdaaf}; Steve Young {Steve Young Dblpbbxjdbb}; Anna Korhonen {Anna Korhonen Dblpbexgfdc}
+Skip-Gram − Zipf + Uniform = Vector Additivity | Alex Gittens {Alex Gittens Dblpccxbadfj}; Dimitris Achlioptas {Dimitris Achlioptas Dblpdexeagg}; Michael W. Mahoney {Michael W. Mahoney Dblpbaxgjhi}
+The State of the Art in Semantic Representation | Omri Abend {Omri Abend Dblpdaxibfj}; Ari Rappoport {Ari Rappoport Dblpaexebc}
+AMR-to-text Generation with Synchronous Node Replacement Grammar | Linfeng Song {Linfeng Song Dblpbdgxdgba}; Xiaochang Peng {Xiaochang Peng Dblpbfdxjfbg}; Yue Zhang {Yue Zhang Dblpehxhccye}; Zhiguo Wang {Zhiguo Wang Dblpiaxhajyg}; Daniel Gildea {Daniel Gildea Dblpfbxiee}
+@session Discourse 1 | Yangfeng Ji {Yangfeng Ji Dblpjexidcd}
+Generating and Exploiting Large-scale Pseudo Training Data for Zero Pronoun Resolution | Ting Liu {Ting Liu Dblpfcxfbfayb}; Yiming Cui {Yiming Cui Dblpbdaxgdaiyb}; Qingyu Yin {Qingyu Yin Dblpbhjxcfec}; Wei-Nan Zhang {Wei-Nan Zhang Dblpcixbacgbyd}; Shijin Wang {Shijin Wang Dblphexfhfayb}; Guoping Hu {Guoping Hu Dblpfjxfdae}
+Discourse Mode Identification in Essays | Wei Song {Wei Song Dblpgcxbfdjyba}; Dong Wang {Dong Wang Dblpeaxdjde}; Ruiji Fu {Ruiji Fu Dblpbchxhfga}; Lizhen Liu {Lizhen Liu Dblpiaxbbeg}; Ting Liu {Ting Liu Dblpfcxfbfayb}; Guoping Hu {Guoping Hu Dblpfjxfdae}
+@track journal TACL
+Winning on the Merits: The Joint Effects of Content and Style on Debate Outcomes | Lu Wang {Lu Wang Dblpejxdiaayi}; Nick Beauchamp {Nick Beauchamp Dblpcaaxhjdg}; Sarah Shugars {Sarah Shugars Dblpcaaxibgf}; Kechen Qin {Kechen Qin Dblpbhixgedh}
+@track
+Lexical Features in Coreference Resolution: To be Used With Caution | Nafise Sadat Moosavi {Nafise Sadat Moosavi Dblpbchxdjhh}; Michael Strube {Michael Strube Dblpsxmichaelstrubeb}
+Joint Learning for Event Coreference Resolution | Jing Lu {Jing Lu Dblphhxbhfb}; Vincent Ng {Vincent Ng Dblpghxdbec}
+@session Machine Translation 1 | Haitao Mi {Haitao Mi Dblpbjxha}
+A Convolutional Encoder Model for Neural Machine Translation | Jonas Gehring {Jonas Gehring Dblpbddxffja}; Michael Auli {Michael Auli Dblpbbxjhgi}; David Grangier {David Grangier Dblpfhxbbjc}; Yann Dauphin {Yann Dauphin Dblpccxjjii}
+Deep Neural Machine Translation with Linear Associative Unit | Mingxuan Wang {Mingxuan Wang Dblpedxbbcbe}; Zhengdong Lu {Zhengdong Lu Dblpddxdfgc}; Jie Zhou {Jie Zhou Dblpaaxfabcybg}; Qun Liu {Qun Liu Dblphfxeeacyb}
+@track journal TACL
+A Polynomial-Time Dynamic Programming Algorithm for Phrase-Based Decoding with a Fixed Distortion Limit | Yin-Wen Chang {Yin-Wen Chang Dblpeixjdgc}; Michael Collins {Michael Collins Dblpcjxbdeayb}
+@track
+@track journal TACL
+Context Gates for Neural Machine Translation | Zhaopeng Tu {Zhaopeng Tu Dblphbxjcib}; Yang Liu {Yang Liu Dblpfbxdhbaye}; Zhengdong Lu {Zhengdong Lu Dblpddxdfgc}; Xiaohua Liu {Xiaohua Liu Dblpdbxgbbi}; Hang Li {Hang Li Dblpidxffgayb}
+@track
+Alternative Objective Functions for Training MT Evaluation Metrics | Miloš Stanojević {Miloš Stanojević Dblpbfdxjfja}; Khalil Sima’an {Khalil Sima’an Dblpicxbcgc}
+@session Generation | Alexander Rush {Alexander Rush Dblpghxjabc}
+Neural AMR: Sequence-to-Sequence Models for Parsing and Generation | Ioannis Konstas {Ioannis Konstas Dblpgjxceb}; Srinivasan Iyer {Srinivasan Iyer Dblphixejciyb}; Mark Yatskar {Mark Yatskar Dblpgexidjg}; Yejin Choi {Yejin Choi Dblpijxfhjyb}; Luke Zettlemoyer {Luke Zettlemoyer Dblpcbxghjd}
+Automatically Generating Rhythmic Verse with Neural Networks | Jack Hopkins {Jack Hopkins Dblpbgcxfajf}; Douwe Kiela {Douwe Kiela Dblpbdgxjbea}
+A Principled Framework for Evaluating Summarizers: Comparing Models of Summary Quality against Human Judgments | Maxime Peyrard {Maxime Peyrard Dblpbiexdhcb}; Judith Eckle-Kohler {Judith Eckle-Kohler Dblpjdxhbfi}
+Program Induction by Rationale Generation: Learning to Solve and Explain Algebraic Word Problems | Wang Ling {Wang Ling Dblpjbxhgfb}; Dani Yogatama {Dani Yogatama Dblpaixibhi}; Chris Dyer {Chris Dyer Dblpebxgijf}; Phil Blunsom {Phil Blunsom Dblpjgxehaf}
+Creating Training Corpora for NLG Micro-Planners | Claire Gardent {Claire Gardent Dblphbxgibj}; Anastasia Shimorina {Anastasia Shimorina Dblpbjxbaafh}; Shashi Narayan {Shashi Narayan Dblphexiefi}; Laura Perez-Beltrachini {Laura Perez-Beltrachini Dblpacxjcic}
+@session Question Answering | Alessandro Moschitti {Alessandro Moschitti Dblpfexcbea}
+Gated Self-Matching Networks for Reading Comprehension and Question Answering | Wenhui Wang {Wenhui Wang Dblpdhxciffyd}; Nan Yang {Nan Yang Dblpfbxbgcjyc}; Furu Wei {Furu Wei Dblphcxfiha}; Baobao Chang {Baobao Chang Dblpjbxgafb}; Ming Zhou {Ming Zhou Dblpbgxbbgbyb}
+Coarse-to-Fine Question Answering for Long Documents | Eunsol Choi {Eunsol Choi Dblpbbgxchgfyb}; Daniel Hewlett {Daniel Hewlett Dblpaixbace}; Jakob Uszkoreit {Jakob Uszkoreit Dblpihxeiaf}; Illia Polosukhin {Illia Polosukhin Dblpbiexdheh}; Alexandre Lacoste {Alexandre Lacoste Dblpfjxgcdj}; Jonathan Berant {Jonathan Berant Dblpdbxibhi}
+An End-to-End Model for Question Answering over Knowledge Base with Cross-Attention Combining Global Knowledge | Yanchao Hao {Yanchao Hao Dblpbjaxbicf}; Yuanzhe Zhang {Yuanzhe Zhang Dblpbebxeeei}; Kang Liu {Kang Liu Dblpecxejad}; Shizhu He {Shizhu He Dblpbdgxigfa}; Zhanyi Liu {Zhanyi Liu Dblpjbxibia}; Hua Wu {Hua Wu Dblpchxgaefyd}; Jun Zhao {Jun Zhao Dblpehxcacgyb}
+@track journal TACL
+Domain-Targeted, High Precision Knowledge Extraction | Bhavana Dalvi Mishra {Bhavana Dalvi Mishra Dblphixgfch}; Niket Tandon {Niket Tandon Dblpcjxjjcd}; Peter Clark {Peter Clark Dblpdexbbie}
+@track
+Generating Natural Answers by Incorporating Copying and Retrieving Mechanisms in Sequence-to-Sequence Learning | Shizhu He {Shizhu He Dblpbdgxigfa}; Cao Liu {Cao Liu Dblpcgxghda}; Kang Liu {Kang Liu Dblpecxejad}; Jun Zhao {Jun Zhao Dblpehxcacgyb}
+@session Vision 1 | Mohit Bansal {Mohit Bansal Dblpdcxfced}
+Translating Neuralese | Jacob Andreas {Jacob Andreas Dblpjhxibfe}; Anca Dragan {Anca Dragan Dblpdbxjjgj}; Dan Klein {Dan Klein Dblpjdxgaifyb}
+Obtaining referential word meanings from visual and distributional information: Experiments on object naming | Sina Zarrieß {Sina Zarrieß Dblpejxibff}; David Schlangen {David Schlangen Dblpbbxbbij}
+FOIL it! Find One mismatch between Image and Language caption | Ravi Shekhar {Ravi Shekhar Dblphbxjifb}; Sandro Pezzelle {Sandro Pezzelle Dblpbicxccga}; Yauhen Klimovich {Yauhen Klimovich Dblpcaaxhiih}; Aurélie Herbelot {Aurélie Herbelot Dblpcgxibc}; Moin Nabi {Moin Nabi Dblpbghxahei}; Enver Sangineto {Enver Sangineto Dblpdgxegdf}; Raffaella Bernardi {Raffaella Bernardi Dblpbxraffaellabernardi}
+Verb Physics: Relative Physical Knowledge of Actions and Objects | Maxwell Forbes {Maxwell Forbes Dblpbfbxjcjc}; Yejin Choi {Yejin Choi Dblpijxfhjyb}
+@track journal TACL
+Visually Grounded and Textual Semantic Models Differentially Decode Brain Activity Associated with Concrete and Abstract Nouns | Andrew J. Anderson {Andrew J. Anderson Dblpbdgxjbdf}; Douwe Kiela {Douwe Kiela Dblpbdgxjbea}; Stephen Clark {Stephen Clark Dblpbcxddg}; Massimo Poesio {Massimo Poesio Dblpgaxgdde}
+@track
+@session Syntax 1 | Alexander Koller {Alexander Koller Dblpfcxdeag}
+A* CCG Parsing with a Supertag and Dependency Factored Model | Masashi Yoshikawa {Masashi Yoshikawa Dblpbiixjaad}; Hiroshi Noji {Hiroshi Noji Dblpbdgxjbfg}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+A Full Non-Monotonic Transition System for Unrestricted Non-Projective Parsing | Daniel Fernández-González {Daniel Fernández-González Dblpbbhxeaii}; Carlos Gómez-Rodríguez {Carlos Gómez-Rodríguez Dblpjfxddbj}
+Aggregating and Predicting Sequence Labels from Crowd Annotations | An Thanh Nguyen {An Thanh Nguyen Dblpbibxcdaeyb}; Byron Wallace {Byron C. Wallace Dblpaaxiceh}; Junyi Jessy Li {Junyi Jessy Li Dblpbeixjffd}; Ani Nenkova {Ani Nenkova Dblpfixijg}; Matthew Lease {Matthew Lease Dblpcjxcdj}
+@track journal TACL
+Fine-Grained Prediction of Syntactic Typology: Discovering Latent Structure with Supervised Learning | Dingquan Wang {Dingquan Wang Dblpjfxbbadf}; Jason Eisner {Jason Eisner Dblpdhxdcgd}
+@track
+@track journal TACL
+Learning to Prune: Exploring the Frontier of Fast and Accurate Parsing | Tim Vieira {Tim Vieira Dblpbchxacbe}; Jason Eisner {Jason Eisner Dblpdhxdcgd}
+@track
+@session Machine Learning 1 | Grzegorz Chrupała {Grzegorz Chrupała Dblpbjxbdhj}
+Multi-space Variational Encoder-Decoders for Semi-supervised Labeled Sequence Transduction | Chunting Zhou {Chunting Zhou Dblpbgbxcghj}; Graham Neubig {Graham Neubig Dblpadxibff}
+Scalable Bayesian Learning of Recurrent Neural Networks for Language Modeling | Zhe Gan {Zhe Gan Dblpebxhief}; Chunyuan Li {Chunyuan Li Dblpgexjfja}; Changyou Chen {Changyou Chen Dblpgfxciac}; Yunchen Pu {Yunchen Pu Dblpbchxdaij}; Qinliang Su {Qinliang Su Dblpihxhjdg}; Lawrence Carin {Lawrence Carin Dblpcdxcbgi}
+Learning attention for historical text normalization by learning to pronounce | Marcel Bollmann {Marcel Bollmann Dblpbeixiiae}; Joachim Bingel {Joachim Bingel Dblpbegxeech}; Anders Søgaard {Anders Søgaard Dblpdaxchfg}
+Deep Learning in Semantic Kernel Spaces | Danilo Croce {Danilo Croce Dblpdixcaei}; Simone Filice {Simone Filice Dblpjjxbbada}; Giuseppe Castellucci {Giuseppe Castellucci Dblpbcgxcahj}; Roberto Basili {Roberto Basili Dblphjxcaaa}
+Topically Driven Neural Language Model | Jey Han Lau {Jey Han Lau Dblpdcxjabe}; Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}; Trevor Cohn {Trevor Cohn Dblpggxegbd}
+@session Sentiment 1 | Svitlana Volkova {Svitlana Volkova Dblpbjxigaj}
+Handling Cold-Start Problem in Review Spam Detection by Jointly Embedding Texts and Behaviors | Xuepeng Wang {Xuepeng Wang Dblpifxicga}; Kang Liu {Kang Liu Dblpecxejad}; Jun Zhao {Jun Zhao Dblpehxcacgyb}
+Learning Cognitive Features from Gaze Data for Sentiment and Sarcasm Classification using Convolutional Neural Network | Abhijit Mishra {Abhijit Mishra Dblpbdgxiggj}; Kuntal Dey {Kuntal Dey Dblpicxbdbf}; Pushpak Bhattacharyya {Pushpak Bhattacharyya Dblppxpushpakbhattacharyya}
+An Unsupervised Neural Attention Model for Aspect Extraction | Ruidan He {Ruidan He Dblpcadxjggi}; Wee Sun Lee {Wee Sun Lee Dblpigxbeji}; Hwee Tou Ng {Hwee Tou Ng Dblpjhxdadh}; Daniel Dahlmeier {Daniel Dahlmeier Dblpbcxbgdc}
+Other Topics You May Also Agree or Disagree: Modeling Inter-Topic Preferences using Tweets and Matrix Factorization | Akira Sasaki {Akira Sasaki Dblpdixfhhh}; Kazuaki Hanawa {Kazuaki Hanawa Dblpbjjxbhgf}; Naoaki Okazaki {Naoaki Okazaki Dblpejxeabi}; Kentaro Inui {Kentaro Inui Dblpjaxddbf}
+@track journal TACL
+Overcoming Language Variation in Sentiment Analysis with Social Attention | Yi Yang {Yi Yang Dblpddxeifeydi}; Jacob Eisenstein {Jacob Eisenstein Dblpicxcdaf}
+@track
+@session Information Extraction 2 | Karin Verspoor {Karin Verspoor Dblpahxgegf}
+Automatically Labeled Data Generation for Large Scale Event Extraction | Yubo Chen {Yubo Chen Dblpjaxhihj}; Shulin Liu {Shulin Liu Dblpcfxiaae}; Xiang Zhang {Xiang Zhang Dblpjbxedfd}; Kang Liu {Kang Liu Dblpecxejad}; Jun Zhao {Jun Zhao Dblpehxcacgyb}
+Time Expression Analysis and Recognition Using Syntactic Token Types and General Heuristic Rules | Xiaoshi Zhong {Xiaoshi Zhong Dblpbdaxgecf}; Aixin Sun {Aixin Sun Dblphixfbff}; Erik Cambria {Erik Cambria Dblpiaxhecb}
+Learning with Noise: Enhance Distantly Supervised Relation Extraction with Dynamic Transition Matrix | Bingfeng Luo {Bingfeng Luo Dblpbhexiefi}; Yansong Feng {Yansong Feng Dblpcfxcgedyc}; Zheng Wang {Zheng Wang Dblpwxzhengwangb}; Zhanxing Zhu {Zhanxing Zhu Dblpihxhhfg}; Songfang Huang {Songfang Huang Dblpafxejbj}; Rui Yan {Rui Yan Dblpbjxceafyb}; Dongyan Zhao {Dongyan Zhao Dblpgdxbiha}
+@track journal TACL
+Ordinal Common-sense Inference | Sheng Zhang {Sheng Zhang Dblpgjxgbdhybc}; Rachel Rudinger {Rachel Rudinger Dblpbdgxihea}; Kevin Duh {Kevin Duh Dblpfixdcbh}; Benjamin Van Durme {Benjamin Van Durme Dblpagxehhf}
+@track
+Vector space models for evaluating semantic fluency in autism | Emily Prud’hommeaux {Emily Prud’hommeaux Dblpchxhhca}; Jan van Santen {Jan van Santen Dblpbfxgeid}; Douglas Gliner {Douglas Gliner Dblpcadxjdif}
+@session Semantics 2 | Daniel Gildea {Daniel Gildea Dblpfbxiee}
+A Syntactic Neural Model for General-Purpose Code Generation | Pengcheng Yin {Pengcheng Yin Dblpbdaxhdif}; Graham Neubig {Graham Neubig Dblpadxibff}
+Learning bilingual word embeddings with (almost) no bilingual data | Mikel Artetxe {Mikel Artetxe Dblpbgixadfe}; Gorka Labaka {Gorka Labaka Dblpgdxfceh}; Eneko Agirre {Eneko Agirre Dblpaxenekoagirre}
+Abstract Meaning Representation Parsing using LSTM Recurrent Neural Networks | William Foland {William Foland Dblpbigxhaeb}; James H. Martin {James H. Martin Dblpfgxdddb}
+Deep Semantic Role Labeling: What Works and What’s Next | Luheng He {Luheng He Dblpeexjjcc}; Kenton Lee {Kenton Lee Dblpbcbxhfga}; Mike Lewis {Mike Lewis Dblpbjxgcbe}; Luke Zettlemoyer {Luke Zettlemoyer Dblpcbxghjd}
+Neural Architectures for Multilingual Semantic Parsing | Raymond Hendy Susanto {Raymond Hendy Susanto Dblpbfdxjgad}; Wei Lu {Wei Lu Dblpjixggbdybb}
+@session Speech / Dialogue 1 | Chiori Hori {Chiori Hori Dblpcaxhej}
+Towards End-to-End Reinforcement Learning of Dialogue Agents for Information Access | Bhuwan Dhingra {Bhuwan Dhingra Dblpbiaxfgjc}; Lihong Li {Lihong Li Dblplxlihongli}; Xiujun Li {Xiujun Li Dblpdaxjgeg}; Jianfeng Gao {Jianfeng Gao Dblpjcxfddj}; Yun-Nung Chen {Yun-Nung Chen Dblpaexjihi}; Faisal Ahmed {Faisal Ahmed Dblpagxejdiyb}; Li Deng {Li Deng Dblpdbxbjheyb}
+Sequential Matching Network: A New Architecture for Multi-turn Response Selection in Retrieval-Based Chatbots | Yu Wu {Yu Wu Dblpccxaybc}; Wei Wu {Wei Wu Dblpjfxgjifybe}; Chen Xing {Chen Xing Dblpgjxeiib}; Ming Zhou {Ming Zhou Dblpbgxbbgbyb}; Zhoujun Li {Zhoujun Li Dblphgxciggyb}
+Learning Word-Like Units from Joint Audio-Visual Analysis | David Harwath {David Harwath Dblpbcaxhbhh}; James Glass {James Glass Dblpdhxgfia}
+Incorporating Uncertainty into Deep Learning for Spoken Language Assessment | Andrey Malinin {Andrey Malinin Dblpbhexfhaf}; Anton Ragni {Anton Ragni Dblpgixjihi}; Kate Knill {Kate Knill Dblpagxjcgc}; Mark Gales {Mark Gales Dblphexeebj}
+Joint CTC/attention decoding for end-to-end speech recognition | Takaaki Hori {Takaaki Hori Dblpegxdjeb}; Shinji Watanabe {Shinji Watanabe Dblpdjxdcefyb}; John Hershey {John Hershey Dblpgaxehje}
+@session Multilingual | Bonnie Webber {Bonnie Webber Dblpjfxehdd}
+Found in Translation: Reconstructing Phylogenetic Language Trees from Translations | Ella Rabinovich {Ella Rabinovich Dblpchxeige}; Noam Ordan {Noam Ordan Dblpjixihfd}; Shuly Wintner {Shuly Wintner Dblpcfxdcce}
+Predicting Native Language from Gaze | Yevgeni Berzak {Yevgeni Berzak Dblpbeexhfdc}; Chie Nakamura {Chie Nakamura Dblpbhgxecjc}; Suzanne Flynn {Suzanne Flynn Dblpbdxjchj}; Boris Katz {Boris Katz Dblpkxboriskatz}
+@track journal TACL
+Decoding Anagrammed Texts Written in an Unknown Language and Script | Bradley Hauer {Bradley Hauer Dblpbchxgjgh}; Grzegorz Kondrak {Grzegorz Kondrak Dblpeaxdhhe}
+@track
+@track journal TACL
+Sparse Coding of Neural Word Embeddings for Multilingual Sequence Labeling | Gábor Berend {Gábor Berend Dblpfhxidjd}
+@track
+Incorporating Dialectal Variability for Socially Equitable Language Identification | David Jurgens {David Jurgens Dblpeixegbd}; Yulia Tsvetkov {Yulia Tsvetkov Dblphfxibfh}; Dan Jurafsky {Dan Jurafsky Dblpdbxjif}
+@session Phonology | 
+MORSE: Semantic-ally Drive-n MORpheme SEgment-er | Tarek Sakakini {Tarek Sakakini Dblpbebxfdbh}; Suma Bhat {Suma Bhat Dblpggxjabd}; Pramod Viswanath {Pramod Viswanath Dblpfgxcgbd}
+@track journal TACL
+A Generative Model of Phonotactics | Richard Futrell {Richard Futrell Dblpbgjxdbhc}; Adam Albright {Adam Albright Dblphcxiifd}; Peter Graff {Peter Graff Dblpidxdbi}; Timothy J. O’Donnell {Timothy J. O’Donnell Dblpijxdbii}
+@track
+@track journal TACL
+Joint Semantic Synthesis and Morphological Analysis of the Derived Word | Ryan Cotterell {Ryan Cotterell Dblpbegxedgb}; Hinrich Schütze {Hinrich Schuetze Dblpsxhinrichschutze}
+@track
+@track journal TACL
+Unsupervised Learning of Morphological Forests | Jiaming Luo {Jiaming Luo Dblpebxeihi}; Karthik Narasimhan {Karthik Narasimhan Dblpbehxadcc}; Regina Barzilay {Regina Barzilay Dblpbxreginabarzilay}
+@track
+Evaluating Compound Splitters Extrinsically with Textual Entailment | Glorianna Jagfeld {Glorianna Jagfeld Dblpbgfxahhg}; Patrick Ziering {Patrick Ziering Dblpbcgxijac}; Lonneke van der Plas {Lonneke van der Plas Dblpjexbag}
+@session Posters & Dinner | 
+Enriching Complex Networks with Word Embeddings for Detecting Mild Cognitive Impairment from Speech Transcripts | Leandro Santos {Leandro Santos Dblpbjjxcbia}; Edilson Anselmo Corrêa Júnior {Edilson Anselmo Corrêa Júnior Dblpcadxjfbg}; Osvaldo Oliveira Jr {Osvaldo Oliveira Jr Dblpifxibb}; Diego Amancio {Diego Amancio Dblphcxbagha}; Letícia Mansur {Letícia Mansur Dblpbgfxjbfa}; Sandra Aluísio {Sandra Aluisio Dblpigxddc}
+Adversarial Adaptation of Synthetic or Stale Data | Young-Bum Kim {Young-Bum Kim Dblpehxefaa}; Karl Stratos {Karl Stratos Dblpahxbbcjd}; Dongchan Kim {Dongchan Kim Dblpbccxbcgc}
+A Neural Local Coherence Model | Dat Tien Nguyen {Dat Tien Nguyen Dblpbfxhedd}; Shafiq Joty {Shafiq Joty Dblpgcxcahi}
+Data-Driven Broad-Coverage Grammars for Opinionated Natural Language Generation (ONLG) | Tomer Cagan {Tomer Cagan Dblpcadxjegg}; Stefan L. Frank {Stefan L. Frank Dblpbdxgcdc}; Reut Tsarfaty {Reut Tsarfaty Dblpcbxdhbg}
+Learning to Ask: Neural Question Generation for Reading Comprehension | Xinya Du {Xinya Du Dblpcaaxibbe}; Junru Shao {Junru Shao Dblpbgixieai}; Claire Cardie {Claire Cardie Dblpcxclairecardie}
+Joint Optimization of User-desired Content in Multi-document Summaries by Learning from User Feedback | Avinesh P.V.S {Avinesh P.V.S Dblphaxibfd}; Christian M. Meyer {Christian M. Meyer Dblpbixhjda}
+Flexible and Creative Chinese Poetry Generation Using Neural Memory | Jiyuan Zhang {Jiyuan Zhang Dblpjdxhiahyb}; Yang Feng {Yang Feng Dblpahxgajfye}; Dong Wang {Dong Wang Dblpeaxdjdeybd}; Yang Wang {Yang Wang Dblpbibxciec}; Andrew Abel {Andrew Abel Dblpfexbeie}; Shiyue Zhang {Shiyue Zhang Dblpbigxidjdyb}; Andi Zhang {Andi Zhang Dblpcaaxicffyc}
+Learning to Generate Market Comments from Stock Prices | Soichiro Murakami {Soichiro Murakami Dblpbdexjdeb}; Akihiko Watanabe {Akihiko Watanabe Dblpbdaxijfg}; Akira Miyazawa {Akira Miyazawa Dblpihxccjb}; Keiichi Goshima {Keiichi Goshima Dblpbjexeibi}; Toshihiko Yanase {Toshihiko Yanase Dblphbxdedc}; Hiroya Takamura {Hiroya Takamura Dblphfxdgbc}; Yusuke Miyao {Yusuke Miyao Dblpdexegh}
+Can Syntax Help? Improving an LSTM-based Sentence Compression Model for New Domains | Liangguo Wang {Liangguo Wang Dblpcadxjfjd}; Jing Jiang {Jing Jiang Dblpgixbjheyb}; Hai Leong Chieu {Hai Leong Chieu Dblpdixebdc}; Chen Hui Ong {Chen Hui Ong Dblpcadxjgca}; Dandan Song {Dandan Song Dblpgaxfefb}; Lejian Liao {Lejian Liao Dblpbgxdbdh}
+Transductive Non-linear Learning for Chinese Hypernym Prediction | Chengyu Wang {Chengyu Wang Dblpbdfxfbehyb}; Junchi Yan {Junchi Yan Dblpgaxhjej}; Aoying Zhou {Aoying Zhou Dblpzxaoyingzhou}; Xiaofeng He {Xiaofeng He Dblpdaxgifi}
+A Constituent-Centric Neural Architecture for Reading Comprehension | Pengtao Xie {Pengtao Xie Dblpbddxbjji}; Eric Xing {Eric Xing Dblpdgxdiff}
+Cross-lingual Distillation for Text Classification | Ruochen Xu {Ruochen Xu Dblpbiixdfbf}; Yiming Yang {Yiming Yang Dblpcfxbgggyc}
+Understanding and Predicting Empathic Behavior in Counseling Therapy | Verónica Pérez-Rosas {Verónica Pérez-Rosas Dblpfdxjgie}; Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}; Kenneth Resnicow {Kenneth Resnicow Dblpbifxfgee}; Satinder Singh {Satinder Singh Dblpajxdafi}; Lawrence An {Lawrence An Dblpbdexcaae}
+Leveraging Knowledge Bases in LSTMs for Improving Machine Reading | Bishan Yang {Bishan Yang Dblphdxec}; Tom Mitchell {Tom M. Mitchell Dblpibxbega}
+Prerequisite Relation Learning for Concepts in MOOCs | Liangming Pan {Liangming Pan Dblpbigxjhah}; Chengjiang Li {Chengjiang Li Dblpcadxjhae}; Juanzi Li {Juanzi Li Dblplxjuanzili}; Jie Tang {Jie Tang Dblptxjietang}
+Unsupervised Text Segmentation Based on Native Language Characteristics | Shervin Malmasi {Shervin Malmasi Dblpbeixefgh}; Mark Dras {Mark Dras Dblpdxmarkdras}; Mark Johnson {Mark Johnson Dblphfxggdcyb}; Lan Du {Lan Du Dblpjixbfaeyc}; Magdalena Wolska {Magdalena Wolska Dblpfgxjji}
+Weakly Supervised Cross-Lingual Named Entity Recognition via Effective Annotation and Representation Projection | Jian Ni {Jian Ni Dblphfxceha}; Georgiana Dinu {Georgiana Dinu Dblpebxbbji}; Radu Florian {Radu Florian Dblpjbxggd}
+Context Sensitive Lemmatization Using Two Successive Bidirectional Gated Recurrent Networks | Abhisek Chakrabarty {Abhisek Chakrabarty Dblpbhixbcgf}; Onkar Arun Pandit {Onkar Arun Pandit Dblpcjaxheba}; Utpal Garain {Utpal Garain Dblpibxecda}
+Learning to Create and Reuse Words in Open-Vocabulary Neural Language Modeling | Kazuya Kawakami {Kazuya Kawakami Dblpbhcxbdjb}; Chris Dyer {Chris Dyer Dblpebxgijf}; Phil Blunsom {Phil Blunsom Dblpjgxehaf}
+Bandit Structured Prediction for Neural Sequence-to-Sequence Learning | Julia Kreutzer {Julia Kreutzer Dblpbicxcbia}; Artem Sokolov {Artem Sokolov Dblphjxdbheyb}; Stefan Riezler {Stefan Riezler Dblpddxcgdb}
+Prior Knowledge Integration for Neural Machine Translation using Posterior Regularization | Jiacheng Zhang {Jiacheng Zhang Dblpbehxhfcb}; Yang Liu {Yang Liu Dblpfbxdhbayf}; Huanbo Luan {Huanbo Luan Dblpffxfibc}; Jingfang Xu {Jingfang Xu Dblpjfxi}; Maosong Sun {Maosong Sun Dblpjfxdcjb}
+Incorporating Word Reordering Knowledge into Attention-based Neural Machine Translation | Jinchao Zhang {Jinchao Zhang Dblpbchxdbedyb}; Mingxuan Wang {Mingxuan Wang Dblpedxbbcbe}; Qun Liu {Qun Liu Dblphfxeeacyb}; Jie Zhou {Jie Zhou Dblpaaxfabcybg}
+Lexically Constrained Decoding for Sequence Generation Using Grid Beam Search | Chris Hokamp {Chris Hokamp Dblpbdexjbcg}; Qun Liu {Qun Liu Dblphfxeeacyb}
+Combating Human Trafficking with Multimodal Deep Models | Edmund Tong {Edmund Tong Dblpcaaxiaji}; Amir Zadeh {AmirAli Bagher Zadeh Dblpbfaxfaba}; Cara Jones {Cara Jones Dblpcaaxhjdd}; Louis-Philippe Morency {Louis-Philippe Morency Dblpdbxhdj}
+MalwareTextDB: A Database for Annotated Malware Articles | Swee Kiat Lim {Swee Kiat Lim Dblpcadxjgfd}; Aldrian Obaja Muis {Aldrian Obaja Muis Dblpbifxfffd}; Wei Lu {Wei Lu Dblpjixggbdybb}; Chen Hui Ong {Chen Hui Ong Dblpbbixdjic}
+A Corpus of Annotated Revisions for Studying Argumentative Writing | Fan Zhang {Fan Zhang Dblpcbxdgcgyjf}; Homa B. Hashemi {Homa B. Hashemi Dblpbdbxchbh}; Rebecca Hwa {Rebecca Hwa Dblpcjxdcah}; Diane Litman {Diane Litman Dblplxdianejlitman}
+Neural Modeling of Multi-Predicate Interactions for Japanese Predicate Argument Structure Analysis | Hiroki Ouchi {Hiroki Ouchi Dblpbeixefca}; Hiroyuki Shindo {Hiroyuki Shindo Dblpjhxidbh}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension | Mandar Joshi {Mandar Joshi Dblpifxbcgb}; Eunsol Choi {Eunsol Choi Dblpbbgxchgfyb}; Daniel Weld {Daniel Weld Dblpwxdanielsweld}; Luke Zettlemoyer {Luke Zettlemoyer Dblpcbxghjd}
+Learning Semantic Correspondences in Technical Documentation | Kyle Richardson {Kyle Richardson Dblpdixjbgj}; Jonas Kuhn {Jonas Kuhn Dblpdcxechb}
+Bridge Text and Knowledge by Learning Multi-Prototype Entity Mention Embedding | Yixin Cao {Yixin Cao Dblpcaxiadiyc}; Lifu Huang {Lifu Huang Dblpbchxaahc}; Heng Ji {Heng Ji Dblpgbxceaiyb}; Xu Chen {Xu Chen Dblpidxgddbybh}; Juanzi Li {Juanzi Li Dblplxjuanzili}
+Multimodal Word Distributions | Ben Athiwaratkun {Ben Athiwaratkun Dblpbggxbgfj}; Andrew Wilson {Andrew Wilson Dblpgfxbaefd}
+Enhanced LSTM for Natural Language Inference | Qian Chen {Qian Chen Dblpbbxbdjeyd}; Xiaodan Zhu {Xiaodan Zhu Dblpjdxdba}; Zhen-Hua Ling {Zhen-Hua Ling Dblphaxfcba}; Si Wei {Si Wei Dblpagxhhca}; Hui Jiang {Hui Jiang Dblpgexdcegyb}; Diana Inkpen {Diana Inkpen Dblpixdianainkpen}
+Linguistic analysis of differences in portrayal of movie characters | Anil Ramakrishna {Anil Ramakrishna Dblpbdfxgeci}; Victor R. Martínez {Victor R. Martínez Dblpbejxheba}; Nikolaos Malandrakis {Nikolaos Malandrakis Dblpjixjihf}; Karan Singla {Karan Singla Dblpbihxcbbg}; Shrikanth Narayanan {Shrikanth Narayanan Dblpbjxdijj}
+Linguistically Regularized LSTM for Sentiment Classification | Qiao Qian {Qiao Qian Dblpbfdxfdad}; Minlie Huang {Minlie Huang Dblpehxgggi}; Jinhao Lei {Jinhao Lei Dblpcadxjdah}; Xiaoyan Zhu {Xiaoyan Zhu Dblpfaxbcccyb}
+Sarcasm SIGN: Interpreting Sarcasm with Sentiment Based Monolingual Machine Translation | Lotem Peled {Lotem Peled Dblpbjjxbige}; Roi Reichart {Roi Reichart Dblpjgxfecj}
+Active Sentiment Domain Adaptation | Fangzhao Wu {Fangzhao Wu Dblpbdgxhjff}; Yongfeng Huang {Yongfeng Huang Dblphgxgiceyb}; Jun Yan {Jun Yan Dblpijxfjabyb}
+Volatility Prediction using Financial Disclosures Sentiments with Word Embedding-based IR Models | Navid Rekabsaz {Navid Rekabsaz Dblpbfaxfaij}; Mihai Lupu {Mihai Lupu Dblpccxgaaa}; Artem Baklanov {Artem Baklanov Dblpbhjxdgee}; Alexander Dür {Alexander Dür Dblpbjfxfhfi}; Linda Andersson {Linda Andersson Dblpjaxbaahb}; Allan Hanbury {Allan Hanbury Dblpffxggid}
+CANE: Context-Aware Network Embedding for Relation Modeling | Cunchao Tu {Cunchao Tu Dblpbchxacbj}; Han Liu {Han Liu Dblpdfxcijj}; Zhiyuan Liu {Zhiyuan Liu Dblpfdxdcefyb}; Maosong Sun {Maosong Sun Dblpjfxdcjb}
+Universal Dependencies Parsing for Colloquial Singaporean English | Hongmin Wang {Hongmin Wang Dblpbcbxgcce}; Yue Zhang {Yue Zhang Dblpehxhccye}; GuangYong Leonard Chan {GuangYong Leonard Chan Dblpcaaxhiga}; Jie Yang {Jie Yang Dblpbcxbbjiydj}; Hai Leong Chieu {Hai Leong Chieu Dblpdixebdc}
+Generic Axiomatization of Families of Noncrossing Graphs in Dependency Parsing | Anssi Yli-Jyrä {Anssi Yli-Jyrä Dblpagxddde}; Carlos Gómez-Rodríguez {Carlos Gómez-Rodríguez Dblpjfxddbj}
+Semi-supervised sequence tagging with bidirectional language models | Matthew E. Peters {Matthew Peters Dblpeixjiji}; Waleed Ammar {Waleed Ammar Dblpdixgab}; Chandra Bhagavatula {Chandra Bhagavatula Dblpbfbxdajd}; Russell Power {Russell Power Dblpeixjdhg}
+Neural Architecture for Temporal Relation Extraction: A Bi-LSTM Approach for Detecting Narrative Containers | Julien Tourille {Julien Tourille Dblpbigxhbif}; Olivier Ferret {Olivier Ferret Dblphjxggbc}; Aurélie Névéol {Aurélie Névéol Dblpdhxdjai}; Xavier Tannier {Xavier Tannier Dblpidxeibb}
+Cross-lingual and cross-domain discourse segmentation of entire documents | Chloé Braud {Chloé Braud Dblpbfbxifdc}; Ophélie Lacroix {Ophélie Lacroix Dblpbegxdjed}; Anders Søgaard {Anders Søgaard Dblpdaxchfg}
+Detecting Good Arguments in a Non-Topic-Specific Way: An Oxymoron? | Beata Beigman Klebanov {Beata Beigman Klebanov Dblpkxbeatabeigmanklebanov}; Binod Gyawali {Binod Gyawali Dblpajxbabad}; Yi Song {Yi Song Dblpjgxfega}
+Argumentation Quality Assessment: Theory vs. Practice | Henning Wachsmuth {Henning Wachsmuth Dblphdxjcib}; Nona Naderi {Nona Naderi Dblpfhxbacaa}; Ivan Habernal {Ivan Habernal Dblpjcxej}; Yufang Hou {Yufang Hou Dblpifxbabdbyb}; Graeme Hirst {Graeme Hirst Dblphxgraemehirst}; Iryna Gurevych {Iryna Gurevych Dblpifxgcab}; Benno Stein {Benno Stein Dblpgjxeiagyb}
+A Recurrent Neural Model with Attention for the Recognition of Chinese Implicit Discourse Relations | Samuel Rönnqvist {Samuel Rönnqvist Dblpbcaxgfff}; Niko Schenk {Niko Schenk Dblpbggxcacb}; Christian Chiarcos {Christian Chiarcos Dblpjaxgabj}
+Discourse Annotation of Non-native Spontaneous Spoken Responses Using the Rhetorical Structure Theory Framework | Xinhao Wang {Xinhao Wang Dblpdgxdfga}; James Bruno {James Bruno Dblpbjfxacgi}; Hillary Molloy {Hillary Molloy Dblpcadxjcef}; Keelan Evanini {Keelan Evanini Dblphcxiaff}; Klaus Zechner {Klaus Zechner Dblpgjxfifc}
+Improving Implicit Discourse Relation Recognition with Discourse-specific Word Embeddings | Changxing Wu {Changxing Wu Dblpbiixjacb}; Xiaodong Shi {Xiaodong Shi Dblphdxfaff}; Yidong Chen {Yidong Chen Dblpbbxbejcyb}; Jinsong Su {Jinsong Su Dblpafxjabd}; Boli Wang {Boli Wang Dblpbhexahea}
+Oracle Summaries of Compressive Summarization | Tsutomu Hirao {Tsutomu Hirao Dblpgixgica}; Masaaki Nishino {Masaaki Nishino Dblpjaxbahi}; Masaaki Nagata {Masaaki Nagata Dblpbgxdfca}
+Japanese Sentence Compression with a Large Training Dataset | Shun Hasegawa {Shun Hasegawa Dblpbgexfhij}; Yuta Kikuchi {Yuta Kikuchi Dblpbeexgjdh}; Hiroya Takamura {Hiroya Takamura Dblphfxdgbc}; Manabu Okumura {Manabu Okumura Dblphjxbcf}
+A Neural Architecture for Generating Natural Language Descriptions from Source Code Changes | Pablo Loyola {Pablo Loyola Dblpgixbahbi}; Edison Marrese-Taylor {Edison Marrese-Taylor Dblpbdhxgijj}; Yutaka Matsuo {Yutaka Matsuo Dblpmxymatsuo}
+English Event Detection With Translated Language Features | Sam Wei {Sam Wei Dblpgjxfgjg}; Igor Korostil {Igor Korostil Dblpcadxjfii}; Joel Nothman {Joel Nothman Dblpfaxfeee}; Ben Hachey {Ben Hachey Dblphdxcdhd}
+EviNets: Neural Networks for Combining Evidence Signals for Factoid Question Answering | Denis Savenkov {Denis Savenkov Dblpcfxbacfj}; Eugene Agichtein {Eugene Agichtein Dblpcgxbbif}
+Pocket Knowledge Base Population | Travis Wolfe {Travis Wolfe Dblpbdgxigji}; Mark Dredze {Mark Dredze Dblpdbxfegi}; Benjamin Van Durme {Benjamin Van Durme Dblpagxehhf}
+Answering Complex Questions Using Open Information Extraction | Tushar Khot {Tushar Khot Dblpidxibbh}; Ashish Sabharwal {Ashish Sabharwal Dblpbdxbfe}; Peter Clark {Peter Clark Dblpdexbbie}
+Bootstrapping for Numerical Open IE | Swarnadeep Saha {Swarnadeep Saha Dblpcadxjcjg}; Harinder Pal {Harinder Pal Dblpbifxhhgi}; Mausam {Mausam Dblpdaxgdjb}
+Fine-Grained Entity Typing with High-Multiplicity Assignments | Maxim Rabinovich {Maxim Rabinovich Dblpbefxjjbc}; Dan Klein {Dan Klein Dblpjdxgaifyb}
+Group Sparse CNNs for Question Classification with Answer Sets | Mingbo Ma {Mingbo Ma Dblpaexbaagi}; Liang Huang {Liang Huang Dblpadxfiehyb}; Bing Xiang {Bing Xiang Dblpicxfefg}; Bowen Zhou {Bowen Zhou Dblpgbxfaceyg}
+Multi-Task Learning of Keyphrase Boundary Classification | Isabelle Augenstein {Isabelle Augenstein Dblpjdxbbece}; Anders Søgaard {Anders Søgaard Dblpdaxchfg}
+Cardinal Virtues: Extracting Relation Cardinalities from Text | Paramita Mirza {Paramita Mirza Dblpbeaxdafi}; Simon Razniewski {Simon Razniewski Dblpeixbabec}; Fariz Darari {Fariz Darari Dblpbdexgjbd}; Gerhard Weikum {Gerhard Weikum Dblpwxgerhardweikum}
+Integrating Deep Linguistic Features in Factuality Prediction over Unified Datasets | Gabriel Stanovsky {Gabriel Stanovsky Dblpbggxbhea}; Judith Eckle-Kohler {Judith Eckle-Kohler Dblpjdxhbfi}; Yevgeniy Puzikov {Yevgeniy Puzikov Dblpbifxffie}; Ido Dagan {Ido Dagan Dblpjfxcie}; Iryna Gurevych {Iryna Gurevych Dblpifxgcab}
+Question Answering on Knowledge Bases and Text using Universal Schema and Memory Networks | Rajarshi Das {Rajarshi Das Dblpbfxccag}; Manzil Zaheer {Manzil Zaheer Dblpeaxbahab}; Siva Reddy {Siva Reddy Dblpgexibfd}; Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}
+Differentiable Scheduled Sampling for Credit Assignment | Kartik Goyal {Kartik Goyal Dblpbdgxighg}; Chris Dyer {Chris Dyer Dblpebxgijf}; Taylor Berg-Kirkpatrick {Taylor Berg-Kirkpatrick Dblpccxibga}
+A Deep Network with Visual Text Composition Behavior | Hongyu Guo {Hongyu Guo Dblpaixdhcc}
+Neural System Combination for Machine Translation | Long Zhou {Long Zhou Dblphjxhhge}; Wenpeng Hu {Wenpeng Hu Dblpbjbxgaaj}; Jiajun Zhang {Jiajun Zhang Dblphbxgjfayb}; Chengqing Zong {Chengqing Zong Dblpdixgajd}
+An Empirical Comparison of Domain Adaptation Methods for Neural Machine Translation | Chenhui Chu {Chenhui Chu Dblpbcgxihff}; Raj Dabre {Raj Dabre Dblpbchxabgi}; Sadao Kurohashi {Sadao Kurohashi Dblpecxcbej}
+Efficient Extraction of Pseudo-Parallel Sentences from Raw Monolingual Data Using Word Embeddings | Benjamin Marie {Benjamin Marie Dblpbfdxjgch}; Atsushi Fujita {Atsushi Fujita Dblpeexcich}
+Feature Hashing for Language and Dialect Identification | Shervin Malmasi {Shervin Malmasi Dblpbeixefgh}; Mark Dras {Mark Dras Dblpdxmarkdras}
+Detection of Chinese Word Usage Errors for Non-Native Chinese Learners with Bidirectional LSTM | Yow-Ting Shiue {Yow-Ting Shiue Dblpbiexihif}; Hen-Hsen Huang {Hen-Hsen Huang Dblpcdxbaeij}; Hsin-Hsi Chen {Hsin-Hsi Chen Dblpiexdbda}
+Automatic Compositor Attribution in the First Folio of Shakespeare | Maria Ryskina {Maria Ryskina Dblpbjjxbhda}; Hannah Alpert-Abrams {Hannah Alpert-Abrams Dblpbgfxahga}; Dan Garrette {Dan Garrette Dblpbbhxeafa}; Taylor Berg-Kirkpatrick {Taylor Berg-Kirkpatrick Dblpccxibga}
+“Liar, Liar Pants on Fire”: A New Benchmark Dataset for Fake News Detection | William Yang Wang {William Yang Wang Dblpaixjcic}
+English Multiword Expression-aware Dependency Parsing Including Named Entities | Akihiko Kato {Akihiko Kato Dblpcaxbbbhg}; Hiroyuki Shindo {Hiroyuki Shindo Dblpjhxidbh}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+Improving Semantic Composition with Offset Inference | Thomas Kober {Thomas Kober Dblpbifxahhjyb}; Julie Weeds {Julie Weeds Dblpfexjje}; Jeremy Reffin {Jeremy Reffin Dblpbcexhfjf}; David Weir {David Weir Dblpaexdicc}
+Learning Topic-Sensitive Word Representations | Marzieh Fadaee {Marzieh Fadaee Dblpbfjxeigi}; Arianna Bisazza {Arianna Bisazza Dblpdcxbajde}; Christof Monz {Christof Monz Dblpmxchristofmonz}
+Temporal Word Analogies: Identifying Lexical Replacement with Diachronic Word Embeddings | Terrence Szymanski {Terrence Szymanski Dblpbifxjgej}
+Methodical Evaluation of Arabic Word Embeddings | Mohammed Elrazzaz {Mohammed Elrazzaz Dblpcadxjebb}; Shady Elbassuoni {Shady Elbassuoni Dblpicxeaij}; Khaled Shaban {Khaled Shaban Dblpcaxidf}; Chadi Helwe {Chadi Helwe Dblpcabxcgcj}
+Multilingual Connotation Frames: A Case Study on Social Media for Targeted Sentiment Analysis and Forecast | Hannah Rashkin {Hannah Rashkin Dblpbgexgaja}; Eric Bell {Eric Bell Dblpdhxigaj}; Yejin Choi {Yejin Choi Dblpijxfhjyb}; Svitlana Volkova {Svitlana Volkova Dblpbjxigaj}
+Best-Worst Scaling More Reliable than Rating Scales: A Case Study on Sentiment Intensity Annotation | Svetlana Kiritchenko {Svetlana Kiritchenko Dblphdxfj}; Saif Mohammad {Saif M. Mohammad Dblpfixdia}
+Demographic Inference on Twitter using Recursive Neural Networks | Sunghwan Mac Kim {Sunghwan Mac Kim Dblpbfxieih}; Qiongkai Xu {Qiongkai Xu Dblpbchxabhe}; Lizhen Qu {Lizhen Qu Dblpfixdgab}; Stephen Wan {Stephen Wan Dblpwxstephenwan}; Cécile Paris {Cecile Paris Dblppxcparis}
+Twitter Demographic Classification Using Deep Multi-modal Multi-task Learning | Prashanth Vijayaraghavan {Prashanth Vijayaraghavan Dblpbiaxbffi}; Soroush Vosoughi {Soroush Vosoughi Dblpabxbhaj}; Deb Roy {Deb Roy Dblpbgxbfcj}
+A Network Framework for Noisy Label Aggregation in Social Media | Xueying Zhan {Xueying Zhan Dblpbihxeehb}; Yaowei Wang {Yaowei Wang Dblpgixcjjcyb}; Yanghui Rao {Yanghui Rao Dblpbdaxideb}; Haoran Xie {Haoran Xie Dblpidxijai}; Qing Li {Li Qing Dblpbibxcgijyb}; Fu Lee Wang {Fu Lee Wang Dblpgcxgchb}; Tak-Lam Wong {Tak-Lam Wong Dblpcixcfdb}
+Parser Adaptation for Social Media by Integrating Normalization | Rob van der Goot {Rob van der Goot Dblpbiexifcg}; Gertjan van Noord {Gertjan van Noord Dblpajxebed}
+@track paper Student Research Workshop
+Computational Characterization of Mental States: A Natural Language Processing Approach | Facundo Carrillo {Facundo Carrillo Dblpbgjxdjfe}
+@track
+@track paper Student Research Workshop
+Improving Distributed Representations of Tweets - Present and Future | Ganesh Jawahar {Ganesh Jawahar Dblpcadxjhba}
+@track
+@track paper Student Research Workshop
+Bilingual Word Embeddings with Bucketed CNN for Parallel Sentence Extraction | Jeenu Grover {Jeenu Grover Dblpcabxidaf}; Pabitra Mitra {Pabitra Mitra Dblpmxpabitramitra}
+@track
+@track paper Student Research Workshop
+nQuery - A Natural Language Statement to SQL Query Generator | Nandan Sukthankar {Nandan Sukthankar Dblpcadxjddh}; Sanket Maharnawar {Sanket Maharnawar Dblpcadxjefh}; Pranay Deshmukh {Pranay Deshmukh Dblpbjdxbade}; Yashodhara Haribhakta {Yashodhara Haribhakta Dblpbjdxfiga}; Vibhavari Kamble {Vibhavari Kamble Dblpbfdxdhge}
+@track
+@track paper Student Research Workshop
+V for Vocab: An Intelligent Flashcard Application | Nihal V. Nayak {Nihal V. Nayak Dblpcadxjchi}; Tanmay Chinchore {Tanmay Chinchore Dblpcadxjedf}; Aishwarya Hanumanth Rao {Aishwarya Hanumanth Rao Dblpcadxjggg}; Shane Michael Martin {Shane Michael Martin Dblpcadxjdbf}; Sagar Nagaraj Simha {Sagar Nagaraj Simha Dblpcadxjfdd}; G. M. Lingaraju {G. M. Lingaraju Dblphfxdahh}; H. S. Jamadagni {H. S. Jamadagni Dblpbhxgad}
+@track
+@track paper Student Research Workshop
+Are You Asking the Right Questions? Teaching Machines to Ask Clarification Questions | Sudha Rao {Sudha Rao Dblpbgfxahgj}
+@track
+@track paper Student Research Workshop
+Building a Non-Trivial Paraphrase Corpus Using Multiple Machine Translation Systems | Yui Suzuki {Yui Suzuki Dblpcadxjhie}; Tomoyuki Kajiwara {Tomoyuki Kajiwara Dblpbeaxddaf}; Mamoru Komachi {Mamoru Komachi Dblpiixcedd}
+@track
+@track paper Student Research Workshop
+Segmentation Guided Attention Networks for Visual Question Answering | Vasu Sharma {Vasu Sharma Dblpbgfxahgc}; Ankita Bishnu {Ankita Bishnu Dblpcadxjdbb}; Labhesh Patel {Labhesh Patel Dblpcadxjhbf}
+@track
+@track paper Student Research Workshop
+Text-based Speaker Identification on Multiparty Dialogues Using Multi-document Convolutional Neural Networks | Kaixin Ma {Kaixin Ma Dblpcadxjdeh}; Catherine Xiao {Catherine Xiao Dblpcadxjefe}; Jinho D. Choi {Jinho D. Choi Dblpbhxibfg}
+@track
+@track paper Student Research Workshop
+Variation Autoencoder Based Network Representation Learning for Classification | Hang Li {Hang Li Dblpidxffga}; Haozheng Wang {Haozheng Wang Dblpbjixfedb}; Zhenglu Yang {Zhenglu Yang Dblpedxfbeg}; Masato Odagaki {Masato Odagaki Dblpbdhxhibb}
+@track
+@track paper Student Research Workshop
+Blind Phoneme Segmentation With Temporal Prediction Errors | Paul Michel {Paul Michel Dblpbifxbace}; Okko Rasanen {Okko Rasanen Dblpdfxjcda}; Roland Thiollière {Roland Thiollière Dblpbhdxgedg}; Emmanuel Dupoux {Emmanuel Dupoux Dblpebxibga}
+@track
+@track paper Student Research Workshop
+Automatic Generation of Jokes in Hindi | Srishti Aggarwal {Srishti Aggarwal Dblpcadxjgba}; Radhika Mamidi {Radhika Mamidi Dblpbdexghhj}
+@track
+@track paper Student Research Workshop
+Word Embedding for Response-To-Text Assessment of Evidence | Haoran Zhang {Haoran Zhang Dblpjfxeefcyf}; Diane Litman {Diane Litman Dblplxdianejlitman}
+@track
+@track paper Student Research Workshop
+Domain Specific Automatic Question Generation from Text | Katira Soleymanzadeh {Katira Soleymanzadeh Dblpbfixbggf}
+@track
+@track paper Student Research Workshop
+SoccEval: An Annotation Schema for Rating Soccer Players | Jose Ramirez {Jose Ramirez Dblpgexbfjh}; Matthew Garber {Matthew Garber Dblpcixbahf}; Xinhao Wang {Xinhao Wang Dblpdgxdfga}
+@track
+@track paper Student Research Workshop
+Accent Adaptation for the Air Traffic Control Domain | Matthew Garber {Matthew Garber Dblpcixbahf}; Meital Singer {Meital Singer Dblpcadxjfgi}; Christopher Ward {Christopher Ward Dblpeixbej}
+@track
+@track paper Student Research Workshop
+Generating Steganographic Text with LSTMs | Tina Fang {Tina Fang Dblpcaaxihii}; Martin Jaggi {Martin Jaggi Dblpbhxeeac}; Katerina Argyraki {Katerina Argyraki Dblphbxgigb}
+@track
+@track paper Student Research Workshop
+Predicting Depression for Japanese Blog Text | Misato Hiraga {Misato Hiraga Dblpbjdxjhce}
+@track
+@track paper Student Research Workshop
+Fast Forward Through Opportunistic Incremental Meaning Representation Construction | Petr Babkin {Petr Babkin Dblpbgbxaach}; Sergei Nirenburg {Sergei Nirenburg Dblpcixfegf}
+@track
+@track paper Student Research Workshop
+Modeling Situations in Neural Chat Bots | Shoetsu Sato {Shoetsu Sato Dblpbjexfcif}; Naoki Yoshinaga {Naoki Yoshinaga Dblpgbxbaeyb}; Masashi Toyoda {Masashi Toyoda Dblpbgxeic}; Masaru Kitsuregawa {Masaru Kitsuregawa Dblpkxmasarukitsuregawa}
+@track
+@track paper Student Research Workshop
+An Empirical Study on End-to-End Sentence Modelling | Kurt Junshean Espinosa {Kurt Junshean Espinosa Dblpbbhxcigj}
+@track
+@track paper Student Research Workshop
+Varying Linguistic Purposes of Emoji in (Twitter) Context | Noa Na’aman {Noa Na’aman Dblpcadxjeeh}; Hannah Provenza {Hannah Provenza Dblpcadxjfjg}; Orion Montoya {Orion Montoya Dblpcadxjgbe}
+@track
+@track paper Student Research Workshop
+Negotiation of Antibiotic Treatment in Medical Consultations: A Corpus Based Study | Nan Wang {Nan Wang Dblpiexige}
+@track
+Chat Detection in an Intelligent Assistant: Combining Task-oriented and Non-task-oriented Spoken Dialogue Systems | Satoshi Akasaki {Satoshi Akasaki Dblpcaaxicie}; Nobuhiro Kaji {Nobuhiro Kaji Dblpcdxfigf}
+Watset: Automatic Induction of Synsets from a Graph of Synonyms | Dmitry Ustalov {Dmitry Ustalov Dblpbeixefai}; Alexander Panchenko {Alexander Panchenko Dblpgaxjbgc}; Chris Biemann {Chris Biemann Dblpcaxgbaa}
+Interactive Learning of Grounded Verb Semantics towards Human-Robot Communication | Lanbo She {Lanbo She Dblpdbxhjej}; Joyce Chai {Joyce Chai Dblpcxjoyceychai}
+How to Make Context More Useful? An Empirical Study on Context-Aware Neural Conversational Models | Zhiliang Tian {Zhiliang Tian Dblpcadxjcgf}; Rui Yan {Rui Yan Dblpbjxceafyb}; Lili Mou {Lili Mou Dblpbchxahhj}; Yiping Song {Yiping Song Dblpbgfxdaab}; Yansong Feng {Yansong Feng Dblpcfxcgedyc}; Dongyan Zhao {Dongyan Zhao Dblpgdxbiha}
+Feature-Rich Networks for Knowledge Base Completion | Alexandros Komninos {Alexandros Komninos Dblpbifxffhi}; Suresh Manandhar {Suresh Manandhar Dblpigxdgif}
+STAIR Captions: Constructing a Large-Scale Japanese Image Caption Dataset | Yuya Yoshikawa {Yuya Yoshikawa Dblpdgxideb}; Yutaro Shigeto {Yutaro Shigeto Dblpbggxbgjj}; Akikazu Takeuchi {Akikazu Takeuchi Dblpjdxbiji}
+@session Information Extraction 3 | Kang Liu {Kang Liu Dblpecxejad}
+Deep Pyramid Convolutional Neural Networks for Text Categorization | Rie Johnson {Rie Johnson Dblpggxbgaf}; Tong Zhang {Tong Zhang Dblpahxecchyb}
+Improved Neural Relation Detection for Knowledge Base Question Answering | Mo Yu {Mo Yu Dblpdcxheef}; Wenpeng Yin {Wenpeng Yin Dblpbbhxhdbayb}; Kazi Saidul Hasan {Kazi Saidul Hasan Dblpbfxeabg}; Cicero dos Santos {Cicero Nogueira dos Santos Dblpbexfchi}; Bing Xiang {Bing Xiang Dblpicxfefg}; Bowen Zhou {Bowen Zhou Dblpgbxfaceyc}
+Deep Keyphrase Generation | Rui Meng {Rui Meng Dblpidxifef}; Sanqiang Zhao {Sanqiang Zhao Dblpjgxbijc}; Shuguang Han {Shuguang Han Dblpbixcbfc}; Daqing He {Daqing He Dblpebxbde}; Peter Brusilovsky {Peter Brusilovsky Dblpbxpbrusilovsky}; Yu Chi {Yu Chi Dblpbgjxicea}
+Attention-over-Attention Neural Networks for Reading Comprehension | Yiming Cui {Yiming Cui Dblpbdaxgdaiyb}; Zhipeng Chen {Zhipeng Chen Dblpccxiedhyb}; Si Wei {Si Wei Dblpagxhhca}; Shijin Wang {Shijin Wang Dblphexfhfayb}; Ting Liu {Ting Liu Dblpfcxfbfayb}; Guoping Hu {Guoping Hu Dblpfjxfdae}
+@track journal TACL
+Cross-Sentence N-ary Relation Extraction with Graph LSTMs | Nanyun Peng {Nanyun Peng Dblpbbhxeadg}; Hoifung Poon {Hoifung Poon Dblphixegaj}; Chris Quirk {Chris Quirk Dblpgdxhbid}; Kristina Toutanova {Kristina Toutanova Dblpcfxbfca}; Wen-tau Yih {Wen-tau Yih Dblpahxhbcj}
+@track
+@session Vision 2 | Omri Abend {Omri Abend Dblpdaxibfj}
+Alignment at Work: Using Language to Distinguish the Internalization and Self-Regulation Components of Cultural Fit in Organizations | Gabriel Doyle {Gabriel Doyle Dblpcfxhafi}; Amir Goldberg {Amir Goldberg Dblpcadxjhdi}; Sameer Srivastava {Sameer Srivastava Dblpcadxjhgi}; Michael Frank {Michael Frank Dblpfbxjabe}
+Representations of language in a model of visually grounded speech signal | Grzegorz Chrupała {Grzegorz Chrupała Dblpbjxbdhj}; Lieke Gelderloos {Lieke Gelderloos Dblpbiixgadb}; Afra Alishahi {Afra Alishahi Dblpgjxigjj}
+Spectral Analysis of Information Density in Dialogue Predicts Collaborative Task Performance | Yang Xu {Yang Xu Dblpgbxdjagyce}; David Reitter {David Reitter Dblpgixbibe}
+@track journal TACL
+Modeling Semantic Expectation: Using Script Knowledge for Referent Prediction | Ashutosh Modi {Ashutosh Modi Dblpbdjxaihd}; Ivan Titov {Ivan Titov Dblpaixfdjbyb}; Vera Demberg {Vera Demberg Dblpiaxddae}; Asad Sayeed {Asad Sayeed Dblpgjxeajj}; Manfred Pinkal {Manfred Pinkal Dblpgdxchcd}
+@track
+An Analysis of Action Recognition Datasets for Language and Vision Tasks | Spandana Gella {Spandana Gella Dblpbegxdjgi}; Frank Keller {Frank Keller Dblpdaxeihc}
+@session Dialogue 2 | Marti Hearst {Marti A. Hearst Dblphxmartiahearst}
+Affect-LM: A Neural Language Model for Customizable Affective Text Generation | Sayan Ghosh {Sayan Ghosh Dblpghxgbcgye}; Mathieu Chollet {Mathieu Chollet Dblpgexbaffd}; Eugene Laksana {Eugene Laksana Dblpbhcxaijj}; Louis-Philippe Morency {Louis-Philippe Morency Dblpdbxhdj}; Stefan Scherer {Stefan Scherer Dblpgaxfddg}
+Domain Attention with an Ensemble of Experts | Young-Bum Kim {Young-Bum Kim Dblpehxefaa}; Karl Stratos {Karl Stratos Dblpahxbbcjd}; Dongchan Kim {Dongchan Kim Dblpbccxbcgc}
+Learning Discourse-level Diversity for Neural Dialog Models using Conditional Variational Autoencoders | Tiancheng Zhao {Tiancheng Zhao Dblpbhhxihhe}; Ran Zhao {Ran Zhao Dblpedxifdj}; Maxine Eskenazi {Maxine Eskenazi Dblpiixcaab}
+Hybrid Code Networks: practical and efficient end-to-end dialog control with supervised and reinforcement learning | Jason D. Williams {Jason Williams Dblpcixfbch}; Kavosh Asadi {Kavosh Asadi Dblpbjcxbeae}; Geoffrey Zweig {Geoffrey Zweig Dblpzxgeoffreyzweig}
+Generating Contrastive Referring Expressions | Martín Villalba {Martín Villalba Dblpbbhxeacb}; Christoph Teichmann {Christoph Teichmann Dblpbggxbhdi}; Alexander Koller {Alexander Koller Dblpfcxdeag}
+@session Machine Translation 2 | Graham Neubig {Graham Neubig Dblpadxibff}
+Modeling Source Syntax for Neural Machine Translation | Junhui Li {Junhui Li Dblpaixfaayb}; Deyi Xiong {Deyi Xiong Dblpffxgfei}; Zhaopeng Tu {Zhaopeng Tu Dblphbxjcib}; Muhua Zhu {Muhua Zhu Dblpcexcehh}; Min Zhang {Min Zhang Dblpidxfdecyf}; Guodong Zhou {Guodong Zhou Dblpecxggcayb}
+Sequence-to-Dependency Neural Machine Translation | Shuangzhi Wu {Shuangzhi Wu Dblpbdgxigjf}; Dongdong Zhang {Dongdong Zhang Dblpacxgcbyb}; Nan Yang {Nan Yang Dblpfbxbgcjyc}; Mu Li {Mu Li Dblpdgxefcgyb}; Ming Zhou {Ming Zhou Dblpbgxbbgbyb}
+@track journal TACL
+Head-Lexicalized Bidirectional Tree LSTMs | Zhiyang Teng {Zhiyang Teng Dblpbdgxigga}; Yue Zhang {Yue Zhang Dblpehxhccye}
+@track
+@track journal TACL
+Pushing the Limits of Translation Quality Estimation | André F. T. Martins {André F. T. Martins Dblpmxandreftmartins}; Marcin Junczys-Dowmunt {Marcin Junczys-Dowmunt Dblphjxhjch}; Fabio N. Kepler {Fabio Kepler Dblpafxejfg}; Ramón Astudillo {Ramón Fernandez Astudillo Dblpfgxhjih}; Chris Hokamp {Chris Hokamp Dblpbdexjbcg}; Roman Grundkiewicz {Roman Grundkiewicz Dblpbddxbccf}
+@track
+Learning to Parse and Translate Improves Neural Machine Translation | Akiko Eriguchi {Akiko Eriguchi Dblpbdgxigif}; Yoshimasa Tsuruoka {Yoshimasa Tsuruoka Dblpbixdhih}; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}
+@session Social Media | Saif M. Mohammad {Saif M. Mohammad Dblpfixdia}
+Detect Rumors in Microblog Posts Using Propagation Structure via Kernel Learning | Jing Ma {Jing Ma Dblpjgxgbcjye}; Wei Gao {Wei Gao Dblpcixcahdyb}; Kam-Fai Wong {Kam-Fai Wong Dblpwxkamfaiwong}
+EmoNet: Fine-Grained Emotion Detection with Gated Recurrent Neural Networks | Muhammad Abdul-Mageed {Muhammad Abdul-Mageed Dblpejxjdij}; Lyle Ungar {Lyle Ungar Dblpuxlylehungar}
+Beyond Binary Labels: Political Ideology Prediction of Twitter Users | Daniel Preoţiuc-Pietro {Daniel Preoţiuc-Pietro Dblpbcgxiggi}; Ye Liu {Ye Liu Dblpjgxcgbfyc}; Daniel Hopkins {Daniel Hopkins Dblpcadxjhbb}; Lyle Ungar {Lyle Ungar Dblpuxlylehungar}
+Leveraging Behavioral and Social Information for Weakly Supervised Collective Classification of Political Discourse on Twitter | Kristen Johnson {Kristen Johnson Dblpbifxbghj}; Di Jin {Di Jin Dblpghxbigb}; Dan Goldwasser {Dan Goldwasser Dblpdixddic}
+On the Distribution of Lexical Features at Multiple Levels of Analysis | Fatemeh Almodaresi {Fatemeh Almodaresi Dblpcadxjhac}; Lyle Ungar {Lyle Ungar Dblpuxlylehungar}; Vivek Kulkarni {Vivek Kulkarni Dblpjcxjjcc}; Mohsen Zakeri {Mohsen Zakeri Dblpcadxjhfc}; Salvatore Giorgi {Salvatore Giorgi Dblpbiexdhdj}; H. Andrew Schwartz {H. Andrew Schwartz Dblpegxdeda}
+@session Multidisciplinary | Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}
+Exploring Neural Text Simplification Models | Sergiu Nisioi {Sergiu Nisioi Dblpbchxabca}; Sanja Štajner {Sanja Štajner Dblpcbxbaeij}; Simone Paolo Ponzetto {Simone Paolo Ponzetto Dblpaexcfdc}; Liviu P. Dinu {Liviu P. Dinu Dblpfaxdgee}
+A Nested Attention Neural Hybrid Model for Grammatical Error Correction | Jianshu Ji {Jianshu Ji Dblpcadxjbag}; Qinlong Wang {Qinlong Wang Dblpjaxjfjd}; Kristina Toutanova {Kristina Toutanova Dblpcfxbfca}; Yongen Gong {Yongen Gong Dblpcadxicfa}; Steven Truong {Steven Truong Dblpcadxijab}; Jianfeng Gao {Jianfeng Gao Dblpjcxfddj}
+TextFlow: A Text Similarity Measure based on Continuous Sequences | Yassine Mrabet {Yassine Mrabet Dblpicxgha}; Halil Kilicoglu {Halil Kilicoglu Dblpjdxecfc}; Dina Demner-Fushman {Dina Demner-Fushman Dblpfjxcacj}
+Friendships, Rivalries, and Trysts: Characterizing Relations between Ideas in Texts | Chenhao Tan {Chenhao Tan Dblpjfxidbe}; Dallas Card {Dallas Card Dblpbcfxfaef}; Noah A. Smith {Noah A. Smith Dblpjaxfcae}
+On the Challenges of Translating NLP Research into Commercial Products | Daniel Dahlmeier {Daniel Dahlmeier Dblpbcxbgdc}
+@session Languages & Resources | Tim Baldwin {Timothy Baldwin Dblpgfxeigd}
+Polish evaluation dataset for compositional distributional semantics models | Alina Wróblewska {Alina Wróblewska Dblpgbxbafdh}; Katarzyna Krasnowska-Kieraś {Katarzyna Krasnowska-Kieraś Dblpbbhxcied}
+Automatic Annotation and Evaluation of Error Types for Grammatical Error Correction | Christopher Bryant {Christopher Bryant Dblpjaxdieg}; Mariano Felice {Mariano Felice Dblpbdhxbgcj}; Ted Briscoe {Ted Briscoe Dblpagxgccc}
+Evaluation Metrics for Machine Reading Comprehension: Prerequisite Skills and Readability | Saku Sugawara {Saku Sugawara Dblpbjfxibfi}; Yusuke Kido {Yusuke Kido Dblpbghxhcec}; Hikaru Yokono {Hikaru Yokono Dblpbixhjcg}; Akiko Aizawa {Akiko Aizawa Dblpgdxbgaa}
+Sentence Alignment Methods for Improving Text Simplification Systems | Sanja Štajner {Sanja Štajner Dblpcbxbaeij}; Marc Franco-Salvador {Marc Franco-Salvador Dblpbchxbcdb}; Simone Paolo Ponzetto {Simone Paolo Ponzetto Dblpaexcfdc}; Paolo Rosso {Paolo Rosso Dblpafxdegd}; Heiner Stuckenschmidt {Heiner Stuckenschmidt Dblpfaxfijf}
+Understanding Task Design Trade-offs in Crowdsourced Paraphrase Collection | Youxuan Jiang {Youxuan Jiang Dblpbgfxfdce}; Jonathan K. Kummerfeld {Jonathan K. Kummerfeld Dblpiexjabb}; Walter S. Lasecki {Walter Lasecki Dblpaexbadaa}
+@session Syntax 2 | Mark Johnson {Mark Johnson Dblphfxggdcyb}
+Semantic Dependency Parsing via Book Embedding | Weiwei Sun {Weiwei Sun Dblpgdxgfggyh}; Junjie Cao {Junjie Cao Dblpjdxiajayd}; Xiaojun Wan {Xiaojun Wan Dblpahxbfcb}
+Neural Word Segmentation with Rich Pretraining | Jie Yang {Jie Yang Dblpbcxbbjiydj}; Yue Zhang {Yue Zhang Dblpehxhccye}; Fei Dong {Fei Dong Dblpjdxceed}
+Arc-swift: A Novel Transition System for Dependency Parsing | Peng Qi {Peng Qi Dblpfjxjeheyd}; Christopher D. Manning {Christopher D. Manning Dblpmxchristopherdmanning}
+A Generative Parser with a Discriminative Recognition Algorithm | Jianpeng Cheng {Jianpeng Cheng Dblpbfexghiiyb}; Adam Lopez {Adam Lopez Dblpgfxfche}; Mirella Lapata {Mirella Lapata Dblpfjxghab}
+A Minimal Span-Based Neural Constituency Parser | Mitchell Stern {Mitchell Stern Dblpbjjxcdgd}; Jacob Andreas {Jacob Andreas Dblpjhxibfe}; Dan Klein {Dan Klein Dblpjdxgaifyb}
+@session Machine Translation 3 | Min Zhang {Min Zhang Dblpidxfdecyf}
+Neural Machine Translation via Binary Code Prediction | Yusuke Oda {Yusuke Oda Dblpbeixefaf}; Philip Arthur {Philip Arthur Dblpbfaxfdjg}; Graham Neubig {Graham Neubig Dblpadxibff}; Koichiro Yoshino {Koichiro Yoshino Dblpfjxiiid}; Satoshi Nakamura {Satoshi Nakamura Dblpfhxbfeiyb}
+What do Neural Machine Translation Models Learn about Morphology? | Yonatan Belinkov {Yonatan Belinkov Dblpbdgxihaf}; Nadir Durrani {Nadir Durrani Dblpfexjabc}; Fahim Dalvi {Fahim Dalvi Dblpbjexcfdh}; Hassan Sajjad {Hassan Sajjad Dblphdxfjdi}; James Glass {James Glass Dblpdhxgfia}
+@track journal TACL
+Fully Character-Level Neural Machine Translation without Explicit Segmentation | Jason Lee {Jason Lee Dblpjbxdegg}; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}; Thomas Hofmann {Thomas Hofmann Dblphxthhofmann}
+@track
+Hybrid Neural Network Alignment and Lexicon Model in Direct HMM for Statistical Machine Translation | Weiyue Wang {Weiyue Wang Dblpbfaxecagyb}; Tamer Alkhouli {Tamer Alkhouli Dblpbeaxciic}; Derui Zhu {Derui Zhu Dblpcadxjdca}; Hermann Ney {Hermann Ney Dblpnxhermannney}
+Towards String-To-Tree Neural Machine Translation | Roee Aharoni {Roee Aharoni Dblpbeixjfag}; Yoav Goldberg {Yoav Goldberg Dblpgixfcjg}
+@session Sentiment 2 | Jing Jiang {Jing Jiang Dblpgixbjheyb}
+Context-Dependent Sentiment Analysis in User-Generated Videos | Soujanya Poria {Soujanya Poria Dblpbbgxejae}; Erik Cambria {Erik Cambria Dblpiaxhecb}; Devamanyu Hazarika {Devamanyu Hazarika Dblpbiixfihe}; Navonil Majumder {Navonil Majumder Dblpbjixdgai}; Amir Zadeh {AmirAli Bagher Zadeh Dblpbfaxfaba}; Louis-Philippe Morency {Louis-Philippe Morency Dblpdbxhdj}
+A Multidimensional Lexicon for Interpersonal Stancetaking | Umashanthi Pavalanathan {Umashanthi Pavalanathan Dblpbdaxcdfb}; Jim Fitzpatrick {Jim Fitzpatrick Dblpbicxghaf}; Scott Kiesling {Scott Kiesling Dblpigxcchd}; Jacob Eisenstein {Jacob Eisenstein Dblpicxcdaf}
+Lifelong Learning CRF for Supervised Aspect Extraction | Lei Shu {Lei Shu Dblpbjxcjdcye}; Hu Xu {Hu Xu Dblpbbxgcdeyb}; Bing Liu {Bing Liu Dblplxbingliub}
+Exploiting Domain Knowledge via Grouped Weight Sharing with Application to Text Categorization | Ye Zhang {Ye Zhang Dblpbehxaejh}; Matthew Lease {Matthew Lease Dblpcjxcdj}; Byron C. Wallace {Byron C. Wallace Dblpaaxiceh}
+Learning Lexico-Functional Patterns for First-Person Affect | Lena Reed {Lena Reed Dblpbifxabef}; Jiaqi Wu {Jiaqi Wu Dblpcixide}; Shereen Oraby {Shereen Oraby Dblpbdhxejba}; Pranav Anand {Pranav Anand Dblpidxgeic}; Marilyn Walker {Marilyn Walker Dblpwxmarilynawalker}
+@session Information Extraction 4 | Sarvnaz Karimi {Sarvnaz Karimi Dblpifxbcfj}
+Tandem Anchoring: a Multiword Anchor Approach for Interactive Topic Modeling | Jeffrey Lund {Jeffrey Lund Dblpbcjxfeje}; Connor Cook {Connor Cook Dblpcadxjehe}; Kevin Seppi {Kevin Seppi Dblpddxbiif}; Jordan Boyd-Graber {Jordan Boyd-Graber Dblpfhxfjfa}
+Apples to Apples: Learning Semantics of Common Entities Through a Novel Comprehension Task | Omid Bakhshandeh {Omid Bakhshandeh Dblpbgjxdcfi}; James Allen {James F. Allen Dblpaxjfallen}
+Going out on a limb: Joint Extraction of Entity Mentions and Relations without Dependency Trees | Arzoo Katiyar {Arzoo Katiyar Dblpbddxbjda}; Claire Cardie {Claire Cardie Dblpcxclairecardie}
+Improving Neural Parsing by Disentangling Model Combination and Reranking Effects | Daniel Fried {Daniel Fried Dblpbbhxeiae}; Mitchell Stern {Mitchell Stern Dblpbjjxcdgd}; Dan Klein {Dan Klein Dblpjdxgaifyb}
+@track journal TACL
+Evaluating Visual Representations for Topic Understanding and Their Effects on Manually Generated Topic Labels | Alison Smith {Alison Smith-Renner Dblpcdaxeiec}; Tak Yeon Lee {Tak Yeon Lee Dblpafxbbeff}; Forough Poursabzi-Sangdeh {Forough Poursabzi-Sangdeh Dblpbgfxahee}; Jordan Boyd-Graber {Jordan Boyd-Graber Dblpfhxfjfa}; Niklas Elmqvist {Niklas Elmqvist Dblpexniklaselmqvist}; Leah Findlater {Leah Findlater Dblpjgxcjih}
+@track
+@session Semantics 3 | Hanna Hajishirzi {Hannaneh Hajishirzi Dblpfcxbcjg}
+Naturalizing a Programming Language via Interactive Learning | Sida I. Wang {Sida I. Wang Dblpbfdxjgaj}; Samuel Ginn {Samuel Ginn Dblpbjjxbidc}; Percy Liang {Percy Liang Dblpaexbhab}; Christopher D. Manning {Christopher D. Manning Dblpmxchristopherdmanning}
+Semantic Word Clusters Using Signed Spectral Clustering | João Sedoc {João Sedoc Dblpbhfxbbhc}; Jean Gallier {Jean Gallier Dblpgxjeanhgallier}; Dean Foster {Dean Foster Dblpiexfiga}; Lyle Ungar {Lyle Ungar Dblpuxlylehungar}
+An Interpretable Knowledge Transfer Model for Knowledge Base Completion | Qizhe Xie {Qizhe Xie Dblpbggxbcjj}; Xuezhe Ma {Xuezhe Ma Dblpbchxacda}; Zihang Dai {Zihang Dai Dblpbicxbjde}; Eduard Hovy {Eduard Hovy Dblpehxcefe}
+Learning a Neural Semantic Parser from User Feedback | Srinivasan Iyer {Srinivasan Iyer Dblphixejciyb}; Ioannis Konstas {Ioannis Konstas Dblpgjxceb}; Alvin Cheung {Alvin Cheung Dblpbgxejbf}; Jayant Krishnamurthy {Jayant Krishnamurthy Dblpcjxfhgf}; Luke Zettlemoyer {Luke Zettlemoyer Dblpcbxghjd}
+@track journal TACL
+Enriching Word Vectors with Subword Information | Piotr Bojanowski {Piotr Bojanowski Dblpbecxcfec}; Edouard Grave {Edouard Grave Dblpfaxbacgb}; Armand Joulin {Armand Joulin Dblpgixigfd}; Tomas Mikolov {Tomás Mikolov Dblpefxiaff}
+@track
+@session Discourse 2 / Dialogue 3 | Smaranda Muresan {Smaranda Muresan Dblpeexha}
+Joint Modeling of Content and Discourse Relations in Dialogues | Kechen Qin {Kechen Qin Dblpbhixgedh}; Lu Wang {Lu Wang Dblpejxdiaayi}; Joseph Kim {Joseph Kim Dblpjaxgggb}
+Argument Mining with Structured SVMs and RNNs | Vlad Niculae {Vlad Niculae Dblpeaxbaeij}; Joonsuk Park {Joonsuk Park Dblpfaxjhbh}; Claire Cardie {Claire Cardie Dblpcxclairecardie}
+Neural Discourse Structure for Text Categorization | Yangfeng Ji {Yangfeng Ji Dblpjexidcd}; Noah A. Smith {Noah A. Smith Dblpjaxfcae}
+Adversarial Connective-exploiting Networks for Implicit Discourse Relation Classification | Lianhui Qin {Lianhui Qin Dblpbiexdhfd}; Zhisong Zhang {Zhisong Zhang Dblpbhexhebf}; Hai Zhao {Hai Zhao Dblpcfxbbefyb}; Zhiting Hu {Zhiting Hu Dblpbdexeadb}; Eric Xing {Eric Xing Dblpdgxdiff}
+Don’t understand a measure? Learn it: Structured Prediction for Coreference Resolution optimizing its measures | Iryna Haponchyk {Iryna Haponchyk Dblpcadxjfbf}; Alessandro Moschitti {Alessandro Moschitti Dblpfexcbea}
+@session Machine Learning 2 | 
+Bayesian Modeling of Lexical Resources for Low-Resource Settings | Nicholas Andrews {Nicholas Andrews Dblpafxbbeh}; Mark Dredze {Mark Dredze Dblpdbxfegi}; Benjamin Van Durme {Benjamin Van Durme Dblpagxehhf}; Jason Eisner {Jason Eisner Dblpdhxdcgd}
+Semi-Supervised QA with Generative Domain-Adaptive Nets | Zhilin Yang {Zhilin Yang Dblpfexgdejyb}; Junjie Hu {Junjie Hu Dblpbcdxahhdyb}; Ruslan Salakhutdinov {Ruslan Salakhutdinov Dblpgcxfiie}; William Cohen {William Cohen Dblpcxwwcohen}
+From Language to Programs: Bridging Reinforcement Learning and Maximum Marginal Likelihood | Kelvin Guu {Kelvin Guu Dblpbgexfidi}; Panupong Pasupat {Panupong Pasupat Dblpbcexjbhi}; Evan Liu {Evan Liu Dblpbjjxbiha}; Percy Liang {Percy Liang Dblpaexbhab}
+Information-Theory Interpretation of the Skip-Gram Negative-Sampling Objective Function | Oren Melamud {Oren Melamud Dblpbfxceii}; Jacob Goldberger {Jacob Goldberger Dblpgfxgfhe}
+Implicitly-Defined Neural Networks for Sequence Labeling | Michaeel Kazi {Michaeel Kazi Dblpbifxffdi}; Brian Thompson {Brian Thompson Dblpaixdhcdyb}
+@session Summarization | Rebecca Passonneau {Rebecca J. Passonneau Dblpaexgjg}
+Diversity driven attention model for query-based abstractive summarization | Preksha Nema {Preksha Nema Dblpbjjxbidf}; Mitesh M. Khapra {Mitesh M. Khapra Dblpjaxhjgh}; Anirban Laha {Anirban Laha Dblpfbxbbcgg}; Balaraman Ravindran {Balaraman Ravindran Dblpgjxccib}
+Get To The Point: Summarization with Pointer-Generator Networks | Abigail See {Abigail See Dblpbcfxihgb}; Peter J. Liu {Peter J. Liu Dblpbjaxhggh}; Christopher D. Manning {Christopher D. Manning Dblpmxchristopherdmanning}
+Supervised Learning of Automatic Pyramid for Optimization-Based Multi-Document Summarization | Maxime Peyrard {Maxime Peyrard Dblpbiexdhcb}; Judith Eckle-Kohler {Judith Eckle-Kohler Dblpjdxhbfi}
+Selective Encoding for Abstractive Sentence Summarization | Qingyu Zhou {Qingyu Zhou Dblpbjjxcajb}; Nan Yang {Nan Yang Dblpfbxbgcjyc}; Furu Wei {Furu Wei Dblphcxfiha}; Ming Zhou {Ming Zhou Dblpbgxbbgbyb}
+PositionRank: An Unsupervised Approach to Keyphrase Extraction from Scholarly Documents | Corina Florescu {Corina Florescu Dblpbjfxibeb}; Cornelia Caragea {Cornelia Caragea Dblpgjxggia}
+@session Posters, Demos & Dinner | 
+Learning Symmetric Collaborative Dialogue Agents with Dynamic Knowledge Graph Embeddings | He He {He He Dblpaixigbiyb}; Anusha Balakrishnan {Anusha Balakrishnan Dblpbeixeeha}; Mihail Eric {Mihail Eric Dblpbjexciaf}; Percy Liang {Percy Liang Dblpaexbhab}
+Neural Belief Tracker: Data-Driven Dialogue State Tracking | Nikola Mrkšić {Nikola Mrkšić Dblpbgexfgjd}; Diarmuid Ó Séaghdha {Diarmuid Ó Séaghdha Dblpaaxdaaf}; Tsung-Hsien Wen {Tsung-Hsien Wen Dblpbdxiaeb}; Blaise Thomson {Blaise Thomson Dblpeexcifa}; Steve Young {Steve Young Dblpbbxjdbb}
+Exploiting Argument Information to Improve Event Detection via Supervised Attention Mechanisms | Shulin Liu {Shulin Liu Dblpcfxiaae}; Yubo Chen {Yubo Chen Dblpjaxhihj}; Kang Liu {Kang Liu Dblpecxejad}; Jun Zhao {Jun Zhao Dblpehxcacgyb}
+Topical Coherence in LDA-based Models through Induced Segmentation | Hesam Amoualian {Hesam Amoualian Dblpbiexaagf}; Wei Lu {Wei Lu Dblpjixggbdybb}; Eric Gaussier {Eric Gaussier Dblphgxdaj}; Georgios Balikas {Georgios Balikas Dblpbfaxfcah}; Massih-Reza Amini {Massih-Reza Amini Dblpjjxggg}; Marianne Clausel {Marianne Clausel Dblpbccxdbgg}
+Jointly Extracting Relations with Class Ties via Effective Deep Ranking | Hai Ye {Hai Ye Dblpbjaxedii}; Wenhan Chao {Wenhan Chao Dblpidxebbc}; Zhunchen Luo {Zhunchen Luo Dblpicxbbfbi}; Zhoujun Li {Zhoujun Li Dblphgxciggyb}
+Search-based Neural Structured Learning for Sequential Question Answering | Mohit Iyyer {Mohit Iyyer Dblpbeixjbhi}; Wen-tau Yih {Wen-tau Yih Dblpahxhbcj}; Ming-Wei Chang {Ming-Wei Chang Dblpgjxegbi}
+Gated-Attention Readers for Text Comprehension | Bhuwan Dhingra {Bhuwan Dhingra Dblpbiaxfgjc}; Hanxiao Liu {Hanxiao Liu Dblpbfhxgdde}; Zhilin Yang {Zhilin Yang Dblpfexgdejyb}; William Cohen {William Cohen Dblpcxwwcohen}; Ruslan Salakhutdinov {Ruslan Salakhutdinov Dblpgcxfiie}
+Determining Gains Acquired from Word Embedding Quantitatively Using Discrete Distribution Clustering | Jianbo Ye {Jianbo Ye Dblpcixhjff}; Yanran Li {Yanran Li Dblpbfbxifcg}; Zhaohui Wu {Zhaohui Wu Dblpfexgcfc}; James Z. Wang {James Z. Wang Dblpwxjameszewang}; Wenjie Li {Wenjie Li Dblpddxdjjjyc}; Jia Li {Jia Li Dblpcdxgjfayb}
+Towards a Seamless Integration of Word Senses into Downstream NLP Applications | Mohammad Taher Pilehvar {Mohammad Taher Pilehvar Dblpbdgxihae}; Jose Camacho-Collados {Jose Camacho-Collados Dblpbgfxahja}; Roberto Navigli {Roberto Navigli Dblpnxrobertonavigli}; Nigel Collier {Nigel Collier Dblpjaxcgbj}
+Reading Wikipedia to Answer Open-Domain Questions | Danqi Chen {Danqi Chen Dblpihxhjej}; Adam Fisch {Adam Fisch Dblpbicxccbb}; Jason Weston {Jason Weston Dblpcjxgjhh}; Antoine Bordes {Antoine Bordes Dblpejxefhc}
+Learning to Skim Text | Adams Wei Yu {Adams Wei Yu Dblpgfxbagdf}; Hongrae Lee {Hongrae Lee Dblphdxfgae}; Quoc Le {Quoc Le Dblpcjxgbgg}
+An Algebra for Feature Extraction | Vivek Srikumar {Vivek Srikumar Dblpdhxee}
+Chunk-based Decoder for Neural Machine Translation | Shonosuke Ishiwatari {Shonosuke Ishiwatari Dblpbggxbjgj}; Jingtao Yao {Jingtao Yao Dblpyxjingtaoyao}; Shujie Liu {Shujie Liu Dblpfexcgjf}; Mu Li {Mu Li Dblpdgxefcgyb}; Ming Zhou {Ming Zhou Dblpbgxbbgbyb}; Naoki Yoshinaga {Naoki Yoshinaga Dblpgbxbaeyb}; Masaru Kitsuregawa {Masaru Kitsuregawa Dblpkxmasarukitsuregawa}; Weijia Jia {Weijia Jia Dblpfhxbgghyb}
+Doubly-Attentive Decoder for Multi-modal Neural Machine Translation | Iacer Calixto {Iacer Calixto Dblpbhexhbjj}; Qun Liu {Qun Liu Dblphfxeeacyb}; Nick Campbell {Nick Campbell Dblpecxih}
+A Teacher-Student Framework for Zero-Resource Neural Machine Translation | Yun Chen {Yun Chen Dblpbaxfgiayh}; Yang Liu {Yang Liu Dblpfbxdhbayf}; Yong Cheng {Yong Cheng Dblpdexgchgyd}; Victor O.K. Li {Victor O.K. Li Dblphexfhb}
+Improved Neural Machine Translation with a Syntax-Aware Encoder and Decoder | Huadong Chen {Huadong Chen Dblpecxfihh}; Shujian Huang {Shujian Huang Dblpfhxiefb}; David Chiang {David Chiang Dblpijxcddyb}; Jiajun Chen {Jiajun Chen Dblpecxedbfyb}
+Cross-lingual Name Tagging and Linking for 282 Languages | Xiaoman Pan {Xiaoman Pan Dblpbeixjcba}; Boliang Zhang {Boliang Zhang Dblpjjxjefh}; Jonathan May {Jonathan May Dblpaaxehfi}; Joel Nothman {Joel Nothman Dblpfaxfeee}; Kevin Knight {Kevin Knight Dblphhxbgba}; Heng Ji {Heng Ji Dblpgbxceaiyb}
+Adversarial Training for Unsupervised Bilingual Lexicon Induction | Meng Zhang {Meng Zhang Dblpaexgjabybj}; Yang Liu {Yang Liu Dblpfbxdhbayf}; Huanbo Luan {Huanbo Luan Dblpffxfibc}; Maosong Sun {Maosong Sun Dblpjfxdcjb}
+Estimating Code-Switching on Twitter with a Novel Generalized Word-Level Language Detection Technique | Shruti Rijhwani {Shruti Rijhwani Dblpbiixjaia}; Royal Sequiera {Royal Sequiera Dblpbiaxdbdg}; Monojit Choudhury {Monojit Choudhury Dblpcjxfieb}; Kalika Bali {Kalika Bali Dblpbjxfhbh}; Chandra Shekhar Maddila {Chandra Shekhar Maddila Dblpcadxjgbj}
+Using Global Constraints and Reranking to Improve Cognates Detection | Michael Bloodgood {Michael Bloodgood Dblpijxibfh}; Benjamin Strauss {Benjamin Strauss Dblpbeixefea}
+One-Shot Neural Cross-Lingual Transfer for Paradigm Completion | Katharina Kann {Katharina Kann Dblpbicxbjcd}; Ryan Cotterell {Ryan Cotterell Dblpbegxedgb}; Hinrich Schütze {Hinrich Schuetze Dblpsxhinrichschutze}
+Morphological Inflection Generation with Hard Monotonic Attention | Roee Aharoni {Roee Aharoni Dblpbeixjfag}; Yoav Goldberg {Yoav Goldberg Dblpgixfcjg}
+From Characters to Words to in Between: Do We Capture Morphology? | Clara Vania {Clara Vania Dblpehxiech}; Adam Lopez {Adam Lopez Dblpgfxfche}
+Riemannian Optimization for Skip-Gram Negative Sampling | Alexander Fonarev {Alexander Fonarev Dblpbhcxfdjf}; Oleksii Grinchuk; Gleb Gusev {Gleb Gusev Dblpbbhxjbed}; Pavel Serdyukov {Pavel Serdyukov Dblpbcxchca}; Ivan Oseledets {Ivan Oseledets Dblpfgxhbhf}
+Deep Multitask Learning for Semantic Dependency Parsing | Hao Peng {Hao Peng Dblpgjxhhecyj}; Sam Thomson {Sam Thomson Dblpbeixefbi}; Noah A. Smith {Noah A. Smith Dblpjaxfcae}
+Improved Word Representation Learning with Sememes | Yilin Niu {Yilin Niu Dblpbjjxdgfh}; Ruobing Xie {Ruobing Xie Dblpbhixifja}; Zhiyuan Liu {Zhiyuan Liu Dblpfdxdcefyb}; Maosong Sun {Maosong Sun Dblpjfxdcjb}
+Learning Character-level Compositionality with Visual Features | Frederick Liu {Frederick Liu Dblpbfdxghhi}; Han Lu {Han Lu Dblpbgxbfdf}; Chieh Lo {Chieh Lo Dblpbfgxfacb}; Graham Neubig {Graham Neubig Dblpadxibff}
+A Progressive Learning Approach to Chinese SRL Using Heterogeneous Data | Qiaolin Xia {Qiaolin Xia Dblpcadxjhdb}; Lei Sha {Lei Sha Dblpjdxdjag}; Baobao Chang {Baobao Chang Dblpjbxgafb}; Zhifang Sui {Zhifang Sui Dblpccxfide}
+Revisiting Recurrent Networks for Paraphrastic Sentence Embeddings | John Wieting {John Wieting Dblpbfgxabfi}; Kevin Gimpel {Kevin Gimpel Dblpehxbcfc}
+Ontology-Aware Token Embeddings for Prepositional Phrase Attachment | Pradeep Dasigi {Pradeep Dasigi Dblpchxhbie}; Waleed Ammar {Waleed Ammar Dblpdixgab}; Chris Dyer {Chris Dyer Dblpebxgijf}; Eduard Hovy {Eduard Hovy Dblpehxcefe}
+Parsing to 1-Endpoint-Crossing, Pagenumber-2 Graphs | Junjie Cao {Junjie Cao Dblpjdxiajayd}; Sheng Huang {Sheng Huang Dblpfgxgfif}; Weiwei Sun {Weiwei Sun Dblpgdxgfggyh}; Xiaojun Wan {Xiaojun Wan Dblpahxbfcb}
+Semi-supervised Multitask Learning for Sequence Labeling | Marek Rei {Marek Rei Dblpbdgxjcdd}
+Semantic Parsing of Pre-university Math Problems | Takuya Matsuzaki {Takuya Matsuzaki Dblpdgxbgcb}; Takumi Ito {Takumi Ito Dblpjfxcgb}; Hidenao Iwane {Hidenao Iwane Dblpeaxbaagi}; Hirokazu Anai {Hirokazu Anai Dblpjixbagb}; Noriko H. Arai {Noriko H. Arai Dblpjgxbgdh}
+AliMe Chat: A Sequence to Sequence and Rerank based Chatbot Engine | Minghui Qiu {Minghui Qiu Dblpbdcxdfeb}; Feng-Lin Li {Feng-Lin Li Dblpdbxhgdh}; Siyu Wang {Siyu Wang Dblpbgixjdaj}; Xing Gao {Gao Xing Dblpihxeigg}; Yan Chen {Yan Chen Dblpiixcich}; Weipeng Zhao {Weipeng Zhao Dblpcadxjejh}; Haiqing Chen {Haiqing Chen Dblpdexgced}; Jun Huang {Jun Huang Dblpfbxfaccyh}; Wei Chu {Wei Chu Dblpffxfffj}
+A Conditional Variational Framework for Dialog Generation | Xiaoyu Shen {Xiaoyu Shen Dblpifxhgdeyb}; Hui Su {Hui Su Dblpijxbidi}; Yanran Li {Yanran Li Dblpbfbxifcg}; Wenjie Li {Wenjie Li Dblpddxdjjjyc}; Shuzi Niu {Shuzi Niu Dblpahxhidb}; Yang Zhao {Yang Zhao Dblpfaxcaic}; Akiko Aizawa {Akiko Aizawa Dblpgdxbgaa}; Guoping Long {Guoping Long Dblpbbxccjc}
+Question Answering through Transfer Learning from Large Fine-grained Supervision Data | Sewon Min {Sewon Min Dblpcadxjeab}; Minjoon Seo {Minjoon Seo Dblpbejxbdgh}; Hannaneh Hajishirzi {Hannaneh Hajishirzi Dblpfcxbcjg}
+Self-Crowdsourcing Training for Relation Extraction | Azad Abad {Azad Abad Dblpiexibfd}; Moin Nabi {Moin Nabi Dblpbghxahei}; Alessandro Moschitti {Alessandro Moschitti Dblpfexcbea}
+A Generative Attentional Neural Network Model for Dialogue Act Classification | Quan Hung Tran {Quan Hung Tran Dblpbfbxihaa}; Gholamreza Haffari {Gholamreza Haffari Dblpfhxfbcj}; Ingrid Zukerman {Ingrid Zukerman Dblpzxingridzukerman}
+Salience Rank: Efficient Keyphrase Extraction with Topic Modeling | Nedelina Teneva {Nedelina Teneva Dblpbfdxfeed}; Weiwei Cheng {Weiwei Cheng Dblpggxcgdf}
+List-only Entity Linking | Ying Lin {Ying Lin Dblpcexddjc}; Chin-Yew Lin {Chin-Yew Lin Dblpgexgied}; Heng Ji {Heng Ji Dblpgbxceaiyb}
+Improving Native Language Identification by Using Spelling Errors | Lingzhen Chen {Lingzhen Chen Dblpcadxjeea}; Carlo Strapparava {Carlo Strapparava Dblpfbxccdh}; Vivi Nastase {Vivi Nastase Dblpafxccja}
+Disfluency Detection using a Noisy Channel Model and a Deep Neural Language Model | Paria Jamshid Lou {Paria Jamshid Lou Dblpcadxjfdb}; Mark Johnson {Mark Johnson Dblphfxggdcyb}
+On the Equivalence of Holographic and Complex Embeddings for Link Prediction | Katsuhiko Hayashi {Katsuhiko Hayashi Dblpcdxjcicyb}; Masashi Shimbo {Masashi Shimbo Dblpjcxfadc}
+Sentence Embedding for Neural Machine Translation Domain Adaptation | Rui Wang {Rui Wang Dblpwxruiwangbf}; Andrew Finch {Andrew Finch Dblpacxcdfe}; Masao Utiyama {Masao Utiyama Dblphgxfhef}; Eiichiro Sumita {Eiichiro Sumita Dblpjfxfegf}
+Data Augmentation for Low-Resource Neural Machine Translation | Marzieh Fadaee {Marzieh Fadaee Dblpbfjxeigi}; Arianna Bisazza {Arianna Bisazza Dblpdcxbajde}; Christof Monz {Christof Monz Dblpmxchristofmonz}
+Speeding Up Neural Machine Translation Decoding by Shrinking Run-time Vocabulary | Xing Shi {Xing Shi Dblpicxbbdec}; Kevin Knight {Kevin Knight Dblphhxbgba}
+Chunk-Based Bi-Scale Decoder for Neural Machine Translation | Hao Zhou {Hao Zhou Dblpgdxhhiybc}; Zhaopeng Tu {Zhaopeng Tu Dblphbxjcib}; Shujian Huang {Shujian Huang Dblpfhxiefb}; Xiaohua Liu {Xiaohua Liu Dblpdbxgbbi}; Hang Li {Hang Li Dblpidxffgayb}; Jiajun Chen {Jiajun Chen Dblpecxedbfyb}
+EuroSense: Automatic Harvesting of Multilingual Sense Annotations from Parallel Text | Claudio Delli Bovi {Claudio Delli Bovi Dblpbgjxdcda}; Jose Camacho-Collados {Jose Camacho-Collados Dblpbgfxahja}; Alessandro Raganato {Alessandro Raganato Dblpbefxhjhc}; Roberto Navigli {Roberto Navigli Dblpnxrobertonavigli}
+Challenging Language-Dependent Segmentation for Arabic: An Application to Machine Translation and Part-of-Speech Tagging | Hassan Sajjad {Hassan Sajjad Dblphdxfjdi}; Fahim Dalvi {Fahim Dalvi Dblpbjexcfdh}; Nadir Durrani {Nadir Durrani Dblpfexjabc}; Ahmed Abdelali {Ahmed Abdelali Dblpeixfgdg}; Yonatan Belinkov {Yonatan Belinkov Dblpbdgxihaf}; Stephan Vogel {Stephan Vogel Dblpbbxeaib}
+Fast and Accurate Neural Word Segmentation for Chinese | Deng Cai {Deng Cai Dblpcxdcaiyc}; Hai Zhao {Hai Zhao Dblpcfxbbefyb}; Zhisong Zhang {Zhisong Zhang Dblpbhexhebf}; Yuan Xin {Yuan Xin Dblpbjjxcbad}; Yongjian Wu {Yongjian Wu Dblpddxchae}; Feiyue Huang {Feiyue Huang Dblpfdxfca}
+Pay Attention to the Ending:Strong Neural Baselines for the ROC Story Cloze Task | Zheng Cai {Zheng Cai Dblpeexebie}; Lifu Tu {Lifu Tu Dblpbhgxfcia}; Kevin Gimpel {Kevin Gimpel Dblpehxbcfc}
+Neural Semantic Parsing over Multiple Knowledge-bases | Jonathan Herzig {Jonathan Herzig Dblpbddxdgih}; Jonathan Berant {Jonathan Berant Dblpdbxibhi}
+Representing Sentences as Low-Rank Subspaces | Jiaqi Mu {Jiaqi Mu Dblpbgdxageg}; Suma Bhat {Suma Bhat Dblpggxjabd}; Pramod Viswanath {Pramod Viswanath Dblpfgxcgbd}
+Improving Semantic Relevance for Sequence-to-Sequence Learning of Chinese Social Media Text Summarization | Shuming Ma {Shuming Ma Dblpbjaxhhdj}; Xu Sun {Xu Sun Dblpdhxbjhbyb}; Jingjing Xu {Jingjing Xu Dblpcfxgceyb}; Houfeng Wang {Houfeng Wang Dblpdixbdfi}; Wenjie Li {Wenjie Li Dblpddxdjjjyc}; Qi Su {Qi Su Dblpcfxccbyb}
+Determining Whether and When People Participate in the Events They Tweet About | Krishna Chaitanya Sanagavarapu {Krishna Chaitanya Sanagavarapu Dblpcadxjhge}; Alakananda Vempala {Alakananda Vempala Dblpbgfxahcg}; Eduardo Blanco {Eduardo Blanco Dblpdcxdgjyc}
+Separating Facts from Fiction: Linguistic Models to Classify Suspicious and Trusted News Posts on Twitter | Svitlana Volkova {Svitlana Volkova Dblpbjxigaj}; Kyle Shaffer {Kyle Shaffer Dblpbgdxgcgh}; Jin Yea Jang {Jin Yea Jang Dblpbgbxdcbc}; Nathan Hodas {Nathan Hodas Dblphexbbehb}
+Recognizing Counterfactual Thinking in Social Media Texts | Youngseo Son {Youngseo Son Dblpcadxjgef}; Anneke Buffone {Anneke Buffone Dblpbiixjace}; Joe Raso {Joe Raso Dblpcadxjgcg}; Allegra Larche {Allegra Larche Dblpcadxjfbb}; Anthony Janocko {Anthony Janocko Dblpcadxjeed}; Kevin Zembroski {Kevin Zembroski Dblpcadxjfai}; H Andrew Schwartz {H. Andrew Schwartz Dblpegxdeda}; Lyle Ungar {Lyle Ungar Dblpuxlylehungar}
+Character-Aware Neural Morphological Disambiguation | Alymzhan Toleu {Alymzhan Toleu Dblpcadxjfjc}; Gulmira Tolegen {Gulmira Tolegen Dblpcadxjdfg}; Aibek Makazhanov {Aibek Makazhanov Dblpbbgxbgib}
+Character Composition Model with Convolutional Neural Networks for Dependency Parsing on Morphologically Rich Languages | Xiang Yu {Xiang Yu Dblpbjxcefd}; Ngoc Thang Vu {Ngoc Thang Vu Dblpbaxjcdb}
+How (not) to train a dependency parser: The curious case of jackknifing part-of-speech taggers | Željko Agić {Željko Agić Dblphjxhbfj}; Natalie Schluter {Natalie Schluter Dblpbbxedhf}
+@track demo System Demonstrations
+Annotating tense, mood and voice for English, French and German | Anita Ramm {Anita Ramm Dblpbcaxcigj}; Sharid Loáiciga {Sharid Loáiciga Dblpadxbbecg}; Annemarie Friedrich {Annemarie Friedrich Dblpbcgxihef}; Alexander Fraser {Alexander Fraser Dblpbefxidhh}
+@track
+@track demo System Demonstrations
+Automating Biomedical Evidence Synthesis: RobotReviewer | Iain Marshall {Iain Marshall Dblpbbhxefcd}; Joël Kuiper {Joël Kuiper Dblpbdaxbhga}; Edward Banner {Edward Banner Dblpbjaxhhfj}; Byron C. Wallace {Byron C. Wallace Dblpaaxiceh}
+@track
+@track demo System Demonstrations
+Benben: A Chinese Intelligent Conversational Robot | Wei-Nan Zhang {Wei-Nan Zhang Dblpcixbacgbyd}; Ting Liu {Ting Liu Dblpfcxfbfayb}; Bing Qin {Bing Qin Dblpigxfjde}; Yu Zhang {Yu Zhang Dblpfaxghbyda}; Wanxiang Che {Wanxiang Che Dblpjixegea}; Yanyan Zhao {Yanyan Zhao Dblpdixefce}; Xiao Ding {Xiao Ding Dblpeexbaigb}
+@track
+@track demo System Demonstrations
+End-to-End Non-Factoid Question Answering with an Interactive Visualization of Neural Attention Weights | Andreas Rücklé {Andreas Rücklé Dblpcadxjfjj}; Iryna Gurevych {Iryna Gurevych Dblpifxgcab}
+@track
+@track demo System Demonstrations
+ESTEEM: A Novel Framework for Qualitatively Evaluating and Visualizing Spatiotemporal Embeddings in Social Media | Dustin Arendt {Dustin Arendt Dblpbchxagej}; Svitlana Volkova {Svitlana Volkova Dblpbjxigaj}
+@track
+@track demo System Demonstrations
+Exploring Diachronic Lexical Semantics with JeSemE | Johannes Hellrich {Johannes Hellrich Dblpbdexfaih}; Udo Hahn {Udo Hahn Dblphxudohahn}
+@track
+@track demo System Demonstrations
+Extended Named Entity Recognition API and Its Applications in Language Education | Tuan Duc Nguyen {Tuan Duc Nguyen Dblpcadxjdei}; Khai Mai {Khai Mai Dblpbhixeeeg}; Thai-Hoang Pham {Thai-Hoang Pham Dblpbhexeidd}; Minh Trung Nguyen {Minh Trung Nguyen Dblpcadxjfhb}; Truc-Vien T. Nguyen {Truc-Vien T. Nguyen Dblpbaxebgc}; Takashi Eguchi {Takashi Eguchi Dblpjaxjche}; Ryohei Sasano {Ryohei Sasano Dblpbhxhfh}; Satoshi Sekine {Satoshi Sekine Dblpbaxbgd}
+@track
+@track demo System Demonstrations
+Hafez: an Interactive Poetry Generation System | Marjan Ghazvininejad {Marjan Ghazvininejad Dblpfaxbaibd}; Xing Shi {Xing Shi Dblpicxbbdec}; Jay Priyadarshi {Jay Priyadarshi Dblpbiixhhdh}; Kevin Knight {Kevin Knight Dblphhxbgba}
+@track
+@track demo System Demonstrations
+Interactive Visual Analysis of Transcribed Multi-Party Discourse | Mennatallah El-Assady {Mennatallah El-Assady Dblpbidxijfh}; Annette Hautli-Janisz {Annette Hautli Dblpbhfxddhj}; Valentin Gold {Valentin Gold Dblpbidxiggc}; Miriam Butt {Miriam Butt Dblpjixdfh}; Katharina Holzinger {Katharina Holzinger Dblpdgxijde}; Daniel Keim {Daniel A. Keim Dblpkxdanielakeim}
+@track
+@track demo System Demonstrations
+Life-iNet: A Structured Network-Based Knowledge Exploration and Analytics System for Life Sciences | Xiang Ren {Xiang Ren Dblpdgxdgayb}; Jiaming Shen {Jiaming Shen Dblpbhixdgch}; Meng Qu {Meng Qu Dblpbexifedyd}; Xuan Wang {Xuan Wang Dblpdexehjjyi}; Zeqiu Wu {Zeqiu Wu Dblpbiixfigb}; Qi Zhu {Qi Zhu Dblpggxfjcdyi}; Meng Jiang {Meng Jiang Dblpgjxddjyb}; Fangbo Tao {Fangbo Tao Dblpggxbahgi}; Saurabh Sinha {Saurabh Sinha Dblpbdxbehcyc}; David Liem {David Liem Dblpcadxjgjg}; Peipei Ping {Peipei Ping Dblpbcixhegh}; Richard Weinshilboum {Richard Weinshilboum Dblpbbjxhdgd}; Jiawei Han {Jiawei Han Dblphxjiaweihan}
+@track
+@track demo System Demonstrations
+Olelo: A Question Answering Application for Biomedicine | Mariana Neves {Mariana Neves Dblpjjxcghe}; Hendrik Folkerts {Hendrik Folkerts Dblpcadxjccg}; Marcel Jankrift {Marcel Jankrift Dblpcadxjheh}; Julian Niedermeier {Julian Niedermeier Dblpcadxjghb}; Toni Stachewicz {Toni Stachewicz Dblpcadxjebg}; Sören Tietböhl {Sören Tietböhl Dblpcadxjccf}; Milena Kraus {Milena Kraus Dblpbhexaebf}; Matthias Uflacker {Matthias Uflacker Dblpidxgbbi}
+@track
+@track demo System Demonstrations
+OpenNMT: Open-Source Toolkit for Neural Machine Translation | Guillaume Klein {Guillaume Klein Dblpbgdxbedi}; Yoon Kim {Yoon Kim Dblpahxbfab}; Yuntian Deng {Yuntian Deng Dblpbggxbhca}; Jean Senellart {Jean Senellart Dblpcfxcejh}; Alexander Rush {Alexander Rush Dblpghxjabc}
+@track
+@track demo System Demonstrations
+PyDial: A Multi-domain Statistical Dialogue System Toolkit | Stefan Ultes {Stefan Ultes Dblpecxbagej}; Lina M. Rojas-Barahona {Lina M. Rojas-Barahona Dblpiaxhbgj}; Pei-Hao Su {Pei-Hao Su Dblpbdgxfajd}; David Vandyke {David Vandyke Dblpbdgxaebg}; Dongho Kim {Dongho Kim Dblpcfxfbdi}; Iñigo Casanueva {Iñigo Casanueva Dblpbfixedah}; Paweł Budzianowski {Paweł Budzianowski Dblpcacxbhdj}; Nikola Mrkšić {Nikola Mrkšić Dblpbgexfgjd}; Tsung-Hsien Wen {Tsung-Hsien Wen Dblpbdxiaeb}; Milica Gašić {Milica Gašić Dblpchxhfca}; Steve Young {Steve Young Dblpbbxjdbb}
+@track
+@track demo System Demonstrations
+RelTextRank: An Open Source Framework for Building Relational Syntactic-Semantic Text Pair Representations | Kateryna Tymoshenko {Kateryna Tymoshenko Dblpjexibhg}; Alessandro Moschitti {Alessandro Moschitti Dblpfexcbea}; Massimo Nicosia {Massimo Nicosia Dblpbdgxiaab}; Aliaksei Severyn {Aliaksei Severyn Dblpigxidfe}
+@track
+@track demo System Demonstrations
+Scattertext: a Browser-Based Tool for Visualizing how Corpora Differ | Jason Kessler {Jason Kessler Dblpjbxidee}
+@track
+@track demo System Demonstrations
+Semedico: A Comprehensive Semantic Search Engine for the Life Sciences | Erik Faessler {Erik Faessler Dblpdcxbahfj}; Udo Hahn {Udo Hahn Dblphxudohahn}
+@track
+@track demo System Demonstrations
+SuperAgent: A Customer Service Chatbot for E-commerce Websites | Lei Cui {Lei Cui Dblpehxffcdyb}; Shaohan Huang {Shaohan Huang Dblpbhgxadia}; Furu Wei {Furu Wei Dblphcxfiha}; Chuanqi Tan {Chuanqi Tan Dblpbeixeejh}; Chaoqun Duan {Chaoqun Duan Dblpcadxjeii}; Ming Zhou {Ming Zhou Dblpbgxbbgbyb}
+@track
+@track demo System Demonstrations
+Swanson linking revisited: Accelerating literature-based discovery across domains using a conceptual influence graph | Gus Hahn-Powell {Gus Hahn-Powell Dblpbgdxafdj}; Marco A. Valenzuela-Escárcega {Marco A. Valenzuela-Escárcega Dblpbgfxahch}; Mihai Surdeanu {Mihai Surdeanu Dblpbixdehj}
+@track
+@track demo System Demonstrations
+UCCAApp: Web-application for Syntactic and Semantic Phrase-based Annotation | Omri Abend {Omri Abend Dblpdaxibfj}; Shai Yerushalmi {Shai Yerushalmi Dblpcadxjcdf}; Ari Rappoport {Ari Rappoport Dblpaexebc}
+@track
+@track demo System Demonstrations
+WebChild 2.0 : Fine-Grained Commonsense Knowledge Distillation | Niket Tandon {Niket Tandon Dblpcjxjjcd}; Gerard de Melo {Gerard de Melo Dblpigxbheh}; Gerhard Weikum {Gerhard Weikum Dblpwxgerhardweikum}
+@track
+@track demo System Demonstrations
+Zara Returns: Improved Personality Induction and Adaptation by an Empathetic Virtual Agent | Farhad Bin Siddique {Farhad Bin Siddique Dblpbiaxfhdb}; Onno Kampman {Onno Kampman Dblpcadxjfhh}; Yang Yang {Yang Yang Dblpeixefaybda}; Anik Dey {Anik Dey Dblpbegxeeci}; Pascale Fung {Pascale Fung Dblpcjxebih}
+@track
+Identifying 1950s American Jazz Musicians: Fine-Grained IsA Extraction via Modifier Composition | Ellie Pavlick {Ellie Pavlick Dblpbebxeafj}; Marius Paşca {Marius Paşca Dblpdbxdbgi}
+Model Transfer for Tagging Low-resource Languages using a Bilingual Dictionary | Meng Fang {Meng Fang Dblpghxegdyc}; Trevor Cohn {Trevor Cohn Dblpggxegbd}
+Temporal Orientation of Tweets for Predicting Income of Users | Mohammed Hasanuzzaman {Mohammed Hasanuzzaman Dblpfjxeaag}; Sabyasachi Kamila {Sabyasachi Kamila Dblpcadxjfdi}; Mandeep Kaur {Mandeep Kaur Dblphcxhcec}; Sriparna Saha {Sriparna Saha Dblpchxbggeyb}; Asif Ekbal {Asif Ekbal Dblpbbxdfja}
+@session Outstanding Papers 1 | Jason Eisner {Jason Eisner Dblpdhxdcgd}; Julia Hockenmaier {Julia Hockenmaier Dblpgexceei}
+Towards an Automatic Turing Test: Learning to Evaluate Dialogue Responses | Ryan Lowe {Ryan Lowe Dblpbccxdfgd}; Michael Noseworthy {Michael Noseworthy Dblpdeexbjbg}; Iulian Vlad Serban {Iulian Vlad Serban Dblpbgexfgba}; Nicolas Angelard-Gontier {Nicolas Angelard-Gontier Dblpcadxjega}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}; Joelle Pineau {Joelle Pineau Dblppxjoellepineau}
+A Transition-Based Directed Acyclic Graph Parser for UCCA | Daniel Hershcovich {Daniel Hershcovich Dblpbefxjdce}; Omri Abend {Omri Abend Dblpdaxibfj}; Ari Rappoport {Ari Rappoport Dblpaexebc}
+Abstract Syntax Networks for Code Generation and Semantic Parsing | Maxim Rabinovich {Maxim Rabinovich Dblpbefxjjbc}; Mitchell Stern {Mitchell Stern Dblpbjjxcdgd}; Dan Klein {Dan Klein Dblpjdxgaifyb}
+The Role of Prosody and Speech Register in Word Segmentation: A Computational Modelling Perspective | Bogdan Ludusan {Bogdan Ludusan Dblpjcxbagej}; Reiko Mazuka {Reiko Mazuka Dblpfhxhifh}; Mathieu Bernard {Mathieu Bernard Dblphcxiffg}; Alejandrina Cristia {Alejandrina Cristia Dblpbcixcbga}; Emmanuel Dupoux {Emmanuel Dupoux Dblpebxibga}
+A Two-Stage Parsing Method for Text-Level Discourse Analysis | Yizhong Wang {Yizhong Wang Dblphjxdgab}; Sujian Li {Sujian Li Dblpafxecii}; Houfeng Wang {Houfeng Wang Dblpdixbdfi}
+Error-repair Dependency Parsing for Ungrammatical Texts | Keisuke Sakaguchi {Keisuke Sakaguchi Dblpbchxabif}; Matt Post {Matt Post Dblpfbxibfb}; Benjamin Van Durme {Benjamin Van Durme Dblpagxehhf}
+@session Outstanding Papers 2 | Kristina Toutanova {Kristina Toutanova Dblpcfxbfca}; Wei Lu {Wei Lu Dblpjixggbdybb}
+Visualizing and Understanding Neural Machine Translation | Yanzhuo Ding {Yanzhuo Ding Dblpcacxbjic}; Yang Liu {Yang Liu Dblpfbxdhbayf}; Huanbo Luan {Huanbo Luan Dblpffxfibc}; Maosong Sun {Maosong Sun Dblpjfxdcjb}
+Detecting annotation noise in automatically labelled data | Ines Rehbein {Ines Rehbein Dblpjfxibfb}; Josef Ruppenhofer {Josef Ruppenhofer Dblpbfxibfd}
+Attention Strategies for Multi-Source Sequence-to-Sequence Learning | Jindřich Libovický {Jindřich Libovický Dblpbgaxihhe}; Jindřich Helcl {Jindřich Helcl Dblpbicxcdbc}
+A Neural Model for User Geolocation and Lexical Dialectology | Afshin Rahimi {Afshin Rahimi Dblphexeaiyb}; Trevor Cohn {Trevor Cohn Dblpggxegbd}; Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}
+Understanding and Detecting Supporting Arguments of Diverse Types | Xinyu Hua {Xinyu Hua Dblpcaaxhjbb}; Lu Wang {Lu Wang Dblpejxdiaayi}
+A Corpus of Natural Language for Visual Reasoning | Alane Suhr {Alane Suhr Dblpcadxjdag}; Mike Lewis {Mike Lewis Dblpbjxgcbe}; James Yeh {James Yeh Dblpeaxfig}; Yoav Artzi {Yoav Artzi Dblpdcxbaeij}
+@session Outstanding Papers 3 | Heng Ji {Heng Ji Dblpgbxceaiyb}
+Abstractive Document Summarization with a Graph-Based Attentional Neural Model | Jiwei Tan {Jiwei Tan Dblpbdgxigie}; Xiaojun Wan {Xiaojun Wan Dblpahxbfcb}; Jianguo Xiao {Jianguo Xiao Dblpdjxbbbf}
+Probabilistic Typology: Deep Generative Models of Vowel Inventories | Ryan Cotterell {Ryan Cotterell Dblpbegxedgb}; Jason Eisner {Jason Eisner Dblpdhxdcgd}
+Adversarial Multi-Criteria Learning for Chinese Word Segmentation | Xinchi Chen {Xinchi Chen Dblpbgdxbjca}; Zhan Shi {Zhan Shi Dblpchxbgca}; Xipeng Qiu {Xipeng Qiu Dblpgjxbdjf}; Xuanjing Huang {Xuanjing Huang Dblpafxghdfyb}
+Neural Joint Model for Transition-based Chinese Syntactic Analysis | Shuhei Kurita {Shuhei Kurita Dblpcadxjcjh}; Daisuke Kawahara {Daisuke Kawahara Dblphcxejib}; Sadao Kurohashi {Sadao Kurohashi Dblpecxcbej}
+Robust Incremental Neural Semantic Graph Parsing | Jan Buys {Jan Buys Dblpbfhxcbae}; Phil Blunsom {Phil Blunsom Dblpjgxehaf}
+@session Outstanding Papers 4 | Alessandro Moschitti {Alessandro Moschitti Dblpfexcbea}
+Joint Extraction of Entities and Relations Based on a Novel Tagging Scheme | Suncong Zheng {Suncong Zheng Dblpbddxcfji}; Feng Wang {Feng Wang Dblpjaxeccfycd}; Hongyun Bao {Hongyun Bao Dblpdexbaaid}; Yuexing Hao {Yuexing Hao Dblpbijxegbg}; Peng Zhou {Peng Zhou Dblpcdxficdyj}; Bo Xu {Bo Xu Dblpcgxbbjeyc}
+A Local Detection Approach for Named Entity Recognition and Mention Detection | Mingbin Xu {MingBin Xu Dblpbgdxbhhc}; Hui Jiang {Hui Jiang Dblpgexdcegyb}; Sedtawut Watcharawittayakul {Sedtawut Watcharawittayakul Dblpcadxjgac}
+Vancouver Welcomes You! Minimalist Location Metonymy Resolution | Milan Gritta {Milan Gritta Dblpcadxjdgi}; Mohammad Taher Pilehvar {Mohammad Taher Pilehvar Dblpbdgxihae}; Nut Limsopatham {Nut Limsopatham Dblpjixjjac}; Nigel Collier {Nigel Collier Dblpjaxcgbj}
+Unifying Text, Metadata, and User Network Representations with a Neural Network for Geolocation Prediction | Yasuhide Miura {Yasuhide Miura Dblpbgbxihih}; Motoki Taniguchi {Motoki Taniguchi Dblpcadxjdic}; Tomoki Taniguchi {Tomoki Taniguchi Dblpcadxjhfj}; Tomoko Ohkuma {Tomoko Ohkuma Dblpbgbxiibi}
+Multi-Task Video Captioning with Video and Entailment Generation | Ramakanth Pasunuru {Ramakanth Pasunuru Dblpbjjxbhei}; Mohit Bansal {Mohit Bansal Dblpdcxfced}
+@session Lifetime Achivement Award | 
+@track journal Computational Linguistics
+Lifetime Achievement Award: Translating Today into Tomorrow | Sheng Li
+@track
+@session Tutorials |
+@talk Tutorial: NLP for Precision Medicine | Hoifung Poon {Hoifung Poon Dblphixegaj}; Chris Quirk {Chris Quirk Dblpgdxhbid}; Kristina Toutanova {Kristina Toutanova Dblpcfxbfca}; Wen-tau Yih {Wen-tau Yih Dblpahxhbcj}
+@talk Tutorial: Multimodal Machine Learning: Integrating Language, Vision and Speech | Louis-Philippe Morency {Louis-Philippe Morency Dblpdbxhdj}; Tadas Baltrušaitis {Tadas Baltrušaitis Dblpcdxjgag}
+@talk Tutorial: Deep Learning for Semantic Composition | Xiaodan Zhu {Xiaodan Zhu Dblpjdxdba}; Edward Grefenstette {Edward Grefenstette Dblpijxjafi}
+@talk Tutorial: Deep Learning for Dialogue Systems | Yun-Nung Chen {Yun-Nung Chen Dblpaexjihi}; Asli Celikyilmaz {Asli Celikyilmaz Dblpbfxdhce}; Dilek Hakkani-Tür {Dilek Hakkani-Tür Dblphxdilekzhakkanitur}
+@talk Tutorial: Beyond Words: Deep Learning for Multiword Expressions and Collocations | Valia Kordoni {Valia Kordoni Dblpcdxghib}
+@talk Tutorial: Tutorial: Making Better Use of the Crowd | Jennifer Wortman Vaughan {Jennifer Wortman Vaughan Dblpwxjenniferwortman}

@@ -1,0 +1,18 @@
+# Rediscovering 50 Years 2012, held with ACL 2012
+# source: https://aclanthology.org/volumes/W12-32/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Rediscovering ACL Discoveries Through the Lens of ACL Anthology Network Citing Sentences | Dragomir Radev {Dragomir Radev Dblprxdragomirrradev}; Amjad Abu-Jbara {Amjad Abu-Jbara Dblpfgxjhgi}
+Towards a Computational History of the ACL: 1980-2008 | Ashton Anderson {Ashton Anderson Dblpcbxifce}; Dan Jurafsky {Dan Jurafsky Dblpdbxjif}; Daniel A. McFarland {Daniel A. McFarland Dblphhxiadf}
+Discovering Factions in the Computational Linguistics Community | Yanchuan Sim {Yanchuan Sim Dblpbbhxeaeg}; Noah A. Smith {Noah A. Smith Dblpjaxfcae}; David A. Smith {David A. Smith Dblpefxdbfj}
+He Said, She Said: Gender in the ACL Anthology | Adam Vogel {Adam Vogel Dblpgexbhi}; Dan Jurafsky {Dan Jurafsky Dblpdbxjif}
+Discourse Structure and Computation: Past, Present and Future | Bonnie Webber {Bonnie Webber Dblpjfxehdd}; Aravind Joshi {Aravind Joshi Dblpjxaravindkjoshi}
+Extracting glossary sentences from scholarly articles: A comparative evaluation of pattern bootstrapping and deep analysis | Melanie Reiplinger {Melanie Reiplinger Dblpbfaxfifi}; Ulrich Schäfer {Ulrich Schäfer Dblpihxcfii}; Magdalena Wolska {Magdalena Wolska Dblpfgxjji}
+Applying Collocation Segmentation to the ACL Anthology Reference Corpus | Vidas Daudaravičius {Vidas Daudaravičius Dblpadxhjcf}
+Text Reuse with ACL: (Upward) Trends | Parth Gupta {Parth Gupta Dblpiaxiecjyb}; Paolo Rosso {Paolo Rosso Dblpafxdegd}
+Integrating User-Generated Content in the ACL Anthology | Praveen Bysani {Praveen Bysani Dblpbbjxbcgf}; Min-Yen Kan {Min-Yen Kan Dblpkxminyenkan}
+Towards an ACL Anthology Corpus with Logical Document Structure. An Overview of the ACL 2012 Contributed Task | Ulrich Schäfer {Ulrich Schäfer Dblpihxcfii}; Jonathon Read {Jonathon Read Dblpjhxbfa}; Stephan Oepen {Stephan Oepen Dblpdgxfehh}
+Towards High-Quality Text Stream Extraction from PDF. Technical Background to the ACL 2012 Contributed Task | Øyvind Raddum Berg {Øyvind Raddum Berg Dblpcbhxeige}; Stephan Oepen {Stephan Oepen Dblpdgxfehh}; Jonathon Read {Jonathon Read Dblpjhxbfa}
+Combining OCR Outputs for Logical Document Structure Markup. Technical Background to the ACL 2012 Contributed Task | Ulrich Schäfer {Ulrich Schäfer Dblpihxcfii}; Benjamin Weitz {Benjamin Weitz Dblpeaxjccd}
+Linking Citations to their Bibliographic references | Huy Do Hoang Nhat {Huy Do Hoang Nhat Dblpbdcxfgdg}; Praveen Bysani {Praveen Bysani Dblpbbjxbcgf}
+@session Organizers |
+@talk Organizing committee | Rafael E. Banchs {Rafael E. Banchs Dblpdaxcfaa} [organizer]

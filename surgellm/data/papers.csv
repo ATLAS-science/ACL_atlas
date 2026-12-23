@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,UNJOIN: Enhancing Multi-Table Text-to-SQL Generation via Schema Simplification,Poojah Ganesan; Rajat Aayush Jha; Dan Roth; Vivek Gupta,,,surgellm2026.txt
+1,2026,paper,The Mighty ToRR: A Benchmark for Table Reasoning and Robustness in LLMs,Shir Ashury-Tahan; Yifan Mai; Rajmohan C; Ariel Gera; Yotam Perlitz; Asaf Yehudai; Elron Bandel; Leshem Choshen; Eyal Shnarch; Percy Liang; Michal Shmueli-Scheuer,,,surgellm2026.txt
+1,2026,paper,Ontology-Free General-Domain Knowledge Graph-to-Text Generation Dataset Synthesis using Large Language Model,Daehui Kim; Deokhyung Kang; Sangwon Ryu; Gary Lee,,,surgellm2026.txt
+1,2026,paper,Output-Space Search: Targeting LLM Generations in a Frozen Encoder-Defined Output Space,Tobias Materzok,,,surgellm2026.txt
+1,2026,paper,TreeDiff: AST-Guided Code Generation with Diffusion LLMs,Yiming Zeng; Jinghan Cao; Zexin Li; Yiming Chen; Tao Ren; Zhuochun Li; Dawei Xiang; Xidong Wu; Shangqian Gao; Tingting Yu,,,surgellm2026.txt
+1,2026,paper,Chart-RL: Generalized Chart Comprehension via Reinforcement Learning with Verifiable Rewards,Xin Zhang; Xingyu Li; Rongguang Wang; Ruizhong Miao; Zheng Wang; Yuying Wang; Dan Roth; Chenyang Li,,,surgellm2026.txt
+1,2026,paper,RSAT: Structured Attribution Makes Small Language Models Faithful Table Reasoners,Jugal Gajjar; Kamalasankari Subramaniakuppusamy,,,surgellm2026.txt
+1,2026,paper,"Framework of Thoughts: A Foundation Framework for Dynamic and Optimized Reasoning based on Chains, Trees, and Graphs",Felix Fricke; Simon Malberg; Georg Groh,,,surgellm2026.txt
+1,2026,paper,TabGuard: Agentic LLM Orchestration for Adaptive Tabular Anomaly Detection via Dynamic Validator Selection and Generation,Srihari Unnikrishnan; Minghua Ma,,,surgellm2026.txt
+1,2026,paper,StructSurvey: Structured Agentic Retrieval for Automated Survey Paper Generation,Paolo Pedinotti; Enrico Santus,,,surgellm2026.txt
+1,2026,paper,Modeling LLM Agent Reviewer Dynamics in Elo-Ranked Review System,Hsiang-Wei Huang; Junbin Lu; Kuang-Ming Chen; Jianxu Shangguan; Jenq-Neng Hwang,,,surgellm2026.txt
+1,2026,paper,DSMentor: Curriculum-Guided Inference with Online Memory for Data-Science LLM Agents,He Wang; Alexander Hanbo Li; Yiqun Hu; Sheng Zhang; Hideo Kobayashi; Jiani Zhang; Henghui Zhu; Chung-Wei Hang; Patrick Ng,,,surgellm2026.txt
+1,2026,paper,Asking language models how to represent data for fine-tuning,Usneek Singh; Ananya Singha; Abhijeet Awasthi; Sumit Gulwani; Aditya Kanade; Vu Le; Mukul Singh; Gust Verbruggen,,,surgellm2026.txt
+1,2026,paper,TabBridge: Bridging Structure and Context for Accurate Table Reasoning,Jeongwoo Lee; Eunsoo Lee; Jihie Kim,,,surgellm2026.txt
+1,2026,paper,Map-of-Actions: Deliberate Reasoning over Multi-Labeled Graphs,Wuguang Ni; Kai Yang,,,surgellm2026.txt
+1,2026,paper,Routing End User Queries to Enterprise Databases,Saikrishna Sudarshan; Tanay Kulkarni; Manasi Patwardhan; Lovekesh Vig; Ashwin Srinivasan; Tanmay Tulsidas Verlekar,,,surgellm2026.txt
+1,2026,paper,"SchemaScope: How Join-Hop Depth Breaks Text-to-SQL in Large Language Models, and a Decomposition-Based Remedy",Kaustubh S. Bukkapatnam; Rayan Malik,,,surgellm2026.txt
+1,2026,paper,Generalization in Graph Reasoning: A Systematic Comparison of LLM Training Approaches,Sola Shirai; Kavitha Srinivas; Julian Dolby; Michael Katz; Shirin Sohrabi; Horst Samulowitz,,,surgellm2026.txt
+1,2026,paper,Can LLMs Self-Correct Table Reasoning Errors?,Farseen Shaikh,,,surgellm2026.txt
+1,2026,paper,Mixed-Policy GRPO for Text-to-SQL with Off-Policy Data Generation,Marko Sterbentz; Michael Glass; Nhan H Pham; Dharmashankar Subramanian; Kristian J Hammond,,,surgellm2026.txt
+1,2026,paper,TabFaith: Benchmarking and Improving Structural Faithfulness in LLM Table Summarization,Kaustubh S. Bukkapatnam; Sohum Mehta,,,surgellm2026.txt
+1,2026,paper,StructHallu-Drift: Benchmarking Structured Hallucinations Under Schema Evolution in LLMs,Mujtaba Hasan,,,surgellm2026.txt
+1,2026,paper,Reasoners or Translators? Contamination-aware Evaluation and Neuro-Symbolic Robustness on Tax Law,Parisa Kordjamshidi; Samer Aslan; Madhavan Seshadri; Leslie Barrett; Enrico Santus,,,surgellm2026.txt
+1,2026,paper,More Than Efficiency: Embedding Compression Improves Domain Adaptation in Dense Retrieval,Chunsheng Zuo; Daniel Khashabi,,,surgellm2026.txt
+1,2026,session,Organizers,,,,surgellm2026.txt
+1,2026,talk,Organizing committee,Vivek Gupta (organizer); Kaize Ding (organizer); Harsha Kokel (organizer); Yue Zhao (organizer); Amit Agarwal (organizer); Yu Wang (organizer); Michael Glass (organizer); Yu Zhang (organizer); Kavitha Srinivas (organizer); Xiusi Chen (organizer); Oktie Hassanzadeh (organizer); Qi Zhu (organizer); Shuaichen Chang (organizer); Yuan Luo (organizer),Organizers,,surgellm2026.txt

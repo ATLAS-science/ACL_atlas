@@ -1,0 +1,37 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:alison-smith-dblpcdaxeiec,Alison Smith,,2,0,0,0,0,0,0,2014,2014,2014,6,0,high,one spelling of the name
+name:christopher-manning-dblpmxchristopherdmanning,Christopher Manning,,2,0,0,0,0,0,0,2014,2014,2014,3,2,high,one spelling of the name
+name:jason-chuang-dblpadxjbdi,Jason Chuang,,1,0,0,0,0,1,0,2014,2014,2014,4,0,high,one spelling of the name
+name:angel-chang-dblpegxbaeij,Angel Chang,,1,0,0,0,0,0,0,2014,2014,2014,2,2,high,one spelling of the name
+name:brendan-o-connor-dblpbaxbeib,Brendan O’Connor,,1,0,0,0,0,0,0,2014,2014,2014,0,8,high,one spelling of the name
+name:carson-sievert-dblpbhcxggdg,Carson Sievert,,1,0,0,0,0,0,0,2014,2014,2014,1,6,high,one spelling of the name
+name:doug-downey-dblpfhxfdgd,Doug Downey,,1,0,0,0,0,0,0,2014,2014,2014,3,3,high,one spelling of the name
+name:enamul-hoque-dblpecixgedi,Enamul Hoque,,1,0,0,0,0,0,0,2014,2014,2014,2,4,high,one spelling of the name
+name:erin-kelly-dblpdgbxdfja,Erin Kelly,,1,0,0,0,0,0,0,2014,2014,2014,1,7,high,one spelling of the name
+name:giuseppe-carenini-dblpdaxdjje,Giuseppe Carenini,,1,0,0,0,0,0,0,2014,2014,2014,2,4,high,one spelling of the name
+name:glen-coppersmith-dblpafxjfhi,Glen Coppersmith,,1,0,0,0,0,0,0,2014,2014,2014,1,7,high,one spelling of the name
+name:hsun-wen-chiu-dblpbeaxdcbe,Hsun-wen Chiu,,1,0,0,0,0,0,0,2014,2014,2014,4,1,high,one spelling of the name
+name:jasy-suet-yan-liew-dblphdxjfjh,Jasy Suet Yan Liew,,1,0,0,0,0,0,0,2014,2014,2014,2,5,high,one spelling of the name
+name:jordan-boyd-graber-dblpfhxfjfa,Jordan Boyd-Graber,,1,0,0,0,0,0,0,2014,2014,2014,4,0,high,one spelling of the name
+name:kenneth-shirley-dblpbebxjjje,Kenneth Shirley,,1,0,0,0,0,0,0,2014,2014,2014,1,6,high,one spelling of the name
+name:kevin-crowston-dblpjhxgjdc,Kevin Crowston,,1,0,0,0,0,0,0,2014,2014,2014,2,5,high,one spelling of the name
+name:kunpeng-zhang-dblpiixcbhcyb,Kunpeng Zhang,,1,0,0,0,0,0,0,2014,2014,2014,3,3,high,one spelling of the name
+name:leah-findlater-dblpjgxcjih,Leah Findlater,,1,0,0,0,0,0,0,2014,2014,2014,4,0,high,one spelling of the name
+name:manolis-savva-dblpcbxjjce,Manolis Savva,,1,0,0,0,0,0,0,2014,2014,2014,2,2,high,one spelling of the name
+name:mei-hua-chen-dblpgjxjhgj,Mei-Hua Chen,,1,0,0,0,0,0,0,2014,2014,2014,4,1,high,one spelling of the name
+name:meredith-myers,Meredith Myers,,1,0,0,0,0,0,0,2014,2014,2014,2,0,high,one spelling of the name
+name:nancy-mccracken-dblpfexeiei,Nancy McCracken,,1,0,0,0,0,0,0,2014,2014,2014,2,5,high,one spelling of the name
+name:rebecca-weiss-dblpbfjxajda,Rebecca Weiss,,1,0,0,0,0,0,0,2014,2014,2014,0,9,high,one spelling of the name
+name:shafiq-joty-dblpgcxcahi,Shafiq Joty,,1,0,0,0,0,0,0,2014,2014,2014,2,4,high,one spelling of the name
+name:shih-ting-huang-dblpecxhbbb,Shih-Ting Huang,,1,0,0,0,0,0,0,2014,2014,2014,4,1,high,one spelling of the name
+name:shimei-pan-dblppxshimeipan,Shimei Pan,,1,0,0,0,0,0,0,2014,2014,2014,3,3,high,one spelling of the name
+name:sonal-gupta-dblpebxdeag,Sonal Gupta,,1,0,0,0,0,0,0,2014,2014,2014,1,2,high,one spelling of the name
+name:timothy-hawes-dblpcfxhdic,Timothy Hawes,,1,0,0,0,0,0,0,2014,2014,2014,2,0,high,one spelling of the name
+name:ting-hui-kao-dblpbhxbbece,Ting-Hui Kao,,1,0,0,0,0,0,0,2014,2014,2014,4,1,high,one spelling of the name
+name:tzu-hsi-yen-dblpbchxdjcb,Tzu-Hsi Yen,,1,0,0,0,0,0,0,2014,2014,2014,4,1,high,one spelling of the name
+name:yi-yang-dblpddxeifeyec,Yi Yang,,1,0,0,0,0,0,0,2014,2014,2014,3,3,high,one spelling of the name
+name:yuening-hu-dblpggxjhgj,Yuening Hu,,1,0,0,0,0,0,0,2014,2014,2014,4,0,high,one spelling of the name
+name:jeffrey-heer-dblpchxefai,Jeffrey Heer,,0,0,0,0,0,1,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"
+name:marti-hearst-dblphxmartiahearst,Marti Hearst,,0,0,0,0,0,1,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"
+name:philipp-koehn-dblpiexefdi,Philipp Koehn,,0,0,0,0,0,1,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"
+name:spence-green-dblpaaxjabe,Spence Green,,0,0,0,0,0,1,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"

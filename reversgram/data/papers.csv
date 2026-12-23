@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,1991,paper,"Monotonicity, Headedness, and Reversible Grammar",Martin Kay,,,reversgram1991.txt
+1,1991,paper,Reversibility in a Constraint and Type based Logic Grammar: Application to Secondary Predication,Palmira Marrafa; Patrick Saint-Dizier,,,reversgram1991.txt
+1,1991,paper,Towards Uniform Processing of Constraint-based Categorial Grammars,Gertjan van Noord,,,reversgram1991.txt
+1,1991,paper,"Inherently Reversible Grammars, Logic Programming and Computability",Marc Dymetman,,,reversgram1991.txt
+1,1991,paper,Reversibility and Modularity in Natural Language Generation,Gunter Neumann,,,reversgram1991.txt
+1,1991,paper,Reversible NLP by Deriving the Grammars From the Knowledge Base,David D. McDonald,,,reversgram1991.txt
+1,1991,paper,Syntactic Choice in Language Generation,Lee Fedder,,,reversgram1991.txt
+1,1991,paper,Generation and Translation Towards a Formalism-Independent Characterisation,Henry S. Thompson,,,reversgram1991.txt
+1,1991,paper,Reversible Machine Translation: What to Do When the Languages Don’t Line Up,James Barnett; Inderjeet Mani; Paul Martin; Elaine Rich,,,reversgram1991.txt
+1,1991,paper,"A Uniform Architecture for Parsing, Generation and Transfer",Remi Zajac,,,reversgram1991.txt
+1,1991,paper,"Common Heuristics for Parsing, Generation, and Whatever...",Koiti Hasida,,,reversgram1991.txt
+1,1991,paper,A General Computational Method for Grammar Inversion,Tomek Strzalkowski,,,reversgram1991.txt
+1,1991,paper,Compiling Trace & Unification Grammar for Parsing and Generation,Hans Ulrich Block,,,reversgram1991.txt
+1,1991,paper,Shared Preferences,James Barnett; Inderjeet Mani,,,reversgram1991.txt
+1,1991,paper,Handling Pragmatic Information With A Reversible Architecture,Masato Ishizaki,,,reversgram1991.txt
+1,1991,paper,A Semantic Interpreter for Systemic Grammars,Tim F. O’Donoghue,,,reversgram1991.txt

@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,paper,"Extracting Opinions, Opinion Holders, and Topics Expressed in Online News Media Text",Soo-Min Kim; Eduard Hovy,,,sentsubj2006.txt
+1,2006,paper,Toward Opinion Summarization: Linking the Sources,Veselin Stoyanov; Claire Cardie,,,sentsubj2006.txt
+1,2006,paper,A System for Summarizing and Visualizing Arguments in Subjective Documents: Toward Supporting Decision Making,Atsushi Fujii; Tetsuya Ishikawa,,,sentsubj2006.txt
+1,2006,paper,User-directed Sentiment Analysis: Visualizing the Affective Content of Documents,Michelle L. Gregory; Nancy Chinchor; Paul Whitney; Richard Carter; Elizabeth Hetzler; Alan Turner,,,sentsubj2006.txt
+1,2006,paper,Annotating Attribution in the Penn Discourse TreeBank,Rashmi Prasad; Nikhil Dinesh; Alan Lee; Aravind Joshi; Bonnie Webber,,,sentsubj2006.txt
+1,2006,paper,Searching for Sentences Expressing Opinions by using Declaratively Subjective Clues,Nobuaki Hiroshima; Setsuo Yamada; Osamu Furuse; Ryoji Kataoka,,,sentsubj2006.txt
+1,2006,paper,Exploitation in Affect Detection in Open-Ended Improvisational Text,Li Zhang; John A. Barnden; Robert J. Hendley; Alan M. Wallington,,,sentsubj2006.txt
+1,2006,paper,Towards a validated model for affective classification of texts,Michel Généreux; Roger Evans,,,sentsubj2006.txt
+1,2006,session,Organizers,,,,sentsubj2006.txt
+1,2006,talk,Organizing committee,Michael Gamon (organizer); Anthony Aue (organizer),Organizers,,sentsubj2006.txt

@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,MultiReflect: Multimodal Self-Reflective RAG-based Automated Fact-Checking,Uku Kangur; Krish Agrawal; Yashashvi Singh; Ahmed Sabir; Rajesh Sharma,,,magmar2025.txt
+1,2025,paper,CollEX – A Multimodal Agentic RAG System Enabling Interactive Exploration of Scientific Collections,Florian Schneider; Narges Baba Ahmadi; Niloufar Baba Ahmadi; Iris Vogel; Martin Semmann; Chris Biemann,,,magmar2025.txt
+1,2025,paper,VoxRAG: A Step Toward Transcription-Free RAG Systems in Spoken Question Answering,Zackary Rackauckas; Julia Hirschberg,,,magmar2025.txt
+1,2025,paper,Cross-modal Clustering-based Retrieval for Scalable and Robust Image Captioning,Jingyi You; Hiroshi Sasaki; Kazuma Kadowaki,,,magmar2025.txt
+1,2025,paper,"Multimodal Retrieval-Augmented Generation: Unified Information Processing Across Text, Image, Table, and Video Modalities",Nazarii Drushchak; Nataliya Polyakovska; Maryna Bautina; Taras Semenchenko; Jakub Koscielecki; Wojciech Sykala; Michal Wegrzynowski,,,magmar2025.txt
+1,2025,paper,Making LVLMs Look Twice: Contrastive Decoding with Contrast Images,Avshalom Manevich; Reut Tsarfaty,,,magmar2025.txt
+1,2025,paper,MT2ST: Adaptive Multi-Task to Single-Task Learning,Dong Liu; Yanxuan Yu,,,magmar2025.txt
+1,2025,paper,Cross-Modal Augmentation for Low-Resource Language Understanding and Generation,Zichao Li; Zong Ke,,,magmar2025.txt
+1,2025,paper,FORTIFY: Generative Model Fine-tuning with ORPO for ReTrieval Expansion of InFormal NoisY Text,Dan DeGenaro; Eugene Yang; David Etter; Cameron Carpenter; Kate Sanders; Alexander Martin; Kenton Murray; Reno Kriz,,,magmar2025.txt
+1,2025,session,Organizers,,,,magmar2025.txt
+1,2025,talk,Organizing committee,Reno Kriz (organizer); Kenton Murray (organizer),Organizers,,magmar2025.txt
+2,2026,paper,When Image and Text Disagree: Cross-Modal Evidence Conflict in Multimodal Retrieval-Augmented Generation,Jasper Kyle Catapang,,,magmar2026.txt
+2,2026,paper,MODE-RAG: Manifold Outlier Diagnosis and Energy-based Retrieval-Augmented Generation Evaluation,Zehang Wei; JiaXin Dai; Jiamin Yan; Xiang Xiang,,,magmar2026.txt
+2,2026,paper,Non-Event Oriented Video Assessments in Long-Form Robot Videos,Stephanie M. Lukin; Kimberly A. Pollard; Claire Bonial; Cory J. Hayes; Ron Artstein; Kallirroi Georgila; David Traum,,,magmar2026.txt
+2,2026,paper,Less is More: Controlled Visual Evidence Routing and Redundancy Compression for Key Information Extraction,Yang Li; Yajiao Wang; Wenhao Hu; Mengting Zhang; Zhixiong Zhang,,,magmar2026.txt
+2,2026,paper,KoViDoRe: A Benchmark for Korean Visual Document Retrieval,Yongbin Choi; Yongwoo Song; Mujeen Sung,,,magmar2026.txt
+2,2026,paper,Decoupling Semantics and Logic: A Training-Free Coarse-to-Fine Pipeline for Video Retrieval-Augmented Generation,JiaXin Dai; Zehang Wei; Jiamin Yan; Xiang Xiang,,,magmar2026.txt
+2,2026,paper,MARQUIS: A Three-Stage Pipeline for Video Retrieval-Augmented Generation,Debashish Chakraborty; Dengjia Zhang; Jialiang Jin; Katherine M. Guerrerio; Hanting Liu; Hanxiang Qin; Tyler Skow; Alexander Martin; Reno Kriz; Benjamin Van Durme,,,magmar2026.txt
+2,2026,paper,TRACE: Evidence Grounding-Guided Multi-Video Event Understanding and Claim Generation,Pengyu Yan; Akhil V S S Gorugantu; Mahesh Bhosale; Abdul Wasi; Vishvesh Trivedi; David Doermann,,,magmar2026.txt
+2,2026,paper,CRAFT: Critic-Refined Adaptive Key-Frame Targeting for Multimodal Video Question Answering,Mahesh Bhosale; Abdul Wasi; Vishvesh Trivedi; Pengyu Yan; Akhil V S S Gorugantu; David Doermann,,,magmar2026.txt
+2,2026,paper,Findings of the MAGMaR 2026 Shared Task,Alexander Martin; Dengjia Zhang; Joel Brogan; Francis Ferraro; Jeremy Gwinnup; Reno Kriz; Teng Long; Kenton Murray; Andrew Yates; Xiang Xiang,,,magmar2026.txt
+2,2026,session,Organizers,,,,magmar2026.txt
+2,2026,talk,Organizing committee,Kenton Murray (organizer); Reno Kriz (organizer),Organizers,,magmar2026.txt

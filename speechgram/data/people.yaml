@@ -1,0 +1,30 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aarne-ranta-dblphfxdgcc, dblp: "75/3622"}
+  - {id: name:beth-ann-hockey-dblpffxcgbc, dblp: "55/2612"}
+  - {id: name:bjorn-bringert-dblpjaxgigc, dblp: "90/6862"}
+  - {id: name:elisabeth-kron-dblpccfxgcdf, dblp: "225/6235"}
+  - {id: name:glenn-flores-dblpccfxfhdi, dblp: "225/5738"}
+  - {id: name:manny-rayner-dblpaaxbghf, dblp: "00/1675"}
+  - {id: name:marianne-santaholma-dblpjhxcadj, dblp: "97/2039"}
+  - {id: name:marianne-starlander-dblpajxggbg, dblp: "09/6616"}
+  - {id: name:max-chickering-dblpcxdavidmaxwellchickering, dblp: "c/DavidMaxwellChickering"}
+  - {id: name:nadine-perera-dblpeixibgb, dblp: "48/8161"}
+  - {id: name:nikos-chatzichrisafis-dblpiixbefh, dblp: "88/1457"}
+  - {id: name:nikos-tsourakis-dblpcjxbjhe, dblp: "29/1974"}
+  - {id: name:peter-ljunglof-dblpdgxgab, dblp: "36/601"}
+  - {id: name:pierrette-bouillon-dblpjixgfcb, dblp: "98/6521"}
+  - {id: name:rebecca-jonson-dblpbixdied, dblp: "18/3843"}
+  - {id: name:sudeep-gandhe-dblphdxfcdf, dblp: "73/5235"}
+  - {id: name:tim-paek-dblpjexeihj, dblp: "94/4879"}
+  - {id: name:yun-cheng-ju-dblpgaxgeah, dblp: "60/6407"}

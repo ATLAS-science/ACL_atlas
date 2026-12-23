@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alan-lee-dblpchxdadb, dblp: "27/3031"}
+  - {id: name:alan-m-wallington-dblpwxalanmwallington, dblp: "w/AlanMWallington"}
+  - {id: name:alan-turner-dblpgbxgefa, dblp: "61/6450"}
+  - {id: name:anthony-aue-dblpaxanthonyaue, dblp: "a/AnthonyAue"}
+  - {id: name:aravind-joshi-dblpjxaravindkjoshi, dblp: "j/AravindKJoshi"}
+  - {id: name:atsushi-fujii-dblpbexcbej, dblp: "14/2149"}
+  - {id: name:bonnie-webber-dblpjfxehdd, dblp: "95/4733"}
+  - {id: name:claire-cardie-dblpcxclairecardie, dblp: "c/ClaireCardie"}
+  - {id: name:eduard-hovy-dblpehxcefe, dblp: "47/2454"}
+  - {id: name:elizabeth-hetzler-dblpbidxbdig, dblp: "183/1386"}
+  - {id: name:john-a-barnden-dblpbxjohnabarnden, dblp: "b/JohnABarnden"}
+  - {id: name:michael-gamon-dblpgxmichaelgamon, dblp: "g/MichaelGamon"}
+  - {id: name:michel-genereux-dblpeaxfceh, dblp: "40/5247"}
+  - {id: name:michelle-l-gregory-dblpfcxdfad, dblp: "52/3503"}
+  - {id: name:nancy-chinchor-dblpffxgbj, dblp: "55/619"}
+  - {id: name:nikhil-dinesh-dblpeaxegh, dblp: "40/467"}
+  - {id: name:nobuaki-hiroshima-dblpdgxcbad, dblp: "36/2103"}
+  - {id: name:osamu-furuse-dblpbbxcjhe, dblp: "11/2974"}
+  - {id: name:paul-whitney-dblpjdxcgdj, dblp: "93/2639"}
+  - {id: name:rashmi-prasad-dblpcaxfjfj, dblp: "20/5959"}
+  - {id: name:richard-carter-dblphexdgda, dblp: "74/3630"}
+  - {id: name:robert-j-hendley-dblpihxfahb, dblp: "87/5071"}
+  - {id: name:roger-evans-dblpahxdgja, dblp: "07/3690"}
+  - {id: name:ryoji-kataoka-dblpihxcja, dblp: "87/290"}
+  - {id: name:setsuo-yamada-dblpdbxbafa, dblp: "31/1050"}
+  - {id: name:soo-min-kim-dblpbefxfdag, dblp: "145/5306"}
+  - {id: name:tetsuya-ishikawa-dblpeexhca, dblp: "44/720"}
+  - {id: name:veselin-stoyanov-dblpchfxdcfi, dblp: "275/3258"}

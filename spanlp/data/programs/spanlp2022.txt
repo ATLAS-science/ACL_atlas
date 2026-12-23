@@ -1,0 +1,10 @@
+# Spa-NLP 2022, held with ACL 2022
+# source: https://aclanthology.org/volumes/2022.spanlp-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Improving Discriminative Learning for Zero-Shot Relation Extraction | Van-Hien Tran {Van-Hien Tran Dblpbhixegii}; Hiroki Ouchi {Hiroki Ouchi Dblpbeixefca}; Taro Watanabe {Taro Watanabe Dblpfaxeheb}; Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}
+Choose Your QA Model Wisely: A Systematic Study of Generative and Extractive Readers for Question Answering | Man Luo {Man Luo Dblpeexbaadgyd}; Kazuma Hashimoto {Kazuma Hashimoto Dblphgxcgfd}; Semih Yavuz {Semih Yavuz Dblpbcjxbcbh}; Zhiwei Liu {Zhiwei Liu Dblpjaxjejjyb}; Chitta Baral {Chitta Baral Dblpbxchittabaral}; Yingbo Zhou {Yingbo Zhou Dblphcxigbeyc}
+Efficient Machine Translation Domain Adaptation | Pedro Martins {Pedro Martins Dblpccdxeide}; Zita Marinho {Zita Marinho Dblpbhfxbeca}; Andre Martins {Andre Martins Dblpmxandreftmartins}
+Field Extraction from Forms with Unlabeled Data | Mingfei Gao {Mingfei Gao Dblpghxgicf}; Zeyuan Chen {Zeyuan Chen Dblpbjbxbfhiyb}; Nikhil Naik {Nikhil Naik Dblpedxhhjh}; Kazuma Hashimoto {Kazuma Hashimoto Dblphgxcgfd}; Caiming Xiong {Caiming Xiong Dblpiaxhcic}; Ran Xu {Ran Xu Dblphbxbchayb}
+Knowledge Base Index Compression via Dimensionality and Precision Reduction | Vilém Zouhar {Vilém Zouhar Dblpcfexbidc}; Marius Mosbach {Marius Mosbach Dblpccixidia}; Miaoran Zhang {Miaoran Zhang Dblpdacxegjh}; Dietrich Klakow {Dietrich Klakow Dblpaaxbieg}
+@session Organizers |
+@talk Organizing committee | Rajarshi Das {Rajarshi Das Dblpbfxccag} [organizer]; Patrick Lewis [organizer]; Sewon Min {Sewon Min Dblpcadxjeab} [organizer]; June Thai {June Thai Dblpdagxbcif} [organizer]; Manzil Zaheer {Manzil Zaheer Dblpeaxbahab} [organizer]

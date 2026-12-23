@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,1998,paper,The representation of syntactically unexpressed complements to Nouns,Ralf Naumann,,,nominals1998.txt
+1,1998,paper,"A Dynamic Temporal Logic of Events, Intervals and States for Nominalization in Natural Language",Raft Naumann,,,nominals1998.txt
+1,1998,paper,Representation and Processing of Chinese Nominals and Compounds,Evelyne Viegas; Wanying Jin; Ron Dolan; Stephen Beale,,,nominals1998.txt
+1,1998,paper,Using NOMLEX to Produce Nominalization Patterns for Information Extraction,Adam Meyers; Catherine Macleod; Roman Yangarber; Ralph Grishman; Leslie Barrett; Ruth Reeves,,,nominals1998.txt
+1,1998,paper,Construction of Japanese Nominal Semantic Dictionary using “A NO B” Phrases in Corpora,Sadao Kurohashi; Masaki Murata; Yasunori Yata; Mitsunobu Shimada; Makoto Nagao,,,nominals1998.txt
+1,1998,paper,The treatment of noun phrase queries in a natural language database access system,Alexandra Klein; Johannes Matiasek; Harald Trost,,,nominals1998.txt
+1,1998,paper,Integrating Referring and Informing in NP Planning,Michael O’Donnell; Hua Cheng; Janet Hitzeman,,,nominals1998.txt
+1,1998,paper,Coreference in Knowledge Editing,Kees van Deemter; Richard Power,,,nominals1998.txt
+1,1998,paper,Automatic Collection and Analysis of GermanCompounds,John Goldsmith; Tom Reutter,,,nominals1998.txt
+1,1998,paper,Simplex NPs Clustered by Head: A Method for Identifying Significant Topics Within a Document,Nina Wacholder,,,nominals1998.txt
+1,1998,paper,Tools for locating noun phrases with finite state transducers,Jean Senellart,,,nominals1998.txt
+1,1998,paper,Exemplar-Based Sense Modulation,Mohsen Rais-Ghasem; Jean-Pierre Corriveau,,,nominals1998.txt
+1,1998,paper,Nominal Metonymy Processing,Boyan Onyshkevych,,,nominals1998.txt
+1,1998,paper,The Role of Cardinality in Metonymic Extensions to Nouns,Helmut Horacek,,,nominals1998.txt

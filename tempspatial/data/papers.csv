@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2001,paper,Generating A 3D Simulation Of A Car Accident From A Written Description In Natural Language: The CarSim System,Sylvain Dupuy; Arjan Egges; Vincent Legendre; Pierre Nugues,,,tempspatial2001.txt
+1,2001,paper,Specification In Terms Of Interactional Properties As A Way To Optimize Semantic Representation Of Spatial Expressions,Viktor Pekar,,,tempspatial2001.txt
+1,2001,paper,Towards Invariant Meanings Of Spatial Prepositions and Preverbs,Jean-Pierre Desclés; Ewa Gwiazdecka; Azucena Montes-Rendon,,,tempspatial2001.txt
+1,2001,paper,Directional PPs And Reference Frames In DRT,Didier Maillat,,,tempspatial2001.txt
+1,2001,paper,A Model For Processing Temporal References In Chinese,Wenjie Li; Kam-Fai Wong; Chunfa Yuan,,,tempspatial2001.txt
+1,2001,paper,Telling Temporal Locating Adverbials And Time-Denoting Expressions Apart,Telmo Móia,,,tempspatial2001.txt
+1,2001,paper,Temporal Information And Discourse Relations In Narratives: The Role Of French Connectives ‘Puis’ And ‘Un Peu Plus Tard’,Myriam Bras; Anne Le Draoulec; Laure Vieu,,,tempspatial2001.txt
+1,2001,paper,"Unifying Tense, Aspect And Modality Across Languages",Cornelia Zelinsky-Wibbelt,,,tempspatial2001.txt
+1,2001,paper,From Temporal Expressions To Temporal Information: Semantic Tagging Of News Messages,Frank Schilder; Christopher Habel,,,tempspatial2001.txt
+1,2001,paper,A Pilot Study On Annotating Temporal Relations In Text,Andrea Setzer; Robert Gaizauskas,,,tempspatial2001.txt
+1,2001,paper,A Multilingual Approach To Annotating And Extracting Temporal Information,George Wilson; Inderjeet Mani; Beth Sundheim; Lisa Ferro,,,tempspatial2001.txt
+1,2001,paper,Assigning Time-Stamps To Event-Clauses,Elena Filatova; Eduard Hovy,,,tempspatial2001.txt
+1,2001,paper,A System For Extraction Of Temporal Expressions From French Texts Based On Syntactic And Semantic Constraints,Nikolai Vazov,,,tempspatial2001.txt
+1,2001,paper,The Annotation Of Temporal Information In Natural Language Sentences,Graham Katz; Fabrizio Arosio,,,tempspatial2001.txt
+1,2001,session,Talks and panels,,,,tempspatial2001.txt
+1,2001,invited,"Some Facts About Times, Events and Subjects - Invited Talk",Fabio Pianesi,Talks and panels,,tempspatial2001.txt

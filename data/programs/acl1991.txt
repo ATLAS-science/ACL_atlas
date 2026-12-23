@@ -1,0 +1,64 @@
+# ACL 1991
+# source: https://aclanthology.org/events/acl-1991/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
+# the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# works that only dblp has: 3 (data/sources/extra-acl.tsv)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Resolution of Collective-Distributive Ambiguity Using Model-Based Reasoning | Chinatsu Aone {Chinatsu Aone Dblphgxfjff}
+Inclusion, Disjointness and Choice: The Logic of Linguistic Classification | Bob Carpenter {Bob Carpenter Dblphaxefcg}; Carl Pollard {Carl Pollard Dblpgixficg}
+Event-building through Role-filling and Anaphora Resolution | Greg Whittemore {Greg Whittemore Dblpgcxcgig}; Melissa Macpherson {Melissa Macpherson Dblpabxgcjd}; Greg Carlson {Greg Carlson Dblpgbxgici}
+Toward a Plan-Based Understanding Model for Mixed-Initiative Dialogues | Hiroaki Kitano {Hiroaki Kitano Dblphbxbgcc}; Carol Van Ess-Dykema {Carol Van Ess-Dykema Dblpaexgefa}
+An Algorithm for Plan Recognition in Collaborative Discourse | Karen E. Lochbaum {Karen E. Lochbaum Dblphjxchge}
+A Three-Level Model for Plan Exploration | Lance A. Ramshaw {Lance A. Ramshaw Dblpacxhgh}
+A Tripartite Plan-Based Model of Dialogue | Lynn Lambert {Lynn Lambert Dblpaixfcch}; Sandra Carberry {Sandra Carberry Dblpiexbbga}
+Discourse Relations and Defeasible Knowledge | Alex Lascarides {Alex Lascarides Dblpbexbgdf}; Nicholas Asher {Nicholas Asher Dblpddxddia}
+Some Facts About Centers, Indexicals, and Demonstratives | Rebecca J. Passonneau {Rebecca J. Passonneau Dblpaexgjg}
+Type-Raising and Directionality in Combinatory Grammar | Mark Steedman {Mark Steedman Dblpsxmarksteedman}
+Efficient Incremental Processing With Categorial Grammar | Mark Hepple {Mark Hepple Dblpadxbede}
+Compose-Reduce Parsing | Henry S. Thompson {Henry S. Thompson Dblphjxcci}; Mike Dixon {Mike Dixon Dblphixcifg}; John Lamping {John Lamping Dblpecxbghg}
+LR Recursive Transition Networks for Earley and Tomita Parsing | Mark Perlin {Mark Perlin Dblpbgxejib}
+Polynomial Time and Space Shift-Reduce Parsing of Arbitrary Context-free Grammars | Yves Schabes {Yves Schabes Dblpcexbfd}
+Head Corner Parsing for Discontinuous Constituency | Gertjan van Noord {Gertjan van Noord Dblpajxebed}
+The Acquisition and Application of Context Sensitive Grammar for English | Robert F. Simmons {Robert F. Simmons Dblpsxrobertfsimmons}; Yeong-Ho Yu {Yeong-Ho Yu Dblpiexgcaf}
+Two Languages Are More Informative Than One | Ido Dagan {Ido Dagan Dblpjfxcie}; Alon Itai {Alon Itai Dblpchxdjbe}; Ulrike Schwall {Ulrike Schwall Dblpdexfgfe}
+Learning Perceptually-Grounded Semantics in the L₀ Project | Terry Regier {Terry Regier Dblpefxgedb}
+Subject-Dependent Co-Occurrence and Word Sense Disambiguation | Joe A. Guthriee; Louise Guthrie {Louise Guthrie Dblpahxdiha}; Homa Aidinejad {Homa Aidinejad Dblpbfxicg}; Yorick Wilks {Yorick Wilks Dblpwxyorickwilks}
+A System for Translating Locative Prepositions From English Into French | Nathalie Japkowicz {Nathalie Japkowicz Dblpjxnjapkowicz}; Janyce M. Wiebe {Janyce Wiebe Dblpbgxeaab}
+Translation by Quasi Logical Form Transfer | Hiyan Alshawi {Hiyan Alshawi Dblpcfxeeae}; David Carter {David Carter Dblpefxbcgf}; Manny Rayner {Manny Rayner Dblpaaxbghf}; Bjorn Gamback {Bjorn Gamback Dblpffxfadc}
+Aligning Sentences in Parallel Corpora | Peter F. Brown {Peter F. Brown Dblpicxefhi}; Jennifer C. Lai {Jennifer C. Lai Dblpaaxfaja}; Robert L. Mercer {Robert L. Mercer Dblpaexdfj}
+A Program for Aligning Sentences in Bilingual Corpora | William A. Gale {William A. Gale Dblpbcxeabb}; Kenneth W. Church {Kenneth Church Dblpcxkennethwardchurch}
+Experiments and Prospects of Example-Based Machine Translation | Eiichiro Sumita {Eiichiro Sumita Dblpjfxfegf}; Hitoshi Iida {Hitoshi Iida Dblpebxfegf}
+Resolving Translation Mismatches With Information Flow | Megumi Kameyama {Megumi Kameyama Dblpbgxddad}; Ryo Ochitani {Ryo Ochitani Dblpiixbhf}; Stanley Peters {Stanley Peters Dblpdexfage}
+Automatic Noun Classification by Using Japanese-English Word Pairs | Naomi Inoue {Naomi Inoue Dblpcjxecgi}
+Automatic Acquisition of Subcategorization Frames From Untagged Text | Michael R. Brent {Michael R. Brent Dblpjcxgdfc}
+Multiple Default Inheritance in a Unification-Based Lexicon | Graham Russell {Graham Russell Dblpebxdeac}; John Carroll {John Carroll Dblpcxjohnacarroll}; Susan Warwick-Armstrong {Susan Warwick-Armstrong Dblpgcxdhhj}
+Metaphoric Generalization Through Sort Coercion | Ellen Hays {Ellen Hays Dblpgexcjjj}
+Structural Ambiguity and Lexical Relations | Donald Hindle {Donald Hindle Dblpiexgjed}; Mats Rooth {Mats Rooth Dblpedxfhgc}
+Strategies for Adding Control Information to Declarative Grammars | Hans Uszkoreit {Hans Uszkoreit Dblpdexfhcf}
+Finite-State Approximation of Phrase Structure Grammars | Fernando C. N. Pereira {Fernando Pereira Dblppxfernandocnpereira}
+Feature Logic With Weak Subsumption Constraints | Jochen Dorre {Jochen Dorre Dblpiaxfi}
+Word-Sense Disambiguation Using Statistical Methods | Peter F. Brown {Peter F. Brown Dblpicxefhi}; Stephen A. Della Pietra {Stephen A. Della Pietra Dblpbfxcajj}; Vincent J. Della Pietra {Vincent J. Della Pietra Dblpfbxbjjj}; Robert L. Mercer {Robert L. Mercer Dblpaexdfj}
+A Stochastic Process for Word Frequency Distributions | Harald Baayen {Harald Baayen Dblpgexdbj}
+From N-Grams to Collocations: An Evaluation of Xtract | Frank A. Smadja {Frank A. Smadja Dblpsxfranksmadja}
+Predicting Intonational Phrasing From Text | Michelle Q. Wang {Michelle Q. Wang Dblpjfxfbha}
+A Preference-first Language Processor: Integrating the Unification Grammar and Markov Language Model for Speech Recognition Applications | Lee-Feng Chien {Lee-Feng Chien Dblpdgxbieg}; K. J. Chen {Keh-Jiann Chen Dblpehxfjef}; Lin-Shan Lee {Lin-Shan Lee Dblpeaxbhg}
+Factorization of Language Constraints in Speech Recognition | Roberto Pieraccini {Roberto Pieraccini Dblphaxbchg}; Chin-Hui Lee {Chin-Hui Lee Dblpgaxicg}
+Constraint Projection: An Efficient Treatment of Disjunctive Feature Descriptions | Mikio Nakano {Mikio Nakano Dblpfdxbcgj}
+Quasi-Destructive Graph Unification | Hideto Tomabechi {Hideto Tomabechi Dblpjcxbgbi}
+Unification With Lazy Non-Redundant Copying | Martin C. Emele {Martin C. Emele Dblpcaxecei}
+Logical Form of Complex Sentences in Task-Oriented Dialogues | Cecile T. Balkanski {Cecile T. Balkanski Dblpiaxccb}
+Action representation for NL instructions | Barbara Di Eugenio {Barbara Di Eugenio Dblpddxfdie}
+Extracting Semantic Roles from a Model of Eventualities | Sylvie Ratté {Sylvie Ratté Dblpafxdbaa}
+Case Revisited: in the Shadow of Automatic Processing of Machine-Readable Dictionaries | Fuliang Weng {Fuliang Weng Dblpeaxbfgj}
+Discovering the Lexical Features of a Language | Eric Brill {Eric Brill Dblpbixdghh}
+Lexical Disambiguation: Sources of Information and their Statistical Realization | Ido Dagan {Ido Dagan Dblpjfxcie}
+Non-Literal Word Sense Identification Through Semantic Network Path Schemata | Eric Iverson {Eric Iverson Dblpahxdfhe}; Stephen Helmreich {Stephen Helmreich Dblpgdxbgcb}
+Collaborating on Referring Expressions | Peter A. Heeman {Peter A. Heeman Dblpbixdjag}
+Conceptual Revision for Natural Language Generation | Ben E. Cline {Ben E. Cline Dblpgaxbhac}
+Modifying Beliefs in a Plan-Based Dialogue Model | Lynn Lambert {Lynn Lambert Dblpaixfcch}
+Resolving a Pragmatic Prepositional Phrase Attachment Ambiguity | Christine H. Nakatani {Christine H. Nakatani Dblpehxeheg}
+Current Research in the Development of a Spoken Language Understanding System using PARSEC | Carla B. Zoltowski {Carla B. Zoltowski Dblpjcxfcfg}
+Syntactic Graphs and Constraint Satisfaction | Jeff Martin {Jeff Martin Dblpbhxdaif}
+An Incremental Connectionist Phrase Structure Parser | James Henderson {James Henderson Dblphxjameshenderson}
+Automated Pruning for a General Lexicon and Grammar | Lynette Hirschman {Lynette Hirschman Dblpgjxfieg}
+The CAT2 Machine Translation System | Randall Sharp {Randall Sharp Dblpjdxeihh}
+Centering in Japanese Discourse | Marilyn A. Walker {Marilyn Walker Dblpwxmarilynawalker}; Masayo Iida {Masayo Iida Dblpajxjfh}; Sharon Cote {Sharon Cote Dblpeixcfbh}

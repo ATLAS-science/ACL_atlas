@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,1993,paper,Word Sense Disambiguation by Human Subjects: Computational and Psycholinguistic Applications,Thomas Ahlswede; David Lorand,,,acqlex1993.txt
+1,1993,paper,Towards Building Contextual Representations of Word Senses Using Statistical Models,Claudia Leacock; Geoffrey Towell; Ellen Voorhees,,,acqlex1993.txt
+1,1993,paper,Lexical Concept Acquisition from Collocation Map,Young S. Han; Young Kyoon Han; Key-Sun Choi,,,acqlex1993.txt
+1,1993,paper,Internal and External Evidence in the Identification and Semantic Categorization of Proper Names,David McDonald,,,acqlex1993.txt
+1,1993,paper,Identifying Unknown Proper Names in Newswire Text,Inderjeet Mani; T. Richard Macmillan; Susann Luperfoy; Elaine Lusher; Sharon Laskowski,,,acqlex1993.txt
+1,1993,paper,Customizing a Lexicon to Better Suit a Computational Task,Marti Hearst; Hinrich Schuetze,,,acqlex1993.txt
+1,1993,paper,Hierarchical Clustering of Verbs,Roberto Basili; Maria Pazienza; Paola Velardi,,,acqlex1993.txt
+1,1993,paper,Detecting Dependencies between Semantic Verb Subclasses and Subcategorization Frames in Text Corpora,Victor Poznanski; Antonio Sanfilippo,,,acqlex1993.txt
+1,1993,paper,The Automatic Acquisition of Frequencies of Verb Subcategorization Frames from Tagged Corpora,Akira Ushioda; David A. Evans; Ted Gibson; Alex Waibel,,,acqlex1993.txt
+1,1993,paper,Acquiring Predicate-Argument Mapping Information from Multilingual Texts,Chinatsu Aone; Douglas McKee,,,acqlex1993.txt
+1,1993,paper,Experiments in Syntactic and Semantic Classification and Disambiguation using Bootstrapping,Robert Futrelle; Susan Gauch,,,acqlex1993.txt
+1,1993,paper,Structural Methods for Lexical/Semantic Patterns,Scott Waterman,,,acqlex1993.txt
+1,1993,paper,Evaluation Techniques for Automatic Semantic Extraction: Comparing Syntactic and Window Based Approaches,Gregory Grefenstette,,,acqlex1993.txt
+1,1993,paper,Categorization and Standardizing Proper Nouns for Efficient Information Retrieval,Woojin Paik; Elizabeth Liddy; Edmund Yu; Mary McKenna,,,acqlex1993.txt
+1,1993,paper,The Long Journey from the Core to the Real Size of Large LDBs,Elena Paskaleva; Kiril Simov; Mariana Damova; Milena Slavcheva,,,acqlex1993.txt

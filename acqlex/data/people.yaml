@@ -1,0 +1,47 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:akira-ushioda-dblpgbxgdfd, dblp: "61/6353"}
+  - {id: name:alex-waibel-dblpaixcefg, dblp: "08/2456"}
+  - {id: name:antonio-sanfilippo-dblpiexfaba, dblp: "84/5010"}
+  - {id: name:chinatsu-aone-dblphgxfjff, dblp: "76/5955"}
+  - {id: name:claudia-leacock-dblpadxchhb, dblp: "03/2771"}
+  - {id: name:david-a-evans-dblphbxfhaf, dblp: "71/5705"}
+  - {id: name:david-mcdonald-dblpecxdjedyc, dblp: "42/3943-2"}
+  - {id: name:douglas-mckee-dblpgdxfede, dblp: "63/5434"}
+  - {id: name:elaine-lusher-dblpbixdibf, dblp: "18/3815"}
+  - {id: name:elena-paskaleva-dblpjbxdhbb, dblp: "91/3711"}
+  - {id: name:elizabeth-liddy-dblplxelizabethdliddy, dblp: "l/ElizabethDLiddy"}
+  - {id: name:ellen-voorhees-dblpgaxdhfd, dblp: "60/3753"}
+  - {id: name:geoffrey-towell-dblpgcxchcc, dblp: "62/2722"}
+  - {id: name:gregory-grefenstette-dblpegxjgi, dblp: "46/968"}
+  - {id: name:hinrich-schuetze-dblpsxhinrichschutze, dblp: "s/HinrichSchutze"}
+  - {id: name:inderjeet-mani-dblphixbdda, dblp: "78/1330"}
+  - {id: name:key-sun-choi-dblpjhxgjgj, dblp: "97/6969"}
+  - {id: name:kiril-simov-dblpaixcggi, dblp: "08/2668"}
+  - {id: name:maria-pazienza-dblpjixcahg, dblp: "98/2076"}
+  - {id: name:mariana-damova-dblpijxieca, dblp: "89/8420"}
+  - {id: name:marti-hearst-dblphxmartiahearst, dblp: "h/MartiAHearst"}
+  - {id: name:mary-mckenna-dblphcxddfj, dblp: "72/3359"}
+  - {id: name:milena-slavcheva-dblpcfxbja, dblp: "25/190"}
+  - {id: name:paola-velardi-dblpbcxciah, dblp: "12/2807"}
+  - {id: name:robert-futrelle-dblpfxrpfutrelle, dblp: "f/RPFutrelle"}
+  - {id: name:roberto-basili-dblphjxcaaa, dblp: "79/2000"}
+  - {id: name:scott-waterman-dblpaexceej, dblp: "04/2449"}
+  - {id: name:sharon-laskowski-dblpagxffij, dblp: "06/5589"}
+  - {id: name:susan-gauch-dblpgxsusangauch, dblp: "g/SusanGauch"}
+  - {id: name:susann-luperfoy-dblpaexbdjj, dblp: "04/1399"}
+  - {id: name:ted-gibson-dblpjdxfgej, dblp: "93/5649"}
+  - {id: name:thomas-ahlswede-dblpbexbcg, dblp: "14/126"}
+  - {id: name:victor-poznanski-dblphgxeefg, dblp: "76/4456"}
+  - {id: name:woojin-paik-dblpcdxcbdg, dblp: "23/2136"}
+  - {id: name:young-s-han-dblpadxecbd, dblp: "03/4213"}

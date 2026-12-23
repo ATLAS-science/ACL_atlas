@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,1998,paper,A surface-based approach to identifying discourse markers and elementary textual units in unrestricted texts,Daniel Marcu,,,discmarkers1998.txt
+1,1998,paper,Identifying the Linguistic Correlates of Rhetorical Relations,Simon H. Corston-Oliver,,,discmarkers1998.txt
+1,1998,paper,Enriching Automated Essay Scoring Using Discourse Marking,Jill Burstein; Karen Kukich; Susanne Wolff; Chi Lu; Martin Chodorow,,,discmarkers1998.txt
+1,1998,paper,Representing temporal discourse markers for generation purposes,Brigitte Grote,,,discmarkers1998.txt
+1,1998,paper,On classifying connectives and coherence relations,Liesbeth Degand,,,discmarkers1998.txt
+1,1998,paper,Lexical marking of discourse relations - some experimental findings,Claudia Soria; Giacomo Ferrari,,,discmarkers1998.txt
+1,1998,paper,Meta-discourse markers and problem-structuring in scientific articles,Simone Teufel,,,discmarkers1998.txt
+1,1998,paper,Linguistic ways for expressing a discourse relation in a lexicalized text generation system,Laurence Danlos,,,discmarkers1998.txt
+1,1998,paper,Similarity and contrast relations and inductive rules,Alistair Knott,,,discmarkers1998.txt
+1,1998,paper,Temporal Discourse Markers and the Flow of Events,Frank Schilder,,,discmarkers1998.txt
+1,1998,paper,Some Exotic Discourse Markers of Spoken Dialog,Nigel Ward,,,discmarkers1998.txt
+1,1998,paper,Lexical Marking and the Recovery of Discourse Structure,Kathleen Dahlgren,,,discmarkers1998.txt
+1,1998,paper,Discourse Relations versus Discourse Marker Relations,Jacques Jayez; Corinne Rossari,,,discmarkers1998.txt
+1,1998,paper,Signalling in written text: a corpus-based approach,Marie-Paule Pery-Woodley,,,discmarkers1998.txt
+1,1998,paper,Anchoring a Lexicalized Tree-Adjoining Grammar for Discourse,Bonnie Lynn Webber; Aravind K. Joshi,,,discmarkers1998.txt
+1,1998,paper,Discourse Markers in Spontaneous Dialogue: A Corpus based study of Japanese and English,Masahito Kawamori; Takeshi Kawabata; Akira Shimazu,,,discmarkers1998.txt
+1,1998,paper,Cue Phrase Selection in Instruction Dialogue Using Machine Learning,Yukiko I. Nakano; Tsuneaki Kato,,,discmarkers1998.txt
+1,1998,paper,Automatic Disambiguation of Discourse Particles,Kerstin Fischer; Hans Brandt-Pook,,,discmarkers1998.txt
+1,1998,paper,"Lexical, Prosodic, and Syntactic Cues for Dialog Acts",Daniel Jurafsky; Elizabeth Shriberg; Barbara Fox; Traci Curl,,,discmarkers1998.txt

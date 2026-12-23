@@ -1,0 +1,23 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:oren-glickman-dblpjhxdifj,Oren Glickman,,2,0,0,0,0,0,0,2005,2005,2005,3,0,high,one spelling of the name
+name:ido-dagan-dblpjfxcie,Ido Dagan,,1,0,0,0,0,1,0,2005,2005,2005,1,0,high,one spelling of the name
+name:annie-zaenen-dblpcexcibh,Annie Zaenen,,1,0,0,0,0,0,0,2005,2005,2005,2,1,high,one spelling of the name
+name:bill-keller-dblpjexdbjb,Bill Keller,,1,0,0,0,0,0,0,2005,2005,2005,2,2,high,one spelling of the name
+name:courtney-corley-dblpchxbcgc,Courtney Corley,,1,0,0,0,0,0,0,2005,2005,2005,1,4,high,one spelling of the name
+name:david-weir-dblpaexdicc,David Weir,,1,0,0,0,0,0,0,2005,2005,2005,2,2,high,one spelling of the name
+name:dekai-wu-dblpgixdeif,Dekai Wu,,1,0,0,0,0,0,0,2005,2005,2005,0,7,high,one spelling of the name
+name:emiel-krahmer-dblpgbxdcdg,Emiel Krahmer,,1,0,0,0,0,0,0,2005,2005,2005,1,5,high,one spelling of the name
+name:erwin-marsi-dblpehxeehc,Erwin Marsi,,1,0,0,0,0,0,0,2005,2005,2005,1,5,high,one spelling of the name
+name:fabio-massimo-zanzotto-dblpdcxhjh,Fabio Massimo Zanzotto,,1,0,0,0,0,0,0,2005,2005,2005,2,3,high,one spelling of the name
+name:hideki-kashioka-dblpjcxgjhi,Hideki Kashioka,,1,0,0,0,0,0,0,2005,2005,2005,0,8,high,one spelling of the name
+name:idan-szpektor-dblpbfxgfbd,Idan Szpektor,,1,0,0,0,0,0,0,2005,2005,2005,2,0,high,one spelling of the name
+name:john-burger-dblpicxbagd,John Burger,,1,0,0,0,0,0,0,2005,2005,2005,1,6,high,one spelling of the name
+name:julie-weeds-dblpfexjje,Julie Weeds,,1,0,0,0,0,0,0,2005,2005,2005,2,2,high,one spelling of the name
+name:lauri-karttunen-dblphbxfghf,Lauri Karttunen,,1,0,0,0,0,0,0,2005,2005,2005,2,1,high,one spelling of the name
+name:lisa-ferro-dblpfbxgef,Lisa Ferro,,1,0,0,0,0,0,0,2005,2005,2005,1,6,high,one spelling of the name
+name:marco-pennacchiotti-dblpjcxecjc,Marco Pennacchiotti,,1,0,0,0,0,0,0,2005,2005,2005,2,3,high,one spelling of the name
+name:maria-teresa-pazienza-dblpjixcahg,Maria Teresa Pazienza,,1,0,0,0,0,0,0,2005,2005,2005,2,3,high,one spelling of the name
+name:rada-mihalcea-dblpmxradamihalcea,Rada Mihalcea,,1,0,0,0,0,0,0,2005,2005,2005,1,4,high,one spelling of the name
+name:richard-crouch-dblpjgxchge,Richard Crouch,,1,0,0,0,0,0,0,2005,2005,2005,2,1,high,one spelling of the name
+name:roy-bar-haim-dblpjjxfecg,Roy Bar-Haim,,1,0,0,0,0,0,0,2005,2005,2005,2,0,high,one spelling of the name
+name:bill-dolan-dblpbdxeig,Bill Dolan,,0,0,0,0,0,1,0,2005,2005,2005,0,-1,medium,"speaker or session chair only, known by name"

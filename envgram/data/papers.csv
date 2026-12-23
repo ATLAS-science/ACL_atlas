@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,1997,paper,Some apparently disjoint aims and requirements for grammar development environments” the case of natural language generation,John Bateman,,,envgram1997.txt
+1,1997,paper,The TreeBanker: a Tool for Supervised Training of Parsed Corpora,David Carter,,,envgram1997.txt
+1,1997,paper,Participatory Design for Linguistic Engineering: the Case of the GEPPETTO Development Environment,Fabio Ciravegna; Alberto Lavelli; Daniela Petrelli; Fabio Pianesi,,,envgram1997.txt
+1,1997,paper,Hypertextual Grammar Development,Luca Dini; Giampaolo Mazzini,,,envgram1997.txt
+1,1997,paper,Maintaining the Forest and Burning out the Underbrush in XTAG,Christine Doran; Beth Hockey; Philip Hopely; Joseph Rosenzweig; Anoop Sarkar; B. Srinivas; Fei Xia,,,envgram1997.txt
+1,1997,paper,The ConTroll System as Large Grammar Development Platform,Thilo Gotz; Walt Detmar Meurers,,,envgram1997.txt
+1,1997,paper,Application-driven automatic subgrammar extraction,Renate Henschel,,,envgram1997.txt
+1,1997,paper,Lexical Resource Reconciliation in the Xerox Linguistic Environment,Ronald M. Kaplan,,,envgram1997.txt
+1,1997,paper,Head-Driven Generation and Indexing in ALE,Gerald Penn,,,envgram1997.txt
+1,1997,paper,EFLUF - an Implementation of a FLexible Unification Formalism,Lena Stromback,,,envgram1997.txt
+1,1997,paper,Exploiting Contextual Information in Hypothesis Selection for Grammar Refinement,Thanaruk Theeramunkong; Yasunobu Kawaguchi; Manabu Okumura,,,envgram1997.txt
+1,1997,paper,ALEP-Based Distributed Grammar Engineering,Axel Theofilidis,,,envgram1997.txt
+1,1997,paper,Hdrug. A Flexible and Extendible Development Environment for Natural Language Processing,Gertjan van Noord; Gosse Bouma,,,envgram1997.txt
+1,1997,paper,An Object-Oriented Linguistic Engineering Environment using LFG (Lexical Functionnal Grammar) and CG (Conceptual Graphs),Jerome Vapillon; Xavier Briffault; Gerard Sabah; Karim Chibout,,,envgram1997.txt
+1,1997,paper,Experiences with the GTU grammar development environment,Martin Volk,,,envgram1997.txt

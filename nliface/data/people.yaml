@@ -1,0 +1,32 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ahmed-hassan-awadallah-dblpbehxjbei, dblp: "147/9148"}
+  - {id: name:alejandro-buendia-dblpccfxeheg, dblp: "225/4746"}
+  - {id: name:alexey-tarasov-dblpgdxiiif, dblp: "63/8885"}
+  - {id: name:anthony-colas-dblpdgbxbchc, dblp: "361/1272"}
+  - {id: name:chris-quirk-dblpgdxhbid, dblp: "63/7183"}
+  - {id: name:doo-soon-kim-dblpddxecch, dblp: "33/4227"}
+  - {id: name:franck-dernoncourt-dblpbdcxeaed, dblp: "132/4043"}
+  - {id: name:h-jagadish-dblpjxhvjagadish, dblp: "j/HVJagadish"}
+  - {id: name:huan-sun-dblpddxcjfcyb, dblp: "33/2952-1"}
+  - {id: name:liqun-shao-dblpbjaxdgbh, dblp: "190/3617"}
+  - {id: name:manon-knoertzer-dblpcghxccfg, dblp: "267/2256"}
+  - {id: name:moumita-sinha-dblpbfbxcbfd, dblp: "151/2153"}
+  - {id: name:nikita-bhutani-dblpbiixjahd, dblp: "188/9073"}
+  - {id: name:sahitya-mantravadi-dblpcghxcdhg, dblp: "267/2376"}
+  - {id: name:sandro-cavallari-dblpbiixgaif, dblp: "188/6085"}
+  - {id: name:scott-wen-tau-yih-dblpahxhbcj, dblp: "07/7129"}
+  - {id: name:soundar-srinivasan-dblpbhdxjbda, dblp: "173/9130"}
+  - {id: name:tom-manzini-dblpbhexibie, dblp: "174/8184"}
+  - {id: name:trung-bui-dblpbiaxagdc, dblp: "180/0632"}
+  - {id: name:yu-su-dblpdixbahayb, dblp: "38/1070-1"}

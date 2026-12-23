@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2002,paper,Using maximum entropy for sentence extraction,Miles Osborne,,,autosum2002.txt
+1,2002,paper,Selecting sentences for multidocument summaries using randomized local search,Michael White; Claire Cardie,,,autosum2002.txt
+1,2002,paper,Using a text engineering framework to build an extendable and portable IE-based summarisation system,Diana Maynard; Kalina Bontcheva; Horacio Saggion; Hamish Cunningham; Oana Hamza,,,autosum2002.txt
+1,2002,paper,Revisions that improve cohesion in multi-document summaries: a preliminary study,Jahna C. Otterbacher; Dragomir R. Radev; Airong Luo,,,autosum2002.txt
+1,2002,paper,Using summaries in document retrieval,Mark Wasson,,,autosum2002.txt
+1,2002,paper,Manual and automatic evaluation of summaries,Chin-Yew Lin; Eduard Hovy,,,autosum2002.txt
