@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ani-nenkova-dblpfixijg, dblp: "58/896"}
+  - {id: name:anne-vilnat-dblphjxbage, dblp: "79/1064"}
+  - {id: name:annie-louis-dblpjixehaj, dblp: "98/4709"}
+  - {id: name:antal-van-den-bosch-dblpbxavdbosch, dblp: "b/AvdBosch"}
+  - {id: name:aurelien-max-dblpejxficc, dblp: "49/5822"}
+  - {id: name:benjamin-van-durme-dblpagxehhf, dblp: "06/4775"}
+  - {id: name:chris-callison-burch-dblphixbeai, dblp: "78/1408"}
+  - {id: name:courtney-napoles-dblpfexbaeij, dblp: "54/10489"}
+  - {id: name:david-kauchak-dblphbxghec, dblp: "71/6742"}
+  - {id: name:deepak-santhanam-dblpcbhxfdca, dblp: "217/5320"}
+  - {id: name:emiel-krahmer-dblpgbxdcdg, dblp: "61/3236"}
+  - {id: name:erwin-marsi-dblpehxeehc, dblp: "47/4472"}
+  - {id: name:gabriel-illouz-dblphhxeaca, dblp: "77/4020"}
+  - {id: name:guy-lapalme-dblpdgxdfjb, dblp: "36/3591"}
+  - {id: name:horacio-saggion-dblpdgxcgii, dblp: "36/2688"}
+  - {id: name:houda-bouamor-dblpdixhbdf, dblp: "38/7135"}
+  - {id: name:juri-ganitkevitch-dblpddxbabg, dblp: "33/1016"}
+  - {id: name:kapil-thadani-dblpigxechi, dblp: "86/4278"}
+  - {id: name:kathleen-mckeown-dblpmxkathleenmckeown, dblp: "m/KathleenMcKeown"}
+  - {id: name:katja-filippova-dblpcexfaci, dblp: "24/5028"}
+  - {id: name:micha-elsner-dblpfcxedba, dblp: "52/4310"}
+  - {id: name:michael-white-dblphgxghgdyb, dblp: "76/6763-1"}
+  - {id: name:pierre-etienne-genest-dblpbbhxeadi, dblp: "117/4038"}
+  - {id: name:sander-wubben-dblpijxjabj, dblp: "89/9019"}
+  - {id: name:scott-martin-dblpfjxbcca, dblp: "59/1220"}
+  - {id: name:stefan-bott-dblpbbgxahgd, dblp: "116/0763"}
+  - {id: name:stephen-wan-dblpwxstephenwan, dblp: "w/StephenWan"}
+  - {id: name:will-coster-dblpagxjhgi, dblp: "06/9768"}

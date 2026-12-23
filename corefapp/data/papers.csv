@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,1999,paper,"Cross-Document Event Coreference: Annotations, Experiments, and Observations",Amit Bagga; Breck Baldwin,,,corefapp1999.txt
+1,1999,paper,Is Hillary Rodham Clinton the President? Disambiguating Names across Documents,Yael Ravin; Zunaid Kazi,,,corefapp1999.txt
+1,1999,paper,Identification of Coreference Between Names and Faces,Koichi Yamada; Kazunari Sugiyama; Yasunori Yonamine; Hiroshi Nakagawa,,,corefapp1999.txt
+1,1999,paper,Automatic Slide Presentation from Semantically Annotated Documents,Masao Utiyama; Koiti Hasida,,,corefapp1999.txt
+1,1999,paper,Resolution of Indirect Anaphora in Japanese Sentences Using Examples: “X no Y (Y of X)”,Masaki Murata; Hitoshi Isahara; Makoto Nagao,,,corefapp1999.txt
+1,1999,paper,Pronoun Resolution in Japanese Sentences Using Surface Expressions and Examples,Masaki Murata; Hitoshi Isahara; Makoto Nagao,,,corefapp1999.txt
+1,1999,paper,Corpus-Based Anaphora Resolution Towards Antecedent Preference,Michael Paul; Kazuhide Yamamoto; Eiichiro Sumita,,,corefapp1999.txt
+1,1999,paper,Coreference resolution in dialogues in English and Portuguese,Marco Rocha,,,corefapp1999.txt
+1,1999,paper,Orthographic Co-Reference Resolution Between Proper Nouns Through the Calculation of the Relation of “Replicancia”,Pedro Amo; Francisco L. Ferreras; Fernando Cruz; Satumino Maldonado,,,corefapp1999.txt
+1,1999,paper,Coreference-oriented Interlingual Slot Structure & Machine Translation,Jesus Peral; Manuel Palomar; Antonio Ferrandez,,,corefapp1999.txt
+1,1999,paper,Using Coreference Chains for Text Summarization,Saliha Azzam; Kevin Humphreys; Robert Gaizauskas,,,corefapp1999.txt
+1,1999,paper,Using Coreference for Question Answering,Thomas S. Morton,,,corefapp1999.txt
+1,1999,paper,"What is coreference, and what should coreference annotation be?",Kees van Deemter; Rodger Kibble,,,corefapp1999.txt

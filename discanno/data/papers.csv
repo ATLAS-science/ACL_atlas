@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,paper,A Framework for Feature based Description of Low level Discourse,Laura Alonso Alemany; Ezequiel Andujar Hinojosa; Robert Sola Salvatierra,,,discanno2004.txt
+1,2004,paper,COOPML: Towards Annotating Cooperative Discourse,Farah Benamara; Veronique Moriceau; Patrick Saint-Dizier,,,discanno2004.txt
+1,2004,paper,Using a Probabilistic Model of Discourse Relations to Investigate Word Order Variation,Cassandre Creswell,,,discanno2004.txt
+1,2004,paper,On the Use of Automatic Tools for Large-scale Semantic Analyses of Causal Connectives,Liesbeth Degand; Wilbert Spooren; Yves Bestgen,,,discanno2004.txt
+1,2004,paper,Korean Null Pronouns: Classification and Annotation,Na-Rae Han,,,discanno2004.txt
+1,2004,paper,Discourse-level Annotation for Investigating Information Structure,Ivana Kruijff-Korbayova; Geert-Jan M. Kruijff,,,discanno2004.txt
+1,2004,paper,Text Type Structure and Logical Document Structure,Hagen Langer; Harald Lungen; Petra Saskia Bayerl,,,discanno2004.txt
+1,2004,paper,Temporal Discourse Models for Narrative Structure,Inderjeet Mani; James Pustejovsky,,,discanno2004.txt
+1,2004,paper,Exploiting Semantic Information for Manual Anaphoric Annotation in Cast3LB Corpus,Borja Navarro; Ruben Izquierdo; Maximiliano Saiz-Noeda,,,discanno2004.txt
+1,2004,paper,Discourse Annotation and Semantic Annotation in the GNOME corpus,Massimo Poesio,,,discanno2004.txt
+1,2004,paper,Sentential Structure and Discourse Parsing,Livia Polanyi; Chris Culy; Martin van den Berg; Gian Lorenzo Thione; David Ahn,,,discanno2004.txt
+1,2004,paper,Annotation and Data Mining of the Penn Discourse TreeBank,Rashmi Prasad; Eleni Miltsakaki; Aravind Joshi; Bonnie Webber,,,discanno2004.txt
+1,2004,paper,The Potsdam Commentary Corpus,Manfred Stede,,,discanno2004.txt
+1,2004,paper,Discourse Annotation in the Monroe Corpus,Joel Tetreault; Mary Swift; Preethum Prithviraj; Myroslava Dzikovska; James Allen,,,discanno2004.txt
+1,2004,paper,LiveTree: An Integrated Workbench for Discourse Processing,Gian Lorenzo Thione; Martin van den Berg; Chris Culy; Livia Polanyi,,,discanno2004.txt
+1,2004,paper,Animacy Encoding in English: Why and How,Annie Zaenen; Jean Carletta; Gregory Garretson; Joan Bresnan; Andrew Koontz-Garboden; Tatiana Nikitina; M. Catherine O’Connor; Tom Wasow,,,discanno2004.txt

@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Learning to Simplify Sentences Using Wikipedia,Will Coster; David Kauchak,,,t2tgen2011.txt
+1,2011,paper,Web-based Validation for Contextual Targeted Paraphrasing,Houda Bouamor; Aurélien Max; Gabriel Illouz; Anne Vilnat,,,t2tgen2011.txt
+1,2011,paper,An Unsupervised Alignment Algorithm for Text Simplification Corpus Construction,Stefan Bott; Horacio Saggion,,,t2tgen2011.txt
+1,2011,paper,Comparing Phrase-based and Syntax-based Paraphrase Generation,Sander Wubben; Erwin Marsi; Antal van den Bosch; Emiel Krahmer,,,t2tgen2011.txt
+1,2011,paper,Text Specificity and Impact on Quality of News Summaries,Annie Louis; Ani Nenkova,,,t2tgen2011.txt
+1,2011,paper,Towards Strict Sentence Intersection: Decoding and Evaluation Strategies,Kapil Thadani; Kathleen McKeown,,,t2tgen2011.txt
+1,2011,paper,Learning to Fuse Disparate Sentences,Micha Elsner; Deepak Santhanam,,,t2tgen2011.txt
+1,2011,paper,Framework for Abstractive Summarization using Text-to-Text Generation,Pierre-Etienne Genest; Guy Lapalme,,,t2tgen2011.txt
+1,2011,paper,Creating Disjunctive Logical Forms from Aligned Sentences for Grammar-Based Paraphrase Generation,Scott Martin; Michael White,,,t2tgen2011.txt
+1,2011,paper,Paraphrastic Sentence Compression with a Character-based Metric: Tightening without Deletion,Courtney Napoles; Chris Callison-Burch; Juri Ganitkevitch; Benjamin Van Durme,,,t2tgen2011.txt
+1,2011,paper,Evaluating Sentence Compression: Pitfalls and Suggested Remedies,Courtney Napoles; Benjamin Van Durme; Chris Callison-Burch,,,t2tgen2011.txt
+1,2011,session,Organizers,,,,t2tgen2011.txt
+1,2011,talk,Organizing committee,Katja Filippova (organizer); Stephen Wan (organizer),Organizers,,t2tgen2011.txt

@@ -1,0 +1,28 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:kazuma-hashimoto-dblphgxcgfd,Kazuma Hashimoto,,2,0,0,0,0,0,0,2022,2022,2022,10,0,high,one spelling of the name
+name:andre-martins-dblpmxandreftmartins,Andre Martins,,1,0,0,0,0,0,0,2022,2022,2022,2,3,high,one spelling of the name
+name:caiming-xiong-dblpiaxhcic,Caiming Xiong,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:chitta-baral-dblpbxchittabaral,Chitta Baral,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:dietrich-klakow-dblpaaxbieg,Dietrich Klakow,,1,0,0,0,0,0,0,2022,2022,2022,3,1,high,one spelling of the name
+name:hiroki-ouchi-dblpbeixefca,Hiroki Ouchi,,1,0,0,0,0,0,0,2022,2022,2022,3,2,high,one spelling of the name
+name:man-luo-dblpeexbaadgyd,Man Luo,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:marius-mosbach-dblpccixidia,Marius Mosbach,,1,0,0,0,0,0,0,2022,2022,2022,3,1,high,one spelling of the name
+name:miaoran-zhang-dblpdacxegjh,Miaoran Zhang,,1,0,0,0,0,0,0,2022,2022,2022,3,1,high,one spelling of the name
+name:mingfei-gao-dblpghxgicf,Mingfei Gao,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:nikhil-naik-dblpedxhhjh,Nikhil Naik,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:pedro-martins-dblpccdxeide,Pedro Martins,,1,0,0,0,0,0,0,2022,2022,2022,2,3,high,one spelling of the name
+name:ran-xu-dblphbxbchayb,Ran Xu,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:semih-yavuz-dblpbcjxbcbh,Semih Yavuz,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:taro-watanabe-dblpfaxeheb,Taro Watanabe,,1,0,0,0,0,0,0,2022,2022,2022,3,2,high,one spelling of the name
+name:van-hien-tran-dblpbhixegii,Van-Hien Tran,,1,0,0,0,0,0,0,2022,2022,2022,3,2,high,one spelling of the name
+name:vilem-zouhar-dblpcfexbidc,Vilém Zouhar,,1,0,0,0,0,0,0,2022,2022,2022,3,1,high,one spelling of the name
+name:yingbo-zhou-dblphcxigbeyc,Yingbo Zhou,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:yuji-matsumoto-dblpbbxegbj,Yuji Matsumoto,,1,0,0,0,0,0,0,2022,2022,2022,3,2,high,one spelling of the name
+name:zeyuan-chen-dblpbjbxbfhiyb,Zeyuan Chen,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:zhiwei-liu-dblpjaxjejjyb,Zhiwei Liu,,1,0,0,0,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
+name:zita-marinho-dblpbhfxbeca,Zita Marinho,,1,0,0,0,0,0,0,2022,2022,2022,2,3,high,one spelling of the name
+name:june-thai-dblpdagxbcif,June Thai,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:manzil-zaheer-dblpeaxbahab,Manzil Zaheer,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:patrick-lewis,Patrick Lewis,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:rajarshi-das-dblpbfxccag,Rajarshi Das,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:sewon-min-dblpcadxjeab,Sewon Min,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"

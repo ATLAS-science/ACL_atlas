@@ -1,0 +1,17 @@
+# SIGLEX 99 1999, held with ACL 1999
+# source: https://aclanthology.org/volumes/W99-5/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+WordNet 2 - A Morphologically and Semantically Enhanced Resource | Sanda M. Harabagiu {Sanda M. Harabagiu Dblpfbxdief}; George A. Miller {George A. Miller Dblpbixdfdd}; Dan I. Moldovan {Dan I. Moldovan Dblpmxdanimoldovan}
+A Case Study on Inter-Annotator Agreement for Word Sense Disambiguation | Hwee Tou Ng {Hwee Tou Ng Dblpjhxdadh}; Chung Yong Lim {Chung Yong Lim Dblpibxdheb}; Shou King Foo {Shou King Foo Dblpbjxcfhe}
+Supervised Learning of Lexical Semantic Verb Classes Using Frequency Distributions | Suzanne Stevenson {Suzanne Stevenson Dblpjjxeaab}; Paola Merlo {Paola Merlo Dblpjexcjah}; Natalia Kariaeva Rutgers {Natalia Kariaeva Rutgers Dblpgjxcdic}
+On the concept of diathesis alternations as semantic oppositions | Ana Fernandez {Ana Fernandez Dblpcbdxecbi}; M. Antonia Marti {M. Antonia Marti Dblpicxeejc}; Gloria Vazquez {Gloria Vazquez Dblpbchxdfhe}; Irene Castellon {Irene Castellon Dblpcfxbgcb}
+Towards a Meaning-Full Comparison of Lexical Resources | Kenneth C. Litkowski {Kenneth C. Litkowski Dblpjexecdj}
+On Some Aspects of Lexical Standardization | Remi Zajac {Remi Zajac Dblpeexefbc}
+SIMPLE- Semantic Information for Multifunctional Plurilingual Lexica: Some Examples of Danish” Concrete Nouns | Bolette Sandford Pedersen {Bolette Sandford Pedersen Dblpbfxbhfj}; Britt Keson {Britt Keson Dblpcbdxfddj}
+Parallel Translations as Sense Discriminators | Nancy Ide {Nancy Ide Dblpixnancyide}
+An Overt Semantics with a Machine-guided Approach for Robust LKBs | Evelyne Viegas {Evelyne Viegas Dblpaaxecdd}
+Statistical Matching of Two Ontologies | Satoshi Sekine {Satoshi Sekine Dblpbaxbgd}; Kiyoshi Sudo {Kiyoshi Sudo Dblpdexejjc}; Takano Ogino {Takano Ogino Dblpddxfhea}
+A Computational Lexicon of Portuguese for Automatic Text Parsing | Ehsabete Ranchhod; Cristina Mota {Cristina Mota Dblpecxeec}; Jorge Baptista {Jorge Baptista Dblpjixgiie}
+Towards a Universal Index of Meaning | Piek Vossen {Piek Vossen Dblpvxpietvossen}; Wim Peters {Wim Peters Dblpiexbgd}; Julio Gonzalo {Julio Gonzalo Dblpfcxdffj}
+Electronic Dictionaries and Linguistic Analysis of Italian Large Corpora | Simonetta Vietri {Simonetta Vietri Dblpchxiicj}; Annibale Elia {Annibale Elia Dblpejxecjc}

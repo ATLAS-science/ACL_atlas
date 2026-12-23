@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexis-dimitriadis-dblpiaxheje, dblp: "80/7494"}
+  - {id: name:andrew-caines-dblpbcgxihdc, dblp: "126/8732"}
+  - {id: name:aoife-cahill-dblpadxedec, dblp: "03/4342"}
+  - {id: name:barbara-plank-dblpegxfcb, dblp: "46/521"}
+  - {id: name:christian-rohrdantz-dblpddxhfch, dblp: "33/7527"}
+  - {id: name:christian-rohrer-dblpbcxhcd, dblp: "12/723"}
+  - {id: name:chu-ren-huang-dblpejxbgbj, dblp: "49/1619"}
+  - {id: name:daniel-a-keim-dblpkxdanielakeim, dblp: "k/DanielAKeim"}
+  - {id: name:dipti-misra-sharma-dblpfixcbh, dblp: "58/217"}
+  - {id: name:eduard-hovy-dblpehxcefe, dblp: "47/2454"}
+  - {id: name:frans-plank-dblpjbxjhgi, dblp: "91/9768"}
+  - {id: name:gertjan-van-noord-dblpajxebed, dblp: "09/4143"}
+  - {id: name:jeff-good-dblpaaxfjhf, dblp: "00/5975"}
+  - {id: name:jonas-kuhn-dblpdcxechb, dblp: "32/4271"}
+  - {id: name:kai-yun-chen-dblpfhxibgd, dblp: "57/8163"}
+  - {id: name:lori-levin-dblpchxcigd, dblp: "27/2863"}
+  - {id: name:miriam-butt-dblpjixdfh, dblp: "98/357"}
+  - {id: name:paola-merlo-dblpjexcjah, dblp: "94/2907"}
+  - {id: name:paul-cook-dblpgbxhccd, dblp: "61/7223"}
+  - {id: name:paula-buttery-dblpefxibfg, dblp: "45/8156"}
+  - {id: name:peter-bak-dblpgaxhfbe, dblp: "60/7514"}
+  - {id: name:qi-su-dblpcfxccbyb, dblp: "25/221-1"}
+  - {id: name:shakthi-poornima-dblpbcbxfcef, dblp: "121/5245"}
+  - {id: name:sina-zarriess-dblpejxibff, dblp: "49/8155"}
+  - {id: name:suzanne-stevenson-dblpjjxeaab, dblp: "99/4001"}
+  - {id: name:tanja-samardzic-dblpbbhxeaag, dblp: "117/4006"}
+  - {id: name:thomas-mayer-dblpfhxjhghyb, dblp: "57/9767-1"}
+  - {id: name:william-lewis-dblpigxecei, dblp: "86/4248"}

@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,paper,Dimensionality Reduction Aids Term Co-Occurrence Based Multi-Document Summarization,Ben Hachey; Gabriel Murray; David Reitter,,,tfsumqa2006.txt
+1,2006,paper,Challenges in Evaluating Summaries of Short Stories,Anna Kazantseva; Stan Szpakowicz,,,tfsumqa2006.txt
+1,2006,paper,Question Pre-Processing in a QA System on Internet Discussion Groups,Chuan-Jie Lin; Chun-Hung Cho,,,tfsumqa2006.txt
+1,2006,paper,Situated Question Answering in the Clinical Domain: Selecting the Best Drug Treatment for Diseases,Dina Demner-Fushman; Jimmy Lin,,,tfsumqa2006.txt
+1,2006,paper,Using Scenario Knowledge in Automatic Question Answering,Sanda Harabagiu; Andrew Hickl,,,tfsumqa2006.txt
+1,2006,paper,Automating Help-desk Responses: A Comparative Study of Information-gathering Approaches,Yuval Marom; Ingrid Zukerman,,,tfsumqa2006.txt
+1,2006,paper,DUC 2005: Evaluation of Question-Focused Summarization Systems,Hoa Trang Dang,,,tfsumqa2006.txt
+1,2006,session,Organizers,,,,tfsumqa2006.txt
+1,2006,talk,Organizing committee,Tat-Seng Chua (organizer); Jade Goldstein (organizer); Simone Teufel (organizer); Lucy Vanderwende (organizer),Organizers,,tfsumqa2006.txt

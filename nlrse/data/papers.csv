@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Knowledge Graph-augmented Language Models for Complex Question Answering,Priyanka Sen; Sandeep Mavadia; Amir Saffari,,,nlrse2023.txt
+1,2023,paper,Exploring the Curious Case of Code Prompts,Li Zhang; Liam Dugan; Hainiu Xu; Chris Callison-Burch,,,nlrse2023.txt
+1,2023,paper,A smashed glass cannot be full: Generation of Commonsense Explanations through Prompt-based Few-shot Learning,Andrea Zaninello; Bernardo Magnini,,,nlrse2023.txt
+1,2023,paper,Saliency Map Verbalization: Comparing Feature Importance Representations from Model-free and Instruction-based Methods,Nils Feldhus; Leonhard Hennig; Maximilian Dustin Nasert; Christopher Ebert; Robert Schwarzenberg; Sebastian Möller,,,nlrse2023.txt
+1,2023,paper,Using Planning to Improve Semantic Parsing of Instructional Texts,Vanya Cohen; Raymond Mooney,,,nlrse2023.txt
+1,2023,paper,Reasoning Circuits: Few-shot Multi-hop Question Generation with Structured Rationales,Saurabh Kulshreshtha; Anna Rumshisky,,,nlrse2023.txt
+1,2023,paper,Knowledge-Augmented Language Model Prompting for Zero-Shot Knowledge Graph Question Answering,Jinheon Baek; Alham Fikri Aji; Amir Saffari,,,nlrse2023.txt
+1,2023,paper,Can In-context Learners Learn a Reasoning Concept from Demonstrations?,Michal Štefánik; Marek Kadlčík,,,nlrse2023.txt
+1,2023,paper,Effect Graph: Effect Relation Extraction for Explanation Generation,Jonathan Kobbe; Ioana Hulpuș; Heiner Stuckenschmidt,,,nlrse2023.txt
+1,2023,paper,OPT-R: Exploring the Role of Explanations in Finetuning and Prompting for Reasoning Skills of Large Language Models,Badr Alkhamissi; Siddharth Verma; Ping Yu; Zhijing Jin; Asli Celikyilmaz; Mona Diab,,,nlrse2023.txt
+1,2023,paper,Deductive Additivity for Planning of Natural Language Proofs,Zayne Sprague; Kaj Bostrom; Swarat Chaudhuri; Greg Durrett,,,nlrse2023.txt
+1,2023,paper,Synthetic Dataset for Evaluating Complex Compositional Knowledge for Natural Language Inference,Sushma Anand Akoju; Robert Vacareanu; Eduardo Blanco; Haris Riaz; Mihai Surdeanu,,,nlrse2023.txt
+1,2023,session,Organizers,,,,nlrse2023.txt
+1,2023,talk,Organizing committee,Bhavana Dalvi Mishra (organizer); Greg Durrett (organizer); Peter Jansen (organizer); Danilo Neves Ribeiro (organizer); Jason Wei (organizer),Organizers,,nlrse2023.txt
+2,2024,paper,GraphReason: Enhancing Reasoning Capabilities of Large Language Models through A Graph-Based Verification Approach,Lang Cao,,,nlrse2024.txt
+2,2024,paper,PROC2PDDL: Open-Domain Planning Representations from Texts,Tianyi Zhang; Li Zhang; Zhaoyi Hou; Ziyu Wang; Yuling Gu; Peter Clark; Chris Callison-Burch; Niket Tandon,,,nlrse2024.txt
+2,2024,paper,Towards A Unified View of Answer Calibration for Multi-Step Reasoning,Shumin Deng; Ningyu Zhang; Nay Oo; Bryan Hooi,,,nlrse2024.txt
+2,2024,paper,Applying RLAIF for Code Generation with API-usage in Lightweight LLMs,Sujan Dutta; Sayantan Mahinder; Raviteja Anantha; Bortik Bandyopadhyay,,,nlrse2024.txt
+2,2024,paper,SummEQuAL: Summarization Evaluation via Question Answering using Large Language Models,Junyuan Liu; Zhengyan Shi; Aldo Lipani,,,nlrse2024.txt
+2,2024,paper,LOGIC-LM++: Multi-Step Refinement for Symbolic Formulations,Shashank Kirtania; Priyanshu Gupta; Arjun Radhakrishna,,,nlrse2024.txt
+2,2024,paper,From Good to Great: Improving Math Reasoning with Tool-Augmented Interleaf Prompting,Nuo Chen; Hongguang Li; Baoyuan Wang; Jia Li,,,nlrse2024.txt
+2,2024,session,Organizers,,,,nlrse2024.txt
+2,2024,talk,Organizing committee,Bhavana Dalvi Mishra (organizer); Greg Durrett (organizer); Peter Jansen (organizer); Ben Lipkin (organizer); Danilo Neves Ribeiro (organizer); Lionel Wong (organizer); Xi Ye (organizer); Wenting Zhao (organizer),Organizers,,nlrse2024.txt

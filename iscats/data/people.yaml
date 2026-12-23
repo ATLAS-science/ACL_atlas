@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:bjornar-larsen-dblpejxfhei, dblp: "49/5748"}
+  - {id: name:branimir-boguraev-dblpagxcibd, dblp: "06/2813"}
+  - {id: name:brigitte-endres-niggemeyer-dblpexbendresn, dblp: "e/BEndresN"}
+  - {id: name:chinatsu-aone-dblphgxfjff, dblp: "76/5955"}
+  - {id: name:chinyew-lin-dblpgexgied, dblp: "64/6843"}
+  - {id: name:chris-buckley-dblpfjxccca, dblp: "59/2220"}
+  - {id: name:christopher-kennedy-dblpafxdbgd, dblp: "05/3163"}
+  - {id: name:daniel-marcu-dblpafxfdcg, dblp: "05/5326"}
+  - {id: name:eduard-hovy-dblpehxcefe, dblp: "47/2454"}
+  - {id: name:fumihito-nishino-dblpdexdeaf, dblp: "34/3405"}
+  - {id: name:gabriel-pereira-lopes-dblpffxe, dblp: "55/4"}
+  - {id: name:inderjeet-mani-dblphixbdda, dblp: "78/1330"}
+  - {id: name:james-gorlinsky-dblpfgxgbi, dblp: "56/618"}
+  - {id: name:jean-luc-minel-dblpabxcjbj, dblp: "01/2919"}
+  - {id: name:jose-abracos-dblpahxgejd, dblp: "07/6493"}
+  - {id: name:karen-sparck-jones-dblpjxkarensparckjones, dblp: "j/KarenSparckJones"}
+  - {id: name:mandar-mitra-dblpifxcaac, dblp: "85/2002"}
+  - {id: name:maria-aretoulaki-dblpbixdcgj, dblp: "18/3269"}
+  - {id: name:mark-maybury-dblpbjxcec, dblp: "19/242"}
+  - {id: name:mary-ellen-okurowski-dblpaaxfdfh, dblp: "00/5357"}
+  - {id: name:michael-elhadad-dblpgjxbhee, dblp: "69/1744"}
+  - {id: name:regina-barzilay-dblpbxreginabarzilay, dblp: "b/ReginaBarzilay"}
+  - {id: name:ryo-ochitani-dblpiixbhf, dblp: "88/175"}
+  - {id: name:simone-teufel-dblpgbxgece, dblp: "61/6424"}
+  - {id: name:sylvaine-nugier-dblpgjxdceh, dblp: "69/3247"}
+  - {id: name:udo-hahn-dblphxudohahn, dblp: "h/UdoHahn"}
+  - {id: name:ulrich-reimer-dblprxulrichreimer, dblp: "r/UlrichReimer"}
+  - {id: name:yoshio-nakao-dblpabxfbff, dblp: "01/5155"}

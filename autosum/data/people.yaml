@@ -1,0 +1,26 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:airong-luo-dblpiexgceb, dblp: "84/6241"}
+  - {id: name:chin-yew-lin-dblpgexgied, dblp: "64/6843"}
+  - {id: name:claire-cardie-dblpcxclairecardie, dblp: "c/ClaireCardie"}
+  - {id: name:diana-maynard-dblpgjxehgh, dblp: "69/4767"}
+  - {id: name:dragomir-r-radev-dblprxdragomirrradev, dblp: "r/DragomirRRadev"}
+  - {id: name:eduard-hovy-dblpehxcefe, dblp: "47/2454"}
+  - {id: name:hamish-cunningham-dblpabxbbje, dblp: "01/1194"}
+  - {id: name:horacio-saggion-dblpdgxcgii, dblp: "36/2688"}
+  - {id: name:jahna-c-otterbacher-dblpeaxdhcf, dblp: "40/3725"}
+  - {id: name:kalina-bontcheva-dblpbxkalinabontcheva, dblp: "b/KalinaBontcheva"}
+  - {id: name:mark-wasson-dblpfhxffah, dblp: "57/5507"}
+  - {id: name:michael-white-dblphgxghgdyb, dblp: "76/6763-1"}
+  - {id: name:miles-osborne-dblpjaxcfje, dblp: "90/2594"}
+  - {id: name:oana-hamza-dblpgaxbjbh, dblp: "60/1917"}

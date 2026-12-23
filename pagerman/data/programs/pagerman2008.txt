@@ -1,0 +1,13 @@
+# PaGe 2008, held with ACL 2008
+# source: https://aclanthology.org/volumes/W08-10/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Lexicalised Parsing of German V2 | Yo Sato {Yo Sato Dblpabxcjbi}
+Parse Selection with a German HPSG Grammar | Berthold Crysmann {Berthold Crysmann Dblpgexbddj}
+Part-of-Speech Tagging with a Symbolic Full Parser: Using the TIGER Treebank to Evaluate Fips | Yves Scherrer {Yves Scherrer Dblpgfxgghb}
+Revisiting the Impact of Different Annotation Schemes on PCFG Parsing: A Grammatical Dependency Evaluation | Adriane Boyd {Adriane Boyd Dblpedxibfi}; Detmar Meurers {Detmar Meurers Dblpmxwaltdetmarmeurers}
+Parsing German with Latent Variable Grammars | Slav Petrov {Slav Petrov Dblpbixfjag}; Dan Klein {Dan Klein Dblpjdxgaifyb}
+Parsing Three German Treebanks: Lexicalized and Unlexicalized Baselines | Anna Rafferty {Anna Rafferty Dblpcgxgjde}; Christopher D. Manning {Christopher D. Manning Dblpmxchristopherdmanning}
+A Dependency-Driven Parser for German Dependency and Constituency Representations | Johan Hall {Johan Hall Dblpabxddbi}; Joakim Nivre {Joakim Nivre Dblpnxjoakimnivre}
+The PaGe 2008 Shared Task on Parsing German | Sandra Kübler {Sandra Kübler Dblpbaxbgeb}
+@session Organizers |
+@talk Organizing committee | Sandra Kübler {Sandra Kübler Dblpbaxbgeb} [organizer]; Gerald Penn {Gerald Penn Dblpdhxbfdb} [organizer]

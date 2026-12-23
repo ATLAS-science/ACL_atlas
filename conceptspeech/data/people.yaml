@@ -1,0 +1,28 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:b-van-coile-dblpcixhbff, dblp: "28/7155"}
+  - {id: name:f-deprez-dblphdxjcej, dblp: "73/9249"}
+  - {id: name:gerit-p-sonntag-dblpefxhbhc, dblp: "45/7172"}
+  - {id: name:justine-cassell-dblpgbxbgde, dblp: "61/1634"}
+  - {id: name:kathleen-r-mckeown-dblpmxkathleenmckeown, dblp: "m/KathleenMcKeown"}
+  - {id: name:l-van-tichelen-dblpbdixfhga, dblp: "138/5760"}
+  - {id: name:laurie-hiyakumoto-dblpjhxbfih, dblp: "97/1587"}
+  - {id: name:m-theune-dblpabxegdf, dblp: "01/4635"}
+  - {id: name:martine-grice-dblpffxgdbi, dblp: "55/6318"}
+  - {id: name:michelina-savino-dblpacxefjg, dblp: "02/4596"}
+  - {id: name:nanette-m-veilleux-dblpgbxhhca, dblp: "61/7720"}
+  - {id: name:p-spyns-dblpsxpeterspyns, dblp: "s/PeterSpyns"}
+  - {id: name:peter-poller-dblpbjxdefd, dblp: "19/3453"}
+  - {id: name:scott-prevost-dblpggxgcba, dblp: "66/6210"}
+  - {id: name:shimei-pan-dblppxshimeipan, dblp: "p/ShimeiPan"}
+  - {id: name:thomas-portele-dblpbbxbcjd, dblp: "11/1293"}

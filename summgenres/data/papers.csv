@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Plans Toward Automated Chat Summarization,David C. Uthus; David W. Aha,,,summgenres2011.txt
+1,2011,paper,Towards Multi-Document Summarization of Scientific Articles:Making Interesting Comparisons with SciSumm,Nitin Agarwal; Ravi Shankar Reddy; Kiran Gvr; Carolyn Penstein Rosé,,,summgenres2011.txt
+1,2011,paper,Summarizing Decisions in Spoken Meetings,Lu Wang; Claire Cardie,,,summgenres2011.txt
+1,2011,paper,Who wrote What Where: Analyzing the content of human and automatic summaries,Karolina Owczarzak; Hoa Dang,,,summgenres2011.txt
+1,2011,paper,WikiTopics: What is Popular on Wikipedia and Why,Byung Gyu Ahn; Benjamin Van Durme; Chris Callison-Burch,,,summgenres2011.txt
+1,2011,paper,Abstractive Summarization of Line Graphs from Popular Media,Charles Greenbacker; Peng Wu; Sandra Carberry; Kathleen McCoy; Stephanie Elzer,,,summgenres2011.txt
+1,2011,paper,Extractive Multi-Document Summaries Should Explicitly Not Contain Document Specific Content,Rebecca Mason; Eugene Charniak,,,summgenres2011.txt
+1,2011,session,Organizers,,,,summgenres2011.txt
+1,2011,talk,Organizing committee,Ani Nenkova (organizer); Julia Hirschberg (organizer); Yang Liu (organizer),Organizers,,summgenres2011.txt

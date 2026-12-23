@@ -1,0 +1,12 @@
+# Evaluation of Dialogue Systems 2001, held with ACL 2001
+# source: https://aclanthology.org/volumes/W01-9/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Empirical Methods for Evaluating Dialog Systems | Tim Paek {Tim Paek Dblpjexeihj}
+Usability Evaluation in Spoken Language Dialogue Systems | Laila Dybkjær {Laila Dybkjær Dblpgjxcejb}; Niels O. Bernsen {Niels O. Bernsen Dblpbxnielsolebernsen}
+Translating Treebank Annotation for Evaluation | Stephen Watkinson {Stephen Watkinson Dblpejxbhgh}; Suresh Manandhar {Suresh Manandhar Dblpigxdgif}
+Two Levels of valuation in a Complex NL System | Jean-Baptiste Berthelin {Jean-Baptiste Berthelin Dblpgcxbgec}; Brigitte Grau {Brigitte Grau Dblpbaxdcdh}; Martine Hurault-Plantet {Martine Hurault-Plantet Dblpiexbjji}
+Verification and validation of language processing systems: Is it evaluation? | Valerie Barr {Valerie Barr Dblphbxbffc}; Judith L. Klavans {Judith L. Klavans Dblpkxjudithklavans}
+The ARC A3 Project: Terminology Acquisition Tools: Evaluation Method and Task | Widad Mustafa El Hadi {Widad Mustafa El Hadi Dblpbbgxachi}; Ismail Timimi {Ismail Timimi Dblpgcxheag}; Annette Beguin; Marcilio de Brito {Marcilio de Brito Dblpbifxcigc}
+Using the Distribution of Performance for Studying Statistical NLP Systems and Corpora | Yuval Krymolowski {Yuval Krymolowski Dblpfixhfc}
+A Cross-Comparison of Two Clustering Methods | Michele Jardino {Michele Jardino Dblpaexfdic}; Brigitte Grau {Brigitte Grau Dblpbaxdcdh}; Olivier Ferret {Olivier Ferret Dblphjxggbc}

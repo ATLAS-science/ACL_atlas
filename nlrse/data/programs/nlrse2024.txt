@@ -1,0 +1,12 @@
+# NLRSE 2024, held with ACL 2024
+# source: https://aclanthology.org/volumes/2024.nlrse-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+GraphReason: Enhancing Reasoning Capabilities of Large Language Models through A Graph-Based Verification Approach | Lang Cao {Lang Cao Dblpbddxecig}
+PROC2PDDL: Open-Domain Planning Representations from Texts | Tianyi Zhang {Tianyi Zhang Dblpbhxdcc}; Li Zhang {Li Zhang Dblpijxfjjcydj}; Zhaoyi Hou {Zhaoyi Hou Dblpdcaxfcha}; Ziyu Wang {Ziyu Wang Dblphdxegij}; Yuling Gu {Yuling Gu Dblpbjexbdeg}; Peter Clark {Peter Clark Dblpdexbbie}; Chris Callison-Burch {Chris Callison-Burch Dblphixbeai}; Niket Tandon {Niket Tandon Dblpcjxjjcd}
+Towards A Unified View of Answer Calibration for Multi-Step Reasoning | Shumin Deng {Shumin Deng Dblpcbdxbifd}; Ningyu Zhang {Ningyu Zhang Dblpbdjxebibyb}; Nay Oo {Nay Oo Dblpfjxihfj}; Bryan Hooi {Bryan Hooi Dblpbgjxjjhf}
+Applying RLAIF for Code Generation with API-usage in Lightweight LLMs | Sujan Dutta {Sujan Dutta Dblpdcfxbdgg}; Sayantan Mahinder {Sayantan Mahinder Dblpcfgxajja}; Raviteja Anantha {Raviteja Anantha Dblpcgexabhd}; Bortik Bandyopadhyay {Bortik Bandyopadhyay Dblpbifxbdbd}
+SummEQuAL: Summarization Evaluation via Question Answering using Large Language Models | Junyuan Liu {Junyuan Liu Dblpcijxbcfgyb}; Zhengyan Shi {Zhengyan Shi Dblpbcjxfjah}; Aldo Lipani {Aldo Lipani Dblpbfaxfcge}
+LOGIC-LM++: Multi-Step Refinement for Symbolic Formulations | Shashank Kirtania {Shashank Kirtania Dblpdeixijfc}; Priyanshu Gupta {Priyanshu Gupta Dblpbffxdccf}; Arjun Radhakrishna {Arjun Radhakrishna Dblpiixiadh}
+From Good to Great: Improving Math Reasoning with Tool-Augmented Interleaf Prompting | Nuo Chen {Nuo Chen Dblpbdfxfgccyb}; Hongguang Li {Hongguang Li Dblpacxdhad}; Baoyuan Wang {Baoyuan Wang Dblpebxiigj}; Jia Li {Jia Li Dblpcdxgjfayj}
+@session Organizers |
+@talk Organizing committee | Bhavana Dalvi Mishra {Bhavana Dalvi Mishra Dblphixgfch} [organizer]; Greg Durrett {Greg Durrett Dblpgjxhjgi} [organizer]; Peter Jansen {Peter Jansen Dblphcxfjgc} [organizer]; Ben Lipkin {Ben Lipkin Dblpdegxaceh} [organizer]; Danilo Neves Ribeiro {Danilo Neves Ribeiro Dblpdbfxdbjd} [organizer]; Lionel Wong {Lionel Wong Dblpddjxdfje} [organizer]; Xi Ye {Xi Ye Dblpfgxifejyd} [organizer]; Wenting Zhao [organizer]

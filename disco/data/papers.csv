@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,(Linear) Maps of the Impossible: Capturing Semantic Anomalies in Distributional Space,Eva Maria Vecchi; Marco Baroni; Roberto Zamparelli,,,disco2011.txt
+1,2011,paper,Distributed Structures and Distributional Meaning,Fabio Massimo Zanzotto; Lorenzo Dell’Arciprete,,,disco2011.txt
+1,2011,paper,Two Multivariate Generalizations of Pointwise Mutual Information,Tim Van de Cruys,,,disco2011.txt
+1,2011,paper,Distributional Semantics and Compositionality 2011: Shared Task Description and Results,Chris Biemann; Eugenie Giesbrecht,,,disco2011.txt
+1,2011,paper,Shared Task System Description: Frustratingly Hard Compositionality Prediction,Anders Johannsen; Hector Martinez; Christian Rishøj; Anders Søgaard,,,disco2011.txt
+1,2011,paper,Identifying Collocations to Measure Compositionality: Shared Task System Description,Ted Pedersen,,,disco2011.txt
+1,2011,paper,Shared Task System Description: Measuring the Compositionality of Bigrams using Statistical Methodologies,Tanmoy Chakraborty; Santanu Pal; Tapabrata Mondal; Tanik Saikh; Sivaju Bandyopadhyay,,,disco2011.txt
+1,2011,paper,Detecting Compositionality Using Semantic Vector Space Models Based on Syntactic Context. Shared Task System Description,Guillermo Garrido; Anselmo Peñas,,,disco2011.txt
+1,2011,paper,Measuring the Compositionality of Collocations via Word Co-occurrence Vectors: Shared Task System Description,Alfredo Maldonado-Guerra; Martin Emms,,,disco2011.txt
+1,2011,paper,Exemplar-Based Word-Space Model for Compositionality Detection: Shared Task System Description,Siva Reddy; Diana McCarthy; Suresh Manandhar; Spandana Gella,,,disco2011.txt
+1,2011,session,Organizers,,,,disco2011.txt
+1,2011,talk,Organizing committee,Chris Biemann (organizer); Eugenie Giesbrecht (organizer),Organizers,,disco2011.txt

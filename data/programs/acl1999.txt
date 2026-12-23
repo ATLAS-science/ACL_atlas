@@ -1,0 +1,87 @@
+# ACL 1999
+# source: https://aclanthology.org/events/acl-1999/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
+# the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Untangling Text Data Mining | Marti A. Hearst {Marti A. Hearst Dblphxmartiahearst}
+Automatic Speech Recognition and Its Application to Information Extraction | Sadaoki Furui {Sadaoki Furui Dblphjxeag}
+@invited The Lexical Component of Natural Language Processing | George A. Miller {George A. Miller Dblpbixdfdd}
+Measures of Distributional Similarity | Lillian Lee {Lillian Lee Dblplxlillianlee}
+Distributional Similarity Models: Clustering vs. Nearest Neighbors | Lillian Lee {Lillian Lee Dblplxlillianlee}
+Discourse Relations: A Structural and Presuppositional Account Using Lexicalised TAG | Bonnie Webber {Bonnie Webber Dblpjfxehdd}; Alistair Knott {Alistair Knott Dblpfjxdjbf}; Matthew Stone {Matthew Stone Dblpfdxdaed}; Aravind Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}
+Unifying Parallels | Claire Gardent {Claire Gardent Dblphaxdffj}
+Finding Parts in Very Large Corpora | Matthew Berland {Matthew Berland Dblpabxcdjf}; Eugene Charniak {Eugene Charniak Dblpcxecharniak}
+Man vs. Machine: A Case Study in Base Noun Phrase Learning | Eric Brill {Eric Brill Dblpbixdghh}; Grace Ngai {Grace Ngai Dblpaaxbiid}
+Supervised Grammar Induction using Training Data with Limited Constituent Information | Rebecca Hwa {Rebecca Hwa Dblpcjxdcah}
+A Meta-Level Grammar: Redefining Synchronous TAG for Translation and Paraphrase | Mark Dras {Mark Dras Dblpdxmarkdras}
+Preserving Semantic Dependencies in Synchronous Tree Adjoining Grammar | William Schuler {William Schuler Dblpcbxeb}
+Compositional Semantics for Linguistic Formalisms | Shuly Wintner {Shuly Wintner Dblpcfxdcce}
+Inducing a Semantically Annotated Lexicon via EM-Based Clustering | Mats Rooth {Mats Rooth Dblpedxfhgc}; Stefan Riezler {Stefan Riezler Dblpddxcgdb}; Detlef Prescher {Detlef Prescher Dblpacxejjg}; Glenn Carroll {Glenn Carroll Dblpiixbdbc}; Franz Beil {Franz Beil Dblpeaxdjff}
+Corpus-Based Linguistic Indicators for Aspectual Classification | Eric V. Siegel {Eric V. Siegel Dblpdixfbfa}
+Automatic construction of a hypernym-labeled noun hierarchy from text | Sharon A. Caraballo {Sharon A. Caraballo Dblpicxghfh}
+Using aggregation for selecting content when generating referring expressions | John A. Bateman {John A. Bateman Dblpdcxccde}
+Ordering Among Premodifiers | James Shaw {James Shaw Dblpehxhade}; Vasileios Hatzivassiloglou {Vasileios Hatzivassiloglou Dblpbfxebhf}
+Bilingual Hebrew-English Generation of Possessives and Partitives: Raising the Input Abstraction Level | Yael Dahan Netzer {Yael Dahan Netzer Dblpcaxide}; Michael Elhadad {Michael Elhadad Dblpgjxbhee}
+A Method for Word Sense Disambiguation of Unrestricted Text | Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}; Dan I. Moldovan {Dan Moldovan Dblpmxdanimoldovan}
+A Knowledge-free Method for Capitalized Word Disambiguation | Andrei Mikheev {Andrei Mikheev Dblpabxgcae}
+Dynamic Nonlocal Language Modeling via Hierarchical Topic-Based Adaptation | Radu Florian {Radu Florian Dblpjbxggd}; David Yarowsky {David Yarowsky Dblpcfxdiaf}
+A Second-Order Hidden Markov Model for Part-of-Speech Tagging | Scott M. Thede {Scott M. Thede Dblpgixfbag}; Mary P. Harper {Mary Harper Dblphxmpharper}
+The CommandTalk Spoken Dialogue System | Amanda Stent {Amanda Stent Dblpgjxchfg}; John Dowding {John Dowding Dblpbixdjdj}; Jean Mark Gawron {Jean Mark Gawron Dblpbhxfhbi}; Elizabeth Owen Bratt {Elizabeth Owen Bratt Dblpegxdhdi}; Robert Moore {Robert C. Moore Dblpdbxjhj}
+Construct Algebra: Analytical Dialog Management | Alicia Abella {Alicia Abella Dblpagxbdie}; Allen L. Gorin {Allen L. Gorin Dblpjjxcjfi}
+Understanding Unsegmented User Utterances in Real-Time Spoken Dialogue Systems | Mikio Nakano {Mikio Nakano Dblpfdxbcgj}; Noboru Miyazaki {Noboru Miyazaki Dblphhxfgea}; Jun-ichi Hirasawa {Jun-ichi Hirasawa Dblpefxcehi}; Kohji Dohsaka {Kohji Dohsaka Dblpebxcicj}; Takeshi Kawabata {Takeshi Kawabata Dblpjjxfefg}
+Should we Translate the Documents or the Queries in Cross-language Information Retrieval? | J. Scott McCarley {Scott McCarley Dblpiaxdfcc}
+Resolving Translation Ambiguity and Target Polysemy in Cross-Language Information Retrieval | Hsin-Hsi Chen {Hsin-Hsi Chen Dblpiexdbda}; Guo-Wei Bian {Guo-Wei Bian Dblpeixdbab}; Wen-Cheng Lin {Wen-Cheng Lin Dblpdbxhabi}
+Using Mutual Information to Resolve Query Translation Ambiguities and Query Term Weighting | Myung-Gil Jang {Myung-Gil Jang Dblphhxbaag}; Sung Hyon Myaeng {Sung-Hyon Myaeng Dblpfaxddde}; Se Young Park {Se Young Park Dblpefxdcc}
+Analysis System of Speech Acts and Discourse Structures Using Maximum Entropy Model | Won Seug Choi {Won Seug Choi Dblpibxeefb}; Jeong-Mi Cho {Jeong-Mi Cho Dblpchxfba}; Jungyun Seo {Jungyun Seo Dblphaxejfi}
+Measuring Conformity to Discourse Routines in Decision-Making Interactions | Sherri L. Condon {Sherri L. Condon Dblpdjxghh}; Claude G. Cech {Claude G. Cech Dblpdjxbgig}; William R. Edwards {William R. Edwards Dblpafxeiif}
+Development and Use of a Gold-Standard Data Set for Subjectivity Classifications | Janyce M. Wiebe {Janyce Wiebe Dblpbgxeaab}; Rebecca F. Bruce {Rebecca Bruce Dblpccxdihc}; Thomas P. O’Hara {Thomas P. O’Hara Dblpcdxgfeb}
+Dependency Parsing with an Extended Finite State Approach | Kemal Oflazer {Kemal Oflazer Dblpjfxbdee}
+A Unification-based Approach to Morpho-syntactic Parsing of Agglutinative and Other (Highly) Inflectional Languages | Gabor Proszeky {Gábor Prószéky Dblpeixccej}; Balazs Kis {Balazs Kis Dblpdcxgcjf}
+Inside-Outside Estimation of a Lexicalized PCFG for German | Franz Beil {Franz Beil Dblpeaxdjff}; Glenn Carroll {Glenn Carroll Dblpiixbdbc}; Detlef Prescher {Detlef Prescher Dblpacxejjg}; Stefan Riezler {Stefan Riezler Dblpddxcgdb}; Mats Rooth {Mats Rooth Dblpedxfhgc}
+A Part of Speech Estimation Method for Japanese Unknown Words using a Statistical Model of Morphology and Context | Masaaki Nagata {Masaaki Nagata Dblpbgxdfca}
+Memory-Based Morphological Analysis | Antal van den Bosch {Antal van den Bosch Dblpbxavdbosch}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}
+Two Accounts of Scope Availability and Semantic Underspecification | Alistair Willis {Alistair Willis Dblpghxegec}; Suresh Manandhar {Suresh Manandhar Dblpigxdgif}
+Alternating Quantifier Scope in CCG | Mark Steedman {Mark Steedman Dblpsxmarksteedman}
+Automatic Detection of Poor Speech Recognition at the Dialogue Level | Diane J. Litman {Diane Litman Dblplxdianejlitman}; Marilyn A. Walker {Marilyn Walker Dblpwxmarilynawalker}; Michael S. Kearns {Michael S. Kearns Dblphixgifi}
+Automatic Identification of Non-compositional Phrases | Dekang Lin {Dekang Lin Dblpfgxiai}
+Deep Read: A Reading Comprehension System | Lynette Hirschman {Lynette Hirschman Dblpgjxfieg}; Marc Light {Marc Light Dblpaixfjbc}; Eric Breck {Eric Breck Dblpbgxcedf}; John D. Burger {John D. Burger Dblpicxbagd}
+Mixed Language Query Disambiguation | Pascale Fung {Pascale Fung Dblpcjxebih}; Xiaohu Liu {Xiaohu Liu Dblpgixdbhj}; Chi Shun Cheung {Chi Shun Cheung Dblpfaxgjec}
+Syntagmatic and Paradigmatic Representations of Term Variation | Christian Jacquemin {Christian Jacquemin Dblphdxdgii}
+Less is more: Eliminating index terms from subordinate clauses | Simon H. Corston-Oliver {Simon Corston-Oliver Dblpjcxgbii}; William B. Dolan {Bill Dolan Dblpbdxeig}
+Statistical Models for Topic Segmentation | Jeffrey C. Reynar {Jeffrey C. Reynar Dblpafxbie}
+A Decision-Based Approach to Rhetorical Parsing | Daniel Marcu {Daniel Marcu Dblpafxfdcg}
+Corpus-Based Identification of Non-Anaphoric Noun Phrases | David L. Bean {David L. Bean Dblpbjxcccg}; Ellen Riloff {Ellen Riloff Dblprxeriloff}
+An Efficient Statistical Speech Act Type Tagging System for Speech Translation Systems | Hideki Tanaka {Hideki Tanaka Dblpffxdide}; Akio Yokoo {Akio Yokoo Dblpjixbdda}
+Projecting Corpus-Based Semantic Links on a Thesaurus | Emmanuel Morin {Emmanuel Morin Dblpefxdjic}
+Acquiring Lexical Generalizations from Corpora: A Case Study for Diathesis Alternations | Maria Lapata {Maria Lapata Dblpagxcbge}
+Charting the Depths of Robust Speech Parsing | W. Kasper {W. Kasper Dblphgxegij}; B. Kiefer {Bernd Kiefer Dblpghxeihi}; H.-U. Krieger {Hans-Ulrich Krieger Dblpicxfbed}; C. J. Rupp {C. J. Rupp Dblpdcxdbgj}; K. L. Worm {K. L. Worm Dblpahxbchf}
+A Syntactic Framework for Speech Repairs and Other Disruptions | Mark G. Core {Mark Core Dblpgaxbiej}; Lenhart K. Schubert {Lenhart K. Schubert Dblpsxlenhartkschubert}
+Efficient probabilistic top-down and left-corner parsing | Brian Roark {Brian Roark Dblpajxceg}; Mark Johnson {Mark Johnson Dblphfxggdcyb}
+A Selectionist Theory of Language Acquisition | Charles D. Yang {Charles D. Yang Dblpejxbfbe}
+The grapho-phonological system of written French: Statistical analysis and empirical validation | Marielle Lange {Marielle Lange Dblpjjxcdhe}; Alain Content {Alain Content Dblpggxfedj}
+Learning to Recognize Tables in Free Text | Hwee Tou Ng {Hwee Tou Ng Dblpjhxdadh}; Chung Yong Lim {Chung Yong Lim Dblpibxdheb}; Jessica Li Teng Koo {Jessica Li Teng Koo Dblpbbxdfai}
+A semantically-derived subset of English for hardware verification | Alexander Holt {Alexander Holt Dblpcixcdad}; Ewan Klein {Ewan Klein Dblpjexfhjg}
+Efficient Parsing for Bilexical Context-Free Grammars and Head Automaton Grammars | Jason Eisner {Jason Eisner Dblpdhxdcgd}; Giorgio Satta {Giorgio Satta Dblpgjxggee}
+An Earley-style Predictive Chart Parsing Method for Lambek Grammars | Mark Hepple {Mark Hepple Dblpadxbede}
+A Bag of Useful Techniques for Efficient and Robust Parsing | Bernd Kiefer {Bernd Kiefer Dblpghxeihi}; Hans-Ulrich Krieger {Hans-Ulrich Krieger Dblpicxfbed}; John Carroll {John Carroll Dblpcxjohnacarroll}; Rob Malouf {Rob Malouf Dblpeaxccjc}
+Semantic Analysis of Japanese Noun Phrases - A New Approach to Dictionary-Based Understanding | Sadao Kurohashi {Sadao Kurohashi Dblpecxcbej}; Yasuyuki Sakai {Yasuyuki Sakai Dblpdfxiih}
+Lexical Semantics to Disambiguate Polysemous Phenomena of Japanese Adnominal Constituents | Hitoshi Isahara {Hitoshi Isahara Dblpaixdgcd}; Kyoko Kanzaki {Kyoko Kanzaki Dblpeaxcijb}
+Computational Lexical Semantics, Incrementality, and the So-called Punctuality of Events | Patrick Caudal {Patrick Caudal Dblpfgxdgib}
+A Statistical Parser for Czech | Michael Collins {Michael Collins Dblpcjxbdeayb}; Jan Hajic {Jan Hajič Dblpeaxbcig}; Lance Ramshaw {Lance A. Ramshaw Dblpacxhgh}; Christoph Tillmann {Christoph Tillmann Dblpbexcda}
+Automatic Compensation for Parser Figure-of-Merit Flaws | Don Blaheta {Don Blaheta Dblpiaxbfdi}; Eugene Charniak {Eugene Charniak Dblpcxecharniak}
+Automatic Identification of Word Translations from Unrelated English and German Corpora | Reinhard Rapp {Reinhard Rapp Dblpbdxccgh}
+Mining the Web for Bilingual Text | Philip Resnik {Philip Resnik Dblppxphilipresnik}
+Estimators for Stochastic “Unification-Based” Grammars | Mark Johnson {Mark Johnson Dblphfxggdcyb}; Stuart Geman {Stuart Geman Dblphhxgijf}; Stephen Canon {Stephen Canon Dblpghxdcda}; Zhiyi Chi {Zhiyi Chi Dblpbgxfabi}; Stefan Riezler {Stefan Riezler Dblpddxcgdb}
+Relating Probabilistic Grammars and Automata | Steven Abney {Steven Abney Dblpjixfhfg}; David McAllester {David McAllester Dblpmxdavidamcallester}; Fernando Pereira {Fernando Pereira Dblppxfernandocnpereira}
+Information Fusion in the Context of Multi-Document Summarization | Regina Barzilay {Regina Barzilay Dblpbxreginabarzilay}; Kathleen R. McKeown {Kathleen McKeown Dblpmxkathleenmckeown}; Michael Elhadad {Michael Elhadad Dblpgjxbhee}
+Improving Summaries by Revising Them | Inderjeet Mani {Inderjeet Mani Dblphixbdda}; Barbara Gates {Barbara Gates Dblpeexeja}; Eric Bloedorn {Eric Bloedorn Dblpagxfgbe}
+Designing a Task-Based Evaluation Methodology for a Spoken Machine Translation System | Kavita Thomas {Kavita Thomas Dblpfexeife}
+Robust, Finite-State Parsing for Spoken Language Understanding | Edward C. Kaiser {Edward C. Kaiser Dblpihxchj}
+Packing of Feature Structures for Efficient Unification of Disjunctive Feature Structures | Yusuke Miyao {Yusuke Miyao Dblpdexegh}
+Parsing preferences with Lexicalized Trey Adjoining Grammars exploiting the derivation tree | Alexandra Kinyon {Alexandra Kinyon Dblpffxbbch}
+Cohesion and Collocation: Using Context Vectors in Text Segmentation | Stefan Kaufmann {Stefan Kaufmann Dblpcjxcdgh}
+Using Linguistic Knowledge in Automatic Abstracting | Horacio Saggion {Horacio Saggion Dblpdgxcgii}
+Analysis of Syntax-Based Pronoun Resolution Methods | Joel R. Tetreault {Joel Tetreault Dblpeaxefbi}
+A Pylonic Decision-Tree Language Model- with Optimal Question Selection | Adrian Corduneanu {Adrian Corduneanu Dblpeexciej}
+An Unsupervised Model for Statistically Determining Coordinate Phrase Attachment | Miriam Goldberg {Miriam Goldberg Dblpgdxddeh}
+A flexible distributed architecture for NLP system development and use | Freddy Y. Y. Choi {Freddy Y. Y. Choi Dblpjhxjgb}
+Modeling Filled Pauses in Medical Dictations | Sergey V. Pakhomov {Serguei Pakhomov Dblpffxbhad}

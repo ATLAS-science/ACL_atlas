@@ -1,0 +1,28 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:apoorv-agarwal-dblpeexcgai, dblp: "44/2608"}
+  - {id: name:christiane-fellbaum-dblpabxccbf, dblp: "01/2215"}
+  - {id: name:claire-bonial-dblpeaxibfh, dblp: "40/8157"}
+  - {id: name:collin-f-baker-dblphcxbfag, dblp: "72/1506"}
+  - {id: name:daniel-bauer-dblpidxghbcyc, dblp: "83/6712-2"}
+  - {id: name:diana-mccarthy-dblpejxbbce, dblp: "49/1124"}
+  - {id: name:eduard-dragut-dblpggxgjbj, dblp: "66/6919"}
+  - {id: name:gerard-de-melo-dblpigxbheh, dblp: "86/1747"}
+  - {id: name:jerry-hobbs-dblpjjxfgeg, dblp: "99/5646"}
+  - {id: name:katrin-erk-dblpcdxffg, dblp: "23/556"}
+  - {id: name:kenneth-church-dblpcxkennethwardchurch, dblp: "c/KennethWardChurch"}
+  - {id: name:martha-palmer-dblppxmarthastonepalmer, dblp: "p/MarthaStonePalmer"}
+  - {id: name:miriam-r-l-petruck-dblpabxjif, dblp: "01/985"}
+  - {id: name:nancy-ide-dblpixnancyide, dblp: "i/NancyIde"}
+  - {id: name:owen-rambow-dblpffxbdda, dblp: "55/1330"}
+  - {id: name:srini-narayanan-dblpcbxbcjh, dblp: "21/1297"}

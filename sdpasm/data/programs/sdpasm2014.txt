@@ -1,0 +1,20 @@
+# Social Dynamics and Personal Attributes 2014, held with ACL 2014
+# source: https://aclanthology.org/volumes/W14-27/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Detecting Sociostructural Beliefs about Group Status Differences in Online Discussions | Brian Riordan {Brian Riordan Dblpabxhcihyb}; Heather Wade; Afzal Upal {Afzal Upal Dblpdjxiiif}
+Using County Demographics to Infer Attributes of Twitter Users | Ehsan Mohammady; Aron Culotta {Aron Culotta Dblpbhxffb}
+The Enrollment Effect: A Study of Amazon’s Vine Program | Dinesh Puranam {Dinesh Puranam Dblpcahxfhhb}; Claire Cardie {Claire Cardie Dblpcxclairecardie}
+Discourse Analysis of User Forums in an Online Weight Loss Application | Lydia Manikonda {Lydia Manikonda Dblpifxbaiah}; Heather Pon-Barry {Heather Pon-Barry Dblpaexggjf}; Subbarao Kambhampati {Subbarao Kambhampati Dblpkxskambhampati}; Eric Hekler {Eric Hekler Dblpbcjxbjje}; David W. McDonald {David W. McDonald Dblpcexbfeh}
+A Unified Topic-Style Model for Online Discussions | Ying Ding; Jing Jiang {Jing Jiang Dblpgixbjheyb}; Qiming Diao {Qiming Diao Dblpbbhxeaef}
+Self-disclosure topic model for Twitter conversations | JinYeong Bak {JinYeong Bak Dblpccxbbfbj}; Chin-Yew Lin {Chin-Yew Lin Dblpgexgied}; Alice Oh {Alice Oh Dblpfaxhfgc}
+Detecting and Evaluating Local Text Reuse in Social Networks | Shaobin Xu {Shaobin Xu Dblpcadxgeef}; David Smith {David Smith Dblpefxdbfj}; Abigail Mullen {Abigail Mullen Dblpccbxjiig}; Ryan Cordell {Ryan Cordell Dblpbdjxecbd}
+Generating Subjective Responses to Opinionated Articles in Social Media: An Agenda-Driven Architecture and a Turing-Like Test | Tomer Cagan {Tomer Cagan Dblpcadxjegg}; Stefan L. Frank {Stefan L. Frank Dblpbdxgcdc}; Reut Tsarfaty {Reut Tsarfaty Dblpcbxdhbg}
+A Semi-Automated Method of Network Text Analysis Applied to 150 Original Screenplays | Starling Hunter {Starling Hunter Dblpcccxecgd}
+Power of Confidence: How Poll Scores Impact Topic Dynamics in Political Debates | Vinodkumar Prabhakaran {Vinodkumar Prabhakaran Dblpgexjcib}; Ashima Arora {Ashima Arora Dblpbdhxjhgj}; Owen Rambow {Owen Rambow Dblpffxbdda}
+As Long as You Name My Name Right: Social Circles and Social Sentiment in the Hollywood Hearings | Oren Tsur {Oren Tsur Dblpijxbfhg}; Dan Calacci {Dan Calacci Dblpbggxbhbh}; David Lazer {David Lazer Dblphbxbcee}
+Towards Tracking Political Sentiment through Microblog Data | Yu Wang; Tom Clark {Tom Clark Dblpjexdhfi}; Jeffrey Staton; Eugene Agichtein {Eugene Agichtein Dblpcgxbbif}
+Innovation of Verbs in Hebrew | Uzzi Ornan {Uzzi Ornan Dblpejxedje}
+User Type Classification of Tweets with Implications for Event Recognition | Lalindra De Silva {Lalindra De Silva Dblpbddxegga}; Ellen Riloff {Ellen Riloff Dblprxeriloff}
+Collective Stance Classification of Posts in Online Debate Forums | Dhanya Sridhar {Dhanya Sridhar Dblpbggxbhfc}; Lise Getoor {Lise Getoor Dblpgxlisegetoor}; Marilyn Walker {Marilyn Walker Dblpwxmarilynawalker}
+@session Organizers |
+@talk Organizing committee | Alice Oh {Alice Oh Dblpfaxhfgc} [organizer]; Benjamin Van Durme {Benjamin Van Durme Dblpagxehhf} [organizer]; David Yarowsky {David Yarowsky Dblpcfxdiaf} [organizer]; Oren Tsur {Oren Tsur Dblpijxbfhg} [organizer]; Svitlana Volkova {Svitlana Volkova Dblpbjxigaj} [organizer]

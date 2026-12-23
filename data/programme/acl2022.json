@@ -1,0 +1,146 @@
+{
+ "year": 2022,
+ "source": "https://www.2022.aclweb.org/keynote-speakers",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Language in the human brain",
+     "authors": [
+      "Angela D. Friederici {Angela D. Friederici Dblpcdxgfda}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Remarks on What the Past Can Tell the Future",
+     "authors": [
+      "Barbara J. Grosz {Barbara J. Grosz Dblpgxbarbarajgrosz}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "2082: An ACL Odyssey: The Dark Matter of Intelligence and Language",
+     "authors": [
+      "Yejin Choi {Yejin Choi Dblpijxfhjyb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Spotlight Talks for Young Rising Stars",
+   "chairs": [
+    "Bonnie Webber {Bonnie Webber Dblpjfxehdd}",
+    "Thamar Solorio {Thamar Solorio Dblphjxdfda}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Information-seeking Language Understanding in a Dynamic World",
+     "authors": [
+      "Eunsol Choi {Eunsol Choi Dblpbbgxchgfyb}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "A Hot Take on Sampling from Probabilistic Text Generators",
+     "authors": [
+      "Ryan Cotterell {Ryan Cotterell Dblpbegxedgb}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Scaling NLP Systems to the Next 1000 Languages",
+     "authors": [
+      "Sebastian Ruder {Sebastian Ruder Dblpbigxhagg}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "The Devil’s in the Data: Mapping and Generating Datasets for Robust Generalization",
+     "authors": [
+      "Swabha Swayamdipta {Swabha Swayamdipta Dblpbcbxcadg}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Socially Aware NLP for Social Impact",
+     "authors": [
+      "Diyi Yang {Diyi Yang Dblphaxbbbef}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [
+    "Iryna Gurevych {Iryna Gurevych Dblpifxgcab}"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "The Next Big Ideas",
+     "authors": [
+      "Marco Baroni {Marco Baroni Dblpibxdiii}",
+      "Eduard Hovy {Eduard Hovy Dblpehxcefe}",
+      "Heng Ji {Heng Ji Dblpgbxceaiyb}",
+      "Mirella Lapata {Mirella Lapata Dblpfjxghab}",
+      "Hang Li {Hang Li Dblpidxffgayb}",
+      "Dan Roth {Dan Roth Dblprxdanroth}",
+      "Thamar Solorio {Thamar Solorio Dblphjxdfda}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [
+    "Steven Bird {Steven Bird Dblpaixddba}"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Supporting Linguistic Diversity",
+     "authors": [
+      "Robert Jimerson {Robert Jimerson Dblpcbjxffdg}",
+      "Fajri Koto {Fajri Koto Dblpbgaxaabj}",
+      "Heather Lent {Heather Lent Dblpcjexaiac}",
+      "Teresa Lynn {Teresa Lynn Dblpbcgxigba}",
+      "Manuel Mager {Manuel Mager Dblpcbixgeda}",
+      "Perez Ogayo {Perez Ogayo Dblpchgxabgj}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaixddba": "08/3310",
+  "Dblpbbgxchgfyb": "116/2765-1",
+  "Dblpbcbxcadg": "121/2036",
+  "Dblpbcgxigba": "126/8610",
+  "Dblpbegxedgb": "146/4361",
+  "Dblpbgaxaabj": "160/0019",
+  "Dblpbigxhagg": "186/7066",
+  "Dblpcbixgeda": "218/6430",
+  "Dblpcbjxffdg": "219/5536",
+  "Dblpcdxgfda": "23/6530",
+  "Dblpchgxabgj": "276/0169",
+  "Dblpcjexaiac": "294/0802",
+  "Dblpehxcefe": "47/2454",
+  "Dblpfjxghab": "59/6701",
+  "Dblpgbxceaiyb": "61/2408-1",
+  "Dblpgxbarbarajgrosz": "g/BarbaraJGrosz",
+  "Dblphaxbbbef": "70/11145",
+  "Dblphjxdfda": "79/3530",
+  "Dblpibxdiii": "81/3888",
+  "Dblpidxffgayb": "83/5560-1",
+  "Dblpifxgcab": "85/6201",
+  "Dblpijxfhjyb": "89/579-1",
+  "Dblpjfxehdd": "95/4733",
+  "Dblprxdanroth": "r/DanRoth"
+ }
+}

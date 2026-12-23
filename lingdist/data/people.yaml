@@ -1,0 +1,35 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:anca-dinu-dblpdjdxjeab, dblp: "393/9401"}
+  - {id: name:anil-kumar-singh-dblpdfxbdfeyb, dblp: "35/1354-1"}
+  - {id: name:ben-hachey-dblphdxcdhd, dblp: "73/2373"}
+  - {id: name:caroline-barriere-dblpajxgacb, dblp: "09/6021"}
+  - {id: name:charlotte-gooskens-dblpcjxecgb, dblp: "29/4261"}
+  - {id: name:claude-st-jacques-dblpaaxfiba, dblp: "00/5810"}
+  - {id: name:erhard-hinrichs-dblpffxfefd, dblp: "55/5453"}
+  - {id: name:francis-bond-dblpgbxbiai, dblp: "61/1808"}
+  - {id: name:grzegorz-kondrak-dblpeaxdhhe, dblp: "40/3774"}
+  - {id: name:ido-dagan-dblpjfxcie, dblp: "95/284"}
+  - {id: name:iryna-gurevych-dblpifxgcab, dblp: "85/6201"}
+  - {id: name:john-nerbonne-dblpnxjohnnerbonne, dblp: "n/JohnNerbonne"}
+  - {id: name:liviu-p-dinu-dblpfaxdgee, dblp: "50/3644"}
+  - {id: name:martin-emms-dblpihxcaij, dblp: "87/2089"}
+  - {id: name:peter-kleiweg-dblpcjxdbgf, dblp: "29/3165"}
+  - {id: name:petr-homola-dblpbexgddg, dblp: "14/6336"}
+  - {id: name:rebecca-dridan-dblpdcxibga, dblp: "32/8160"}
+  - {id: name:sandra-kubler-dblpbaxbgeb, dblp: "10/1641"}
+  - {id: name:tarek-sherif-dblpijxfeej, dblp: "89/5449"}
+  - {id: name:torsten-zesch-dblpdjxeaec, dblp: "39/4042"}
+  - {id: name:vladislav-kubon-dblpchxbhje, dblp: "27/1794"}
+  - {id: name:wilbert-heeringa-dblpbhxiih, dblp: "17/887"}
+  - {id: name:wybo-wiersma-dblpigxbacff, dblp: "86/10255"}

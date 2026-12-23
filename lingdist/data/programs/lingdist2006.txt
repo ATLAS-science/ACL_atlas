@@ -1,0 +1,19 @@
+# Linguistic Distances 2006, held with ACL 2006
+# source: https://aclanthology.org/volumes/W06-11/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Linguistic Distances | John Nerbonne {John Nerbonne Dblpnxjohnnerbonne}; Erhard Hinrichs {Erhard Hinrichs Dblpffxfefd}
+Semantic Similarity: What for? | Ido Dagan {Ido Dagan Dblpjfxcie}
+Similarity Judgments: Philosophical, Psychological and Mathematical Investigations | Claude St-Jacques {Claude St-Jacques Dblpaaxfiba}; Caroline Barrière {Caroline Barrière Dblpajxgacb}
+Automatically Creating Datasets for Measures of Semantic Relatedness | Torsten Zesch {Torsten Zesch Dblpdjxeaec}; Iryna Gurevych {Iryna Gurevych Dblpifxgcab}
+Comparison of Similarity Models for the Relation Discovery Task | Ben Hachey {Ben Hachey Dblphdxcdhd}
+Sentence Comparison Using Robust Minimal Recursion Semantics and an Ontology | Rebecca Dridan {Rebecca Dridan Dblpdcxibga}; Francis Bond {Francis Bond Dblpgbxbiai}
+Evaluation of Several Phonetic Similarity Algorithms on the Task of Cognate Identification | Grzegorz Kondrak {Grzegorz Kondrak Dblpeaxdhhe}; Tarek Sherif {Tarek Sherif Dblpijxfeej}
+Evaluation of String Distance Algorithms for Dialectology | Wilbert Heeringa {Wilbert Heeringa Dblpbhxiih}; Peter Kleiweg {Peter Kleiweg Dblpcjxdbgf}; Charlotte Gooskens {Charlotte Gooskens Dblpcjxecgb}; John Nerbonne {John Nerbonne Dblpnxjohnnerbonne}
+Study of Some Distance Measures for Language and Encoding Identification | Anil Kumar Singh {Anil Kumar Singh Dblpdfxbdfeyb}
+Towards Case-Based Parsing: Are Chunks Reliable Indicators for Syntax Trees? | Sandra Kübler {Sandra Kübler Dblpbaxbgeb}
+A Measure of Aggregate Syntactic Distance | John Nerbonne {John Nerbonne Dblpnxjohnnerbonne}; Wybo Wiersma {Wybo Wiersma Dblpigxbacff}
+A Structural Similarity Measure | Petr Homola {Petr Homola Dblpbexgddg}; Vladislav Kuboň {Vladislav Kuboň Dblpchxbhje}
+Variants of Tree Similarity in a Question Answering Task | Martin Emms {Martin Emms Dblpihxcaij}
+Total Rank Distance and Scaled Total Rank Distance: Two Alternative Metrics in Computational Linguistics | Anca Dinu {Anca Dinu Dblpdjdxjeab}; Liviu P. Dinu {Liviu P. Dinu Dblpfaxdgee}
+@session Organizers |
+@talk Organizing committee | John Nerbonne {John Nerbonne Dblpnxjohnnerbonne} [organizer]; Erhard Hinrichs {Erhard Hinrichs Dblpffxfefd} [organizer]

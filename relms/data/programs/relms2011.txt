@@ -1,0 +1,15 @@
+# RELMS 2011, held with ACL 2011
+# source: https://aclanthology.org/volumes/W11-9/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Going Beyond Shallow Semantics | Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}
+Customizing an Information Extraction System to a New Domain | Mihai Surdeanu {Mihai Surdeanu Dblpbixdehj}; David McClosky {David McClosky Dblpebxbai}; Mason Smith {Mason Smith Dblpccdxcdac}; Andrey Gusev {Andrey Gusev Dblpbifxjgfd}; Christopher Manning {Christopher Manning Dblpmxchristopherdmanning}
+Extraction of Semantic Word Relations in Turkish from Dictionary Definitions | Şerbetçi Ayşe {Şerbetçi Ayşe Dblpccdxcdjj}; Orhan Zeynep {Orhan Zeynep Dblpjdxdfif}; Pehlivan İlknur {Pehlivan İlknur Dblpccdxcdeb}
+Identifying Event-Sentiment Association using Lexical Equivalence and Co-reference Approaches | Anup Kolya {Anup Kolya Dblpfgxieca}; Dipankar Das {Dipankar Das Dblpeixdbiayb}; Asif Ekbal {Asif Ekbal Dblpbbxdfja}; Sivaji Bandyopadhyay {Sivaji Bandyopadhyay Dblpaexcijh}
+VigNet: Grounding Language in Graphics using Frame Semantics | Bob Coyne {Bob Coyne Dblpjexhehf}; Daniel Bauer {Daniel Bauer Dblpidxghbcyc}; Owen Rambow {Owen Rambow Dblpffxbdda}
+Transition-based Semantic Role Labeling Using Predicate Argument Clustering | Jinho D. Choi {Jinho D. Choi Dblpbhxibfg}; Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}
+Using Grammar Rule Clusters for Semantic Relation Classification | Emily Jamison {Emily Jamison Dblpbbfxfagi}
+Desperately Seeking Implicit Arguments in Text | Sara Tonelli {Sara Tonelli Dblpcaxbdji}; Rodolfo Delmonte {Rodolfo Delmonte Dblphcxcdbg}
+A Joint Model of Implicit Arguments for Nominal Predicates | Matthew Gerber {Matthew Gerber Dblpddxeaaj}; Joyce Chai {Joyce Chai Dblpcxjoyceychai}; Robert Bart {Robert Bart Dblpbbhxeafe}
+Incorporating Coercive Constructions into a Verb Lexicon | Claire Bonial {Claire Bonial Dblpeaxibfh}; Susan Windisch Brown {Susan Windisch Brown Dblpegxibfg}; Jena D. Hwang {Jena D. Hwang Dblpidxbajaf}; Christopher Parisien {Christopher Parisien Dblpiexcgi}; Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}; Suzanne Stevenson {Suzanne Stevenson Dblpjjxeaab}
+@session Organizers |
+@talk Organizing committee | Su Nam Kim {Su Nam Kim Dblppxsunamkim} [organizer]; Zornitsa Kozareva {Zornitsa Kozareva Dblpgdxfdcb} [organizer]; Preslav Nakov {Preslav Nakov Dblpbjxbjeh} [organizer]; Diarmuid Ó Séaghdha {Diarmuid Ó Séaghdha Dblpaaxdaaf} [organizer]; Sebastian Padó {Sebastian Padó Dblppxsebastianpado} [organizer]; Stan Szpakowicz {Stan Szpakowicz Dblpsxstanszpakowicz} [organizer]

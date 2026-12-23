@@ -1,0 +1,18 @@
+# Discourse Tagging 1999, held with ACL 1999
+# source: https://aclanthology.org/volumes/W99-3/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Annotation Graphs as a Framework for Multidimensional Linguistic Data Analysis | Steven Bird {Steven Bird Dblpaixddba}; Mark Liberman {Mark Liberman Dblplxmarkliberman}
+The MATE Annotation Workbench: User Requirements | Jean Carletta {Jean Carletta Dblpghxfdec}; Amy Isard {Amy Isard Dblphaxbcij}
+Argumentation Mark-Up: A Proposal | Jean-Francois Delannoy {Jean-Francois Delannoy Dblpjaxefja}
+Evaluation of Annotation Schemes for Japanese Discourse Japanese Discourse Tagging Working Group | A. Ichikawa; M. Araki {M. Araki Dblpjjxgjig}; Y. Horiuchi; M. Ishizaki {M. Ishizaki Dblpfjxgdff}; S. Itabashi; W. Itoh; H Kashioka {H Kashioka Dblpjcxgjhi}; K. Kato; H. Kikuchi; H. Koiso; T. Kumagai; A. Kurematsu; K. Maekawa; S. Nakazato {S. Nakazato Dblpbexjdea}; M. Tamoto; S. Tutiya; Y. Yamashita; W. Yoshimura
+Standardisation Efforts on the Level of Dialogue Act in the MATE Project | Marion Klein {Marion Klein Dblphcxgjif}
+Tagging of Speech Acts and Dialogue Games in Spanish Call Home | Lori Levin {Lori Levin Dblpchxcigd}; Klaus Ries {Klaus Ries Dblpgbxjijyb}; Ann Thyme-Gobbel {Ann Thyme-Gobbel Dblpbcbxadbd}; Alon Lavie {Alon Lavie Dblpgexcdgj}
+Experiments in Constructing a Corpus of Discourse Trees | Daniel Marcu {Daniel Marcu Dblpafxfdcg}; Estibaliz Amorrortu; Magdalena Romera
+Tagging Psychotherapeutic Interviews for Linguistic Analysis | Jon David Patrick {Jon David Patrick Dblpbfxfjgf}
+The MATE meta-scheme for coreference in dialogues in multiple languages | M. Poesio {M. Poesio Dblpgaxgdde}; F. Bruneseaux; L. Romary {L. Romary Dblpcbxecci}
+A recognition-based meta-scheme for dialogue acts annotation | Claudia Soria {Claudia Soria Dblpjfxdbhj}; Vito Pirrelli {Vito Pirrelli Dblpccxjcj}
+Discourse-level argumentation in scientific articles: human and automatic annotation | Simone Teufel {Simone Teufel Dblpgbxgece}; Marc Moens {Marc Moens Dblpcixbdcc}
+A mark up language for tagging discourse and annotating documents in context sensitive interpretation environments | Graziella Tonfoni {Graziella Tonfoni Dblpacxgada}
+A Two-level Approach to Coding Dialogue for Discourse Structure: Activities of the 1998 DRI Working Group on Higher-level Structures | David R. Traum {David R. Traum Dblpeixcjdc}; Christine H. Nakatani {Christine H. Nakatani Dblpehxeheg}
+Automatically Extracting Grounding Tags from BF Tags | Teresa Zollo; Mark Core {Mark Core Dblpgaxbiej}

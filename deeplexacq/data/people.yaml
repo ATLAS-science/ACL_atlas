@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abdulrahman-almuhareb-dblpdhxcjjb, dblp: "37/2991"}
+  - {id: name:afsaneh-fazly-dblpiexbjgj, dblp: "84/1969"}
+  - {id: name:alessandro-moschitti-dblpfexcbea, dblp: "54/2140"}
+  - {id: name:aline-villavicencio-dblpvxalinevillavicencio, dblp: "v/AlineVillavicencio"}
+  - {id: name:anna-korhonen-dblpbexgfdc, dblp: "14/6532"}
+  - {id: name:beate-dorow-dblpgbxdhid, dblp: "61/3783"}
+  - {id: name:benjamin-k-tsou-dblptxbenjamenyayintsou, dblp: "t/BenjamenYaYinTsou"}
+  - {id: name:bonnie-dorr-dblpdxbonniejdorr, dblp: "d/BonnieJDorr"}
+  - {id: name:dominic-widdows-dblpihxebbd, dblp: "87/4113"}
+  - {id: name:gemma-boleda-dblpedxcbhi, dblp: "43/2178"}
+  - {id: name:hiroshi-echizen-ya-dblpdhxcdhj, dblp: "37/2379"}
+  - {id: name:james-curran-dblpjgxdgbh, dblp: "96/3617"}
+  - {id: name:james-gorman-dblphexcdd, dblp: "74/233"}
+  - {id: name:johanna-wenderoth-dblpagxeifd, dblp: "06/4853"}
+  - {id: name:kenji-araki-dblpacxceed, dblp: "02/2443"}
+  - {id: name:massimo-poesio-dblpgaxgdde, dblp: "60/6334"}
+  - {id: name:oi-yee-kwong-dblpfbxfbj, dblp: "51/519"}
+  - {id: name:philipp-cimiano-dblpbcxbjid, dblp: "12/1983"}
+  - {id: name:rebecca-green-dblpjixcggi, dblp: "98/2668"}
+  - {id: name:roberto-basili-dblphjxcaaa, dblp: "79/2000"}
+  - {id: name:ryan-north-dblpafxdgbe, dblp: "05/3614"}
+  - {id: name:sabine-schulte-im-walde-dblpbbxfia, dblp: "11/580"}
+  - {id: name:suzanne-stevenson-dblpjjxeaab, dblp: "99/4001"}
+  - {id: name:timothy-baldwin-dblpgfxeigd, dblp: "65/4863"}
+  - {id: name:toni-badia-dblpdfxggej, dblp: "35/6649"}
+  - {id: name:yoshio-momouchi-dblpjbxgbdc, dblp: "91/6132"}

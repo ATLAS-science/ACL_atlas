@@ -1,0 +1,12 @@
+# Summarization for Genres 2011, held with ACL 2011
+# source: https://aclanthology.org/volumes/W11-5/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Plans Toward Automated Chat Summarization | David C. Uthus {David C. Uthus Dblpajxcjhb}; David W. Aha {David W. Aha Dblpcfxffh}
+Towards Multi-Document Summarization of Scientific Articles:Making Interesting Comparisons with SciSumm | Nitin Agarwal {Nitin Agarwal Dblphcxbdjf}; Ravi Shankar Reddy {Ravi Shankar Reddy Dblpcjxjhgj}; Kiran Gvr {Kiran Gvr Dblpedxihib}; Carolyn Penstein Rosé {Carolyn Penstein Rosé Dblprxcarolynpensteinrose}
+Summarizing Decisions in Spoken Meetings | Lu Wang {Lu Wang Dblpejxdiaayi}; Claire Cardie {Claire Cardie Dblpcxclairecardie}
+Who wrote What Where: Analyzing the content of human and automatic summaries | Karolina Owczarzak {Karolina Owczarzak Dblphaxcech}; Hoa Dang {Hoa Dang Dblpacxbdfg}
+WikiTopics: What is Popular on Wikipedia and Why | Byung Gyu Ahn {Byung Gyu Ahn Dblpaaxbdad}; Benjamin Van Durme {Benjamin Van Durme Dblpagxehhf}; Chris Callison-Burch {Chris Callison-Burch Dblphixbeai}
+Abstractive Summarization of Line Graphs from Popular Media | Charles Greenbacker {Charles Greenbacker Dblpgdxjabi}; Peng Wu; Sandra Carberry {Sandra Carberry Dblpiexbbga}; Kathleen McCoy {Kathleen McCoy Dblpbebxdjcg}; Stephanie Elzer {Stephanie Elzer Dblpjhxcdee}
+Extractive Multi-Document Summaries Should Explicitly Not Contain Document Specific Content | Rebecca Mason {Rebecca Mason Dblpbbgxagbd}; Eugene Charniak {Eugene Charniak Dblpcxecharniak}
+@session Organizers |
+@talk Organizing committee | Ani Nenkova {Ani Nenkova Dblpfixijg} [organizer]; Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg} [organizer]; Yang Liu {Yang Liu Dblpfbxdhbaye} [organizer]

@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,1998,paper,General Word Sense Disambiguation Method Based on a Full Sentential Context,Jiri Stetina; Sadao Kurohashi; Makoto Nagao,,,wordnetuse1998.txt
+1,1998,paper,Disambiguating Verbs with the WordNet Category of the Direct Object,Eric V. Siegel,,,wordnetuse1998.txt
+1,1998,paper,Word Sense Disambiguation based on Semantic Density,Rada Mihalcea; Dan I. Moldovan,,,wordnetuse1998.txt
+1,1998,paper,The Use of WordNet in Information Retrieval,Mandala Rila; Takenobu Tokunaga; Hozumi Tanaka,,,wordnetuse1998.txt
+1,1998,paper,Indexing with WordNet synsets can improve text retrieval,Julio Gonzalo; Felisa Verdejo; Irina Chugur; Juan Cigarran,,,wordnetuse1998.txt
+1,1998,paper,Text Classification Using WordNet Hypernyms,Sam Scott; Stan Matwin,,,wordnetuse1998.txt
+1,1998,paper,Towards a Representation of Idioms in WordNet,Christiane Fellbaum,,,wordnetuse1998.txt
+1,1998,paper,Linking WordNet Verb Classes to Semantic Interpretation,Fernando Gomez,,,wordnetuse1998.txt
+1,1998,paper,Using WordNet for Building WordNets,Xavier Farreres; German Rigau; Horacio Rodffguez,,,wordnetuse1998.txt
+1,1998,paper,Aligning WordNet with Additional Lexical Resources,Oi Yee Kwong,,,wordnetuse1998.txt
+1,1998,paper,Automatic Adaptation of WordNet to Sublanguages and to Computational Tasks,Roberto Basili; Alessandro Cucchiarelli; Carlo Consoli; Maria Teresa Pazienza; Paola Velardi,,,wordnetuse1998.txt
+1,1998,paper,Augmenting WordNet-like lexical resources with distributional evidence. An application-oriented perspective,Simonetta Montemagni; Vito Pirrelli,,,wordnetuse1998.txt
+1,1998,paper,Lexical Acquisition with WordNet and the Mikrokosmos Ontology,Tom O’Hara; Kavi Mahesh; Sergei Nirenburg,,,wordnetuse1998.txt
+1,1998,paper,Algorithms for Ontological Mediation,Alistair E. Campbell; Stuart C. Shapiro,,,wordnetuse1998.txt
+1,1998,paper,Semi-automatic Induction of Systematic Polysemy from WordNet,Noriko Tomuro,,,wordnetuse1998.txt
+1,1998,paper,A Comparison of WordNet and Roget’s Taxonomy for Measuring Semantic Similarity,Michael L. McHale,,,wordnetuse1998.txt
+1,1998,paper,Incorporating Knowledge in Natural Language Learning: A Case Study,Yuval Krymolowski; Dan Roth,,,wordnetuse1998.txt
+1,1998,paper,Usage of WordNet in Natural Language Generation,Hongyan Jing,,,wordnetuse1998.txt
+1,1998,paper,Lexical Discovery with an Enriched Semantic Network,Doug Beeferman,,,wordnetuse1998.txt
+1,1998,paper,Deriving Metonymic Coercions from WordNet,Sanda M. Harabagiu,,,wordnetuse1998.txt
+1,1998,session,Organizers,,,,wordnetuse1998.txt
+1,1998,talk,Organizing committee,Sanda M. Harabagiu (organizer),Organizers,,wordnetuse1998.txt

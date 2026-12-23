@@ -1,0 +1,45 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:agnes-sandor-dblpdcxcbia, dblp: "32/2180"}
+  - {id: name:angela-vorndran-dblpbfbxdbjg, dblp: "151/3196"}
+  - {id: name:cecile-paris-dblppxcparis, dblp: "p/CParis"}
+  - {id: name:ching-hoi-andy-hong-dblpeaxicbc, dblp: "40/8212"}
+  - {id: name:dain-kaplan-dblphaxibfg, dblp: "70/8156"}
+  - {id: name:dragomir-r-radev-dblprxdragomirrradev, dblp: "r/DragomirRRadev"}
+  - {id: name:emilia-stoica-dblpjbxcchb, dblp: "91/2271"}
+  - {id: name:federico-boschetti-dblpeaxhebe, dblp: "40/7414"}
+  - {id: name:gregory-crane-dblpegxege, dblp: "46/464"}
+  - {id: name:hidetsugu-nanba-dblpaaxgdff, dblp: "00/6355"}
+  - {id: name:istvan-nagy-dblpfcxbaafh, dblp: "52/10057"}
+  - {id: name:james-r-curran-dblpjgxdgbh, dblp: "96/3617"}
+  - {id: name:jesse-prabawa-gozali-dblpccxceg, dblp: "22/246"}
+  - {id: name:ji-rong-wen-dblpwxjrwen, dblp: "w/JRWen"}
+  - {id: name:mark-jelasity-dblpjjxgbi, dblp: "99/618"}
+  - {id: name:marti-a-hearst-dblphxmartiahearst, dblp: "h/MartiAHearst"}
+  - {id: name:matteo-romanello-dblpejxfbhi, dblp: "49/5178"}
+  - {id: name:michael-muthukrishna-dblpbeixajhe, dblp: "148/0974"}
+  - {id: name:min-yen-kan-dblpkxminyenkan, dblp: "k/MinYenKan"}
+  - {id: name:mingjie-zhu-dblphhxbgih, dblp: "77/1687"}
+  - {id: name:pradeep-muthukrishnan-dblpjhxibfi, dblp: "97/8158"}
+  - {id: name:richard-farkas-dblpdbxbej, dblp: "31/149"}
+  - {id: name:robert-dale-dblpjcxfjed, dblp: "92/5943"}
+  - {id: name:ryu-iida-dblpcgxfgfc, dblp: "26/5652"}
+  - {id: name:shuming-shi-dblpsxshumingshiyb, dblp: "s/ShumingShi-1"}
+  - {id: name:simone-teufel-dblpgbxgece, dblp: "61/6424"}
+  - {id: name:stephen-merity-dblpbhhxjcif, dblp: "177/9285"}
+  - {id: name:stephen-wan-dblpwxstephenwan, dblp: "w/StephenWan"}
+  - {id: name:takenobu-tokunaga-dblpdfxegbe, dblp: "35/4614"}
+  - {id: name:tara-murphy-dblphaxgicc, dblp: "70/6822"}
+  - {id: name:toshiyuki-takezawa-dblpjexeiig, dblp: "94/4886"}
+  - {id: name:vahed-qazvinian-dblpdixfgca, dblp: "38/5620"}
+  - {id: name:zaiqing-nie-dblpnxzaiqingnie, dblp: "n/ZaiqingNie"}

@@ -1,0 +1,17 @@
+# Discourse Structure and Reference 1999, held with ACL 1999
+# source: https://aclanthology.org/volumes/W99-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+An Integrated Approach to Reference and Presupposition Resolution | Robert T. Kasper {Robert T. Kasper Dblpghxdhdc}; Paul C. Davis {Paul C. Davis Dblpffxdij}; Craige Roberts {Craige Roberts Dblpdbexebbh}
+Approaches,to Japanese zero pronouns: Centering and relevance | Tomoko Matsui {Tomoko Matsui Dblpadxdfbb}
+Anaphora Resolution using Extended Centen’ng Algorithm in a Multi-modal Dialogue System | Harksoo Kim {Harksoo Kim Dblphfxchje}; Jeong-Mi Cho {Jeong-Mi Cho Dblpchxfba}; Jungyun Seo {Jungyun Seo Dblphaxejfi}
+Knowledge-Lean Coreference Resolution and its Relation to Textual Cohesion and Coherence | Sanda M. Harabagiu {Sanda M. Harabagiu Dblpfbxdief}; Steven J. Maiorano {Steven J. Maiorano Dblpggxfabg}
+Positing and resolving bridging anaphora in deverba! NPs | Elena Not {Elena Not Dblpiixefbc}; Lucia M. Tovena {Lucia M. Tovena Dblpjdxfehc}; Massimo Zancanaro {Massimo Zancanaro Dblpzxmassimozancanaro}
+Discourse Structure and Co-Reference: An Empirical Study | Dan Cristea {Dan Cristea Dblpfexgage}; Nancy Ide {Nancy Ide Dblpixnancyide}; Daniel Marcu {Daniel Marcu Dblpafxfdcg}; Valentin Tablan {Valentin Tablan Dblpaaxgcga}
+Building a Tool for Annotating Reference in Discourse | Jonathan DeCristofaro {Jonathan DeCristofaro Dblpaaxfgad}; Michael Strube {Michael Strube Dblpsxmichaelstrubeb}; Kathleen E. McCoy {Kathleen E. McCoy Dblpbebxdjcg}
+Generating Anaphoric Expressions: Pronoun or Definite Description? | Kathleen E. McCoy {Kathleen E. McCoy Dblpbebxdjcg}; Michael Strube {Michael Strube Dblpsxmichaelstrubeb}
+Cb or not Cb? Centering theory applied to NLG | Rodger Kibble {Rodger Kibble Dblpabxgafj}
+Comprehension of Coreferentiai Expressions | Peter C. Gordon {Peter C. Gordon Dblphexebdc}; Randall Hendrick {Randall Hendrick Dblpebxfhhb}
+Reference-based Discourse Structure for Reference Resolution | Helen Seville {Helen Seville Dblpebxbji}; Allan Ramsay {Allan Ramsay Dblpadxbfed}
+Reference Hashed | Frank Schilder {Frank Schilder Dblpcbxcebj}
+Logical Structure and Discourse Anaphora Resolution | Livia Polanyi {Livia Polanyi Dblpjhxfcej}; Martin van den Berg {Martin van den Berg Dblphjxdaja}

@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,Rediscovering ACL Discoveries Through the Lens of ACL Anthology Network Citing Sentences,Dragomir Radev; Amjad Abu-Jbara,,,r502012.txt
+1,2012,paper,Towards a Computational History of the ACL: 1980-2008,Ashton Anderson; Dan Jurafsky; Daniel A. McFarland,,,r502012.txt
+1,2012,paper,Discovering Factions in the Computational Linguistics Community,Yanchuan Sim; Noah A. Smith; David A. Smith,,,r502012.txt
+1,2012,paper,"He Said, She Said: Gender in the ACL Anthology",Adam Vogel; Dan Jurafsky,,,r502012.txt
+1,2012,paper,"Discourse Structure and Computation: Past, Present and Future",Bonnie Webber; Aravind Joshi,,,r502012.txt
+1,2012,paper,Extracting glossary sentences from scholarly articles: A comparative evaluation of pattern bootstrapping and deep analysis,Melanie Reiplinger; Ulrich Schäfer; Magdalena Wolska,,,r502012.txt
+1,2012,paper,Applying Collocation Segmentation to the ACL Anthology Reference Corpus,Vidas Daudaravičius,,,r502012.txt
+1,2012,paper,Text Reuse with ACL: (Upward) Trends,Parth Gupta; Paolo Rosso,,,r502012.txt
+1,2012,paper,Integrating User-Generated Content in the ACL Anthology,Praveen Bysani; Min-Yen Kan,,,r502012.txt
+1,2012,paper,Towards an ACL Anthology Corpus with Logical Document Structure. An Overview of the ACL 2012 Contributed Task,Ulrich Schäfer; Jonathon Read; Stephan Oepen,,,r502012.txt
+1,2012,paper,Towards High-Quality Text Stream Extraction from PDF. Technical Background to the ACL 2012 Contributed Task,Øyvind Raddum Berg; Stephan Oepen; Jonathon Read,,,r502012.txt
+1,2012,paper,Combining OCR Outputs for Logical Document Structure Markup. Technical Background to the ACL 2012 Contributed Task,Ulrich Schäfer; Benjamin Weitz,,,r502012.txt
+1,2012,paper,Linking Citations to their Bibliographic references,Huy Do Hoang Nhat; Praveen Bysani,,,r502012.txt
+1,2012,session,Organizers,,,,r502012.txt
+1,2012,talk,Organizing committee,Rafael E. Banchs (organizer),Organizers,,r502012.txt

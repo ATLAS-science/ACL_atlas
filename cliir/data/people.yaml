@@ -1,0 +1,27 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:anna-ritchie-dblpacxfddb, dblp: "02/5331"}
+  - {id: name:ayu-purwarianti-dblpbfxcfch, dblp: "15/2527"}
+  - {id: name:danushka-bollegala-dblpbxdanushkabollegala, dblp: "b/DanushkaBollegala"}
+  - {id: name:david-a-evans-dblphbxfhaf, dblp: "71/5705"}
+  - {id: name:jesse-montgomery-dblpfbxcghd, dblp: "51/2673"}
+  - {id: name:john-tait-dblptxjohntait, dblp: "t/JohnTait"}
+  - {id: name:masatoshi-tsuchiya-dblpfbxbbjf, dblp: "51/1195"}
+  - {id: name:michael-oakes-dblpdjxgigi, dblp: "39/6868"}
+  - {id: name:mitsuru-ishizuka-dblpixmishizuka, dblp: "i/MIshizuka"}
+  - {id: name:rodolfo-delmonte-dblphcxcdbg, dblp: "72/2316"}
+  - {id: name:seiichi-nakagawa-dblpbhxbcbj, dblp: "17/1219"}
+  - {id: name:simone-teufel-dblpgbxgece, dblp: "61/6424"}
+  - {id: name:stephen-robertson-dblprxserobertson, dblp: "r/SERobertson"}
+  - {id: name:yan-qu-dblpcixchb, dblp: "28/271"}
+  - {id: name:yutaka-matsuo-dblpmxymatsuo, dblp: "m/YMatsuo"}

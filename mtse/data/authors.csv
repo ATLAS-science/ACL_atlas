@@ -1,0 +1,31 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:alon-lavie-dblpgexcdgj,Alon Lavie,,1,0,0,0,0,1,0,2005,2005,2005,1,4,high,one spelling of the name
+name:anselmo-penas-dblpihxccih,Anselmo Peñas,,1,0,0,0,0,0,0,2005,2005,2005,3,1,high,one spelling of the name
+name:balakrishna-kolluru-dblpfaxbiei,BalaKrishna Kolluru,,1,0,0,0,0,0,0,2005,2005,2005,1,5,high,one spelling of the name
+name:bonnie-dorr-dblpdxbonniejdorr,Bonnie Dorr,,1,0,0,0,0,0,0,2005,2005,2005,4,0,high,one spelling of the name
+name:christof-monz-dblpmxchristofmonz,Christof Monz,,1,0,0,0,0,0,0,2005,2005,2005,4,0,high,one spelling of the name
+name:daniel-gildea-dblpfbxiee,Daniel Gildea,,1,0,0,0,0,0,0,2005,2005,2005,1,6,high,one spelling of the name
+name:david-vilar-dblpagxgiid,David Vilar,,1,0,0,0,0,0,0,2005,2005,2005,3,2,high,one spelling of the name
+name:david-zajic-dblphcxdgdi,David Zajic,,1,0,0,0,0,0,0,2005,2005,2005,4,0,high,one spelling of the name
+name:dina-demner-fushman-dblpfjxcacj,Dina Demner-Fushman,,1,0,0,0,0,0,0,2005,2005,2005,1,7,high,one spelling of the name
+name:ding-liu-dblpcgxfcaa,Ding Liu,,1,0,0,0,0,0,0,2005,2005,2005,1,6,high,one spelling of the name
+name:enrique-amigo-dblphbxfbhe,Enrique Amigó,,1,0,0,0,0,0,0,2005,2005,2005,3,1,high,one spelling of the name
+name:felisa-verdejo-dblpvxmfelisaverdejo,Felisa Verdejo,,1,0,0,0,0,0,0,2005,2005,2005,3,1,high,one spelling of the name
+name:gabriel-murray-dblpgjxejgb,Gabriel Murray,,1,0,0,0,0,0,0,2005,2005,2005,3,3,high,one spelling of the name
+name:gregor-leusch-dblpbbxbdhc,Gregor Leusch,,1,0,0,0,0,0,0,2005,2005,2005,3,2,high,one spelling of the name
+name:hermann-ney-dblpnxhermannney,Hermann Ney,,1,0,0,0,0,0,0,2005,2005,2005,3,2,high,one spelling of the name
+name:jean-carletta-dblpghxfdec,Jean Carletta,,1,0,0,0,0,0,0,2005,2005,2005,3,3,high,one spelling of the name
+name:jimmy-lin-dblpaaxhhdj,Jimmy Lin,,1,0,0,0,0,0,0,2005,2005,2005,1,7,high,one spelling of the name
+name:johanna-moore-dblpmxjohannadmoore,Johanna Moore,,1,0,0,0,0,0,0,2005,2005,2005,3,3,high,one spelling of the name
+name:john-t-maxwell-dblphbxbidi,John T. Maxwell,,1,0,0,0,0,0,0,2005,2005,2005,1,8,high,one spelling of the name
+name:julio-gonzalo-dblpfcxdffj,Julio Gonzalo,,1,0,0,0,0,0,0,2005,2005,2005,3,1,high,one spelling of the name
+name:nicola-ueffing-dblpiixdjdi,Nicola Ueffing,,1,0,0,0,0,0,0,2005,2005,2005,3,2,high,one spelling of the name
+name:richard-schwartz-dblpfhxbgfi,Richard Schwartz,,1,0,0,0,0,0,0,2005,2005,2005,4,0,high,one spelling of the name
+name:satanjeev-banerjee-dblphgxbgfj,Satanjeev Banerjee,,1,0,0,0,0,0,0,2005,2005,2005,1,4,high,one spelling of the name
+name:stacy-president-dblpdhxfdcc,Stacy President,,1,0,0,0,0,0,0,2005,2005,2005,4,0,high,one spelling of the name
+name:stefan-riezler-dblpddxcgdb,Stefan Riezler,,1,0,0,0,0,0,0,2005,2005,2005,1,8,high,one spelling of the name
+name:steve-renals-dblpddxdhjc,Steve Renals,,1,0,0,0,0,0,0,2005,2005,2005,3,3,high,one spelling of the name
+name:yoshihiko-gotoh-dblpfcxgchb,Yoshihiko Gotoh,,1,0,0,0,0,0,0,2005,2005,2005,1,5,high,one spelling of the name
+name:chin-yew-lin-dblpgexgied,Chin-Yew Lin,,0,0,0,0,0,1,0,2005,2005,2005,0,-1,medium,"speaker or session chair only, known by name"
+name:clare-voss-dblpebxdhjc,Clare Voss,,0,0,0,0,0,1,0,2005,2005,2005,0,-1,medium,"speaker or session chair only, known by name"
+name:jade-goldstein-dblpehxeiib,Jade Goldstein,,0,0,0,0,0,1,0,2005,2005,2005,0,-1,medium,"speaker or session chair only, known by name"

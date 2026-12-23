@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,1994,paper,The Noisy Channel and the Braying Donkey,Roberto Basili; Maria Teresa Pazienza; Paola Velardi,,,balancing1994.txt
+1,1994,paper,AMALGAM: Automatic Mapping Among Lexico-Grammatical Annotation Models,Eric Atwell; John Hughes; Clive Souter,,,balancing1994.txt
+1,1994,paper,Study and Implementation of Combined Techniques for Automatic Extraction of Terminology,Beatrice Daille,,,balancing1994.txt
+1,1994,paper,Parsing with Principles and Probabilities,Andrew Fordham; Matthew Crocker,,,balancing1994.txt
+1,1994,paper,Do we Need Linguistics When We Have Statistics? A Comparative Analysis of the Contributions of Linguistic Cues to a Statistical Word Grouping System,Vasileios Hatzivassiloglou,,,balancing1994.txt
+1,1994,paper,Complexity of Description of Primitives: Relevance to Local Statistical Computations,Aravind K. Joshi; B. Srinivas,,,balancing1994.txt
+1,1994,paper,The Automatic Construction of a Symbolic Parser Via Statistical Techniques,Shyam Kapur; Robin Clark,,,balancing1994.txt
+1,1994,paper,Integrating Symbolic and Statistical Approches in Speech and Natural Language Applications,Marie Meteer; Herbert Gish,,,balancing1994.txt
+1,1994,paper,Combining Linguistic with Statistical Methods in Automatic Speech Understanding,Patti Price,,,balancing1994.txt
+1,1994,paper,Exploring the Statistical Derivation of Transformational Rule Sequences for Part-of-Speech Tagging,Lance A. Ramshaw; Mitchell P. Marcus,,,balancing1994.txt
+1,1994,paper,Bootstrapping Statistical Processing into a Rule-Based Natural Language Parser,Stephen D. Richardson,,,balancing1994.txt
+1,1994,paper,Recovering From Parser Failures: A Hybrid Statistical/Symbolic Approach,Carolyn Penstein Rose; Alex Waibel,,,balancing1994.txt
+1,1994,paper,Statistical versus Symbolic Parsing for Captioned-Information Retrieval,Neil C. Rowe,,,balancing1994.txt
+1,1994,paper,Learning a Radically Lexical Grammar,Danny Soloman; Mary McGee Wood,,,balancing1994.txt
+1,1994,session,Talks and panels,,,,balancing1994.txt
+1,1994,invited,INVITED TALK: Qualitative and Quantitative Designs for Speech Translation,Hiyan Alshawi,Talks and panels,,balancing1994.txt
+1,1994,session,Organizers,,,,balancing1994.txt
+1,1994,talk,Organizing committee,David D. McDonald (organizer),Organizers,,balancing1994.txt

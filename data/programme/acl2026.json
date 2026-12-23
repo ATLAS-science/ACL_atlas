@@ -1,0 +1,672 @@
+{
+ "year": 2026,
+ "source": "https://2026.aclweb.org/program/",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "A New Balancing Act: Reflections on the Relationship between Computational Linguistics and AI",
+     "authors": [
+      "Philip Resnik {Philip Resnik Dblppxphilipresnik}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "How Can AI Help Us Manage AI Conferences (where Troubles Are Caused by AI)",
+     "authors": [
+      "Yue Zhang {Yue Zhang Dblpehxhccye}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Explanation and Understanding: A Perspective from Cognitive Science",
+     "authors": [
+      "Tania Lombrozo {Tania Lombrozo Dblpdhxihad}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Bridging Academic and Industrial AI: Lessons from BabelNet and ChatMinerva",
+     "authors": [
+      "Roberto Navigli {Roberto Navigli Dblpnxrobertonavigli}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Explainability of LLMs: Academic vs Industry perspective",
+     "authors": [
+      "Tal Linzen {Tal Linzen Dblpbgjxdedi}",
+      "Sameer Singh {Sameer Singh Dblpbdxdfgiyb}",
+      "Kamalika Das {Kamalika Das Dblpdbxcibf}",
+      "Julian McAuley {Julian McAuley Dblpcjxdeid} [moderator]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Careers in NLP",
+     "authors": [
+      "Roberto Navigli {Roberto Navigli Dblpnxrobertonavigli}",
+      "Iz Beltagy {Iz Beltagy Dblpccaxcacg}",
+      "Heng Ji {Heng Ji Dblpgbxceaiyb}",
+      "Trung Bui {Trung Bui Dblpbiaxagdc}",
+      "Yang Liu {Yang Liu Dblpfbxdhbaye} [moderator]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "TACL Papers",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "MERLIN: A Testbed for Multilingual Multimodal Entity Recognition and Linking",
+     "authors": [
+      "Sathyanarayanan Ramamoorthy {Sathyanarayanan Ramamoorthy Dblpdagxbcjd}",
+      "Vishwa Shah {Vishwa Shah Dblpccaxdcha}",
+      "Simran Khanuja {Simran Khanuja Dblpcffxfegj}",
+      "Zaid Sheikh {Zaid Sheikh Dblpbdgxejgi}",
+      "Shan Jie {Shan Jie Dblpecaxacig}",
+      "Ann Chia {Ann Chia Dblpdbcxfjaf}",
+      "Shearman Chua {Shearman Chua Dblpecaxaeie}",
+      "Graham Neubig {Graham Neubig Dblpadxibff}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "What Can String Probability Tell Us About Grammaticality?",
+     "authors": [
+      "Jennifer Hu {Jennifer Hu Dblpcbhxbigc}",
+      "Ethan Gotlieb Wilcox {Ethan Wilcox Dblpcchxdfaf}",
+      "Siyuan Song {Siyuan Song Dblpccgxdfje}",
+      "Kyle Mahowald {Kyle Mahowald Dblpdixbbbjg}",
+      "Roger P. Levy {Roger Levy Dblpcdxja}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Benchmarking Linguistic Diversity of Large Language Models",
+     "authors": [
+      "Yanzhu Guo {Yanzhu Guo Dblpcifxfcdf}",
+      "Guokan Shang {Guokan Shang Dblpccaxdjij}",
+      "Chloé Clavel {Chloé Clavel Dblpfaxchgi}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Simulating Hard Attention Using Soft Attention",
+     "authors": [
+      "Andy Yang {Andy Yang Dblpjcxdjfb}",
+      "Lena Strobl {Lena Strobl Dblpdfexgbeh}",
+      "David Chiang {David Chiang Dblpijxcddyb}",
+      "Dana Angluin {Dana Angluin Dblpbexcgh}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Objectifying the Subjective: Cognitive Biases in Topic Interpretations",
+     "authors": [
+      "Swapnil Hingmire {Swapnil Hingmire Dblpbdcxhgbf}",
+      "Ze Shi Li {Ze Shi Li Dblpcehxfcah}",
+      "Shiyu (Vivienne) Zeng",
+      "Ahmed Musa Awon {Ahmed Musa Awon Dblpdibxadga}",
+      "Luiz Franciscatto Guerra",
+      "Neil Ernst {Neil A. Ernst Dblpgixdgjb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "A Systematic Review of NLP for Dementia: Tasks, Datasets, and Opportunities",
+     "authors": [
+      "Lotem Peled-Cohen {Lotem Peled Dblpbjjxbige}",
+      "Roi Reichart {Roi Reichart Dblpjgxfecj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Cross-layer Attention Sharing for Pre-trained Large Language Models",
+     "authors": [
+      "Yongyu Mu {Yongyu Mu Dblpcidxecdd}",
+      "Yuzhang Wu {Yuzhang Wu Dblpjixgdei}",
+      "Yuchun Fan {Yuchun Fan Dblpdeixggbh}",
+      "Chenglong Wang {Chenglong Wang Dblpjexjibhyc}",
+      "Hengyu Li",
+      "Jiali Zeng {Jiali Zeng Dblpcbdxfigb}",
+      "Qiaozhi He {Qiaozhi He Dblpcddxgicc}",
+      "Murun Yang {MuRun Yang Dblpdeixhabj}",
+      "Fandong Meng {Fandong Meng Dblpbbhxeafg}",
+      "Jie Zhou",
+      "Tong Xiao {Tong Xiao Dblpafxfajbyb}",
+      "Jingbo Zhu {Jingbo Zhu Dblphdxcbcj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Beyond One-Size-Fits-All: Inversion Learning for Highly Effective NLG Evaluation Prompts",
+     "authors": [
+      "Hanhua Hong {Hanhua Hong Dblpdfjxhghi}",
+      "Chenghao Xiao {Chenghao Xiao Dblpdcfxcfff}",
+      "Yang Wang",
+      "Yiqi Liu {Yiqi Liu Dblpbfbxjjag}",
+      "Wenge Rong {Wenge Rong Dblpbixffhc}",
+      "Chenghua Lin {Chenghua Lin Dblpbbxhfdgyc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Generative Induction of Dialogue Task Schemas with Streaming Refinement and Simulated Interactions",
+     "authors": [
+      "James D. Finch {James D. Finch Dblpcghxccch}",
+      "Yasasvi Josyula {Yasasvi Josyula Dblpeafxggbb}",
+      "Jinho D. Choi {Jinho D. Choi Dblpbhxibfg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "On the Effect of Instruction Tuning Loss on Generalization",
+     "authors": [
+      "Anwoy Chatterjee {Anwoy Chatterjee Dblpdhhxgcjc}",
+      "H. S. V. N. S. Kowndinya Renduchintala {H S V N S Kowndinya Renduchintala Dblpdehxddfa}",
+      "Sumit Bhatia {Sumit Bhatia Dblpfcxhfdg}",
+      "Tanmoy Chakraborty {Tanmoy Chakraborty Dblpgfxcbdgyc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Can LLMs Automate Fact-Checking Article Writing?",
+     "authors": [
+      "Dhruv Sahnan {Dhruv Sahnan Dblpcjjxehef}",
+      "David Corney {David Corney Dblpfbxbbdg}",
+      "Irene Larraz {Irene Larraz Dblpdbgxgaib}",
+      "Giovanni Zagni {Giovanni Zagni Dblpdfixhbgf}",
+      "Ruben Miguez {Rubén Míguez Dblpciixhhhd}",
+      "Zhuohan Xie {Zhuohan Xie Dblpccaxhaff}",
+      "Iryna Gurevych {Iryna Gurevych Dblpifxgcab}",
+      "Elizabeth Churchill {Elizabeth F. Churchill Dblpjjxddga}",
+      "Tanmoy Chakraborty {Tanmoy Chakraborty Dblpgfxcbdgyc}",
+      "Preslav Nakov {Preslav Nakov Dblpbjxbjeh}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Self-Consistency Falls Short! The Adverse Effects of Positional Bias on Long-Context Problems",
+     "authors": [
+      "Adam Byerly {Adam Byerly Dblpbiaxabac}",
+      "Daniel Khashabi {Daniel Khashabi Dblphbxbafbf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Localizing Factual Inconsistencies in Attributable Text Generation",
+     "authors": [
+      "Arie Cattan {Arie Cattan Dblpchfxdcif}",
+      "Paul Roit {Paul Roit Dblpcfcxfegb}",
+      "Shiyue Zhang {Shiyue Zhang Dblpbigxidjdyb}",
+      "David Wan {David Wan Dblpbhxegjf}",
+      "Roee Aharoni {Roee Aharoni Dblpbeixjfag}",
+      "Idan Szpektor {Idan Szpektor Dblpbfxgfbd}",
+      "Mohit Bansal {Mohit Bansal Dblpdcxfced}",
+      "Ido Dagan {Ido Dagan Dblpjfxcie}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "On the Limitations of Language-targeted Pruning: Investigating the Calibration Language Impact in Multilingual LLM Pruning",
+     "authors": [
+      "Simon Kurz {Simon Kurz Dblpdigxcfff}",
+      "Jian-Jia Chen {Jian-Jia Chen Dblphaxbjgb}",
+      "Lucie Flek {Lucie Flek Dblpcgixbaej}",
+      "Zhixue Zhao {Zhixue Zhao Dblpbfbxijha}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Inferring Scientific Cross-Document Coreference and Hierarchy with Definition-Augmented Relational Reasoning",
+     "authors": [
+      "Lior Forer {Lior Forer Dblpdihxidce}",
+      "Tom Hope {Tom Hope Dblpchxffii}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Dissecting GraphRAG: A Modular Analysis of Knowledge Structuring for Factoid Question Answering",
+     "authors": [
+      "Noriki Nishida {Noriki Nishida Dblpbhfxdhaf}",
+      "Rumana Ferdous Munne {Rumana Ferdous Munne Dblpcaixaicg}",
+      "Shanshan Liu {Shanshan Liu Dblpcaxdfih}",
+      "Narumi Tokunaga {Narumi Tokunaga Dblpdjfxedie}",
+      "Yuki Yamagata {Yuki Yamagata Dblpbixgfej}",
+      "Fei Cheng {Fei Cheng Dblpagxffjbyc}",
+      "Kouji Kozaki {Kouji Kozaki Dblpgfxige}",
+      "Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "PsyMem: Fine-grained Psychological Alignment and Explicit Memory Control for Advanced Role-Playing LLMs",
+     "authors": [
+      "Xilong Cheng {Xilong Cheng Dblpdhixcgjj}",
+      "Yunxiao Qin {Yunxiao Qin Dblpcdaxeahf}",
+      "Yuting Tan",
+      "Zhengnan Li {Zhengnan Li Dblpcdbxjabb}",
+      "Ye Wang",
+      "Hongjiang Xiao {Hongjiang Xiao Dblpjixibae}",
+      "Yuan Zhang {Yuan Zhang Dblpeixcbgiybd}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "MoNaCo: More Natural and Complex Questions for Reasoning Across Dozens of Documents",
+     "authors": [
+      "Tomer Wolfson {Tomer Wolfson Dblpccfxfcag}",
+      "Harsh Trivedi {Harsh Trivedi Dblpjfxjfig}",
+      "Mor Geva {Mor Geva Dblpcadxjbfj}",
+      "Yoav Goldberg {Yoav Goldberg Dblpgixfcjg}",
+      "Dan Roth {Dan Roth Dblprxdanroth}",
+      "Tushar Khot {Tushar Khot Dblpidxibbh}",
+      "Ashish Sabharwal {Ashish Sabharwal Dblpbdxbfe}",
+      "Reut Tsarfaty {Reut Tsarfaty Dblpcbxdhbg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Goal Alignment in LLM-Based User Simulators for Conversational AI",
+     "authors": [
+      "Shuhaib Mehri {Shuhaib Mehri Dblpdfjxgjfd}",
+      "Xiaocheng Yang {Xiaocheng Yang Dblpbecxfhjd}",
+      "Takyoung Kim {Takyoung Kim Dblpdaaxicgj}",
+      "Gokhan Tur {Gokhan Tur Dblpcexeegj}",
+      "Shikib Mehri {Shikib Mehri Dblpcbcxaagj}",
+      "Dilek Hakkani-Tür {Dilek Hakkani-Tür Dblphxdilekzhakkanitur}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Text-to-SQL Task-oriented Dialogue Ontology Construction",
+     "authors": [
+      "Renato Vukovic {Renato Vukovic Dblpdchxdgjh}",
+      "Carel van Niekerk {Carel van Niekerk Dblpcgexfegc}",
+      "Michael Heck {Michael Heck Dblpbcaxgjgc}",
+      "Benjamin Ruppik {Benjamin Ruppik Dblpdchxdbhd}",
+      "Hsien-chin Lin {Hsien-chin Lin Dblpccgxfhci}",
+      "Shutong Feng {Shutong Feng Dblpcjfxifeg}",
+      "Nurul Lubis {Nurul Lubis Dblpbgaxibbe}",
+      "Milica Gašić {Milica Gašić Dblpchxhfca}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "A Survey on Memory-Efficient Fine-Tuning for Large Language Models",
+     "authors": [
+      "Yeachan Kim {Yeachan Kim Dblpccexgaif}",
+      "Mingyu Lee {Mingyu Lee Dblpbcjxchji}",
+      "SangKeun Lee {SangKeun Lee Dblphdxdefiyb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "In-N-Out: A Parameter-Level API Graph Dataset for Tool Agents",
+     "authors": [
+      "Seungkyu Lee {Seungkyu Lee Dblpajxbaca}",
+      "Nalim Kim {Nalim Kim Dblpebhxdiac}",
+      "Yohan Jo {Yohan Jo Dblpeaxiihh}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Universal Jailbreak Suffixes Are Strong Attention Hijackers",
+     "authors": [
+      "Matan Ben-Tov {Matan Ben-Tov Dblpdifxgeib}",
+      "Mor Geva {Mor Geva Dblpcadxjbfj}",
+      "Mahmood Sharif {Mahmood Sharif Dblpbdgxidjd}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Retain or Reframe? A Computational Framework for the Analysis of Framing in News Articles and Reader Comments",
+     "authors": [
+      "Matteo Guida {Matteo Guida Dblpeajxaicc}",
+      "Yulia Otmakhova {Yulia Otmakhova Dblpbfexichbyb}",
+      "Eduard Hovy {Eduard Hovy Dblpehxcefe}",
+      "Lea Frermann {Lea Frermann Dblpbbhxeaeb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "From Belief Entrenchment to Robust Reasoning in LLM Agents",
+     "authors": [
+      "Jihwan Oh {Jihwan Oh Dblpcahxheib}",
+      "Minchan Jeong {Minchan Jeong Dblpcjexejej}",
+      "Jongwoo Ko {Jongwoo Ko Dblpcigxbfad}",
+      "Se-Young Yun {Se-Young Yun Dblpcdxiigc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Psychometric Item Validation Using Virtual Respondents with Trait-Response Mediators",
+     "authors": [
+      "Sungjib Lim {Sungjib Lim Dblpebcxifff}",
+      "Woojung Song {Woojung Song Dblpeahxgjfb}",
+      "Eun-Ju Lee {Eun-Ju Lee Dblpgbxebai}",
+      "Yohan Jo {Yohan Jo Dblpeaxiihh}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "R ESEARCH QA: Evaluating Scholarly Question Answering at Scale Across 75 Fields with Survey-Mined Questions and Rubrics",
+     "authors": [
+      "Li S. Yifei {Li S. Yifei Dblpebhxajgd}",
+      "Allen Chang {Allen Chang Dblpggxidg}",
+      "Chaitanya Malaviya {Chaitanya Malaviya Dblpbjexdagb}",
+      "Mark Yatskar {Mark Yatskar Dblpgexidjg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "TACL",
+     "title": "Start Making Sense(s): A Developmental Probe of Attention Specialization Using Lexical Ambiguity",
+     "authors": [
+      "Pamela D. Rivière {Pamela D. Rivière Dblpdhcxdaje}",
+      "Sean Trott {Sean Trott Dblpbhjxchcj}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Computational Linguistics Papers",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "journal",
+     "track": "Computational Linguistics",
+     "title": "BAP v2: An Enhanced Task Framework for Instruction Following in Minecraft Dialogues",
+     "authors": [
+      "Prashant Jayannavar {Prashant Jayannavar Dblpbifxgiaf}",
+      "Liliang Ren {Liliang Ren Dblpgixhiee}",
+      "Marisa Hudspeth {Marisa Hudspeth Dblpdaixajbe}",
+      "Risham Sidhu {Risham Sidhu Dblpchgxgbef}",
+      "Charlotte Lambert {Charlotte Lambert Dblpdaexeefg}",
+      "Ariel Cordes {Ariel Cordes Dblpdjhxijai}",
+      "Elizabeth Kaplan {Elizabeth Kaplan Dblpdjhxifbf}",
+      "Anjali Narayan-Chen {Anjali Narayan-Chen Dblpcbdxdehf}",
+      "Julia Hockenmaier {Julia Hockenmaier Dblpgexceei}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "Computational Linguistics",
+     "title": "Unveiling Affective Polarization Trends in Parliamentary Proceedings",
+     "authors": [
+      "Gili Goldin {Gili Goldin Dblpccixfega}",
+      "Ella Rabinovich {Ella Rabinovich Dblpchxeige}",
+      "Shuly Wintner {Shuly Wintner Dblpcfxdcce}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "Computational Linguistics",
+     "title": "The Conundrum of Trustworthy Research on Attacking Personally Identifiable Information Removal Techniques",
+     "authors": [
+      "Sebastian Ochs {Sebastian Ochs Dblpabxjcddyb}",
+      "Ivan Habernal {Ivan Habernal Dblpjcxej}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "track": "Computational Linguistics",
+     "title": "Evaluation Framework for Highlight Explanations of Context Utilization in Language Models",
+     "authors": [
+      "Jingyi Sun {Jingyi Sun Dblpbfdxaaae}",
+      "Pepa Atanasova {Pepa Atanasova Dblpccexcafe}",
+      "Sagnik Ray Choudhury {Sagnik Ray Choudhury Dblpbdcxfdhe}",
+      "Sekh Mainul Islam {Sekh Mainul Islam Dblpebfxabcg}",
+      "Isabelle Augenstein {Isabelle Augenstein Dblpjdxbbece}"
+     ],
+     "new": true
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxfabcybg": "00/5012-16",
+  "Dblpabxjcddyb": "01/9233-1",
+  "Dblpadxibff": "03/8155",
+  "Dblpafxfajbyb": "05/5091-1",
+  "Dblpagxffjbyc": "06/5591-2",
+  "Dblpajxbaca": "09/1020",
+  "Dblpbbhxeaeb": "117/4041",
+  "Dblpbbhxeafg": "117/4056",
+  "Dblpbbxegbj": "11/4619",
+  "Dblpbbxhfdgyc": "11/7536-2",
+  "Dblpbcaxgjgc": "120/6962",
+  "Dblpbcjxchji": "129/2798",
+  "Dblpbdcxfdhe": "132/5374",
+  "Dblpbdcxhgbf": "132/7615",
+  "Dblpbdgxejgi": "136/4968",
+  "Dblpbdgxidjd": "136/8393",
+  "Dblpbdxbfe": "13/154",
+  "Dblpbdxdfgiyb": "13/3568-1",
+  "Dblpbecxfhjd": "142/5793",
+  "Dblpbeixjfag": "148/9506",
+  "Dblpbexcgh": "14/267",
+  "Dblpbfbxijha": "151/8970",
+  "Dblpbfbxjjag": "151/9906",
+  "Dblpbfdxaaae": "153/0004",
+  "Dblpbfexichbyb": "154/8271-1",
+  "Dblpbfxgfbd": "15/6513",
+  "Dblpbgaxibbe": "160/8114",
+  "Dblpbgjxdedi": "169/3438",
+  "Dblpbhfxdhaf": "175/3705",
+  "Dblpbhjxchcj": "179/2729",
+  "Dblpbhxegjf": "17/4695",
+  "Dblpbhxibfg": "17/8156",
+  "Dblpbiaxabac": "180/0102",
+  "Dblpbiaxagdc": "180/0632",
+  "Dblpbifxgiaf": "185/6805",
+  "Dblpbigxidjdyb": "186/8393-1",
+  "Dblpbixffhc": "18/5572",
+  "Dblpbixgfej": "18/6549",
+  "Dblpbjexdagb": "194/3061",
+  "Dblpbjjxbige": "199/1864",
+  "Dblpbjxbjeh": "19/1947",
+  "Dblpcadxjbfj": "203/9159",
+  "Dblpcahxheib": "207/7481",
+  "Dblpcaixaicg": "208/0826",
+  "Dblpcaxdfih": "20/3587",
+  "Dblpcbcxaagj": "212/0069",
+  "Dblpcbdxdehf": "213/3475",
+  "Dblpcbdxfigb": "213/5861",
+  "Dblpcbhxbigc": "217/1862",
+  "Dblpcbxdhbg": "21/3716",
+  "Dblpccaxcacg": "220/2026",
+  "Dblpccaxdcha": "220/3270",
+  "Dblpccaxdjij": "220/3989",
+  "Dblpccaxhaff": "220/7055",
+  "Dblpccexcafe": "224/2054",
+  "Dblpccexgaif": "224/6085",
+  "Dblpccfxfcag": "225/5206",
+  "Dblpccgxdfje": "226/3594",
+  "Dblpccgxfhci": "226/5728",
+  "Dblpcchxdfaf": "227/3505",
+  "Dblpccixfega": "228/5460",
+  "Dblpcdaxeahf": "230/4075",
+  "Dblpcdbxjabb": "231/9011",
+  "Dblpcddxgicc": "233/6822",
+  "Dblpcdxiigc": "23/8862",
+  "Dblpcdxja": "23/90",
+  "Dblpcehxfcah": "247/5207",
+  "Dblpcexeegj": "24/4469",
+  "Dblpcfcxfegb": "252/5461",
+  "Dblpcffxfegj": "255/5469",
+  "Dblpcfxdcce": "25/3224",
+  "Dblpcgexfegc": "264/5462",
+  "Dblpcghxccch": "267/2227",
+  "Dblpcgixbaej": "268/1049",
+  "Dblpchfxdcif": "275/3285",
+  "Dblpchgxgbef": "276/6145",
+  "Dblpchxeige": "27/4864",
+  "Dblpchxffii": "27/5588",
+  "Dblpchxhfca": "27/7520",
+  "Dblpcidxecdd": "283/4233",
+  "Dblpcifxfcdf": "285/5235",
+  "Dblpcigxbfad": "286/1503",
+  "Dblpciixhhhd": "288/7773",
+  "Dblpcjexejej": "294/4949",
+  "Dblpcjfxifeg": "295/8546",
+  "Dblpcjjxehef": "299/4745",
+  "Dblpcjxdeid": "29/3483",
+  "Dblpdaaxicgj": "300/8269",
+  "Dblpdaexeefg": "304/4456",
+  "Dblpdagxbcjd": "306/1293",
+  "Dblpdaixajbe": "308/0914",
+  "Dblpdbcxfjaf": "312/5905",
+  "Dblpdbgxgaib": "316/6081",
+  "Dblpdbxcibf": "31/2815",
+  "Dblpdcfxcfff": "325/2555",
+  "Dblpdchxdbhd": "327/3173",
+  "Dblpdchxdgjh": "327/3697",
+  "Dblpdcxfced": "32/5243",
+  "Dblpdehxddfa": "347/3350",
+  "Dblpdeixggbh": "348/6617",
+  "Dblpdeixhabj": "348/7019",
+  "Dblpdfexgbeh": "354/6147",
+  "Dblpdfixhbgf": "358/7165",
+  "Dblpdfjxgjfd": "359/6953",
+  "Dblpdfjxhghi": "359/7678",
+  "Dblpdhcxdaje": "372/3094",
+  "Dblpdhhxgcjc": "377/6292",
+  "Dblpdhixcgjj": "378/2699",
+  "Dblpdhxihad": "37/8703",
+  "Dblpdibxadga": "381/0360",
+  "Dblpdifxgeib": "385/6481",
+  "Dblpdigxcfff": "386/2555",
+  "Dblpdihxidce": "387/8324",
+  "Dblpdixbbbjg": "38/11196",
+  "Dblpdjfxedie": "395/4384",
+  "Dblpdjhxifbf": "397/8515",
+  "Dblpdjhxijai": "397/8908",
+  "Dblpeafxggbb": "405/6611",
+  "Dblpeahxgjfb": "407/6951",
+  "Dblpeajxaicc": "409/0822",
+  "Dblpeaxiihh": "40/8877",
+  "Dblpebcxifff": "412/8555",
+  "Dblpebfxabcg": "415/0126",
+  "Dblpebhxajgd": "417/0963",
+  "Dblpebhxdiac": "417/3802",
+  "Dblpecaxacig": "420/0286",
+  "Dblpecaxaeie": "420/0484",
+  "Dblpehxcefe": "47/2454",
+  "Dblpehxhccye": "47/722-4",
+  "Dblpeixcbgiybd": "48/2168-13",
+  "Dblpfaxchgi": "50/2768",
+  "Dblpfbxbbdg": "51/1136",
+  "Dblpfbxdhbaye": "51/3710-4",
+  "Dblpfcxhfdg": "52/7536",
+  "Dblpgbxceaiyb": "61/2408-1",
+  "Dblpgbxebai": "61/4108",
+  "Dblpgexceei": "64/2448",
+  "Dblpgexidjg": "64/8396",
+  "Dblpgfxcbdgyc": "65/2136-2",
+  "Dblpgfxige": "65/864",
+  "Dblpggxidg": "66/836",
+  "Dblpgixdgjb": "68/3691",
+  "Dblpgixfcjg": "68/5296",
+  "Dblpgixhiee": "68/7844",
+  "Dblphaxbjgb": "70/1961",
+  "Dblphbxbafbf": "71/10515",
+  "Dblphdxcbcj": "73/2129",
+  "Dblphdxdefiyb": "73/3458-1",
+  "Dblphxdilekzhakkanitur": "h/DilekZHakkaniTur",
+  "Dblpidxibbh": "83/8117",
+  "Dblpifxgcab": "85/6201",
+  "Dblpijxcddyb": "89/233-1",
+  "Dblpjcxdjfb": "92/3951",
+  "Dblpjcxej": "92/49",
+  "Dblpjdxbbece": "93/11424",
+  "Dblpjexjibhyc": "94/9817-2",
+  "Dblpjfxcie": "95/284",
+  "Dblpjfxjfig": "95/9586",
+  "Dblpjgxfecj": "96/5429",
+  "Dblpjixgdei": "98/6348",
+  "Dblpjixibae": "98/8104",
+  "Dblpjjxddga": "99/3360",
+  "Dblpnxrobertonavigli": "n/RobertoNavigli",
+  "Dblppxphilipresnik": "p/PhilipResnik",
+  "Dblprxdanroth": "r/DanRoth"
+ }
+}

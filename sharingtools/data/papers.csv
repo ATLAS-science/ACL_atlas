@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2001,paper,Introduction: Extending NLP Tools Repositories for the Interaction with Language Data Resource Repositories,Thierry Declerck,,,sharingtools2001.txt
+1,2001,paper,The TELRI tool catalogue: structure and prospects,Tomaž Erjavec; Tamás Váradi,,,sharingtools2001.txt
+1,2001,paper,An Archive for all of Europe,Martin Wynne,,,sharingtools2001.txt
+1,2001,paper,SiSSA - An Infrastructure for NLP Application Development,Alberto Lavelli; F. Pianesi; E. Maci; I. Prodanof; L. Dini; G. Mazzini,,,sharingtools2001.txt
+1,2001,paper,The OLAC Metadata Set and Controlled Vocabularies,Steven Bird; Gary Simons,,,sharingtools2001.txt
+1,2001,paper,International Standards for Multilingual Resource Sharing: The ISLE Computational Lexicon Working Group,Nicoletta Calzolari; Alessandro Lenci; Antonio Zampolli,,,sharingtools2001.txt
+1,2001,paper,Multimedia Language Resources,Daan Broeder; Peter Wittenburg,,,sharingtools2001.txt
+1,2001,paper,Tools and resources for Tree Adjoining Grammars,François Barthélemy; Pierre Bouiller; Philippe Deschamp; Linda Kaouane; Éric Villemonte de la Clergerie,,,sharingtools2001.txt
+1,2001,paper,Resource Sharing Amongst HPSG and LTAG Communities by a Method of Grammar Conversion between FB-LTAG and HPSG,Naoki Yoshinaga; Yusuke Miyao; Kentaro Torisawa; Jun’ichi Tsujii,,,sharingtools2001.txt
+1,2001,paper,Covering Treebanks with GLARF,A. Meyers; Ralph Grishman; Michiko Kosaka; Shubin Zhao,,,sharingtools2001.txt
+1,2001,paper,Using an Open-Source Unification-Based System for CL/NLP Teaching,Anne Copestake; John Carroll; Dan Flickinger; Robert Malouf; Stephan Oepen,,,sharingtools2001.txt
+1,2001,paper,How to Integrate Linguistic information in FILES and generate feedback for grammar errors,R. Delmonte; L. Chiran; C. Bacalu,,,sharingtools2001.txt
+1,2001,paper,"Annotation Graphs and Servers and Multi-Modal Resources: Infrastructure for Interdisciplinary Education, Research and Development",Christopher Cieri; Steven Bird,,,sharingtools2001.txt
+1,2001,paper,Annotation Tools Based on the Annotation Graph API,Steven Bird; Kazuaki Maeda; Xiaoyi Ma; Haejoong Lee,,,sharingtools2001.txt

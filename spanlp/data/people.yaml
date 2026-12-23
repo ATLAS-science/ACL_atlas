@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andre-martins-dblpmxandreftmartins, dblp: "m/AndreFTMartins"}
+  - {id: name:caiming-xiong-dblpiaxhcic, dblp: "80/7282"}
+  - {id: name:chitta-baral-dblpbxchittabaral, dblp: "b/ChittaBaral"}
+  - {id: name:dietrich-klakow-dblpaaxbieg, dblp: "00/1846"}
+  - {id: name:hiroki-ouchi-dblpbeixefca, dblp: "148/4520"}
+  - {id: name:june-thai-dblpdagxbcif, dblp: "306/1285"}
+  - {id: name:kazuma-hashimoto-dblphgxcgfd, dblp: "76/2653"}
+  - {id: name:man-luo-dblpeexbaadgyd, dblp: "44/10036-3"}
+  - {id: name:manzil-zaheer-dblpeaxbahab, dblp: "40/10701"}
+  - {id: name:marius-mosbach-dblpccixidia, dblp: "228/8380"}
+  - {id: name:miaoran-zhang-dblpdacxegjh, dblp: "302/4697"}
+  - {id: name:mingfei-gao-dblpghxgicf, dblp: "67/6825"}
+  - {id: name:nikhil-naik-dblpedxhhjh, dblp: "43/7797"}
+  - {id: name:pedro-martins-dblpccdxeide, dblp: "223/4834"}
+  - {id: name:rajarshi-das-dblpbfxccag, dblp: "15/2206"}
+  - {id: name:ran-xu-dblphbxbchayb, dblp: "71/1270-1"}
+  - {id: name:semih-yavuz-dblpbcjxbcbh, dblp: "129/1217"}
+  - {id: name:sewon-min-dblpcadxjeab, dblp: "203/9401"}
+  - {id: name:taro-watanabe-dblpfaxeheb, dblp: "50/4741"}
+  - {id: name:van-hien-tran-dblpbhixegii, dblp: "178/4688"}
+  - {id: name:vilem-zouhar-dblpcfexbidc, dblp: "254/1832"}
+  - {id: name:yingbo-zhou-dblphcxigbeyc, dblp: "72/8614-2"}
+  - {id: name:yuji-matsumoto-dblpbbxegbj, dblp: "11/4619"}
+  - {id: name:zeyuan-chen-dblpbjbxbfhiyb, dblp: "191/1578-1"}
+  - {id: name:zhiwei-liu-dblpjaxjejjyb, dblp: "90/9499-1"}
+  - {id: name:zita-marinho-dblpbhfxbeca, dblp: "175/1420"}

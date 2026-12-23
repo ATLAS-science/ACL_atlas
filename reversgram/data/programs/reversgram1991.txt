@@ -1,0 +1,20 @@
+# Reversible Grammar 1991, held with ACL 1991
+# source: https://aclanthology.org/volumes/W91-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Monotonicity, Headedness, and Reversible Grammar | Martin Kay {Martin Kay Dblpccxeead}
+Reversibility in a Constraint and Type based Logic Grammar: Application to Secondary Predication | Palmira Marrafa {Palmira Marrafa Dblpcaxgiah}; Patrick Saint-Dizier {Patrick Saint-Dizier Dblpsxpatricksaintdizier}
+Towards Uniform Processing of Constraint-based Categorial Grammars | Gertjan van Noord {Gertjan van Noord Dblpajxebed}
+Inherently Reversible Grammars, Logic Programming and Computability | Marc Dymetman {Marc Dymetman Dblphexbccb}
+Reversibility and Modularity in Natural Language Generation | Gunter Neumann {Gunter Neumann Dblpjexcfbj}
+Reversible NLP by Deriving the Grammars From the Knowledge Base | David D. McDonald {David D. McDonald Dblpecxdjedyc}
+Syntactic Choice in Language Generation | Lee Fedder {Lee Fedder Dblphhxdggf}
+Generation and Translation Towards a Formalism-Independent Characterisation | Henry S. Thompson {Henry S. Thompson Dblphjxcci}
+Reversible Machine Translation: What to Do When the Languages Don’t Line Up | James Barnett {James Barnett Dblpdixcifi}; Inderjeet Mani {Inderjeet Mani Dblphixbdda}; Paul Martin; Elaine Rich {Elaine Rich Dblphjxbfge}
+A Uniform Architecture for Parsing, Generation and Transfer | Remi Zajac {Remi Zajac Dblpeexefbc}
+Common Heuristics for Parsing, Generation, and Whatever... | Koiti Hasida {Koiti Hasida Dblphhxfiic}
+A General Computational Method for Grammar Inversion | Tomek Strzalkowski {Tomek Strzalkowski Dblpsxtomekstrzalkowski}
+Compiling Trace & Unification Grammar for Parsing and Generation | Hans Ulrich Block {Hans Ulrich Block Dblpbgxfdhi}
+Shared Preferences | James Barnett {James Barnett Dblpdixcifi}; Inderjeet Mani {Inderjeet Mani Dblphixbdda}
+Handling Pragmatic Information With A Reversible Architecture | Masato Ishizaki {Masato Ishizaki Dblpfjxgdff}
+A Semantic Interpreter for Systemic Grammars | Tim F. O’Donoghue

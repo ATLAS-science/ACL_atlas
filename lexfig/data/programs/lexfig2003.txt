@@ -1,0 +1,12 @@
+# Lexicon and Figurative Language 2003, held with ACL 2003
+# source: https://aclanthology.org/volumes/W03-14/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Metonymy as a Cross-lingual Phenomenon | Wim Peters {Wim Peters Dblpiexbgd}
+Encoding Information on Metaphoric Expressions in WordNet-like Resources | Antonietta Alonge {Antonietta Alonge Dblpjfxji}; Margherita Castelli {Margherita Castelli Dblpbbgxahie}
+Is There a Way to Represent Metaphors in WordNets? Insights from the Hamburg Metaphor Database | Birte Lönneker {Birte Lönneker Dblpghxgch}
+Systematicity and the Lexicon in Creative Metaphor | Tony Veale {Tony Veale Dblpdcxceia}
+Conceptual Metaphors: Ontology-based Representation and Corpora Driven Mapping Principles | Kathleen Ahrens {Kathleen Ahrens Dblpeexdcfe}; Siaw Fong Chung {Siaw Fong Chung Dblpgbxhehg}; Chu-Ren Huang {Chu-Ren Huang Dblpejxbgbj}
+Let’s Paint the Town Red for a Few Hours: Composition of Aspect in Idioms | Sheila R. Glasbey {Sheila R. Glasbey Dblpdhxegdh}
+The Organization of the Lexicon: The Polysemy of Grow and Disambiguation | Yukiko Sasaki Alam {Yukiko Sasaki Alam Dblpddxcdhj}
+The Semantics of Metaphor in the Game Theoretic Semantics with at Least Two Coordination Equilibria | Chiaki Ohkura

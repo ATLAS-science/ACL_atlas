@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,paper,Development of an Automatic Trend Exploration System using the MuST Data Collection,Masaki Murata; Koji Ichii; Qing Ma; Tamotsu Shirado; Toshiyuki Kanamaru; Sachiyo Tsukawaki; Hitoshi Isahara,,,iebeyond2006.txt
+1,2006,paper,Comparing Information Extraction Pattern Models,Mark Stevenson; Mark A. Greenwood,,,iebeyond2006.txt
+1,2006,paper,Automatic Extraction of Definitions from German Court Decisions,Stephan Walter; Manfred Pinkal,,,iebeyond2006.txt
+1,2006,paper,Improving Semi-supervised Acquisition of Relation Extraction Patterns,Mark A. Greenwood; Mark Stevenson,,,iebeyond2006.txt
+1,2006,paper,Automatic Knowledge Representation using a Graph-based Algorithm for Language-Independent Lexical Chaining,Gaël Dias; Cláudia Santos; Guillaume Cleuziou,,,iebeyond2006.txt
+1,2006,paper,Data Selection in Semi-supervised Learning for Name Tagging,Heng Ji; Ralph Grishman,,,iebeyond2006.txt
+1,2006,paper,LoLo: A System based on Terminology for Multilingual Extraction,Yousif Almas; Khurshid Ahmad,,,iebeyond2006.txt
+1,2006,paper,Learning Domain-Specific Information Extraction Patterns from the Web,Siddharth Patwardhan; Ellen Riloff,,,iebeyond2006.txt
+1,2006,session,Organizers,,,,iebeyond2006.txt
+1,2006,talk,Organizing committee,Mary Elaine Califf (organizer); Mark A. Greenwood (organizer); Mark Stevenson (organizer); Roman Yangarber (organizer),Organizers,,iebeyond2006.txt

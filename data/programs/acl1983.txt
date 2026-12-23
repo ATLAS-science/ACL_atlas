@@ -1,0 +1,29 @@
+# ACL 1983
+# source: https://aclanthology.org/events/acl-1983/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
+# the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Context-Freeness and the Computer Processing of Human Languages | Geoffrey K. Pullum {Geoffrey K. Pullum Dblphdxffaa}
+Factoring Recursion and Dependencies: An Aspect of Tree Adjoining Grammars (TAG) and a Comparison of Some Formal Properties of TAGs, GPSGs, PLGs, and LPGs | Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}
+Crossed Serial Dependencies: A low-power parseable extension to GPSG | Henry Thompson {Henry Thompson Dblpjixcdai}
+Formal Constraints on Metarules | Stuart M. Shieber {Stuart M. Shieber Dblpsxstuartmshieber}; Swan U. Stucky {Swan U. Stucky Dblpfhxbaghc}; Hans Uszkoreit {Hans Uszkoreit Dblpdexfhcf}; Jane J. Robinson {Jane J. Robinson Dblpjcxdcia}
+A Prolegomenon to Situation Semantics | David J. Israel {David J. Israel Dblpixdavidjisrael}
+A Modal Temporal Logic for Reasoning about Change | Eric Mays {Eric Mays Dblpmxericmays}
+Providing a Unified Account of Definite Noun Phrases in Discourse | Barbara J. Grosz {Barbara J. Grosz Dblpgxbarbarajgrosz}; Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}; Scott Weinstein {Scott Weinstein Dblpwxscottweinstein}
+Using λ-Calculus to Represent Meanings in Logic Grammars | David Scott Warren {David Scott Warren Dblpwxdavidscottwarren}
+An Improper Treatment of Quantification in Ordinary English | Jerry R. Hobbs {Jerry R. Hobbs Dblpjjxfgeg}
+A Foundation for Semantic Interpretation | Graeme Hirst {Graeme Hirst Dblphxgraemehirst}
+TELEGRAM: A Grammar Formalism for Language Planning | Douglas E. Appelt {Douglas E. Appelt Dblphbxdghc}
+An Overview of the Nigel Text Generation Grammar | William C. Mann {William C. Mann Dblpedxfjic}
+Automatic Recognition of Intonation Patterns | Janet B. Pierrehumbert {Janet Pierrehumbert Dblpgaxfibe}
+A Finite-State Parser for Use in Speech Recognition | Kenneth W. Church {Kenneth Church Dblpcxkennethwardchurch}
+On the Mathematical Properties of Linguistic Theories | C. Raymond Perrault {C. Raymond Perrault Dblpebxebbe}
+A Framework for Processing Partially Free Word Order | Hans Uszkoreit {Hans Uszkoreit Dblpdexfhcf}
+Sentence Disambiguation by a Shift-Reduce Parsing Technique | Stuart M. Shieber {Stuart M. Shieber Dblpsxstuartmshieber}
+Syntactic Constraints and Efficient Parsability | Robert C. Berwick {Robert C. Berwick Dblpccxcchb}; Amy S. Weinberg {Amy S. Weinberg Dblpwxamyweinberg}
+Deterministic Parsing of Syntactic Non-fluencies | Donald Hindle {Donald Hindle Dblpiexgjed}
+D-Theory: Talking about Talking about Trees | Mitchell P. Marcus {Mitch Marcus Dblpijxciab}; Donald Hindle {Donald Hindle Dblpiexgjed}; Margaret M. Fleck {Margaret M. Fleck Dblpcgxdgbb}
+Parsing as Deduction | Fernando C. N. Pereira {Fernando Pereira Dblppxfernandocnpereira}; David H. D. Warren {David H. D. Warren Dblpibxdbjh}
+Design of a Knowledge-Based Report Generator | Karen Kukich {Karen Kukich Dblpecxfebd}
+Menu-Based Natural Language Understanding | Harry R. Tennant {Harry R. Tennant Dblpcexdhg}; Kenneth M. Ross {Kenneth M. Ross Dblpihxejbc}; Richard M. Saenz {Richard M. Saenz Dblphixcjic}; Craig W. Thompson {Craig W. Thompson Dblpaaxedeh}; James R. Miller {James R. Miller Dblpbexddfa}
+Knowledge Structures in UC, the UNIX Consultant | David N. Chin {David N. Chin Dblpcxdavidnchin}
+Discourse Pragmatics and Ellipsis Resolution in Task-Oriented Natural Language Interfaces | Jaime G. Carbonell {Jaime Carbonell Dblpfgxddjf}

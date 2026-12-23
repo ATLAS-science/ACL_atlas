@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2005,paper,Classification of Semantic Relations by Humans and Machines,Erwin Marsi; Emiel Krahmer,,,semequiv2005.txt
+1,2005,paper,The Distributional Similarity of Sub-Parses,Julie Weeds; David Weir; Bill Keller,,,semequiv2005.txt
+1,2005,paper,Measuring the Semantic Similarity of Texts,Courtney Corley; Rada Mihalcea,,,semequiv2005.txt
+1,2005,paper,Training Data Modification for SMT Considering Groups of Synonymous Sentences,Hideki Kashioka,,,semequiv2005.txt
+1,2005,paper,Recognizing Paraphrases and Textual Entailment Using Inversion Transduction Grammars,Dekai Wu,,,semequiv2005.txt
+1,2005,paper,Local Textual Inference: Can it be Defined or Circumscribed?,Annie Zaenen; Lauri Karttunen; Richard Crouch,,,semequiv2005.txt
+1,2005,paper,Discovering Entailment Relations Using “Textual Entailment Patterns”,Fabio Massimo Zanzotto; Maria Teresa Pazienza; Marco Pennacchiotti,,,semequiv2005.txt
+1,2005,paper,A Probabilistic Setting and Lexical Coocurrence Model for Textual Entailment,Oren Glickman; Ido Dagan,,,semequiv2005.txt
+1,2005,paper,Generating an Entailment Corpus from News Headlines,John Burger; Lisa Ferro,,,semequiv2005.txt
+1,2005,paper,Definition and Analysis of Intermediate Entailment Levels,Roy Bar-Haim; Idan Szpektor; Oren Glickman,,,semequiv2005.txt
+1,2005,session,Organizers,,,,semequiv2005.txt
+1,2005,talk,Organizing committee,Bill Dolan (organizer); Ido Dagan (organizer),Organizers,,semequiv2005.txt

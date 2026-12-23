@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Ruminating Reader: Reasoning with Gated Multi-hop Attention,Yichen Gong; Samuel R. Bowman,,,mrqa2018.txt
+1,2018,paper,Systematic Error Analysis of the Stanford Question Answering Dataset,Marc-Antoine Rondeau; T. J. Hazen,,,mrqa2018.txt
+1,2018,paper,A Multi-Stage Memory Augmented Neural Network for Machine Reading Comprehension,Seunghak Yu; Sathish Reddy Indurthi; Seohyun Back; Haejun Lee,,,mrqa2018.txt
+1,2018,paper,Tackling Adversarial Examples in QA via Answer Sentence Selection,Yuanhang Ren; Ye Du; Di Wang,,,mrqa2018.txt
+1,2018,paper,DuReader: a Chinese Machine Reading Comprehension Dataset from Real-world Applications,Wei He; Kai Liu; Jing Liu; Yajuan Lyu; Shiqi Zhao; Xinyan Xiao; Yuan Liu; Yizhong Wang; Hua Wu; Qiaoqiao She; Xuan Liu; Tian Wu; Haifeng Wang,,,mrqa2018.txt
+1,2018,paper,Robust and Scalable Differentiable Neural Computer for Question Answering,Jörg Franke; Jan Niehues; Alex Waibel,,,mrqa2018.txt
+1,2018,paper,"A Systematic Classification of Knowledge, Reasoning, and Context within the ARC Dataset",Michael Boratko; Harshit Padigela; Divyendra Mikkilineni; Pritish Yuvraj; Rajarshi Das; Andrew McCallum; Maria Chang; Achille Fokoue-Nkoutche; Pavan Kapanipathi; Nicholas Mattei; Ryan Musa; Kartik Talamadupula; Michael Witbrock,,,mrqa2018.txt
+1,2018,paper,RECIPE: Applying Open Domain Question Answering to Privacy Policies,Yan Shvartzshanider; Ananth Balashankar; Thomas Wies; Lakshminarayanan Subramanian,,,mrqa2018.txt
+1,2018,paper,Neural Models for Key Phrase Extraction and Question Generation,Sandeep Subramanian; Tong Wang; Xingdi Yuan; Saizheng Zhang; Adam Trischler; Yoshua Bengio,,,mrqa2018.txt
+1,2018,paper,Comparative Analysis of Neural QA models on SQuAD,Soumya Wadhwa; Khyathi Chandu; Eric Nyberg,,,mrqa2018.txt
+1,2018,paper,Adaptations of ROUGE and BLEU to Better Evaluate Machine Reading Comprehension Task,An Yang; Kai Liu; Jing Liu; Yajuan Lyu; Sujian Li,,,mrqa2018.txt
+1,2018,session,Organizers,,,,mrqa2018.txt
+1,2018,talk,Organizing committee,Eunsol Choi (organizer); Minjoon Seo (organizer); Danqi Chen (organizer); Robin Jia (organizer); Jonathan Berant (organizer),Organizers,,mrqa2018.txt

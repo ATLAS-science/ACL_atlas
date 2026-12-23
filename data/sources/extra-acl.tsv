@@ -1,0 +1,28 @@
+# Works of ACL that the ACL Anthology lacks and dblp has (https://dblp.org/db/conf/acl/, read 2026-12-23). The same columns as the big table of tools/import_dblp.py.
+# year	id	book	title	authors "Name#dblp id"	pages	dblp key
+1991	conf/acl/Hirschman91	P91-1	Automated Pruning for a General Lexicon and Grammar	Lynette Hirschman#69/5846		conf/acl/Hirschman91
+1991	conf/acl/Sharp91	P91-1	The CAT2 Machine Translation System	Randall Sharp#93/4877		conf/acl/Sharp91
+1991	conf/acl/WalkerIC91	P91-1	Centering in Japanese Discourse	Marilyn A. Walker#w/MarilynAWalker;Masayo Iida#09/957;Sharon Cote#48/2517		conf/acl/WalkerIC91
+1998	conf/acl/LuperFoyLDMRH98	P98-2	An Architecture for Dialogue Management, Context Tracking, and Pragmatic Adaptation in Spoken Dialogue Systems	Susann LuperFoy#04/1399;Dan Loehr#43/1526;David Duff#37/6014;Keith J. Miller#53/7260;Florence Reeder#09/3997;Lisa Harper#08/3882		conf/acl/LuperFoyLDMRH98
+2001	conf/acl/Baayen01	2001-tutorials	Statistical Analysis of Experimental Data for NLP	R. Harald Baayen#64/319		conf/acl/Baayen01
+2001	conf/acl/Backofen01	2001-tutorials	Introduction to Bioinformatics	Rolf Backofen#b/RolfBackofen		conf/acl/Backofen01
+2001	conf/acl/Bosco01	2001-srw	Grammatical Relations's System in Treebank Annotation	Cristina Bosco#27/3697		conf/acl/Bosco01
+2001	conf/acl/Chuah01	2001-srw	Types of Lexical Substituion in Abstracting	Choy-Kim Chuah#62/1737		conf/acl/Chuah01
+2001	conf/acl/Clark01	2001-srw	Learning Morphology with Pair Hidden Markov Models	Alexander Clark#21/165		conf/acl/Clark01
+2001	conf/acl/Fleischman01	2001-srw	Automated Subcategorization of Named Entities	Michael Fleischman#34/3530		conf/acl/Fleischman01
+2001	conf/acl/Gaustad01	2001-srw	Statistical Corpus-Based Word Sense Disambiguation: Pseudowords vs. Real Ambiguous Words	Tanja Gaustad#17/2749		conf/acl/Gaustad01
+2001	conf/acl/Hockenmaier01	2001-srw	Statistical Parsing for CCG with Simple Generative Models	Julia Hockenmaier#64/2448		conf/acl/Hockenmaier01
+2001	conf/acl/Kokkinakis01	2001-srw	Syntactic Parsing as a Step for Automatically Augmenting Semantic Lexicons	Dimitrios Kokkinakis#27/2103		conf/acl/Kokkinakis01
+2001	conf/acl/ManiM01	2001-tutorials	Automatic Summarization	Inderjeet Mani#78/1330;Mark T. Maybury#19/242		conf/acl/ManiM01
+2001	conf/acl/Nepil01	2001-srw	Automated Parser Construction from a Treebank by means of TBL and ILP	Miloslav Nepil#15/1293		conf/acl/Nepil01
+2001	conf/acl/NtoulasST01	2001-srw	Using a WWW Search Engine to Evaluate Normalization Performance for a Highly Inflectional Language	Alexandros Ntoulas#92/2820;Sofia Stamou#94/4431;Manolis Tzagarakis#39/3606		conf/acl/NtoulasST01
+2001	conf/acl/Pasca01	2001-srw	A Relational and Logic Representation for Open-Domain Textual Question Answering	Marius Pasca#31/3168		conf/acl/Pasca01
+2001	conf/acl/Pustejovsky01	2001-tutorials	Very Large Lexical Databases	James Pustejovsky#75/534		conf/acl/Pustejovsky01
+2001	conf/acl/Retore01	2001-tutorials	Recent Issues in Categorial Grammar	Christian Retoré#22/4081		conf/acl/Retore01
+2001	conf/acl/Sluis01	2001-srw	An Empirically Motivated Algorithm for the Generation of Multimodal Referring Expressions	Ielka van der Sluis#42/1097		conf/acl/Sluis01
+2001	conf/acl/Sudo01	2001-srw	Japanese Information Extraction with Automatically Extracted Patterns	Kiyoshi Sudo#34/4992		conf/acl/Sudo01
+2020	conf/acl/ZhangLLL20	2020.acl-srw	Let's be Humorous: Knowledge Enhanced Humor Generation	Hang Zhang#49/6156-29;Dayiheng Liu#189/4488;Jiancheng Lv#68/2367-1;Cheng Luo#68/6443		conf/acl/ZhangLLL20
+2024	conf/acl/HuC24a	2024.acl-srw	An Individualized News Affective Response Dataset	Tiancheng Hu#195/8059;Nigel Collier#90/2619		conf/acl/HuC24a
+2024	conf/acl/SongL24	2024.acl-srw	An Analysis under a Unified Formulation of Learning Algorithms with Output Constraints	Mooho Song#379/4601;Jay-Yoon Lee#130/0453		conf/acl/SongL24
+2024	conf/acl/YanoIS24	2024.acl-srw	STEP: Staged Parameter-Efficient Pre-training for Large Language Models	Kazuki Yano#97/428;Takumi Ito#95/261;Jun Suzuki#78/6923		conf/acl/YanoIS24
+2024	conf/acl/YoshidaKATSSI24	2024.acl-srw	How Well Do Vision Models Encode Diagram Attributes?	Haruto Yoshida#385/9413;Keito Kudo#340/3857;Yoichi Aoki#340/3930;Ryota Tanaka#236/4374;Itsumi Saito#151/8483;Keisuke Sakaguchi#127/0185;Kentaro Inui#90/3315		conf/acl/YoshidaKATSSI24

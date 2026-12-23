@@ -1,0 +1,28 @@
+# Lexical Semantics and Knowledge 1991, held with ACL 1991
+# source: https://aclanthology.org/volumes/W91-2/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Knowledge representation and knowledge of words | Richmond H. Thomason {Richmond H. Thomason Dblpfaxccgi}
+Syntax-Driven and Ontology-Driven Lexical Semantics | Sergei Nirenburg {Sergei Nirenburg Dblpcixfegf}; Lori Levin {Lori Levin Dblpchxcigd}
+Knowledge Management for Terminology-Intensive Applications: Needs and Tools | Ingrid Meyer {Ingrid Meyer Dblpjexdefc}
+Interpretation without Semantics | Stephen Helmreich {Stephen Helmreich Dblpgdxbgcb}
+Logical Structures in the Lexicon | John F. Sowa {John F. Sowa Dblpsxjohnfsowa}
+Conventional Metaphor and the Lexicon | James H. Martin {James H. Martin Dblpfgxdddb}
+Representation of Semantic Knowledge with Term Subsumption Languages | Gerrit Burkert {Gerrit Burkert Dblphfxgdhj}; Peter Forster {Peter Forster Dblpbfxfjhf}
+Predictable Meaning Shift: Some Linguistic Properties of Lexical Implication Rules | Nicholas Ostler {Nicholas Ostler Dblphcxgja}; B.T.S. Atkins {B.T.S. Atkins Dblpejxffij}
+Lexical Operations in a Unification-based Framework | Ann Copestake {Ann Copestake Dblphdxfiab}; Ted Briscoe {Ted Briscoe Dblpagxgccc}
+Lexical Structures for Linguistic Inference | Peter Anick {Peter Anick Dblpbeixdffb}; Sabine Bergler {Sabine Bergler Dblpbxsabinebergler}
+In So Many Words Knowledge as a Lexical Phenomenon | Willem Meijs {Willem Meijs Dblpgbxggbj}; Piek Vossen {Piek Vossen Dblpvxpietvossen}
+Redefining the “Level” of the “Word” | Melissa Macpherson {Melissa Macpherson Dblpabxgcjd}
+Lexical and World Knowledge: Theoretical and Applied Viewpoints | John S. White {John S. White Dblphgxdfff}
+Aspectual Requirements of Temporal Connectives: Evidence For A Two-Level Approach to Semantics | Michael Herweg {Michael Herweg Dblpgfxecba}
+A model for the interaction of lexical and non-lexical knowledge in the determination of word meaning | Peter Gerstl {Peter Gerstl Dblpigxgaac}
+For the Lexicon That Has Everything | Martha Evens {Martha Evens Dblpexmarthawevens}; Joanne Dardaine {Joanne Dardaine Dblpaaxdehg}; Yu-Fen Huang {Yu-Fen Huang Dblpfbxegbc}; Sun M. Li {Sun M. Li Dblpgdxcjcc}; Judith Markowitz {Judith Markowitz Dblpiexecde}; Frank Rinaldo {Frank Rinaldo Dblpcbxbdhh}; Margi Rinaldo {Margi Rinaldo Dblpiixdgc}; Robert Strutz {Robert Strutz Dblpcfxebe}
+Acquiring and representing semantic information in a Lexical Knowledge Base | Nicoletta Calzolari {Nicoletta Calzolari Dblpjcxchfj}
+General Lexical Representation for an Effect Predicate | Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}
+Development of the Concept Dictionary Implementation of Lexical Knowledge | Tomoymhi Matsukawa {Tomoymhi Matsukawa Dblpccxfbbh}; Eiji Yokota {Eiji Yokota Dblpicxgcdb}
+Presuppositions and Default Reasoning: A Study in Lexical Pragmatics | Robert E. Mercer {Robert E. Mercer Dblpmxrobertemercer}
+Lexicon, Ontology and Text Meaning | Boyan A. Onyshkevych {Boyan A. Onyshkevych Dblpdexgfcg}
+A Two-Level Knowledge Representation for Machine Translation: Lexical Semantics and Tense/Aspect | Bonnie J. Dorr {Bonnie J. Dorr Dblpdxbonniejdorr}
+The Autonomy of Shallow Lexical Knowledge | Kathleen Dahlgren {Kathleen Dahlgren Dblpgexbaha}
+@session Organizers |
+@talk Organizing committee | James Pustejovsky {James Pustejovsky Dblphfxfde} [organizer]; Sabine Bergler {Sabine Bergler Dblpbxsabinebergler} [organizer]

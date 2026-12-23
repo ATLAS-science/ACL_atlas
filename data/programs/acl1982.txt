@@ -1,0 +1,43 @@
+# ACL 1982
+# source: https://aclanthology.org/events/acl-1982/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
+# the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Translating English Into Logical Form | Stanley J. Rosenschein {Stan Rosenschein Dblpeaxcheh}; Stuart M. Shieber {Stuart M. Shieber Dblpsxstuartmshieber}
+Linguistic and Computational Semantics | Brian Cantwell Smith {Brian Cantwell Smith Dblpjaxejdb}
+The Representation of Inconsistent Information in a Dynamic Model-Theoretic Semantics | Douglas B. Moran {Douglas B. Moran Dblpfdxbifc}
+What’s in a Semantic Network? | James F. Allen {James F. Allen Dblpaxjfallen}; Alan M. Frisch {Alan M. Frisch Dblpfbxgahh}
+Dependencies of Discourse Structure on the Modality of Communication: Telephone vs. Teletype | Philip R. Cohen {Philip R. Cohen Dblpgjxbhig}; Scott Fertig {Scott Fertig Dblpbdxebgi}; Kathy Starr {Kathy Starr Dblpfixbaghc}
+Towards a Theory of Comprehension of Declarative Contexts | Fernando Gomez {Fernando Gomez Dblpgxfernandogomez}
+Natural-Language Access to Databases–Theoretical/Technical Issues | Robert C. Moore {Robert C. Moore Dblpdbxjhj}
+Transportable Natural-Language Interfaces: Problems and Techniques | Barbara J. Grosz {Barbara J. Grosz Dblpgxbarbarajgrosz}
+Theoretical/Technical Issues in Natural Language Access to Databases | S. R. Petrick {S. R. Petrick Dblpjexgcgf}
+English Words and Data Bases: How to Bridge the Gap | Remko J. H. Scha {Remko J. H. Scha Dblpeaxhfef}
+Problems With Domain-Independent Natural Language Database Access Systems | Steven P. Shwartz {Steven P. Shwartz Dblpegxbjed}
+Issues in Natural Language Access to Databases From a Logic Programming Perspective | David H. D. Warren {David H. D. Warren Dblpibxdbjh}
+Natural Language Database Updates | Sharon C. Salveter {Sharon C. Salveter Dblpeaxdahi}; David Maier {David Maier Dblpmxdavidmaier}
+Processing English With a Generalized Phrase Structure Grammar | Jean Mark Gawron {Jean Mark Gawron Dblpbhxfhbi}; Jonathan King {Jonathan King Dblpejxedcf}; John Lamping {John Lamping Dblpecxbghg}; Egon Loebner {Egon Loebner Dblpcaaxhedi}; E. Anne Paulson {E. Anne Paulson Dblphbxdgci}; Geoffrey K. Pullum {Geoffrey K. Pullum Dblphdxffaa}; Ivan A. Sag {Ivan A. Sag Dblpeaxcgeh}; Thomas Wasow {Thomas Wasow Dblpjfxhabd}
+Experience with an Easily Computed Metric for Ranking Alternative Parses | George E. Heidorn {George E. Heidorn Dblpcjxgaha}
+An Improved Heuristic for Ellipsis Processing | Ralph M. Weischedel {Ralph M. Weischedel Dblpbfxehbe}; Norman K. Sondheimer {Norman K. Sondheimer Dblpigxdici}
+Reflections on 20 Years of the ACL: An Introduction | Donald E. Walker {Donald E. Walker Dblpccxgaeg}
+Our Double Anniversary | Victor H. Yngve {Victor H. Yngve Dblpbjxgdge}
+2002: Another Score | David G. Hays {David G. Hays Dblpggxdeai}
+My Term | Winfred P. Lehmann {Winfred P. Lehmann Dblpfixbedc}
+A Society in Transition | Donald E. Walker {Donald E. Walker Dblpccxgaeg}
+Themes From 1972 | Robert F. Simmons {Robert F. Simmons Dblpsxrobertfsimmons}
+Twenty Years of Reflections | Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}
+ACL in 1977 | Paul G. Chapin {Paul G. Chapin Dblphexbaghc}
+Reflections on Twenty Years of the ACL | Jonathan Allen {Jonathan Allen Dblpedxdc}
+On the Present | Norman K. Sondheimer {Norman K. Sondheimer Dblpigxdici}
+Planning Natural Language Referring Expressions | Douglas E. Appelt {Douglas E. Appelt Dblphbxdghc}
+The Text System for Natural Language Generation: An Overview | Kathleen R. McKeown {Kathleen McKeown Dblpmxkathleenmckeown}
+Augmenting a Database Knowledge Representation for Natural Language Generation | Kathleen F. McCoy {Kathleen F. McCoy Dblpbebxdjcg}
+Salience: The Key to the Selection Problem in Natural Language Generation | E. Jeffrey Conklin {E. Jeffrey Conklin Dblpgfxbaghc}; David D. McDonald {David D. McDonald Dblpecxdjedyc}
+A Knowledge Engineering Approach to Natural Language Understanding | Stuart C. Shapiro {Stuart C. Shapiro Dblpsxstuartcshapiro}; Jeannette G. Neal {Jeannette G. Neal Dblpfgxcddb}
+A Model of Early Syntactic Development | Pat Langley {Pat Langley Dblplxpatlangley}
+Building Non-Normative Systems - The Search for Robustness: An Overview | Mitchell P. Marcus {Mitch Marcus Dblpijxciab}
+Design Dimensions for Non-Normative Understanding Systems | Robert J. Bobrow {Robert J. Bobrow Dblpijxchgg}
+Scruffy Text Understanding: Design and Implementation of ‘Tolerant’ Understanders | Richard H. Granger {Richard H. Granger Dblpgxrichardgranger}
+On the Linguistic Character of Non-Standard Input | Anthony S. Kroch {Anthony S. Kroch Dblpfjxbaghc}; Donald Hindle {Donald Hindle Dblpiexgjed}
+Ill-Formed and Non-Standard Language Problems | Stan Kwasny {Stan C. Kwasny Dblpacxdacb}
+“Natural Language Texts Are Not Necessarily Grammatical and Unambiguous or Even Complete.” | Lance A. Miller {Lance A. Miller Dblphgxggah}
+Solutions to Issues Depend on the Knowledge Representation | Frederick B. Thompson {Frederick B. Thompson Dblpfdxjid}

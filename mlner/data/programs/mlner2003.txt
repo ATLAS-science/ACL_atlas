@@ -1,0 +1,13 @@
+# Multilingual Named Entities 2003, held with ACL 2003
+# source: https://aclanthology.org/volumes/W03-15/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Learning Formulation and Transformation Rules for Multilingual Named Entities | Hsin-Hsi Chen {Hsin-Hsi Chen Dblpiexdbda}; Changhua Yang {Changhua Yang Dblpfixdeaj}; Ying Lin {Ying Lin Dblpcexddjc}
+Automatic Extraction of Named Entity Translingual Equivalence Based on Multi-Feature Cost Minimization | Fei Huang {Fei Huang Dblphxfeihuangyc}; Stephan Vogel {Stephan Vogel Dblpbbxeaib}; Alex Waibel {Alex Waibel Dblpaixcefg}
+Construction and Analysis of Japanese-English Broadcast News Corpus with Named Entity Tags | Tadashi Kumano {Tadashi Kumano Dblpfdxbcfj}; Hideki Kashioka {Hideki Kashioka Dblpjcxgjhi}; Hideki Tanaka {Hideki Tanaka Dblpffxdide}; Takahiro Fukusima {Takahiro Fukusima Dblpfaxeeb}
+Low-cost Named Entity Classification for Catalan: Exploiting Multilingual Resources and Unlabeled Data | Lluís Màrquez {Lluís Màrquez Dblpgcxd}; Adrià de Gispert {Adrià de Gispert Dblpdgxdgjg}; Xavier Carreras {Xavier Carreras Dblpegxebdb}; Lluís Padró {Lluís Padró Dblpfgxfheh}
+NE Recognition Without Training Data on a Language You Don’t Speak | Diana Maynard {Diana Maynard Dblpgjxehgh}; Valentin Tablan {Valentin Tablan Dblpaaxgcga}; Hamish Cunningham {Hamish Cunningham Dblpabxbbje}
+Multi-Language Named-Entity Recognition System based on HMM | Kuniko Saito {Kuniko Saito Dblpafxfj}; Masaaki Nagata {Masaaki Nagata Dblpbgxdfca}
+Multilingual Resources for Entity Extraction | Stephanie Strassel {Stephanie Strassel Dblpgfxbgee}; Alexis Mitchell {Alexis Mitchell Dblpbbgxacic}
+Transliteration of Proper Names in Cross-Lingual Information Retrieval | Paola Virga {Paola Virga Dblpgaxgeej}; Sanjeev Khudanpur {Sanjeev Khudanpur Dblphhxejbj}
+Chinese Named Entity Recognition Combining Statistical Model wih Human Knowledge | Youzheng Wu {Youzheng Wu Dblpabxdgca}; Jun Zhao {Jun Zhao Dblpehxcacgyb}; Bo Xu {Bo Xu Dblpcgxbbjeyc}

@@ -1,0 +1,14 @@
+# Embodied Language Processing 2007, held with ACL 2007
+# source: https://aclanthology.org/volumes/W07-19/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Comparing Rule-Based and Data-Driven Selection of Facial Displays | Mary Ellen Foster {Mary Ellen Foster Dblpdjxebei}
+Aiduti in Japanese Multi-Party Design Conversations | Yasuhiro Katagiri {Yasuhiro Katagiri Dblpdgxbefa}
+Computing Backchannel Distributions in Multi-Party Conversations | Dirk Heylen {Dirk Heylen Dblpebxeije}; Rieks op den Akker {Rieks op den Akker Dblphgxbci}
+Which Way to Turn? Guide Orientation in Virtual Way Finding | Mark Evers {Mark Evers Dblpdaexejei}; Mariët Theune {Mariët Theune Dblpabxegdf}; Joyce Karreman {Joyce Karreman Dblpjexbjff}
+A “Person” in the Interface: Effects on User Perceptions of Multibiometrics | Álvaro Hernández; Beatriz López; David Díaz; Rubén Fernández {Rubén Fernández Dblpabxhdfd}; Luis Hernández; Javier Caminero {Javier Caminero Dblpfdxjdei}
+Coordination in Conversation and Rapport | Justine Cassell {Justine Cassell Dblpgbxbgde}; Alastair Gill {Alastair Gill Dblpbifxabfc}; Paul Tepper {Paul Tepper Dblpdjxcgca}
+Design and Evaluation of an American Sign Language Generator | Matt Huenerfauth {Matt Huenerfauth Dblpjcxcjgd}; Liming Zhou {Liming Zhou Dblpbjxbbdga}; Erdan Gu {Erdan Gu Dblpahxfijg}; Jan Allbeck {Jan Allbeck Dblphixfjdi}
+Dynamic Movement and Positioning of Embodied Agents in Multiparty Conversations | Dušan Jan {Dušan Jan Dblpfbxeeih}; David Traum {David Traum Dblpeixcjdc}
+Design and Validation of ECA Gestures to Improve Dialogue System Robustness | Beatriz López; Álvaro Hernández; David Díaz; Rubén Fernández {Rubén Fernández Dblpabxhdfd}; Luis Hernández; Doroteo Torre
+@session Organizers |
+@talk Organizing committee | Justine Cassell {Justine Cassell Dblpgbxbgde} [organizer]; Dirk Heylen {Dirk Heylen Dblpebxeije} [organizer]

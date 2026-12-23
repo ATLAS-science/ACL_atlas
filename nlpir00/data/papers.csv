@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2000,paper,Adapting a synonym database to specific domains,Davide Turcato; Fred Popowich; Janine Toole; Dan Fass; Devlan Nicholson; Gordon Tisher,,,nlpir002000.txt
+1,2000,paper,Exploiting Lexical Expansions and Boolean Compositions for Web Querying,Bernardo Magnini; Roberto Prevete,,,nlpir002000.txt
+1,2000,paper,Use of Dependency Tree Structures for the Microcontext Extraction,Martin Holub; Alena Bohmova,,,nlpir002000.txt
+1,2000,paper,Semantic Indexing using WordNet Senses,Rada Mihalcea; Dan Moldovan,,,nlpir002000.txt
+1,2000,paper,Discriminative Power and Retrieval Effectiveness of Phrasal Indexing Terms,Sumio Fujita,,,nlpir002000.txt
+1,2000,paper,Corpus-Based Learning of Compound Noun Indexing,Byung-Kwan Kwak; Jee-Hyub Kim; Geunbae Lee; Jung Yun Seo,,,nlpir002000.txt
+1,2000,paper,REXTOR: A System for Generating Relations from Natural Language,Boris Katz; Jimmy Lin,,,nlpir002000.txt
+1,2000,paper,A Text Categorization Based on a Summarization Extraction,Sue J. Ker; Jen-Nan Chen,,,nlpir002000.txt
+1,2000,paper,From Information Retrieval to Information Extraction,David Milward; James Thomas,,,nlpir002000.txt
+1,2000,paper,Automatic summarization of search engine hit lists,Dragomir R. Radev; Weiguo Fan,,,nlpir002000.txt

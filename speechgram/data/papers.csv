@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2007,paper,Speech Recognition Grammar Compilation in Grammatical Framework,Björn Bringert,,,speechgram2007.txt
+1,2007,paper,Converting Grammatical Framework to Regulus,Peter Ljunglöf,,,speechgram2007.txt
+1,2007,paper,Dialogue System Localization with the GF Resource Grammar Library,Nadine Perera; Aarne Ranta,,,speechgram2007.txt
+1,2007,paper,Grammar-based context-specific statistical language modelling,Rebecca Jonson,,,speechgram2007.txt
+1,2007,paper,Handling Out-of-Grammar Commands in Mobile Speech Interaction Using Backoff Filler Models,Tim Paek; Sudeep Gandhe; Max Chickering; Yun Cheng Ju,,,speechgram2007.txt
+1,2007,paper,A Bidirectional Grammar-Based Medical Speech Translator,Pierrette Bouillon; Glenn Flores; Marianne Starlander; Nikos Chatzichrisafis; Marianne Santaholma; Nikos Tsourakis; Manny Rayner; Beth Ann Hockey,,,speechgram2007.txt
+1,2007,paper,A Development Environment for Building Grammar-Based Speech-Enabled Applications,Elisabeth Kron; Manny Rayner; Marianne Santaholma; Pierrette Bouillon,,,speechgram2007.txt
+1,2007,session,Organizers,,,,speechgram2007.txt
+1,2007,talk,Organizing committee,Pierrette Bouillon (organizer); Manny Rayner (organizer),Organizers,,speechgram2007.txt

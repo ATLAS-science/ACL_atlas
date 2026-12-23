@@ -1,0 +1,12 @@
+# SPEECHGRAM 2007, held with ACL 2007
+# source: https://aclanthology.org/volumes/W07-18/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Speech Recognition Grammar Compilation in Grammatical Framework | Björn Bringert {Björn Bringert Dblpjaxgigc}
+Converting Grammatical Framework to Regulus | Peter Ljunglöf {Peter Ljunglöf Dblpdgxgab}
+Dialogue System Localization with the GF Resource Grammar Library | Nadine Perera {Nadine Perera Dblpeixibgb}; Aarne Ranta {Aarne Ranta Dblphfxdgcc}
+Grammar-based context-specific statistical language modelling | Rebecca Jonson {Rebecca Jonson Dblpbixdied}
+Handling Out-of-Grammar Commands in Mobile Speech Interaction Using Backoff Filler Models | Tim Paek {Tim Paek Dblpjexeihj}; Sudeep Gandhe {Sudeep Gandhe Dblphdxfcdf}; Max Chickering {Max Chickering Dblpcxdavidmaxwellchickering}; Yun Cheng Ju {Yun Cheng Ju Dblpgaxgeah}
+A Bidirectional Grammar-Based Medical Speech Translator | Pierrette Bouillon {Pierrette Bouillon Dblpjixgfcb}; Glenn Flores {Glenn Flores Dblpccfxfhdi}; Marianne Starlander {Marianne Starlander Dblpajxggbg}; Nikos Chatzichrisafis {Nikos Chatzichrisafis Dblpiixbefh}; Marianne Santaholma {Marianne Santaholma Dblpjhxcadj}; Nikos Tsourakis {Nikos Tsourakis Dblpcjxbjhe}; Manny Rayner {Manny Rayner Dblpaaxbghf}; Beth Ann Hockey {Beth Ann Hockey Dblpffxcgbc}
+A Development Environment for Building Grammar-Based Speech-Enabled Applications | Elisabeth Kron {Elisabeth Kron Dblpccfxgcdf}; Manny Rayner {Manny Rayner Dblpaaxbghf}; Marianne Santaholma {Marianne Santaholma Dblpjhxcadj}; Pierrette Bouillon {Pierrette Bouillon Dblpjixgfcb}
+@session Organizers |
+@talk Organizing committee | Pierrette Bouillon {Pierrette Bouillon Dblpjixgfcb} [organizer]; Manny Rayner {Manny Rayner Dblpaaxbghf} [organizer]

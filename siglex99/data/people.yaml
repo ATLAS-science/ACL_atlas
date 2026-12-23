@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ana-fernandez-dblpcbdxecbi, dblp: "213/4218"}
+  - {id: name:annibale-elia-dblpejxecjc, dblp: "49/4292"}
+  - {id: name:bolette-sandford-pedersen-dblpbfxbhfj, dblp: "15/1759"}
+  - {id: name:britt-keson-dblpcbdxfddj, dblp: "213/5339"}
+  - {id: name:chung-yong-lim-dblpibxdheb, dblp: "81/3741"}
+  - {id: name:cristina-mota-dblpecxeec, dblp: "42/442"}
+  - {id: name:dan-i-moldovan-dblpmxdanimoldovan, dblp: "m/DanIMoldovan"}
+  - {id: name:evelyne-viegas-dblpaaxecdd, dblp: "00/4233"}
+  - {id: name:george-a-miller-dblpbixdfdd, dblp: "18/3533"}
+  - {id: name:gloria-vazquez-dblpbchxdfhe, dblp: "127/3574"}
+  - {id: name:hwee-tou-ng-dblpjhxdadh, dblp: "97/3037"}
+  - {id: name:irene-castellon-dblpcfxbgcb, dblp: "25/1621"}
+  - {id: name:jorge-baptista-dblpjixgiie, dblp: "98/6884"}
+  - {id: name:julio-gonzalo-dblpfcxdffj, dblp: "52/3559"}
+  - {id: name:kenneth-c-litkowski-dblpjexecdj, dblp: "94/4239"}
+  - {id: name:kiyoshi-sudo-dblpdexejjc, dblp: "34/4992"}
+  - {id: name:m-antonia-marti-dblpicxeejc, dblp: "82/4492"}
+  - {id: name:nancy-ide-dblpixnancyide, dblp: "i/NancyIde"}
+  - {id: name:natalia-kariaeva-rutgers-dblpgjxcdic, dblp: "69/2382"}
+  - {id: name:paola-merlo-dblpjexcjah, dblp: "94/2907"}
+  - {id: name:piek-vossen-dblpvxpietvossen, dblp: "v/PietVossen"}
+  - {id: name:remi-zajac-dblpeexefbc, dblp: "44/4512"}
+  - {id: name:sanda-m-harabagiu-dblpfbxdief, dblp: "51/3845"}
+  - {id: name:satoshi-sekine-dblpbaxbgd, dblp: "10/163"}
+  - {id: name:shou-king-foo-dblpbjxcfhe, dblp: "19/2574"}
+  - {id: name:simonetta-vietri-dblpchxiicj, dblp: "27/8829"}
+  - {id: name:suzanne-stevenson-dblpjjxeaab, dblp: "99/4001"}
+  - {id: name:takano-ogino-dblpddxfhea, dblp: "33/5740"}
+  - {id: name:wim-peters-dblpiexbgd, dblp: "84/163"}

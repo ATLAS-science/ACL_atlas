@@ -1,0 +1,24 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:alexander-koller-dblpfcxdeag,Alexander Koller,,1,0,0,0,0,0,0,2016,2016,2016,2,0,high,one spelling of the name
+name:brian-roark-dblpajxceg,Brian Roark,,1,0,0,0,0,0,0,2016,2016,2016,2,1,high,one spelling of the name
+name:christoph-teichmann-dblpbggxbhdi,Christoph Teichmann,,1,0,0,0,0,0,0,2016,2016,2016,2,0,high,one spelling of the name
+name:cyril-allauzen-dblpifxcgif,Cyril Allauzen,,1,0,0,0,0,0,0,2016,2016,2016,2,1,high,one spelling of the name
+name:frank-drewes-dblpdxfrankdrewes,Frank Drewes,,1,0,0,0,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
+name:heiko-vogler-dblpvxheikovogler,Heiko Vogler,,1,0,0,0,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
+name:kasimir-wansing,Kasimir Wansing,,1,0,0,0,0,0,0,2016,2016,2016,2,0,high,one spelling of the name
+name:kilian-gebhardt-dblpbddxcfgf,Kilian Gebhardt,,1,0,0,0,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
+name:krister-linden-dblphhxbfbg,Krister Lindén,,1,0,0,0,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
+name:kyle-gorman-dblphfxjcei,Kyle Gorman,,1,0,0,0,0,0,0,2016,2016,2016,0,6,high,one spelling of the name
+name:mans-hulden-dblpgjxbgcf,Mans Hulden,,1,0,0,0,0,0,0,2016,2016,2016,1,4,high,one spelling of the name
+name:mark-jan-nederhof-dblpidxbgf,Mark-Jan Nederhof,,1,0,0,0,0,0,0,2016,2016,2016,0,7,high,one spelling of the name
+name:markus-forsberg-dblpbdxfgga,Markus Forsberg,,1,0,0,0,0,0,0,2016,2016,2016,1,4,high,one spelling of the name
+name:michael-riley-dblphdxjce,Michael Riley,,1,0,0,0,0,0,0,2016,2016,2016,2,1,high,one spelling of the name
+name:miikka-silfverberg-dblpjjxghbk,Miikka Silfverberg,,1,0,0,0,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
+name:pekka-kauppinen-dblpcbbxhfcf,Pekka Kauppinen,,1,0,0,0,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
+name:sebastian-rudolph-dblphjxggdd,Sebastian Rudolph,,1,0,0,0,0,0,0,2016,2016,2016,1,5,high,one spelling of the name
+name:shima-asaadi-dblpcbaxgage,Shima Asaadi,,1,0,0,0,0,0,0,2016,2016,2016,1,5,high,one spelling of the name
+name:toni-dietze-dblpbgjxjjib,Toni Dietze,,1,0,0,0,0,0,0,2016,2016,2016,0,8,high,one spelling of the name
+name:andreas-maletti-dblpeixdfjb,Andreas Maletti,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
+name:bryan-jurish-dblpicxbaie,Bryan Jurish,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
+name:kay-michael-wurzner-dblpfgxhhdh,Kay-Michael Würzner,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
+name:uwe-springmann-dblpbefxgifa,Uwe Springmann,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"

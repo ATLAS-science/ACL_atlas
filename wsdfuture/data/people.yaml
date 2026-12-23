@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alda-mari-dblpaaxcbcj, dblp: "00/2129"}
+  - {id: name:anna-korhonen-dblpbexgfdc, dblp: "14/6532"}
+  - {id: name:antal-van-den-bosch-dblpbxavdbosch, dblp: "b/AvdBosch"}
+  - {id: name:christopher-d-manning-dblpmxchristopherdmanning, dblp: "m/ChristopherDManning"}
+  - {id: name:dan-klein-dblpjdxgaifyb, dblp: "93/6085-1"}
+  - {id: name:dan-tufis-dblpcixcjec, dblp: "28/2942"}
+  - {id: name:david-martinez-dblpacxfhhdyb, dblp: "02/5773-1"}
+  - {id: name:diana-mccarthy-dblpejxbbce, dblp: "49/1124"}
+  - {id: name:emmanuelle-cannesson-dblpbicxiijh, dblp: "182/8897"}
+  - {id: name:eneko-agirre-dblpaxenekoagirre, dblp: "a/EnekoAgirre"}
+  - {id: name:felisa-verdejo-dblpvxmfelisaverdejo, dblp: "v/MFelisaVerdejo"}
+  - {id: name:h-tolga-ilhan-dblpcbdxdeef, dblp: "213/3445"}
+  - {id: name:hoa-trang-dang-dblpacxbdfg, dblp: "02/1356"}
+  - {id: name:irina-chugur-dblpbhxcifb, dblp: "17/2851"}
+  - {id: name:iris-hendrickx-dblpdfxcdda, dblp: "35/2330"}
+  - {id: name:judita-preiss-dblpcbxdhbc, dblp: "21/3712"}
+  - {id: name:julio-gonzalo-dblpfcxdffj, dblp: "52/3559"}
+  - {id: name:kenneth-c-litkowski-dblpjexecdj, dblp: "94/4239"}
+  - {id: name:kristina-toutanova-dblpcfxbfca, dblp: "25/1520"}
+  - {id: name:martha-palmer-dblppxmarthastonepalmer, dblp: "p/MarthaStonePalmer"}
+  - {id: name:mikel-lersundi-dblpeixcagc, dblp: "48/2062"}
+  - {id: name:nancy-ide-dblpixnancyide, dblp: "i/NancyIde"}
+  - {id: name:patrick-saint-dizier-dblpsxpatricksaintdizier, dblp: "s/PatrickSaintDizier"}
+  - {id: name:rada-mihalcea-dblpmxradamihalcea, dblp: "m/RadaMihalcea"}
+  - {id: name:radu-florian-dblpjbxggd, dblp: "91/663"}
+  - {id: name:richard-wicentowski-dblpaexdhjb, dblp: "04/3791"}
+  - {id: name:sepandar-d-kamvar-dblpfdxfaae, dblp: "53/5004"}
+  - {id: name:ted-pedersen-dblphbxhja, dblp: "71/790"}
+  - {id: name:timothy-chklovski-dblpjfxgjjf, dblp: "95/6995"}
+  - {id: name:tomaz-erjavec-dblpgjxfbaf, dblp: "69/5105"}
+  - {id: name:veronique-hoste-dblphxveroniquehoste, dblp: "h/VeroniqueHoste"}
+  - {id: name:walter-daelemans-dblpdxwalterdaelemans, dblp: "d/WalterDaelemans"}

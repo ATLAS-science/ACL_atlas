@@ -1,0 +1,18 @@
+# Anaphora Resolution 1997, held with ACL 1997
+# source: https://aclanthology.org/volumes/W97-13/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Resolving bridging references in unrestricted text | Massimo Poesio {Massimo Poesio Dblpgaxgdde}; Renata Vieira {Renata Vieira Dblpafxegf}; Simone Teufel {Simone Teufel Dblpgbxgece}
+Constraints and defaults of zero pronouns in Japanese instruction manuals | Tatsunori Mori {Tatsunori Mori Dblpgjxdhjc}; Mamoru Matsuo {Mamoru Matsuo Dblpaaxehgd}; Hiroshi Nakagawa {Hiroshi Nakagawa Dblphbxcfhb}
+Factors in anaphora resolution: they are not the only things that matter. A case study based on two different approaches | Ruslan Mitkov {Ruslan Mitkov Dblpeexdedf}
+Automatic extraction of rules for anaphora resolution of Japanese. zero pronouns from aligned sentence pairs | Hiromi Nakaiwa {Hiromi Nakaiwa Dblpjjxbhdc}
+Resolving anaphoric references on deficient syntactic descriptions | Roland Stuckardt {Roland Stuckardt Dblphhxfffc}
+CogNIAC: high precision coreference with limited knowledge and linguistic resources | Breck Baldwin {Breck Baldwin Dblpiexdcif}
+Recognizing referential links: an information extraction prespective | Megumi Kameyama {Megumi Kameyama Dblpbgxddad}
+Supporting anaphor resolution in dialogues with a corpus-based probabilistic model | Marco Rocha {Marco Rocha Dblpccdxcdde}
+Towards reliable partial anaphora resolution | Sabine Bergler {Sabine Bergler Dblpbxsabinebergler}
+Corpus annotation and reference resolution | Tony McEnery {Tony McEnery Dblpbexecci}; Izumi Tanaka {Izumi Tanaka Dblpdgexccgg}; Simon Botley
+Event coreference for information extraction | Kevin Humphreys {Kevin Humphreys Dblpbexdg}; Robert Gaizauskas {Robert Gaizauskas Dblpdixecif}; Saliha Azzam {Saliha Azzam Dblpcdxfijh}
+How far are we from (semi-)automatic of anaphoric links in corpora? | Ruslan Mitkov {Ruslan Mitkov Dblpeexdedf}
+What brings a higher-order entity into focus of attention? Sentential pronouns in English and Norwegian | Kaja Borthen {Kaja Borthen Dblpghxjhj}; Thorstein Fretheim {Thorstein Fretheim Dblpacxgbdi}
+Cooperation between pronoun and reference resolution for unrestricted texts | Andrei Popescu-Belis {Andrei Popescu-Belis Dblpfhxbhf}; Isabelle Robba {Isabelle Robba Dblpccxgcdj}

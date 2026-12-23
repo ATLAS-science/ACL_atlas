@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Equivalences between Ranked and Unranked Weighted Tree Automata via Binarization,Toni Dietze,,,statfsm2016.txt
+1,2016,paper,Adaptive Importance Sampling from Finite State Automata,Christoph Teichmann; Kasimir Wansing; Alexander Koller,,,statfsm2016.txt
+1,2016,paper,Transition-based dependency parsing as latent-variable constituent parsing,Mark-Jan Nederhof,,,statfsm2016.txt
+1,2016,paper,Distributed representation and estimation of WFST-based n-gram models,Cyril Allauzen; Michael Riley; Brian Roark,,,statfsm2016.txt
+1,2016,paper,Learning Transducer Models for Morphological Analysis from Example Inflections,Markus Forsberg; Mans Hulden,,,statfsm2016.txt
+1,2016,paper,Data-Driven Spelling Correction using Weighted Finite-State Methods,Miikka Silfverberg; Pekka Kauppinen; Krister Lindén,,,statfsm2016.txt
+1,2016,paper,EM-Training for Weighted Aligned Hypergraph Bimorphisms,Frank Drewes; Kilian Gebhardt; Heiko Vogler,,,statfsm2016.txt
+1,2016,paper,On the Correspondence between Compositional Matrix-Space Models of Language and Weighted Automata,Shima Asaadi; Sebastian Rudolph,,,statfsm2016.txt
+1,2016,paper,Pynini: A Python library for weighted finite-state grammar compilation,Kyle Gorman,,,statfsm2016.txt
+1,2016,session,Organizers,,,,statfsm2016.txt
+1,2016,talk,Organizing committee,Bryan Jurish (organizer); Andreas Maletti (organizer); Kay-Michael Würzner (organizer); Uwe Springmann (organizer),Organizers,,statfsm2016.txt

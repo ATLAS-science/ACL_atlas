@@ -1,0 +1,17 @@
+# NLRSE 2023, held with ACL 2023
+# source: https://aclanthology.org/volumes/2023.nlrse-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Knowledge Graph-augmented Language Models for Complex Question Answering | Priyanka Sen {Priyanka Sen Dblpcgcxdecc}; Sandeep Mavadia; Amir Saffari {Amir Saffari Dblphbxdba}
+Exploring the Curious Case of Code Prompts | Li Zhang {Li Zhang Dblpijxfjjcydj}; Liam Dugan {Liam Dugan Dblpccixggeg}; Hainiu Xu {Hainiu Xu Dblpddixjahe}; Chris Callison-burch {Chris Callison-Burch Dblphixbeai}
+A smashed glass cannot be full: Generation of Commonsense Explanations through Prompt-based Few-shot Learning | Andrea Zaninello {Andrea Zaninello Dblpbcxibfi}; Bernardo Magnini {Bernardo Magnini Dblpajxbice}
+Saliency Map Verbalization: Comparing Feature Importance Representations from Model-free and Instruction-based Methods | Nils Feldhus {Nils Feldhus Dblpcgdxcggg}; Leonhard Hennig {Leonhard Hennig Dblphfxfjah}; Maximilian Dustin Nasert {Maximilian Dustin Nasert Dblpddbxcdij}; Christopher Ebert {Christopher Ebert Dblpddbxcejh}; Robert Schwarzenberg {Robert Schwarzenberg Dblpbcgxaebb}; Sebastian Möller {Sebastian Möller Dblpdhxfiej}
+Using Planning to Improve Semantic Parsing of Instructional Texts | Vanya Cohen {Vanya Cohen Dblpcebxjhee}; Raymond Mooney {Raymond Mooney Dblpmxraymondjmooney}
+Reasoning Circuits: Few-shot Multi-hop Question Generation with Structured Rationales | Saurabh Kulshreshtha {Saurabh Kulshreshtha Dblpcafxdceg}; Anna Rumshisky {Anna Rumshisky Dblpgdxihd}
+Knowledge-Augmented Language Model Prompting for Zero-Shot Knowledge Graph Question Answering | Jinheon Baek {Jinheon Baek Dblpcgcxgaad}; Alham Fikri Aji {Alham Fikri Aji Dblpbiixihgc}; Amir Saffari {Amir Saffari Dblphbxdba}
+Can In-context Learners Learn a Reasoning Concept from Demonstrations? | Michal Štefánik {Michal Štefánik Dblpcffxjdab}; Marek Kadlčík {Marek Kadlčík Dblpddexhigf}
+Effect Graph: Effect Relation Extraction for Explanation Generation | Jonathan Kobbe {Jonathan Kobbe Dblpcebxabif}; Ioana Hulpuș {Ioana Hulpuș Dblpchxicjg}; Heiner Stuckenschmidt {Heiner Stuckenschmidt Dblpfaxfijf}
+OPT-R: Exploring the Role of Explanations in Finetuning and Prompting for Reasoning Skills of Large Language Models | Badr Alkhamissi {Badr Alkhamissi Dblpchhxjefd}; Siddharth Verma {Siddharth Verma Dblpjjxfedh}; Ping Yu {Ping Yu Dblphcxbdfi}; Zhijing Jin {Zhijing Jin Dblpccjxecghyb}; Asli Celikyilmaz {Asli Celikyilmaz Dblpbfxdhce}; Mona Diab {Mona Diab Dblpbfxedaf}
+Deductive Additivity for Planning of Natural Language Proofs | Zayne Sprague {Zayne Sprague Dblpdbbxfaia}; Kaj Bostrom {Kaj Bostrom Dblpcgcxgcjj}; Swarat Chaudhuri {Swarat Chaudhuri Dblpdhxgbaa}; Greg Durrett {Greg Durrett Dblpgjxhjgi}
+Synthetic Dataset for Evaluating Complex Compositional Knowledge for Natural Language Inference | Sushma Anand Akoju {Sushma Anand Akoju Dblpdfcxcehd}; Robert Vacareanu {Robert Vacareanu Dblpcggxbaej}; Eduardo Blanco {Eduardo Blanco Dblpdcxdgjyc}; Haris Riaz {Haris Riaz Dblpdfcxdgag}; Mihai Surdeanu {Mihai Surdeanu Dblpbixdehj}
+@session Organizers |
+@talk Organizing committee | Bhavana Dalvi Mishra {Bhavana Dalvi Mishra Dblphixgfch} [organizer]; Greg Durrett {Greg Durrett Dblpgjxhjgi} [organizer]; Peter Jansen {Peter Jansen Dblphcxfjgc} [organizer]; Danilo Neves Ribeiro {Danilo Neves Ribeiro Dblpdbfxdbjd} [organizer]; Jason Wei {Jason Wei Dblpacxbbcca} [organizer]

@@ -1,0 +1,15 @@
+# Frame Semantics 2014, held with ACL 2014
+# source: https://aclanthology.org/volumes/W14-30/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+FrameNet: A Knowledge Base for Natural Language Processing | Collin F. Baker {Collin F. Baker Dblphcxbfag}
+The Case for Empiricism (With and Without Statistics) | Kenneth Church {Kenneth Church Dblpcxkennethwardchurch}
+Case, Constructions, FrameNet, and the Deep Lexicon | Jerry Hobbs {Jerry Hobbs Dblpjjxfgeg}
+SemLink+: FrameNet, VerbNet and Event Ontologies | Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}; Claire Bonial {Claire Bonial Dblpeaxibfh}; Diana McCarthy {Diana McCarthy Dblpejxbbce}
+FrameNet and Linked Data | Nancy Ide {Nancy Ide Dblpixnancyide}
+Bridging Text and Knowledge with Frames | Srini Narayanan {Srini Narayanan Dblpcbxbcjh}
+Statistical Models for Frame-Semantic Parsing | Dipanjan Das
+Using Frame Semantics in Natural Language Processing | Apoorv Agarwal {Apoorv Agarwal Dblpeexcgai}; Daniel Bauer {Daniel Bauer Dblpidxghbcyc}; Owen Rambow {Owen Rambow Dblpffxbdda}
+Who Evoked that Frame? Some Thoughts on Context Effects and Event Types | Katrin Erk {Katrin Erk Dblpcdxffg}
+The Role of Adverbs in Sentiment Analysis | Eduard Dragut {Eduard Dragut Dblpggxgjbj}; Christiane Fellbaum {Christiane Fellbaum Dblpabxccbf}
+@session Organizers |
+@talk Organizing committee | Miriam R. L. Petruck {Miriam R. L. Petruck Dblpabxjif} [organizer]; Gerard de Melo {Gerard de Melo Dblpigxbheh} [organizer]

@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexandra-balahur-dblpiixfjcj, dblp: "88/5929"}
+  - {id: name:andres-montoyo-dblpgfxgech, dblp: "65/6427"}
+  - {id: name:aron-henriksson-dblpbjxbabah, dblp: "19/10107"}
+  - {id: name:benjamin-roth-dblpgdxibhbyb, dblp: "63/8171-1"}
+  - {id: name:bernardo-magnini-dblpajxbice, dblp: "09/1824"}
+  - {id: name:caroline-sporleder-dblpabxdiag, dblp: "01/3806"}
+  - {id: name:dietrich-klakow-dblpaaxbieg, dblp: "00/1846"}
+  - {id: name:ed-hovy-dblpehxcefe, dblp: "47/2454"}
+  - {id: name:elena-cabrio-dblpdfxhfgb, dblp: "35/7561"}
+  - {id: name:farzaneh-sarafraz-dblpcexjbjf, dblp: "24/9195"}
+  - {id: name:goran-nenadic-dblpgaxghbh, dblp: "60/6717"}
+  - {id: name:hercules-dalianis-dblpjgxgacc, dblp: "96/6022"}
+  - {id: name:ira-goldstein-dblpbfxhgbe, dblp: "15/7614"}
+  - {id: name:isaac-councill-dblpfcxgagg, dblp: "52/6066"}
+  - {id: name:julien-descles-dblpegxjdfi, dblp: "46/9358"}
+  - {id: name:leonid-velikovich-dblpjfxjabd, dblp: "95/9013"}
+  - {id: name:maria-liakata-dblpgfxgcge, dblp: "65/6264"}
+  - {id: name:maria-skeppstedt-dblpbcgxiiih, dblp: "126/8887"}
+  - {id: name:martin-krallinger-dblpcfxhbca, dblp: "25/7120"}
+  - {id: name:michael-wiegand-dblpgexebdf, dblp: "64/4135"}
+  - {id: name:olfa-makkaoui-dblpadxjgfh, dblp: "03/9657"}
+  - {id: name:ozlem-uzuner-dblpedxjfh, dblp: "43/957"}
+  - {id: name:paul-thompson-dblpibxefacyc, dblp: "81/4502-2"}
+  - {id: name:raheel-nawaz-dblpcjxibfd, dblp: "29/8153"}
+  - {id: name:roser-morante-dblpaaxeifa, dblp: "00/4850"}
+  - {id: name:ryan-mcdonald-dblpmxryantmcdonald, dblp: "m/RyanTMcDonald"}
+  - {id: name:sophia-ananiadou-dblpehxebec, dblp: "47/4142"}
+  - {id: name:sumithra-velupillai-dblpicxiadc, dblp: "82/8032"}
+  - {id: name:taouise-hacene-dblpcdexeeac, dblp: "234/4402"}
+  - {id: name:veronika-vincze-dblpabxgjec, dblp: "01/6942"}

@@ -1,0 +1,14 @@
+# Feature Engineering 2005, held with ACL 2005
+# source: https://aclanthology.org/volumes/W05-4/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+A Novel Machine Learning Approach for the Identification of Named Entity Relations | Tianfang Yao {Tianfang Yao Dblphdxibh}; Hans Uszkoreit {Hans Uszkoreit Dblpdexfhcf}
+Feature Engineering and Post-Processing for Temporal Expression Recognition Using Conditional Random Fields | Sisay Fissaha Adafre {Sisay Fissaha Adafre Dblpbaxcg}; Maarten de Rijke {Maarten de Rijke Dblprxmdrijke}
+Temporal Feature Modification for Retrospective Categorization | Robert Liebscher; Richard K. Belew {Richard K. Belew Dblpbxrkbelew}
+Using Semantic and Syntactic Graphs for Call Classification | Dilek Hakkani-Tür {Dilek Hakkani-Tür Dblphxdilekzhakkanitur}; Gokhan Tur {Gokhan Tur Dblpcexeegj}; Ananlada Chotimongkol {Ananlada Chotimongkol Dblpfexejic}
+Feature-Based Segmentation of Narrative Documents | David Kauchak {David Kauchak Dblphbxghec}; Francine Chen {Francine Chen Dblpjfxeeib}
+Identifying Non-Referential it: A Machine Learning Approach Incorporating Linguistically Motivated Patterns | Adriane Boyd {Adriane Boyd Dblpedxibfi}; Whitney Gegg-Harrison {Whitney Gegg-Harrison Dblpbhgxjced}; Donna Byron {Donna Byron Dblpfexgeca}
+Engineering of Syntactic Features for Shallow Semantic Parsing | Alessandro Moschitti {Alessandro Moschitti Dblpfexcbea}; Bonaventura Coppola {Bonaventura Coppola Dblphixgffe}; Daniele Pighin {Daniele Pighin Dblphdxgidj}; Roberto Basili {Roberto Basili Dblphjxcaaa}
+Automatic Identification of Sentiment Vocabulary: Exploiting Low Association with Known Sentiment Terms | Michael Gamon {Michael Gamon Dblpgxmichaelgamon}; Anthony Aue {Anthony Aue Dblpaxanthonyaue}
+Studying Feature Generation from Various Data Representations for Answer Extraction | Dan Shen {Dan Shen Dblpigxdfgcyb}; Geert-Jan M. Kruijff {Geert-Jan M. Kruijff Dblpcixdjbd}; Dietrich Klakow {Dietrich Klakow Dblpaaxbieg}
+@session Organizers |
+@talk Organizing committee | Eric Ringger {Eric Ringger Dblpbjxfggg} [organizer]

@@ -1,0 +1,11 @@
+# DSSD 2012, held with ACL 2012
+# source: https://aclanthology.org/volumes/W12-43/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Identifying Comparative Claim Sentences in Full-Text Scientific Articles | Dae Hoon Park {Dae Hoon Park Dblpdaxbagij}; Catherine Blake {Catherine Blake Dblpeexgdia}
+Identifying Claimed Knowledge Updates in Biomedical Research Articles | Ágnes Sándor {Ágnes Sándor Dblpdcxcbia}; Anita de Waard {Anita de Waard Dblpbbxbffh}
+Detection of Implicit Citations for Sentiment Detection | Awais Athar {Awais Athar Dblpaexjhgi}; Simone Teufel {Simone Teufel Dblpgbxgece}
+Open-domain Anatomical Entity Mention Detection | Tomoko Ohta {Tomoko Ohta Dblpagxgbag}; Sampo Pyysalo {Sampo Pyysalo Dblpbjxcihh}; Jun’ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}; Sophia Ananiadou {Sophia Ananiadou Dblpehxebec}
+A three-way perspective on scientific discourse annotation for knowledge extraction | Maria Liakata {Maria Liakata Dblpgfxgcge}; Paul Thompson {Paul Thompson Dblpibxefacyc}; Anita de Waard {Anita de Waard Dblpbbxbffh}; Raheel Nawaz {Raheel Nawaz Dblpcjxibfd}; Henk Pander Maat; Sophia Ananiadou {Sophia Ananiadou Dblpehxebec}
+Epistemic Modality and Knowledge Attribution in Scientific Discourse: A Taxonomy of Types and Overview of Features | Anita de Waard {Anita de Waard Dblpbbxbffh}; Henk Pander Maat
+@session Organizers |
+@talk Organizing committee | Antal Van Den Bosch {Antal Van Den Bosch Dblpbxavdbosch} [organizer]; Hagit Shatkay {Hagit Shatkay Dblpgdxcicg} [organizer]

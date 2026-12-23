@@ -1,0 +1,18 @@
+# Reference Resolution 2004, held with ACL 2004
+# source: https://aclanthology.org/volumes/W04-7/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Multi-Document Person Name Resolution | Michael Fleischman {Michael Fleischman Dblpdexdfda}; Eduard Hovy {Eduard Hovy Dblpehxcefe}
+Cross Document Co-Reference Resolution Applications for People in the Legal Domain | Christopher Dozier {Christopher Dozier Dblpedxfeja}; Thomas Zielund
+Event Clustering on Streaming News Using Co-Reference Chains and Event Words | June-Jei Kuo {June-Jei Kuo Dblphgxfada}; Hsin-Hsi Chen {Hsin-Hsi Chen Dblpiexdbda}
+Coreference Resolution for Information Extraction | Dmitry Zelenko {Dmitry Zelenko Dblphfxghid}; Chinatsu Aone {Chinatsu Aone Dblphgxfjff}; Jason Tibbetts
+Applying Coreference to Improve Name Recognition | Heng Ji {Heng Ji Dblpgbxceaiyb}; Ralph Grishman {Ralph Grishman Dblpdcxdbhf}
+Using Word Similarity Lists for Resolving Indirect Anaphora | Caroline Gasperin {Caroline Gasperin Dblpaexgcgh}; Renata Vieira {Renata Vieira Dblpafxegf}
+Discourse-New Detectors for Definite Description Resolution: A Survey and a Preliminary Proposal | Massimo Poesio {Massimo Poesio Dblpgaxgdde}; Olga Uryupina {Olga Uryupina Dblpcjxibfg}; Renata Vieira {Renata Vieira Dblpafxegf}; Mijail Alexandrov-Kabadjov {Mijail Alexandrov-Kabadjov Dblpeaxejed}; Rodrigo Goulart {Rodrigo Goulart Dblpcccxgggj}
+Dynamic Centering | Daniel Hardt {Daniel Hardt Dblpeaxfhhd}
+Ellipsis Resolution for Disguised Agent | Shigeko Nariyama {Shigeko Nariyama Dblpefxgfde}
+Reference Resolution over a Restricted Domain: References to Documents | Andrei Popescu-Belis {Andrei Popescu-Belis Dblpfhxbhf}; Denis Lalanne {Denis Lalanne Dblpaexecdj}
+BioAR: Anaphora Resolution for Relating Protein Names to Proteome Database Entries | Jung-Jae Kim; Jong C. Park {Jong C. Park Dblphdxfdhg}
+Ellipsis Resolution by Controlled Default Unification for Multi-modal and Speech Dialog Systems | Michael Streit {Michael Streit Dblphexgeh}; HansUlrich Krieger {HansUlrich Krieger Dblpicxfbed}
+An Algorithm for Resolving Individual and Abstract Anaphora in Danish Texts and Dialogues | Costanza Navarretta {Costanza Navarretta Dblpcixhaba}
+Topic Identification in Chinese Based on Centering Model | Ching-Long Yeh {Ching-Long Yeh Dblpggxcdfi}; Yi-Chun Chen

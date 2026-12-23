@@ -1,0 +1,15 @@
+# Semantic Equivalence 2005, held with ACL 2005
+# source: https://aclanthology.org/volumes/W05-12/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Classification of Semantic Relations by Humans and Machines | Erwin Marsi {Erwin Marsi Dblpehxeehc}; Emiel Krahmer {Emiel Krahmer Dblpgbxdcdg}
+The Distributional Similarity of Sub-Parses | Julie Weeds {Julie Weeds Dblpfexjje}; David Weir {David Weir Dblpaexdicc}; Bill Keller {Bill Keller Dblpjexdbjb}
+Measuring the Semantic Similarity of Texts | Courtney Corley {Courtney Corley Dblpchxbcgc}; Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}
+Training Data Modification for SMT Considering Groups of Synonymous Sentences | Hideki Kashioka {Hideki Kashioka Dblpjcxgjhi}
+Recognizing Paraphrases and Textual Entailment Using Inversion Transduction Grammars | Dekai Wu {Dekai Wu Dblpgixdeif}
+Local Textual Inference: Can it be Defined or Circumscribed? | Annie Zaenen {Annie Zaenen Dblpcexcibh}; Lauri Karttunen {Lauri Karttunen Dblphbxfghf}; Richard Crouch {Richard Crouch Dblpjgxchge}
+Discovering Entailment Relations Using “Textual Entailment Patterns” | Fabio Massimo Zanzotto {Fabio Massimo Zanzotto Dblpdcxhjh}; Maria Teresa Pazienza {Maria Teresa Pazienza Dblpjixcahg}; Marco Pennacchiotti {Marco Pennacchiotti Dblpjcxecjc}
+A Probabilistic Setting and Lexical Coocurrence Model for Textual Entailment | Oren Glickman {Oren Glickman Dblpjhxdifj}; Ido Dagan {Ido Dagan Dblpjfxcie}
+Generating an Entailment Corpus from News Headlines | John Burger {John Burger Dblpicxbagd}; Lisa Ferro {Lisa Ferro Dblpfbxgef}
+Definition and Analysis of Intermediate Entailment Levels | Roy Bar-Haim {Roy Bar-Haim Dblpjjxfecg}; Idan Szpektor {Idan Szpektor Dblpbfxgfbd}; Oren Glickman {Oren Glickman Dblpjhxdifj}
+@session Organizers |
+@talk Organizing committee | Bill Dolan {Bill Dolan Dblpbdxeig} [organizer]; Ido Dagan {Ido Dagan Dblpjfxcie} [organizer]

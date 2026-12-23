@@ -1,0 +1,13 @@
+# DANLP 2010, held with ACL 2010
+# source: https://aclanthology.org/volumes/W10-26/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Adaptive Parameters for Entity Recognition with Perceptron HMMs | Massimiliano Ciaramita {Massimiliano Ciaramita Dblpdbxjbg}; Olivier Chapelle {Olivier Chapelle Dblpafxgcja}
+Context Adaptation in Statistical Machine Translation Using Models with Exponentially Decaying Cache | Jörg Tiedemann {Jörg Tiedemann Dblpbfxgha}
+Domain Adaptation to Summarize Human Conversations | Oana Sandu; Giuseppe Carenini {Giuseppe Carenini Dblpdaxdjje}; Gabriel Murray {Gabriel Murray Dblpgjxejgb}; Raymond Ng {Raymond Ng Dblpnxrtng}
+Exploring Representation-Learning Approaches to Domain Adaptation | Fei Huang {Fei Huang Dblphxfeihuangyi}; Alexander Yates {Alexander Yates Dblpebxfjaj}
+Using Domain Similarity for Performance Estimation | Vincent Van Asch {Vincent Van Asch Dblpbaxbaedc}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}
+Self-Training without Reranking for Parser Domain Adaptation and Its Impact on Semantic Role Labeling | Kenji Sagae {Kenji Sagae Dblpbixbeb}
+Domain Adaptation with Unlabeled Data for Dialog Act Tagging | Anna Margolis {Anna Margolis Dblpjgxfihj}; Karen Livescu {Karen Livescu Dblpfbxcege}; Mari Ostendorf {Mari Ostendorf Dblpifxcbij}
+Frustratingly Easy Semi-Supervised Domain Adaptation | Hal Daumé III {Hal Daumé III Dblphhxcifg}; Abhishek Kumar; Avishek Saha {Avishek Saha Dblpgbxdabe}
+@session Organizers |
+@talk Organizing committee | Hal Daumé III {Hal Daumé III Dblphhxcifg} [organizer]; Tejaswini Deoskar {Tejaswini Deoskar Dblpdexibfc} [organizer]; David McClosky {David McClosky Dblpebxbai} [organizer]; Barbara Plank {Barbara Plank Dblpegxfcb} [organizer]; Jörg Tiedemann {Jörg Tiedemann Dblpbfxgha} [organizer]

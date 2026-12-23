@@ -1,0 +1,30 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alastair-gill-dblpbifxabfc, dblp: "185/0152"}
+  - {id: name:david-traum-dblpeixcjdc, dblp: "48/2932"}
+  - {id: name:dirk-heylen-dblpebxeije, dblp: "41/4894"}
+  - {id: name:dusan-jan-dblpfbxeeih, dblp: "51/4487"}
+  - {id: name:erdan-gu-dblpahxfijg, dblp: "07/5896"}
+  - {id: name:jan-allbeck-dblphixfjdi, dblp: "78/5938"}
+  - {id: name:javier-caminero-dblpfdxjdei, dblp: "53/9348"}
+  - {id: name:joyce-karreman-dblpjexbjff, dblp: "94/1955"}
+  - {id: name:justine-cassell-dblpgbxbgde, dblp: "61/1634"}
+  - {id: name:liming-zhou-dblpbjxbbdga, dblp: "19/11360"}
+  - {id: name:mariet-theune-dblpabxegdf, dblp: "01/4635"}
+  - {id: name:mark-evers-dblpdaexejei, dblp: "304/4948"}
+  - {id: name:mary-ellen-foster-dblpdjxebei, dblp: "39/4148"}
+  - {id: name:matt-huenerfauth-dblpjcxcjgd, dblp: "92/2963"}
+  - {id: name:paul-tepper-dblpdjxcgca, dblp: "39/2620"}
+  - {id: name:rieks-op-den-akker-dblphgxbci, dblp: "76/128"}
+  - {id: name:ruben-fernandez-dblpabxhdfd, dblp: "01/7353"}
+  - {id: name:yasuhiro-katagiri-dblpdgxbefa, dblp: "36/1450"}

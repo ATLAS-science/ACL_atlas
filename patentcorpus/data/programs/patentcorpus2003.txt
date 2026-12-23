@@ -1,0 +1,12 @@
+# Patent Corpus Processing 2003, held with ACL 2003
+# source: https://aclanthology.org/volumes/W03-20/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+A Patent Document Retrieval System Addressing Both Semantic and Syntactic Properties | Liang Chen {Liang Chen Dblpabxfdjeybc}; Naoyuki Tokuda {Naoyuki Tokuda Dblpagxejac}; Hisahiro Adachi {Hisahiro Adachi Dblpjfxdhjh}
+Intelligent Patent Analysis through the Use of a Neural Network: Experiment of Multi-Viewpoint Analysis with the MultiSOM Model | Jean-Charles Lamirel {Jean-Charles Lamirel Dblpbgxggaf}; Shadi Al Shehabi {Shadi Al Shehabi Dblpcjxddge}; Martial Hoffmann {Martial Hoffmann Dblpahxdaeg}; Claire Francois {Claire Francois Dblphixdjeh}
+Overview of Patent Retrieval Task at NTCIR-3 | Makoto Iwayama {Makoto Iwayama Dblpgbxgdfc}; Atsushi Fujii {Atsushi Fujii Dblpbexcbej}; Noriko Kando {Noriko Kando Dblpeaxejgi}; Akihiko Takano {Akihiko Takano Dblpehxecfd}
+Pseudo Relevance Feedback Method based on Taylor Expansion of Retrieval Function in NTCIR-3 Patent Retrieval Task | Kazuaki Kishida {Kazuaki Kishida Dblpacxdgfd}
+Term Distillation in Patent Retrieval | Hideo Itoh {Hideo Itoh Dblpffxgegc}; Hiroko Mano {Hiroko Mano Dblpbcxbhjh}; Yasushi Ogawa {Yasushi Ogawa Dblpiexebji}
+Can Text Analysis Tell us Something about Technology Progress? | Khurshid Ahmad; AbdulMohsen Al-Thubaity
+Patent Claim Processing for Readability - Structure Analysis and Term Explanation | Akihiro Shinmori {Akihiro Shinmori Dblpbgdxadaa}; Manabu Okumura {Manabu Okumura Dblphjxbcf}; Yuzo Marukawa {Yuzo Marukawa Dblpjixigd}; Makoto Iwayama {Makoto Iwayama Dblpgbxgdfc}
+Natural Language Analysis of Patent Claims | Svetlana Sheremetyeva {Svetlana Sheremetyeva Dblpaaxfcdc}

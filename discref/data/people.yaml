@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:allan-ramsay-dblpadxbfed, dblp: "03/1543"}
+  - {id: name:craige-roberts-dblpdbexebbh, dblp: "314/4117"}
+  - {id: name:dan-cristea-dblpfexgage, dblp: "54/6064"}
+  - {id: name:daniel-marcu-dblpafxfdcg, dblp: "05/5326"}
+  - {id: name:elena-not-dblpiixefbc, dblp: "88/4512"}
+  - {id: name:frank-schilder-dblpcbxcebj, dblp: "21/2419"}
+  - {id: name:harksoo-kim-dblphfxchje, dblp: "75/2794"}
+  - {id: name:helen-seville-dblpebxbji, dblp: "41/198"}
+  - {id: name:jeong-mi-cho-dblpchxfba, dblp: "27/510"}
+  - {id: name:jonathan-decristofaro-dblpaaxfgad, dblp: "00/5603"}
+  - {id: name:jungyun-seo-dblphaxejfi, dblp: "70/4958"}
+  - {id: name:kathleen-e-mccoy-dblpbebxdjcg, dblp: "141/3926"}
+  - {id: name:livia-polanyi-dblpjhxfcej, dblp: "97/5249"}
+  - {id: name:lucia-m-tovena-dblpjdxfehc, dblp: "93/5472"}
+  - {id: name:martin-van-den-berg-dblphjxdaja, dblp: "79/3090"}
+  - {id: name:massimo-zancanaro-dblpzxmassimozancanaro, dblp: "z/MassimoZancanaro"}
+  - {id: name:michael-strube-dblpsxmichaelstrubeb, dblp: "s/MichaelStrube1"}
+  - {id: name:nancy-ide-dblpixnancyide, dblp: "i/NancyIde"}
+  - {id: name:paul-c-davis-dblpffxdij, dblp: "55/389"}
+  - {id: name:peter-c-gordon-dblphexebdc, dblp: "74/4132"}
+  - {id: name:randall-hendrick-dblpebxfhhb, dblp: "41/5771"}
+  - {id: name:robert-t-kasper-dblpghxdhdc, dblp: "67/3732"}
+  - {id: name:rodger-kibble-dblpabxgafj, dblp: "01/6059"}
+  - {id: name:sanda-m-harabagiu-dblpfbxdief, dblp: "51/3845"}
+  - {id: name:steven-j-maiorano-dblpggxfabg, dblp: "66/5016"}
+  - {id: name:tomoko-matsui-dblpadxdfbb, dblp: "03/3511"}
+  - {id: name:valentin-tablan-dblpaaxgcga, dblp: "00/6260"}

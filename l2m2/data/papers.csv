@@ -1,0 +1,20 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Factual Knowledge in Language Models: Robustness and Anomalies under Simple Temporal Context Variations,Hichem Ammar Khodja; Frédéric Béchet; Quentin Brabant; Alexis Nasr; Gwénolé Lecorvé,,,l2m22025.txt
+1,2025,paper,Memorization in Language Models through the Lens of Intrinsic Dimension,Stefan Arnold,,,l2m22025.txt
+1,2025,paper,From Data to Knowledge: Evaluating How Efficiently Language Models Learn Facts,Daniel Christoph; Max Ploner; Patrick Haller; Alan Akbik,,,l2m22025.txt
+1,2025,paper,Towards a Principled Evaluation of Knowledge Editors,Sebastian Pohl; Max Ploner; Alan Akbik,,,l2m22025.txt
+1,2025,paper,On the Way to LLM Personalization: Learning to Remember User Conversations,Lucie Charlotte Magister; Katherine Metcalf; Yizhe Zhang; Maartje Ter Hoeve,,,l2m22025.txt
+1,2025,paper,From Teacher to Student: Tracking Memorization Through Model Distillation,Simardeep Singh,,,l2m22025.txt
+1,2025,paper,Understanding Verbatim Memorization in LLMs Through Circuit Discovery,Ilya Lasy; Peter Knees; Stefan Woltran,,,l2m22025.txt
+1,2025,paper,Quantifying Memorization in Continual Pre-training with Japanese General or Industry-Specific Corpora,Hiromu Takahashi; Shotaro Ishihara,,,l2m22025.txt
+1,2025,paper,Memorization is Language-Sensitive: Analyzing Memorization and Inference Risks of LLMs in a Multilingual Setting,Ali Satvaty; Anna Visman; Daniel Seidel; Suzan Verberne; Fatih Turkmen,,,l2m22025.txt
+1,2025,paper,Quantifying Memorization and Parametric Response Rates in Retrieval-Augmented Vision-Language Models,Peter Carragher; Abhinand Jha; Raghav R; Kathleen M. Carley,,,l2m22025.txt
+1,2025,paper,Empirical Evaluation of Loss Masking to Selectively Prevent Memorization,Tagore Rao Kosireddy; Evan Lucas,,,l2m22025.txt
+1,2025,paper,Bring Your Own Knowledge: A Survey of Methods for LLM Knowledge Expansion,Mingyang Wang; Alisa Stoll; Lukas Lange; Heike Adel; Hinrich Schuetze; Jannik Strötgen,,,l2m22025.txt
+1,2025,paper,Memorization: A Close Look at Books,Iris Ma; Ian Domingo; Alberto Krone-Martins; Pierre Baldi; Cristina Lopes,,,l2m22025.txt
+1,2025,paper,Memory Tokens: Large Language Models Can Generate Reversible Sentence Embeddings,Ignacio Sastre; Aiala Rosá,,,l2m22025.txt
+1,2025,paper,Robust Data Watermarking in Language Models by Injecting Fictitious Knowledge,Xinyue Cui; Johnny Wei; Swabha Swayamdipta; Robin Jia,,,l2m22025.txt
+1,2025,paper,Better Aligned with Survey Respondents or Training Data? Unveiling Political Leanings of LLMs on U.S. Supreme Court Cases,Shanshan Xu; Santosh T.Y.S.S; Yanai Elazar; Quirin Vogel; Barbara Plank; Matthias Grabmair,,,l2m22025.txt
+1,2025,paper,Capacity Matters: a Proof-of-Concept for Transformer Memorization on Real-World Data,Anton Changalidis; Aki Härmä,,,l2m22025.txt
+1,2025,session,Organizers,,,,l2m22025.txt
+1,2025,talk,Organizing committee,Robin Jia (organizer); Eric Wallace (organizer); Yangsibo Huang (organizer); Tiago Pimentel (organizer); Pratyush Maini (organizer); Verna Dankers (organizer); Johnny Wei (organizer); Pietro Lesci (organizer),Organizers,,l2m22025.txt

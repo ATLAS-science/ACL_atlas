@@ -1,0 +1,24 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:benjamin-van-durme-dblpagxehhf,Benjamin Van Durme,,1,0,0,0,0,0,0,2011,2011,2011,2,2,high,one spelling of the name
+name:byung-gyu-ahn-dblpaaxbdad,Byung Gyu Ahn,,1,0,0,0,0,0,0,2011,2011,2011,2,2,high,one spelling of the name
+name:carolyn-penstein-rose-dblprxcarolynpensteinrose,Carolyn Penstein Rosé,,1,0,0,0,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
+name:charles-greenbacker-dblpgdxjabi,Charles Greenbacker,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:chris-callison-burch-dblphixbeai,Chris Callison-Burch,,1,0,0,0,0,0,0,2011,2011,2011,2,2,high,one spelling of the name
+name:claire-cardie-dblpcxclairecardie,Claire Cardie,,1,0,0,0,0,0,0,2011,2011,2011,1,3,high,one spelling of the name
+name:david-c-uthus-dblpajxcjhb,David C. Uthus,,1,0,0,0,0,0,0,2011,2011,2011,1,4,high,one spelling of the name
+name:david-w-aha-dblpcfxffh,David W. Aha,,1,0,0,0,0,0,0,2011,2011,2011,1,4,high,one spelling of the name
+name:eugene-charniak-dblpcxecharniak,Eugene Charniak,,1,0,0,0,0,0,0,2011,2011,2011,1,5,high,one spelling of the name
+name:hoa-dang-dblpacxbdfg,Hoa Dang,,1,0,0,0,0,0,0,2011,2011,2011,1,6,high,one spelling of the name
+name:karolina-owczarzak-dblphaxcech,Karolina Owczarzak,,1,0,0,0,0,0,0,2011,2011,2011,1,6,high,one spelling of the name
+name:kathleen-mccoy-dblpbebxdjcg,Kathleen McCoy,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:kiran-gvr-dblpedxihib,Kiran Gvr,,1,0,0,0,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
+name:lu-wang-dblpejxdiaayi,Lu Wang,,1,0,0,0,0,0,0,2011,2011,2011,1,3,high,one spelling of the name
+name:nitin-agarwal-dblphcxbdjf,Nitin Agarwal,,1,0,0,0,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
+name:peng-wu,Peng Wu,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:ravi-shankar-reddy-dblpcjxjhgj,Ravi Shankar Reddy,,1,0,0,0,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
+name:rebecca-mason-dblpbbgxagbd,Rebecca Mason,,1,0,0,0,0,0,0,2011,2011,2011,1,5,high,one spelling of the name
+name:sandra-carberry-dblpiexbbga,Sandra Carberry,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:stephanie-elzer-dblpjhxcdee,Stephanie Elzer,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:ani-nenkova-dblpfixijg,Ani Nenkova,,0,0,0,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"
+name:julia-hirschberg-dblphxjuliahirschberg,Julia Hirschberg,,0,0,0,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"
+name:yang-liu-dblpfbxdhbaye,Yang Liu,,0,0,0,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"

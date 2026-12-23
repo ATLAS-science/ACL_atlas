@@ -1,0 +1,34 @@
+edition,year,kind,title,people,session,track,programme
+1,2007,paper,The Third PASCAL Recognizing Textual Entailment Challenge,Danilo Giampiccolo; Bernardo Magnini; Ido Dagan; Bill Dolan,,,rteworkshop2007.txt
+1,2007,paper,A Semantic Approach To Textual Entailment: System Evaluation and Task Analysis,Aljoscha Burchardt; Nils Reiter; Stefan Thater; Anette Frank,,,rteworkshop2007.txt
+1,2007,paper,Precision-focused Textual Inference,Daniel Bobrow; Dick Crouch; Tracy Holloway King; Cleo Condoravdi; Lauri Karttunen; Rowan Nairn; Valeria de Paiva; Annie Zaenen,,,rteworkshop2007.txt
+1,2007,paper,COGEX at RTE 3,Marta Tatu; Dan Moldovan,,,rteworkshop2007.txt
+1,2007,paper,A Corpus of Fine-Grained Entailment Relations,Rodney D. Nielsen; Wayne Ward,,,rteworkshop2007.txt
+1,2007,paper,Recognizing Textual Entailment Using Sentence Similarity based on Dependency Tree Skeletons,Rui Wang; Günter Neumann,,,rteworkshop2007.txt
+1,2007,paper,Learning Textual Entailment using SVMs and String Similarity Measures,Prodromos Malakasiotis; Ion Androutsopoulos,,,rteworkshop2007.txt
+1,2007,paper,Entailment and Anaphora Resolution in RTE3,Rodolfo Delmonte; Antonella Bristot; Marco Aldo Piccolino Boniforti; Sara Tonelli,,,rteworkshop2007.txt
+1,2007,paper,On the Role of Lexical and World Knowledge in RTE3,Peter Clark; Phil Harrison; John Thompson; William Murray; Jerry Hobbs; Christiane Fellbaum,,,rteworkshop2007.txt
+1,2007,paper,Machine Learning with Semantic-Based Distances Between Sentences for Textual Entailment,Daniel Ferrés; Horacio Rodríguez,,,rteworkshop2007.txt
+1,2007,paper,A Perspective-Based Approach for Solving Textual Entailment Recognition,Óscar Ferrández; Daniel Micol; Rafael Muñoz; Manuel Palomar,,,rteworkshop2007.txt
+1,2007,paper,Shallow Semantic in Fast Textual Entailment Rule Learners,Fabio Massimo Zanzotto; Marco Pennacchiotti; Alessandro Moschitti,,,rteworkshop2007.txt
+1,2007,paper,Combining Lexical-Syntactic Information with Machine Learning for Recognizing Textual Entailment,Arturo Montejo-Ráez; Jose Manuel Perea; Fernando Martínez-Santiago; Miguel Ángel García-Cumbreras; Maite Martín-Valdivia; Alfonso Ureña-López,,,rteworkshop2007.txt
+1,2007,paper,Dependency-based paraphrasing for recognizing textual entailment,Erwin Marsi; Emiel Krahmer; Wauter Bosma,,,rteworkshop2007.txt
+1,2007,paper,Experiments of UNED at the Third Recognising Textual Entailment Challenge,Álvaro Rodrigo; Anselmo Peñas; Jesús Herrera; Felisa Verdejo,,,rteworkshop2007.txt
+1,2007,paper,Textual Entailment Using Univariate Density Model and Maximizing Discriminant Function,Scott Settembre,,,rteworkshop2007.txt
+1,2007,paper,The Role of Sentence Structure in Recognizing Textual Entailment,Catherine Blake,,,rteworkshop2007.txt
+1,2007,paper,Semantic and Logical Inference Model for Textual Entailment,Dan Roth; Mark Sammons,,,rteworkshop2007.txt
+1,2007,paper,SVO triple based Latent Semantic Analysis for recognising textual entailment,Gaston Burek; Christian Pietsch; Anne De Roeck,,,rteworkshop2007.txt
+1,2007,paper,Textual Entailment Through Extended Lexical Overlap and Lexico-Semantic Matching,Rod Adams; Gabriel Nicolae; Cristina Nicolae; Sanda Harabagiu,,,rteworkshop2007.txt
+1,2007,paper,Hypothesis Transformation and Semantic Variability Rules Used in Recognizing Textual Entailment,Adrian Iftene; Alexandra Balahur-Dobrescu,,,rteworkshop2007.txt
+1,2007,paper,Semantic Inference at the Lexical-Syntactic Level for Textual Entailment Recognition,Roy Bar-Haim; Ido Dagan; Iddo Greental; Idan Szpektor; Moshe Friedman,,,rteworkshop2007.txt
+1,2007,paper,An Extensible Probabilistic Transformation-based Approach to the Third Recognizing Textual Entailment Challenge,Stefan Harmeling,,,rteworkshop2007.txt
+1,2007,paper,Mutaphrase: Paraphrasing with FrameNet,Michael Ellsworth; Adam Janin,,,rteworkshop2007.txt
+1,2007,paper,A Compositional Approach toward Dynamic Phrasal Thesaurus,Atsushi Fujita; Shuhei Kato; Naoki Kato; Satoshi Sato,,,rteworkshop2007.txt
+1,2007,paper,Machine Learning Based Semantic Inference: Experiments and Observations at RTE-3,Baoli Li; Joseph Irwin; Ernest V. Garcia; Ashwin Ram,,,rteworkshop2007.txt
+1,2007,paper,Learning Alignments and Leveraging Natural Logic,Nathanael Chambers; Daniel Cer; Trond Grenager; David Hall; Chloe Kiddon; Bill MacCartney; Marie-Catherine de Marneffe; Daniel Ramage; Eric Yeh; Christopher D. Manning,,,rteworkshop2007.txt
+1,2007,paper,A Discourse Commitment-Based Framework for Recognizing Textual Entailment,Andrew Hickl; Jeremy Bensley,,,rteworkshop2007.txt
+1,2007,paper,Biology Based Alignments of Paraphrases for Sentence Compression,João Cordeiro; Gäel Dias; Guillaume Cleuziou,,,rteworkshop2007.txt
+1,2007,paper,A first order semantic approach to adjectival inference,Marilisa Amoia; Claire Gardent,,,rteworkshop2007.txt
+1,2007,paper,Natural Logic for Textual Inference,Bill MacCartney; Christopher D. Manning,,,rteworkshop2007.txt
+1,2007,session,Organizers,,,,rteworkshop2007.txt
+1,2007,talk,Organizing committee,Satoshi Sekine (organizer); Kentaro Inui (organizer); Ido Dagan (organizer); Bill Dolan (organizer); Danilo Giampiccolo (organizer); Bernardo Magnini (organizer),Organizers,,rteworkshop2007.txt

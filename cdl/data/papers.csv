@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Linguistics Theory Meets LLM: Code-Switched Text Generation via Equivalence Constrained Large Language Models,Garry Kuwanto; Chaitanya Agarwal; Genta Indra Winata; Derry Tanti Wijaya,,,cdl2026.txt
+1,2026,paper,Do Structural Priors Help Neural Language Models Learn Grammar? Evidence from Child-Scale Data,Jon-Paul Cacioli,,,cdl2026.txt
+1,2026,paper,Fine-tuned speech representations track spoken language convergence to adult models in infants and children who are deaf/hard-of-hearing,Landon Choy; Ali Sartaz Khan; Sonia Patrizi; Daisy S. Ye; Julianna Gross; Margaret Cychosz,,,cdl2026.txt
+1,2026,paper,Do Language Models Show Structural Priming Across Different Domains?,So Young Lee; Russell Scheinberg; Ameeta Agrawal,,,cdl2026.txt
+1,2026,paper,Do large language models and humans follow similar learning stages? Assessing GPT-2’s order of Swedish grammar acquisition within the Processability Theory framework,Stella Lundqvist; Murathan Kurfali; Johan Sjons,,,cdl2026.txt
+1,2026,paper,On the Learnability of Syntax from Raw Speech with Autoregressive Predictive Coding,Shunsuke Kando; Yusuke Miyao,,,cdl2026.txt
+1,2026,paper,Modeling Writing Development as Coordinated Change Across Linguistic and Semantic Dimensions,Michelle Banawan; Andrew Potter; Tracy Arner; Danielle S McNamara,,,cdl2026.txt
+1,2026,paper,L1 Influence in L2 Language Models: A Human-centric Approach,Laura Barbenel; Lily Goulder; Aoife O’Driscoll; Suchir Salhan; Catherine Arnett; Andrew Caines; Paula Buttery,,,cdl2026.txt
+1,2026,paper,A Scalable Tool for Measuring Manner and Result Verbs in Developmental Language Research,Divyesh Pratap Singh; Dakshesh Gusain; Federica Bulgarelli; Alison Eisel Hendricks; John Beavers; Nathan M. Beers; Ifeoma Nwogu,,,cdl2026.txt
+1,2026,paper,Making Synthetic Questions More Child-Directed: Prompting and Sampling Effects,Whitney Poh; Michael Tombolini; Libby Barak,,,cdl2026.txt
+1,2026,session,Organizers,,,,cdl2026.txt
+1,2026,talk,Organizing committee,Martin Ziqiao Ma (organizer); Emmy Liu (organizer); Jing Liu (organizer); Tyler A. Chang (organizer); Abdellah Fourtassi (organizer); Alex Warstadt (organizer); Michael Hahn (organizer); Weiwei Sun (organizer); Freda Shi (organizer),Organizers,,cdl2026.txt

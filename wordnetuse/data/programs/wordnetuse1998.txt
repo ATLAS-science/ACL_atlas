@@ -1,0 +1,25 @@
+# Usage of WordNet 1998, held with ACL 1998
+# source: https://aclanthology.org/volumes/W98-7/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+General Word Sense Disambiguation Method Based on a Full Sentential Context | Jiri Stetina {Jiri Stetina Dblpcbdxehjh}; Sadao Kurohashi {Sadao Kurohashi Dblpecxcbej}; Makoto Nagao {Makoto Nagao Dblpefxcbhc}
+Disambiguating Verbs with the WordNet Category of the Direct Object | Eric V. Siegel {Eric V. Siegel Dblpdixfbfa}
+Word Sense Disambiguation based on Semantic Density | Rada Mihalcea {Rada Mihalcea Dblpmxradamihalcea}; Dan I. Moldovan {Dan I. Moldovan Dblpmxdanimoldovan}
+The Use of WordNet in Information Retrieval | Mandala Rila {Mandala Rila Dblpibxejaj}; Takenobu Tokunaga {Takenobu Tokunaga Dblpdfxegbe}; Hozumi Tanaka {Hozumi Tanaka Dblpgixhaah}
+Indexing with WordNet synsets can improve text retrieval | Julio Gonzalo {Julio Gonzalo Dblpfcxdffj}; Felisa Verdejo {Felisa Verdejo Dblpvxmfelisaverdejo}; Irina Chugur {Irina Chugur Dblpbhxcifb}; Juan Cigarran {Juan Cigarran Dblphdxejd}
+Text Classification Using WordNet Hypernyms | Sam Scott {Sam Scott Dblpifxddcg}; Stan Matwin {Stan Matwin Dblpmxstanmatwin}
+Towards a Representation of Idioms in WordNet | Christiane Fellbaum {Christiane Fellbaum Dblpabxccbf}
+Linking WordNet Verb Classes to Semantic Interpretation | Fernando Gomez {Fernando Gomez Dblpgxfernandogomez}
+Using WordNet for Building WordNets | Xavier Farreres {Xavier Farreres Dblpijxfega}; German Rigau {German Rigau Dblpggxbefg}; Horacio Rodffguez
+Aligning WordNet with Additional Lexical Resources | Oi Yee Kwong {Oi Yee Kwong Dblpfbxfbj}
+Automatic Adaptation of WordNet to Sublanguages and to Computational Tasks | Roberto Basili {Roberto Basili Dblphjxcaaa}; Alessandro Cucchiarelli {Alessandro Cucchiarelli Dblpfgxdjhg}; Carlo Consoli {Carlo Consoli Dblphaxjbge}; Maria Teresa Pazienza {Maria Teresa Pazienza Dblpjixcahg}; Paola Velardi {Paola Velardi Dblpbcxciah}
+Augmenting WordNet-like lexical resources with distributional evidence. An application-oriented perspective | Simonetta Montemagni {Simonetta Montemagni Dblpifxbbhg}; Vito Pirrelli {Vito Pirrelli Dblpccxjcj}
+Lexical Acquisition with WordNet and the Mikrokosmos Ontology | Tom O’Hara {Tom O’Hara Dblpcdxgfeb}; Kavi Mahesh {Kavi Mahesh Dblpjhxgagd}; Sergei Nirenburg {Sergei Nirenburg Dblpcixfegf}
+Algorithms for Ontological Mediation | Alistair E. Campbell {Alistair E. Campbell Dblpcbdxfdgb}; Stuart C. Shapiro {Stuart C. Shapiro Dblpsxstuartcshapiro}
+Semi-automatic Induction of Systematic Polysemy from WordNet | Noriko Tomuro {Noriko Tomuro Dblpbaxbhec}
+A Comparison of WordNet and Roget’s Taxonomy for Measuring Semantic Similarity | Michael L. McHale {Michael L. McHale Dblpchxgaeb}
+Incorporating Knowledge in Natural Language Learning: A Case Study | Yuval Krymolowski {Yuval Krymolowski Dblpfixhfc}; Dan Roth {Dan Roth Dblprxdanroth}
+Usage of WordNet in Natural Language Generation | Hongyan Jing {Hongyan Jing Dblpjhxbcaf}
+Lexical Discovery with an Enriched Semantic Network | Doug Beeferman {Doug Beeferman Dblpfhxfgbh}
+Deriving Metonymic Coercions from WordNet | Sanda M. Harabagiu {Sanda M. Harabagiu Dblpfbxdief}
+@session Organizers |
+@talk Organizing committee | Sanda M. Harabagiu {Sanda M. Harabagiu Dblpfbxdief} [organizer]

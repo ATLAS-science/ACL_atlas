@@ -1,0 +1,17 @@
+# Coreference and Its Applications 1999, held with ACL 1999
+# source: https://aclanthology.org/volumes/W99-2/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Cross-Document Event Coreference: Annotations, Experiments, and Observations | Amit Bagga {Amit Bagga Dblpcdxdfbi}; Breck Baldwin {Breck Baldwin Dblpiexdcif}
+Is Hillary Rodham Clinton the President? Disambiguating Names across Documents | Yael Ravin {Yael Ravin Dblpigxcifd}; Zunaid Kazi {Zunaid Kazi Dblphixebje}
+Identification of Coreference Between Names and Faces | Koichi Yamada {Koichi Yamada Dblphjxfbjc}; Kazunari Sugiyama {Kazunari Sugiyama Dblpfaxhaab}; Yasunori Yonamine {Yasunori Yonamine Dblpccdxcfch}; Hiroshi Nakagawa {Hiroshi Nakagawa Dblphbxcfhb}
+Automatic Slide Presentation from Semantically Annotated Documents | Masao Utiyama {Masao Utiyama Dblphgxfhef}; Koiti Hasida {Koiti Hasida Dblphhxfiic}
+Resolution of Indirect Anaphora in Japanese Sentences Using Examples: “X no Y (Y of X)” | Masaki Murata {Masaki Murata Dblpijxcbff}; Hitoshi Isahara {Hitoshi Isahara Dblpaixdgcd}; Makoto Nagao {Makoto Nagao Dblpefxcbhc}
+Pronoun Resolution in Japanese Sentences Using Surface Expressions and Examples | Masaki Murata {Masaki Murata Dblpijxcbff}; Hitoshi Isahara {Hitoshi Isahara Dblpaixdgcd}; Makoto Nagao {Makoto Nagao Dblpefxcbhc}
+Corpus-Based Anaphora Resolution Towards Antecedent Preference | Michael Paul {Michael Paul Dblpjexcfag}; Kazuhide Yamamoto {Kazuhide Yamamoto Dblpfcxbifa}; Eiichiro Sumita {Eiichiro Sumita Dblpjfxfegf}
+Coreference resolution in dialogues in English and Portuguese | Marco Rocha {Marco Rocha Dblpccdxcdde}
+Orthographic Co-Reference Resolution Between Proper Nouns Through the Calculation of the Relation of “Replicancia” | Pedro Amo {Pedro Amo Dblpgaxihd}; Francisco L. Ferreras {Francisco L. Ferreras Dblpcaxdeec}; Fernando Cruz {Fernando Cruz Dblpccgxjgbe}; Satumino Maldonado {Satumino Maldonado Dblpccdxcebb}
+Coreference-oriented Interlingual Slot Structure & Machine Translation | Jesus Peral {Jesus Peral Dblphbxcbfc}; Manuel Palomar {Manuel Palomar Dblppxmanuelpalomar}; Antonio Ferrandez {Antonio Ferrandez Dblprxantonioferrandezrodriguez}
+Using Coreference Chains for Text Summarization | Saliha Azzam {Saliha Azzam Dblpcdxfijh}; Kevin Humphreys {Kevin Humphreys Dblpbexdg}; Robert Gaizauskas {Robert Gaizauskas Dblpdixecif}
+Using Coreference for Question Answering | Thomas S. Morton {Thomas S. Morton Dblpeaxbfhd}
+What is coreference, and what should coreference annotation be? | Kees van Deemter {Kees van Deemter Dblpdaxeegf}; Rodger Kibble {Rodger Kibble Dblpabxgafj}

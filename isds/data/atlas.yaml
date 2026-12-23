@@ -1,0 +1,23 @@
+# Settings of the Interactive Spoken Dialog atlas. It has no repository of its own: it lives in
+# the folder isds/ of this conference atlas, and its page is docs/isds/
+# (build: ATLAS_SUB=isds). Made by tools/import_workshops.py.
+id: isds
+short: "Interactive Spoken Dialog"
+name: "Workshop on Interactive Spoken Dialog Systems: Bringing Speech and NLP Together in Real Applications"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ACL_atlas
+site: https://atlas-science.github.io/ACL_atlas/isds/
+intro: >-
+  Every circle is a person who took part in Interactive Spoken Dialog (Workshop on Interactive Spoken Dialog Systems: Bringing Speech and NLP Together in Real Applications).
+  It is about talking with a computer by voice, for example to ask for a train.
+  It was held together with ACL, the Annual Meeting of the Association for Computational Linguistics (1997), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and organizers come from the books of the workshop in the ACL Anthology, the open library of the study of
+  language with computers; dblp, the computer science bibliography, gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

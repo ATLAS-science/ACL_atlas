@@ -1,0 +1,12 @@
+# Task-Focused Summarization and QA 2006, held with ACL 2006
+# source: https://aclanthology.org/volumes/W06-7/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Dimensionality Reduction Aids Term Co-Occurrence Based Multi-Document Summarization | Ben Hachey {Ben Hachey Dblphdxcdhd}; Gabriel Murray {Gabriel Murray Dblpgjxejgb}; David Reitter {David Reitter Dblpgixbibe}
+Challenges in Evaluating Summaries of Short Stories | Anna Kazantseva {Anna Kazantseva Dblpafxbbbg}; Stan Szpakowicz {Stan Szpakowicz Dblpsxstanszpakowicz}
+Question Pre-Processing in a QA System on Internet Discussion Groups | Chuan-Jie Lin {Chuan-Jie Lin Dblpfbxciii}; Chun-Hung Cho {Chun-Hung Cho Dblpcfexaaid}
+Situated Question Answering in the Clinical Domain: Selecting the Best Drug Treatment for Diseases | Dina Demner-Fushman {Dina Demner-Fushman Dblpfjxcacj}; Jimmy Lin {Jimmy Lin Dblpaaxhhdj}
+Using Scenario Knowledge in Automatic Question Answering | Sanda Harabagiu {Sanda Harabagiu Dblpfbxdief}; Andrew Hickl {Andrew Hickl Dblpfjxfabg}
+Automating Help-desk Responses: A Comparative Study of Information-gathering Approaches | Yuval Marom {Yuval Marom Dblpiexfdhj}; Ingrid Zukerman {Ingrid Zukerman Dblpzxingridzukerman}
+DUC 2005: Evaluation of Question-Focused Summarization Systems | Hoa Trang Dang {Hoa Trang Dang Dblpacxbdfg}
+@session Organizers |
+@talk Organizing committee | Tat-Seng Chua {Tat-Seng Chua Dblpcexggag} [organizer]; Jade Goldstein {Jade Goldstein Dblpehxeiib} [organizer]; Simone Teufel {Simone Teufel Dblpgbxgece} [organizer]; Lucy Vanderwende {Lucy Vanderwende Dblpejxgbjh} [organizer]

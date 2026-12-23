@@ -1,0 +1,51 @@
+# ACL 1993
+# source: https://aclanthology.org/events/acl-1993/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
+# the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Char_align: A Program for Aligning Parallel Texts at the Character Level | Kenneth Ward Church {Kenneth Church Dblpcxkennethwardchurch}
+Aligning Sentences in Bilingual Corpora Using Lexical Information | Stanley F. Chen {Stanley F. Chen Dblphdxecac}
+An Algorithm for Finding Noun Phrase Correspondences in Bilingual Corpora | Julian Kupiec {Julian Kupiec Dblpbexgjij}
+Structural Matching of Parallel Texts | Yuji Matsumoto {Yuji Matsumoto Dblpbbxegbj}; Takehito Utsuro {Takehito Utsuro Dblpfcxeijb}; Hiroyuki Ishimoto {Hiroyuki Ishimoto Dblpebxfgia}
+Towards History-based Grammars: Using Richer Models for Probabilistic Parsing | Ezra Black {Ezra Black Dblpdfxbiji}; Fred Jelinek {Frederick Jelinek Dblpgcxcbcd}; John Lafrerty {John Lafferty Dblpegxgicd}; David M. Magerman {David M. Magerman Dblpedxdejg}; Robert Mercer {Robert L. Mercer Dblpaexdfj}; Salim Roukos {Salim Roukos Dblpabxbebh}
+Using Bracketed Parses to Evaluate a Grammar Checking Application | Richard H. Wojcik {Richard H. Wojcik Dblpbgxcdeb}; Philip Harrison {Philip Harrison Dblpgjxejej}; John Bremer {John Bremer Dblpcixghh}
+A Speech-First Model for Repair Detection and Correction | Christine Nakatani {Christine H. Nakatani Dblpehxeheg}; Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg}
+GEMINI: A Natural Language System for Spoken-Language Understanding | John Dowding {John Dowding Dblpbixdjdj}; Jean Mark Gawron {Jean Mark Gawron Dblpbhxfhbi}; Doug Appelt {Douglas E. Appelt Dblphbxdghc}; John Bear {John Bear Dblphdxbccj}; Lynn Cherny {Lynn Cherny Dblpgfxcgj}; Robert Moore {Robert C. Moore Dblpdbxjhj}; Douglas Moran {Douglas B. Moran Dblpfdxbifc}
+The Effect of Establishing Coherence in Ellipsis and Anaphora Resolution | Andrew Kehler {Andrew Kehler Dblpgbxgige}
+Temporal Centering | Megumi Kameyama {Megumi Kameyama Dblpbgxddad}; Rebecca Passonneau {Rebecca J. Passonneau Dblpaexgjg}; Massimo Poesio {Massimo Poesio Dblpgaxgdde}
+Assigning a Semantic Scope to Operators | Massimo Poesio {Massimo Poesio Dblpgaxgdde}
+Two Kinds of Metonymy | David Stallard {David Stallard Dblphixebaf}
+@invited Planning Multimodal Discourse | Wolfgang Wahlster {Wolfgang Wahlster Dblpwxwolfgangwahlster}
+A Unification-Based Parser for Relational Grammar | David E. Johnson {David E. Johnson Dblpbdxdcgbyc}; Adam Meyers {Adam Meyers Dblpjexhfba}; Lawrence S. Moss {Lawrence S. Moss Dblpibxhcb}
+Parsing Free Word Order Languages in the Paninian Framework | Akshar Bharati {Akshar Bharati Dblpiexfdcd}; Rajeev Sangal {Rajeev Sangal Dblpdbxfdha}
+Principle-Based Parsing Without Overgeneration | Dekang Lin {Dekang Lin Dblpfgxiai}
+Lexicalized Context-Fee Grammars | Yves Schabes {Yves Schabes Dblpcexbfd}; Richard C. Waters {Richard C. Waters Dblpfhxeiba}
+Parallel Multiple Context-Free Grammars, Finite-State Translation Systems, and Polynomial-Time Recognizable Subclasses of Lexical-Functional Grammars | Hiroyuki Seki {Hiroyuki Seki Dblpajxehbb}; Ryuichi Nakanishi {Ryuichi Nakanishi Dblpaaxeihg}; Yuichi Kaji {Yuichi Kaji Dblpdfxccgj}; Sachiko Ando {Sachiko Ando Dblpfbxfbai}; Tadao Kasami {Tadao Kasami Dblpccxbhgb}
+Feature-Based Allomorphy | Hans-Ulrich Krieger {Hans-Ulrich Krieger Dblpicxfbed}; Hannes Pirker {Hannes Pirker Dblpdfxfdfi}
+Intention-Based Segmentation: Human Reliability and Correlation With Linguistic Cues | Rebecca J. Passonneau {Rebecca J. Passonneau Dblpaexgjg}; Diane J. Litman {Diane Litman Dblplxdianejlitman}
+A Language-Independent Anaphora Resolution System for Understanding Multilingual Texts | Chinatsu Aone {Chinatsu Aone Dblphgxfjff}; Douglas McKee {Douglas McKee Dblpgdxfede}
+Contextual Word Similarity and Estimation From Sparse Data | Ido Dagan {Ido Dagan Dblpjfxcie}; Shaul Marcus {Shaul Marcus Dblpgfxejef}; Shaul Markovitch {Shaul Markovitch Dblpmxshaulmarkovitch}
+Towards the Automatic Identification of Adjectival Scales: Clustering Adjectives According to Meaning | Vasileios Hatzivassiloglou {Vasileios Hatzivassiloglou Dblpbfxebhf}; Kathleen R. McKeown {Kathleen McKeown Dblpmxkathleenmckeown}
+Distributional Clustering of English Words | Fernando Pereira {Fernando Pereira Dblppxfernandocnpereira}; Naftali Tishby {Naftali Tishby Dblpadxcbhg}; Lillian Lee {Lillian Lee Dblplxlillianlee}
+@invited Transfers of Meaning | Geoffrey Nunberg {Geoffrey Nunberg Dblpbjxhdg}
+A Complete and Recursive Feature Theory | Rolf Backofen {Rolf Backofen Dblpbxrolfbackofen}; Gert Smolka {Gert Smolka Dblpsxgertsmolka}
+On the Decidability of Functional Uncertainty | Rolf Backofen {Rolf Backofen Dblpbxrolfbackofen}
+A Logical Semantics for Nonmonotonic Sorts | Mark A. Young {Mark A. Young Dblpcixfhfg}; Bill Rounds {William C. Rounds Dblprxwcrounds}
+F-PATR: Functional Constraints for Unification-Based Grammars | Kent Wittenburg {Kent Wittenburg Dblpwxkentwittenburg}
+@invited Quantificational Domains and Recursive Contexts | Barbara Partee {Barbara Partee Dblpcfxdjdj}
+Tailoring Lexical Choice to the User’s Vocabulary in Multimedia Explanation Generation | Kathleen McKeown {Kathleen McKeown Dblpmxkathleenmckeown}; Jacques Robin {Jacques Robin Dblprxjacquesrobin}; Michael Tanenblatt {Michael Tanenblatt Dblphixbjfd}
+Automatic Acquisition of a Large Sub Categorization Dictionary From Corpora | Christopher D. Manning {Christopher D. Manning Dblpmxchristopherdmanning}
+An Empirical Study on Thematic Knowledge Acquisition Based on Syntactic Clues and Heuristics | Rey-Long Liu {Rey-Long Liu Dblpffxcaid}; Von-wun Soo {Von-wun Soo Dblpafxfigh}
+Part-of-Speech Induction From Scratch | Hinrich Schütze {Hinrich Schuetze Dblpsxhinrichschutze}
+Automatic Grammar Induction and Parsing Free Text: A Transformation-Based Approach | Eric Brill {Eric Brill Dblpbixdghh}
+A Competition-Based Explanation of Syntactic Attachment Preferences and Garden Path Phenomena | Suzanne Stevenson {Suzanne Stevenson Dblpjjxeaab}
+A Flexible Approach to Cooperative Response Generation in Information-Seeking Dialogues | Liliana Ardissono {Liliana Ardissono Dblphdxbgcb}; Alessandro Lombardo {Alessandro Lombardo Dblpeaxgfgi}; Dario Sestero {Dario Sestero Dblpbjxcehf}
+Identifying Relevant Prior Explanations | James A. Rosenblum {James A. Rosenblum Dblpdgxehjg}
+Responding to User Queries in a Collaborative Environment | Jennifer Chu {Jennifer Chu-Carroll Dblpgjxeejc}
+The Imperfective Paradox and Trajectory-of-Motion Events | Michael White {Michael White Dblphgxghgdyb}
+Text Segmentation Based on Similarity Between Words | Hideki Kozima {Hideki Kozima Dblpjfxgbig}
+How Do We Count? The Problem of Tagging Phrasal Verbs in Parts | Nava A. Shaked {Nava A. Shaked Dblpjaxbjdf}
+Raisins, Sultanas, and Currants: Lexical Classification and Abstraction Via Context Priming | David J. Hutches {David J. Hutches Dblphaxcigd}
+Guiding an HPSG Parser using Semantic and Pragmatic Expectations | Jim Skon {Jim Skon Dblpghxggce}
+The Formal Consequences of Using Variables in CCG Categories | Beryl Hoffman {Beryl Hoffman Dblpeexecgc}
+Integrating Word Boundary Identification With Sentence Understanding | Kok Wee Gan {Kok Wee Gan Dblpgdxcjib}
+Extending Kimmo’s Two-Level Model of Morphology | Anoop Sarkar {Anoop Sarkar Dblpsxanoopsarkar}

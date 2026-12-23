@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,paper,Researcher affiliation extraction from homepages,István Nagy; Richárd Farkas; Márk Jelasity,,,nlpir4dl2009.txt
+1,2009,paper,Anchor Text Extraction for Academic Search,Shuming Shi; Fei Xing; Mingjie Zhu; Zaiqing Nie; Ji-Rong Wen,,,nlpir4dl2009.txt
+1,2009,paper,Accurate Argumentative Zoning with Maximum Entropy models,Stephen Merity; Tara Murphy; James R. Curran,,,nlpir4dl2009.txt
+1,2009,paper,Classification of Research Papers into a Patent Classification System Using Two Translation Models,Hidetsugu Nanba; Toshiyuki Takezawa,,,nlpir4dl2009.txt
+1,2009,paper,Detecting key sentences for automatic assistance in peer reviewing research articles in educational sciences,Ágnes Sándor; Angela Vorndran,,,nlpir4dl2009.txt
+1,2009,paper,Designing a Citation-Sensitive Research Tool: An Initial Study of Browsing-Specific Information Needs,Stephen Wan; Cécile Paris; Michael Muthukrishna; Robert Dale,,,nlpir4dl2009.txt
+1,2009,paper,The ACL Anthology Network Corpus,Dragomir R. Radev; Pradeep Muthukrishnan; Vahed Qazvinian,,,nlpir4dl2009.txt
+1,2009,paper,NLP Support for Faceted Navigation in Scholarly Collection,Marti A. Hearst; Emilia Stoica,,,nlpir4dl2009.txt
+1,2009,paper,FireCite: Lightweight real-time reference string extraction from webpages,Ching Hoi Andy Hong; Jesse Prabawa Gozali; Min-Yen Kan,,,nlpir4dl2009.txt
+1,2009,paper,Citations in the Digital Library of Classics: Extracting Canonical References by Using Conditional Random Fields,Matteo Romanello; Federico Boschetti; Gregory Crane,,,nlpir4dl2009.txt
+1,2009,paper,Automatic Extraction of Citation Contexts for Research Paper Summarization: A Coreference-chain based Approach,Dain Kaplan; Ryu Iida; Takenobu Tokunaga,,,nlpir4dl2009.txt
+1,2009,session,Organizers,,,,nlpir4dl2009.txt
+1,2009,talk,Organizing committee,Min-Yen Kan (organizer); Simone Teufel (organizer),Organizers,,nlpir4dl2009.txt

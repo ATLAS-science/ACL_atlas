@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Improving Discriminative Learning for Zero-Shot Relation Extraction,Van-Hien Tran; Hiroki Ouchi; Taro Watanabe; Yuji Matsumoto,,,spanlp2022.txt
+1,2022,paper,Choose Your QA Model Wisely: A Systematic Study of Generative and Extractive Readers for Question Answering,Man Luo; Kazuma Hashimoto; Semih Yavuz; Zhiwei Liu; Chitta Baral; Yingbo Zhou,,,spanlp2022.txt
+1,2022,paper,Efficient Machine Translation Domain Adaptation,Pedro Martins; Zita Marinho; Andre Martins,,,spanlp2022.txt
+1,2022,paper,Field Extraction from Forms with Unlabeled Data,Mingfei Gao; Zeyuan Chen; Nikhil Naik; Kazuma Hashimoto; Caiming Xiong; Ran Xu,,,spanlp2022.txt
+1,2022,paper,Knowledge Base Index Compression via Dimensionality and Precision Reduction,Vilém Zouhar; Marius Mosbach; Miaoran Zhang; Dietrich Klakow,,,spanlp2022.txt
+1,2022,session,Organizers,,,,spanlp2022.txt
+1,2022,talk,Organizing committee,Rajarshi Das (organizer); Patrick Lewis (organizer); Sewon Min (organizer); June Thai (organizer); Manzil Zaheer (organizer),Organizers,,spanlp2022.txt

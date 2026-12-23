@@ -1,0 +1,10 @@
+# Annotation Models 2003, held with ACL 2003
+# source: https://aclanthology.org/volumes/W03-19/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Outline of the International Standard Linguistic Annotation Framework | Nancy Ide {Nancy Ide Dblpixnancyide}; Laurent Romary {Laurent Romary Dblpcbxecci}
+From Concrete to Virtual Annotation Mark-up Language: The Case of COMMOn-REFs | Renata Vieira {Renata Vieira Dblpafxegf}; Caroline Gasperin {Caroline Gasperin Dblpaexgcgh}; Rodrigo Goulart {Rodrigo Goulart Dblpcccxgggj}; Susanne Salmon-Alt {Susanne Salmon-Alt Dblphaxgejb}
+Ontology-based Linguistic Annotation | Philipp Cimiano {Philipp Cimiano Dblpbcxbjid}; Siegfried Handschuh {Siegfried Handschuh Dblphxsiegfriedhandschuh}
+Putting FrameNet Data into the ISO Linguistic Annotation Framework | Srinivas Narayanan {Srinivas Narayanan Dblpcbxbcjh}; Miriam R. L. Petruck {Miriam R. L. Petruck Dblpabxjif}; Collin F. Baker {Collin F. Baker Dblphcxbfag}; Charles J. Fillmore {Charles J. Fillmore Dblpcgxfagf}
+RDF Instantiation of ISLE/MILE Lexical Entries | Nancy Ide {Nancy Ide Dblpixnancyide}; Alessandro Lenci {Alessandro Lenci Dblpacxchab}; Nicoletta Calzolari {Nicoletta Calzolari Dblpjcxchfj}
+Parmenides: An Opportunity for ISO TC37 SC4? | Fabio Rinaldi {Fabio Rinaldi Dblpeixghji}; James Dowdall {James Dowdall Dblpcdxdbb}; Michael Hess {Michael Hess Dblphxmichaelhess}; Kaarel Kaljurand {Kaarel Kaljurand Dblpebxffjh}; Andreas Persidis {Andreas Persidis Dblpbgxfagh}

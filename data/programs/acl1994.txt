@@ -1,0 +1,56 @@
+# ACL 1994
+# source: https://aclanthology.org/events/acl-1994/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
+# the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Discourse Obligations in Dialogue Processing | David R. Traum {David Traum Dblpeixcjdc}; James F. Allen {James F. Allen Dblpaxjfallen}
+Multi-Paragraph Segmentation Expository Text | Marti A. Hearst {Marti A. Hearst Dblphxmartiahearst}
+Priority Union and Generalization in Discourse Grammars | Claire Grover {Claire Grover Dblphixghdh}; Chris Brew {Chris Brew Dblpidxgghd}; Suresh Manandhar {Suresh Manandhar Dblpigxdgif}; Marc Moens {Marc Moens Dblpcixbdcc}
+Hidden Understanding Models of Natural Language | Scott Miller {Scott Miller Dblpbixbjif}; Robert Bobrow {Robert J. Bobrow Dblpijxchgg}; Robert Ingria {Robert Ingria Dblpicxcjai}; Richard Schwartz {Richard Schwartz Dblpfhxbgfi}
+@invited From Strings to Trees to Strings to Trees ... (Abstract) | Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}
+Intentions and Information in Discourse | Nicholas Asher {Nicholas Asher Dblpddxddia}; Alex Lascarides {Alex Lascarides Dblpbexbgdf}
+Generating Precondition Expressions in Instructional Text | Keith Vander Linden {Keith Vander Linden Dblpjjxfbea}
+Common Topics and Coherent Situations: Interpreting Ellipsis in the Context of Discourse Inference | Andrew Kehler {Andrew Kehler Dblpgbxgige}
+A Hybrid Reasoning Model for Indirect Answers | Nancy Green {Nancy Green Dblpfbxfdec}; Sandra Carberry {Sandra Carberry Dblpiexbbga}
+A Stochastic Finite-State Word-Segmentation Algorithm for Chinese | Richard Sproat {Richard Sproat Dblpiaxcdhb}; Chilin Shih {Chilin Shih Dblpjfxebji}; William Gale {William Gale Dblpbcxcbhf}; Nancy Chang {Nancy Chang Dblphhxjb}
+Precise N-Gram Probabilities From Stochastic Context-Free Grammars | Andreas Stolcke {Andreas Stolcke Dblpsxandreasstolcke}; Jonathan Segal {Jonathan Segal Dblpjaxehg}
+Aligning a Parallel English-Chinese Corpus Statistically With Lexical Criteria | Dekai Wu {Dekai Wu Dblpgixdeif}
+DECISION LISTS FOR LEXICAL AMBIGUITY RESOLUTION: Application to Accent Restoration in Spanish and French | David Yarowsky {David Yarowsky Dblpcfxdiaf}
+An Empirical Model of Acknowledgment for Spoken-Language Systems | David G. Novick {David G. Novick Dblphixdeib}; Stephen Sutton {Stephen Sutton Dblpdgxgbja}
+Speech Dialogue With Facial Displays: Multimodal Human-Computer Conversation | Katashi Nagao {Katashi Nagao Dblpdexffcf}; Akikazu Takeuchi {Akikazu Takeuchi Dblpjdxbiji}
+Interleaving Syntax and Semantics in an Efficient Bottom-Up Parser | John Dowding {John Dowding Dblpbixdjdj}; Robert Moore {Robert C. Moore Dblpdbxjhj}; Francois Andry {Francois Andry Dblpdixghi}; Douglas Moran {Douglas B. Moran Dblpfdxbifc}
+An Optimal Tabular Parsing Algorithm | Mark-Jan Nederhof {Mark-Jan Nederhof Dblpidxbgf}
+A Psycholinguistically Motivated Parser for CCG | Michael Niv {Michael Niv Dblpgexbgcg}
+Verb Semantics and Lexical Selection | Zhibiao Wu {Zhibiao Wu Dblpeixchfb}; Martha Palmer {Martha Palmer Dblppxmarthastonepalmer}
+Word-Sense Disambiguation Using Decomposable Models | Rebecca Bruce {Rebecca Bruce Dblpccxdihc}; Janyce Wiebe {Janyce Wiebe Dblpbgxeaab}
+Constraint-Based Categorial Grammar | Gosse Bouma {Gosse Bouma Dblpbxgossebouma}; Gertjan van Noord {Gertjan van Noord Dblpajxebed}
+Capturing CFLs with Tree Adjoining Grammars | James Rogers {James Rogers Dblpjfxgbag}
+On Determining the Consistency of Partial Descriptions of Trees | Thomas L. Cornell {Thomas L. Cornell Dblpfbxgdi}
+A Markov Language Learning Model for Finite Parameter Spaces | Partha Niyogi {Partha Niyogi Dblpcaxfddj}; Robert C. Berwick {Robert C. Berwick Dblpccxcchb}
+Part-of-Speech Tagging Using a Variable Memory Markov Model | Hinrich Schuetze {Hinrich Schuetze Dblpsxhinrichschutze}; Yoram Singer {Yoram Singer Dblpsxyoramsinger}
+Grammar Specialization Through Entropy Thresholds | Christer Samuelsson {Christer Samuelsson Dblpaexchjj}
+Optimizing the Computational Lexicalization of Large Grammars | Christian Jacquemin {Christian Jacquemin Dblphdxdgii}
+Compact Representations by Finite-State Transducers | Mehryar Mohri {Mehryar Mohri Dblpadxfeei}
+An Extended Theory of Head-Driven Parsing | Mark-Jan Nederhof {Mark-Jan Nederhof Dblpidxbgf}; Giorgio Satta {Giorgio Satta Dblpgjxggee}
+Generalized Chart Algorithm: An Efficient Procedure for Cost-Based Abduction | Yasuharu Den {Yasuharu Den Dblpbgxbifi}
+Tricolor DAGs for Machine Translation | Koichi Takeda {Koichi Takeda Dblpbgcxibid}
+Extracting Noun Phrases from Large-Scale Texts: A Hybrid Approach and Its Automatic Evaluation | Kuang-hua Chen {Kuang-hua Chen Dblpbixheha}; Hsin-Hsi Chen {Hsin-Hsi Chen Dblpiexdbda}
+A Corpus-based Approach to Automatic Compound Extraction | Keh-Yih Su {Keh-Yih Su Dblpbcxji}; Ming-Wen Wu {Ming-Wen Wu Dblpegxdbci}; Jing-Shin Chang {Jing-Shin Chang Dblpfaxcabf}
+An Automatic Treebank Conversion Algorithm for Corpus Sharing | Jong-Nae Wang {Jong-Nae Wang Dblpeixbeg}; Jing-Shin Chang {Jing-Shin Chang Dblpfaxcabf}; Keh-Yih Su {Keh-Yih Su Dblpbcxji}
+An Attributive Logic of Set Descriptions and Set Operations | Suresh Manandhar {Suresh Manandhar Dblpigxdgif}
+Multiset-Valued Linear Index Grammars: Imposing Dominance Constraints on Derivations | Owen Rambow {Owen Rambow Dblpffxbdda}
+@invited Optimality Theory: Universal Grammar, Learning and Parsing Algorithms, and Connectionist Foundations (Abstract) | Paul Smolensky {Paul Smolensky Dblpeixbbaf}; Bruce Tesar {Bruce Tesar Dblpgexbbbd}
+Similarity-Based Estimation of Word Cooccurrence Probabilities | Ido Dagan {Ido Dagan Dblpjfxcie}; Fernando Pereira {Fernando Pereira Dblppxfernandocnpereira}; Lillian Lee {Lillian Lee Dblplxlillianlee}
+Acquiring Receptive Morphology: A Connectionist Model | Michael Gasser {Michael Gasser Dblpjexejji}
+Relating Complexity to Practical Performance in Parsing With Wide-Coverage Unification Grammars | John Carroll {John Carroll Dblpcxjohnacarroll}
+Detecting and Correcting Speech Repairs | Peter Heeman {Peter A. Heeman Dblpbixdjag}; James Allen {James F. Allen Dblpaxjfallen}
+A Computational View of the Cognitive Semantics of Spatial Prepositions | Patrick Olivier {Patrick Olivier Dblpgaxdjh}; Jun-ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}
+Reaping the Benefits of Interactive Syntax and Semantics | Kavi Mahesh {Kavi Mahesh Dblpjhxgagd}
+Graded Unification: A Framework for Interactive Processing | Albert Kim {Albert Kim Dblpgfxcgjc}
+An Integrated Heuristic Scheme for Partial Parse Evaluation | Alon Lavie {Alon Lavie Dblpgexcdgj}
+Temporal Relations: Reference or Discourse Coherence? | Andrew Kehler {Andrew Kehler Dblpgbxgige}
+Simulating Children’s Null Subjects: An Early Language Generation Model | Carole T. Boster {Carole T. Boster Dblpacxgghd}
+Dual-Coding Theory and Connectionist Lexical Selection | Ye-Yi Wang {Ye-Yi Wang Dblpbdxbcci}
+Integration Of Visual Inter-word Constraints And Linguistic Knowledge In Degraded Text Recognition | Tao Hong {Tao Hong Dblpcfxedc}
+An Automatic Method of Finding Topic Boundaries | Jeffrey C. Reynar {Jeffrey C. Reynar Dblpafxbie}
+Automatic Alignment in Parallel Corpora | Harris Papageorgiou {Harris Papageorgiou Dblphgxbdig}; Lambros Cranias {Lambros Cranias Dblpfjxgaec}; Stelios Piperidis {Stelios Piperidis Dblpjfxcee}
+Conceptual Association for Compound Noun Analysis | Mark Lauer {Mark Lauer Dblpacxbbib}

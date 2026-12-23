@@ -1,0 +1,18 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:apoorv-agarwal-dblpeexcgai,Apoorv Agarwal,,1,0,0,0,0,0,0,2014,2014,2014,2,0,high,one spelling of the name
+name:christiane-fellbaum-dblpabxccbf,Christiane Fellbaum,,1,0,0,0,0,0,0,2014,2014,2014,1,2,high,one spelling of the name
+name:claire-bonial-dblpeaxibfh,Claire Bonial,,1,0,0,0,0,0,0,2014,2014,2014,2,1,high,one spelling of the name
+name:collin-f-baker-dblphcxbfag,Collin F. Baker,,1,0,0,0,0,0,0,2014,2014,2014,0,3,high,one spelling of the name
+name:daniel-bauer-dblpidxghbcyc,Daniel Bauer,,1,0,0,0,0,0,0,2014,2014,2014,2,0,high,one spelling of the name
+name:diana-mccarthy-dblpejxbbce,Diana McCarthy,,1,0,0,0,0,0,0,2014,2014,2014,2,1,high,one spelling of the name
+name:dipanjan-das,Dipanjan Das,,1,0,0,0,0,0,0,2014,2014,2014,0,4,high,one spelling of the name
+name:eduard-dragut-dblpggxgjbj,Eduard Dragut,,1,0,0,0,0,0,0,2014,2014,2014,1,2,high,one spelling of the name
+name:jerry-hobbs-dblpjjxfgeg,Jerry Hobbs,,1,0,0,0,0,0,0,2014,2014,2014,0,5,high,one spelling of the name
+name:katrin-erk-dblpcdxffg,Katrin Erk,,1,0,0,0,0,0,0,2014,2014,2014,0,6,high,one spelling of the name
+name:kenneth-church-dblpcxkennethwardchurch,Kenneth Church,,1,0,0,0,0,0,0,2014,2014,2014,0,7,high,one spelling of the name
+name:martha-palmer-dblppxmarthastonepalmer,Martha Palmer,,1,0,0,0,0,0,0,2014,2014,2014,2,1,high,one spelling of the name
+name:nancy-ide-dblpixnancyide,Nancy Ide,,1,0,0,0,0,0,0,2014,2014,2014,0,8,high,one spelling of the name
+name:owen-rambow-dblpffxbdda,Owen Rambow,,1,0,0,0,0,0,0,2014,2014,2014,2,0,high,one spelling of the name
+name:srini-narayanan-dblpcbxbcjh,Srini Narayanan,,1,0,0,0,0,0,0,2014,2014,2014,0,9,high,one spelling of the name
+name:gerard-de-melo-dblpigxbheh,Gerard de Melo,,0,0,0,0,0,1,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"
+name:miriam-r-l-petruck-dblpabxjif,Miriam R. L. Petruck,,0,0,0,0,0,1,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"

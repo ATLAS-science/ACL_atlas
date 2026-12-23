@@ -1,0 +1,12 @@
+# Software 2005, held with ACL 2005
+# source: https://aclanthology.org/volumes/W05-11/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+TextTree Construction for Parser and Treebank Development | Paula S. Newman {Paula S. Newman Dblpdjxdaa}
+Evaluating and Integrating Treebank Parsers on a Biomedical Corpus | Andrew B. Clegg {Andrew B. Clegg Dblpfbxhbba}; Adrian J. Shepherd {Adrian J. Shepherd Dblpeaxffde}
+Interleaved Preparation and Output in the COMIC Fission Module | Mary Ellen Foster {Mary Ellen Foster Dblpdjxebei}
+Designing an Extensible API for Integrating Language Modeling and Realization | Michael White {Michael White Dblphgxghgdyb}
+The Evolution of Dominance Constraint Solvers | Alexander Koller {Alexander Koller Dblpfcxdeag}; Stefan Thater {Stefan Thater Dblpghxcfh}
+Hunmorph: Open Source Word Analysis | Viktor Trón {Viktor Trón Dblpdhxbhff}; Gyögy Gyepesi; Péter Halácsky {Péter Halácsky Dblpffxghbh}; András Kornai {András Kornai Dblpjjxbagg}; László Németh; Dániel Varga {Dániel Varga Dblpcexdbja}
+Scaling High-Order Character Language Models to Gigabytes | Bob Carpenter {Bob Carpenter Dblphaxefcg}
+XFST2FSA: Comparing Two Finite-State Toolboxes | Yael Cohen-Sygal {Yael Cohen-Sygal Dblphcxdjfb}; Shuly Wintner {Shuly Wintner Dblpcfxdcce}

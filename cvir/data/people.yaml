@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:breck-baldwin-dblpiexdcif, dblp: "84/3285"}
+  - {id: name:christine-nakatani-dblpehxeheg, dblp: "47/4746"}
+  - {id: name:clemens-lango-dblpifxcgaj, dblp: "85/2609"}
+  - {id: name:dominique-estival-dblpdixgcai, dblp: "38/6208"}
+  - {id: name:giuseppe-carenini-dblpdaxdjje, dblp: "30/3994"}
+  - {id: name:guy-lapalme-dblpdgxdfjb, dblp: "36/3591"}
+  - {id: name:hiromi-ozaku-dblpbfxccif, dblp: "15/2285"}
+  - {id: name:hitoshi-isahara-dblpaixdgcd, dblp: "08/3623"}
+  - {id: name:inderjeet-mani-dblphixbdda, dblp: "78/1330"}
+  - {id: name:jo-calder-dblpejxbjfj, dblp: "49/1959"}
+  - {id: name:johanna-moore-dblpmxjohannadmoore, dblp: "m/JohannaDMoore"}
+  - {id: name:john-choi-dblpcfxdfef, dblp: "25/3545"}
+  - {id: name:john-gardner-dblpjixhcif, dblp: "98/7285"}
+  - {id: name:julia-hirschberg-dblphxjuliahirschberg, dblp: "h/JuliaHirschberg"}
+  - {id: name:kiyotaka-uchimoto-dblpejxbggg, dblp: "49/1666"}
+  - {id: name:mark-maybury-dblpbjxcec, dblp: "19/242"}
+  - {id: name:mihai-nadin-dblpidxhfb, dblp: "83/751"}
+  - {id: name:nahum-gershon-dblpdaixhihh, dblp: "308/7877"}
+  - {id: name:nancy-green-dblpfbxfdec, dblp: "51/5342"}
+  - {id: name:penny-chase-dblpbdcxfhgh, dblp: "132/5767"}
+  - {id: name:rob-hyland-dblpiixfifj, dblp: "88/5859"}
+  - {id: name:rod-holland-dblpibxejad, dblp: "81/4903"}
+  - {id: name:stephan-kerpedjiev-dblpjhxge, dblp: "97/64"}
+  - {id: name:steve-whittaker-dblpebxcbefyb, dblp: "41/2145-1"}
+  - {id: name:steven-roth-dblpbegxdadi, dblp: "146/3038"}
+  - {id: name:ulrich-germann-dblphixecj, dblp: "78/429"}
+  - {id: name:valerie-bellynck-dblpcjxdahh, dblp: "29/3077"}
+  - {id: name:vladimir-bulatov-dblpaaxeijd, dblp: "00/4893"}
+  - {id: name:yaakov-yaari-dblpjhxffjf, dblp: "97/5595"}

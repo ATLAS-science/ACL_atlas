@@ -1,0 +1,19 @@
+# Lexical Acquisition from Text 1993, held with ACL 1993
+# source: https://aclanthology.org/volumes/W93-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Word Sense Disambiguation by Human Subjects: Computational and Psycholinguistic Applications | Thomas Ahlswede {Thomas Ahlswede Dblpbexbcg}; David Lorand
+Towards Building Contextual Representations of Word Senses Using Statistical Models | Claudia Leacock {Claudia Leacock Dblpadxchhb}; Geoffrey Towell {Geoffrey Towell Dblpgcxchcc}; Ellen Voorhees {Ellen Voorhees Dblpgaxdhfd}
+Lexical Concept Acquisition from Collocation Map | Young S. Han {Young S. Han Dblpadxecbd}; Young Kyoon Han; Key-Sun Choi {Key-Sun Choi Dblpjhxgjgj}
+Internal and External Evidence in the Identification and Semantic Categorization of Proper Names | David McDonald {David McDonald Dblpecxdjedyc}
+Identifying Unknown Proper Names in Newswire Text | Inderjeet Mani {Inderjeet Mani Dblphixbdda}; T. Richard Macmillan; Susann Luperfoy {Susann Luperfoy Dblpaexbdjj}; Elaine Lusher {Elaine Lusher Dblpbixdibf}; Sharon Laskowski {Sharon Laskowski Dblpagxffij}
+Customizing a Lexicon to Better Suit a Computational Task | Marti Hearst {Marti Hearst Dblphxmartiahearst}; Hinrich Schuetze {Hinrich Schuetze Dblpsxhinrichschutze}
+Hierarchical Clustering of Verbs | Roberto Basili {Roberto Basili Dblphjxcaaa}; Maria Pazienza {Maria Pazienza Dblpjixcahg}; Paola Velardi {Paola Velardi Dblpbcxciah}
+Detecting Dependencies between Semantic Verb Subclasses and Subcategorization Frames in Text Corpora | Victor Poznanski {Victor Poznanski Dblphgxeefg}; Antonio Sanfilippo {Antonio Sanfilippo Dblpiexfaba}
+The Automatic Acquisition of Frequencies of Verb Subcategorization Frames from Tagged Corpora | Akira Ushioda {Akira Ushioda Dblpgbxgdfd}; David A. Evans {David A. Evans Dblphbxfhaf}; Ted Gibson {Ted Gibson Dblpjdxfgej}; Alex Waibel {Alex Waibel Dblpaixcefg}
+Acquiring Predicate-Argument Mapping Information from Multilingual Texts | Chinatsu Aone {Chinatsu Aone Dblphgxfjff}; Douglas McKee {Douglas McKee Dblpgdxfede}
+Experiments in Syntactic and Semantic Classification and Disambiguation using Bootstrapping | Robert Futrelle {Robert Futrelle Dblpfxrpfutrelle}; Susan Gauch {Susan Gauch Dblpgxsusangauch}
+Structural Methods for Lexical/Semantic Patterns | Scott Waterman {Scott Waterman Dblpaexceej}
+Evaluation Techniques for Automatic Semantic Extraction: Comparing Syntactic and Window Based Approaches | Gregory Grefenstette {Gregory Grefenstette Dblpegxjgi}
+Categorization and Standardizing Proper Nouns for Efficient Information Retrieval | Woojin Paik {Woojin Paik Dblpcdxcbdg}; Elizabeth Liddy {Elizabeth Liddy Dblplxelizabethdliddy}; Edmund Yu; Mary McKenna {Mary McKenna Dblphcxddfj}
+The Long Journey from the Core to the Real Size of Large LDBs | Elena Paskaleva {Elena Paskaleva Dblpjbxdhbb}; Kiril Simov {Kiril Simov Dblpaixcggi}; Mariana Damova {Mariana Damova Dblpijxieca}; Milena Slavcheva {Milena Slavcheva Dblpcfxbja}

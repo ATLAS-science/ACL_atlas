@@ -1,0 +1,14 @@
+# MATCHING 2023, held with ACL 2023
+# source: https://aclanthology.org/volumes/2023.matching-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Text-To-KG Alignment: Comparing Current Methods on Classification Tasks | Sondre Wold {Sondre Wold Dblpddaxecia}; Lilja Øvrelid {Lilja Øvrelid Dblpadxghjh}; Erik Velldal {Erik Velldal Dblpaexicbi}
+Identifying Quantifiably Verifiable Statements from Text | Pegah Jandaghi {Pegah Jandaghi Dblpccixifei}; Jay Pujara {Jay Pujara Dblpgfxbabad}
+Toward Consistent and Informative Event-Event Temporal Relation Extraction | Xiaomeng Jin {Xiaomeng Jin Dblpbjgxjbcd}; Haoyang Wen {Haoyang Wen Dblpcccxbjfg}; Xinya Du {Xinya Du Dblpcaaxibbe}; Heng Ji {Heng Ji Dblpgbxceaiyb}
+COFFEE: A Contrastive Oracle-Free Framework for Event Extraction | Meiru Zhang {Meiru Zhang Dblpcecxjabb}; Yixuan Su {Yixuan Su Dblpcgcxdcic}; Zaiqiao Meng {Zaiqiao Meng Dblpbifxahei}; Zihao Fu {Zihao Fu Dblpbiexaica}; Nigel Collier {Nigel Collier Dblpjaxcgbj}
+Corpus-Based Task-Specific Relation Discovery | Karthik Venkat Ramanan {Karthik Venkat Ramanan Dblpdfbxffje}
+On the Surprising Effectiveness of Name Matching Alone in Autoregressive Entity Linking | Elliot Schumacher {Elliot Schumacher Dblpbhhxjdjd}; James Mayfield {James Mayfield Dblpfjxcgib}; Mark Dredze {Mark Dredze Dblpdbxfegi}
+Knowledge-Augmented Language Model Prompting for Zero-Shot Knowledge Graph Question Answering | Jinheon Baek {Jinheon Baek Dblpcgcxgaad}; Alham Fikri Aji {Alham Fikri Aji Dblpbiixihgc}; Amir Saffari {Amir Saffari Dblphbxdba}
+Knowledge Base Completion for Long-Tail Entities | Lihu Chen {Lihu Chen Dblpcfixdhga}; Simon Razniewski {Simon Razniewski Dblpeixbabec}; Gerhard Weikum {Gerhard Weikum Dblpwxgerhardweikum}
+CoSiNES: Contrastive Siamese Network for Entity Standardization | Jiaqing Yuan {Jiaqing Yuan Dblpchgxbbje}; Michele Merler {Michele Merler Dblpgexgbe}; Mihir Choudhury {Mihir Choudhury Dblpbefxjbec}; Raju Pavuluri {Raju Pavuluri Dblpajxbfhf}; Munindar Singh {Munindar Singh Dblpsxmunindarpsingh}; Maja Vukovic {Maja Vukovic Dblphixdagj}
+@session Organizers |
+@talk Organizing committee | Estevam Hruschka {Estevam Hruschka Dblpcjexbfji} [organizer]; Tom Mitchell {Tom Mitchell Dblpibxbega} [organizer]; Sajjadur Rahman {Sajjadur Rahman Dblpbgixacje} [organizer]; Dunja Mladenić {Dunja Mladenić Dblpmxdunjamladenic} [organizer]; Marko Grobelnik {Marko Grobelnik Dblpdgxghfh} [organizer]

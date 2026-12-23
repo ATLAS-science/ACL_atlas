@@ -1,0 +1,19 @@
+# ENVGRAM 1997, held with ACL 1997
+# source: https://aclanthology.org/volumes/W97-15/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Some apparently disjoint aims and requirements for grammar development environments” the case of natural language generation | John Bateman {John Bateman Dblpdcxccde}
+The TreeBanker: a Tool for Supervised Training of Parsed Corpora | David Carter {David Carter Dblpefxbcgf}
+Participatory Design for Linguistic Engineering: the Case of the GEPPETTO Development Environment | Fabio Ciravegna {Fabio Ciravegna Dblpfaxghe}; Alberto Lavelli {Alberto Lavelli Dblpiixgccc}; Daniela Petrelli {Daniela Petrelli Dblpbdxchca}; Fabio Pianesi {Fabio Pianesi Dblpejxchec}
+Hypertextual Grammar Development | Luca Dini {Luca Dini Dblpahxgiab}; Giampaolo Mazzini {Giampaolo Mazzini Dblpajxibfi}
+Maintaining the Forest and Burning out the Underbrush in XTAG | Christine Doran {Christine Doran Dblpjexcj}; Beth Hockey {Beth Hockey Dblpffxcgbc}; Philip Hopely; Joseph Rosenzweig {Joseph Rosenzweig Dblpgjxcbic}; Anoop Sarkar {Anoop Sarkar Dblpsxanoopsarkar}; B. Srinivas {B. Srinivas Dblpjexdfga}; Fei Xia
+The ConTroll System as Large Grammar Development Platform | Thilo Gotz {Thilo Gotz Dblphcxiig}; Walt Detmar Meurers {Walt Detmar Meurers Dblpmxwaltdetmarmeurers}
+Application-driven automatic subgrammar extraction | Renate Henschel {Renate Henschel Dblphcxehac}
+Lexical Resource Reconciliation in the Xerox Linguistic Environment | Ronald M. Kaplan {Ronald M. Kaplan Dblpgbxfhgi}
+Head-Driven Generation and Indexing in ALE | Gerald Penn {Gerald Penn Dblpdhxbfdb}
+EFLUF - an Implementation of a FLexible Unification Formalism | Lena Stromback {Lena Stromback Dblpsxlenastromback}
+Exploiting Contextual Information in Hypothesis Selection for Grammar Refinement | Thanaruk Theeramunkong {Thanaruk Theeramunkong Dblpfhxfdei}; Yasunobu Kawaguchi; Manabu Okumura {Manabu Okumura Dblphjxbcf}
+ALEP-Based Distributed Grammar Engineering | Axel Theofilidis {Axel Theofilidis Dblpeixbdbi}
+Hdrug. A Flexible and Extendible Development Environment for Natural Language Processing | Gertjan van Noord {Gertjan van Noord Dblpajxebed}; Gosse Bouma {Gosse Bouma Dblpbxgossebouma}
+An Object-Oriented Linguistic Engineering Environment using LFG (Lexical Functionnal Grammar) and CG (Conceptual Graphs) | Jerome Vapillon; Xavier Briffault {Xavier Briffault Dblpccxbafd}; Gerard Sabah {Gerard Sabah Dblpgjxcjgb}; Karim Chibout {Karim Chibout Dblpfjxcj}
+Experiences with the GTU grammar development environment | Martin Volk {Martin Volk Dblpdixgegf}

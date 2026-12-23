@@ -1,0 +1,18 @@
+# Sharing Tools 2001, held with ACL 2001
+# source: https://aclanthology.org/volumes/W01-15/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Introduction: Extending NLP Tools Repositories for the Interaction with Language Data Resource Repositories | Thierry Declerck {Thierry Declerck Dblpafxgbef}
+The TELRI tool catalogue: structure and prospects | Tomaž Erjavec {Tomaž Erjavec Dblpgjxfbaf}; Tamás Váradi {Tamás Váradi Dblpfgxfej}
+An Archive for all of Europe | Martin Wynne {Martin Wynne Dblpdexibfe}
+SiSSA - An Infrastructure for NLP Application Development | Alberto Lavelli {Alberto Lavelli Dblpiixgccc}; F. Pianesi {F. Pianesi Dblpejxchec}; E. Maci; I. Prodanof {I. Prodanof Dblpgfxehf}; L. Dini {L. Dini Dblpahxgiab}; G. Mazzini
+The OLAC Metadata Set and Controlled Vocabularies | Steven Bird {Steven Bird Dblpaixddba}; Gary Simons {Gary Simons Dblpdexdhda}
+International Standards for Multilingual Resource Sharing: The ISLE Computational Lexicon Working Group | Nicoletta Calzolari {Nicoletta Calzolari Dblpjcxchfj}; Alessandro Lenci {Alessandro Lenci Dblpacxchab}; Antonio Zampolli {Antonio Zampolli Dblpacxfcaa}
+Multimedia Language Resources | Daan Broeder {Daan Broeder Dblpiixddbd}; Peter Wittenburg {Peter Wittenburg Dblphjxbjah}
+Tools and resources for Tree Adjoining Grammars | François Barthélemy {François Barthélemy Dblpcexcbib}; Pierre Bouiller; Philippe Deschamp {Philippe Deschamp Dblpbbxijd}; Linda Kaouane {Linda Kaouane Dblpgixdaff}; Éric Villemonte de la Clergerie {Éric Villemonte de la Clergerie Dblpfexfdhd}
+Resource Sharing Amongst HPSG and LTAG Communities by a Method of Grammar Conversion between FB-LTAG and HPSG | Naoki Yoshinaga {Naoki Yoshinaga Dblpgbxbaeyb}; Yusuke Miyao {Yusuke Miyao Dblpdexegh}; Kentaro Torisawa {Kentaro Torisawa Dblpecxbhjh}; Jun’ichi Tsujii {Jun’ichi Tsujii Dblptxjunichitsujii}
+Covering Treebanks with GLARF | A. Meyers {A. Meyers Dblpjexhfba}; Ralph Grishman {Ralph Grishman Dblpdcxdbhf}; Michiko Kosaka {Michiko Kosaka Dblpifxeahb}; Shubin Zhao {Shubin Zhao Dblpedxhacb}
+Using an Open-Source Unification-Based System for CL/NLP Teaching | Anne Copestake; John Carroll {John Carroll Dblpcxjohnacarroll}; Dan Flickinger {Dan Flickinger Dblpbcxchac}; Robert Malouf {Robert Malouf Dblpeaxccjc}; Stephan Oepen {Stephan Oepen Dblpdgxfehh}
+How to Integrate Linguistic information in FILES and generate feedback for grammar errors | R. Delmonte {R. Delmonte Dblphcxcdbg}; L. Chiran; C. Bacalu
+Annotation Graphs and Servers and Multi-Modal Resources: Infrastructure for Interdisciplinary Education, Research and Development | Christopher Cieri {Christopher Cieri Dblpeixbbed}; Steven Bird {Steven Bird Dblpaixddba}
+Annotation Tools Based on the Annotation Graph API | Steven Bird {Steven Bird Dblpaixddba}; Kazuaki Maeda {Kazuaki Maeda Dblpgfxdiie}; Xiaoyi Ma {Xiaoyi Ma Dblphexfedi}; Haejoong Lee {Haejoong Lee Dblpegxcged}

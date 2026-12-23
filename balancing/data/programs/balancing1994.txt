@@ -1,0 +1,21 @@
+# Balancing Act 1994, held with ACL 1994
+# source: https://aclanthology.org/volumes/W94-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+The Noisy Channel and the Braying Donkey | Roberto Basili {Roberto Basili Dblphjxcaaa}; Maria Teresa Pazienza {Maria Teresa Pazienza Dblpjixcahg}; Paola Velardi {Paola Velardi Dblpbcxciah}
+AMALGAM: Automatic Mapping Among Lexico-Grammatical Annotation Models | Eric Atwell {Eric Atwell Dblpaxericatwell}; John Hughes; Clive Souter {Clive Souter Dblpigxfjgh}
+Study and Implementation of Combined Techniques for Automatic Extraction of Terminology | Beatrice Daille {Beatrice Daille Dblpegxccf}
+Parsing with Principles and Probabilities | Andrew Fordham {Andrew Fordham Dblpbdxbbgh}; Matthew Crocker {Matthew Crocker Dblpcxmatthewwcrocker}
+Do we Need Linguistics When We Have Statistics? A Comparative Analysis of the Contributions of Linguistic Cues to a Statistical Word Grouping System | Vasileios Hatzivassiloglou {Vasileios Hatzivassiloglou Dblpbfxebhf}
+Complexity of Description of Primitives: Relevance to Local Statistical Computations | Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}; B. Srinivas {B. Srinivas Dblpjexdfga}
+The Automatic Construction of a Symbolic Parser Via Statistical Techniques | Shyam Kapur {Shyam Kapur Dblpehxgcb}; Robin Clark {Robin Clark Dblpjgxgfei}
+Integrating Symbolic and Statistical Approches in Speech and Natural Language Applications | Marie Meteer {Marie Meteer Dblpejxdbae}; Herbert Gish {Herbert Gish Dblpaaxebdj}
+Combining Linguistic with Statistical Methods in Automatic Speech Understanding | Patti Price {Patti Price Dblpfdxcece}
+Exploring the Statistical Derivation of Transformational Rule Sequences for Part-of-Speech Tagging | Lance A. Ramshaw {Lance A. Ramshaw Dblpacxhgh}; Mitchell P. Marcus {Mitchell P. Marcus Dblpijxciab}
+Bootstrapping Statistical Processing into a Rule-Based Natural Language Parser | Stephen D. Richardson {Stephen D. Richardson Dblpiaxfdci}
+Recovering From Parser Failures: A Hybrid Statistical/Symbolic Approach | Carolyn Penstein Rose {Carolyn Penstein Rose Dblprxcarolynpensteinrose}; Alex Waibel {Alex Waibel Dblpaixcefg}
+Statistical versus Symbolic Parsing for Captioned-Information Retrieval | Neil C. Rowe {Neil C. Rowe Dblprxneilcrowe}
+Learning a Radically Lexical Grammar | Danny Soloman; Mary McGee Wood {Mary McGee Wood Dblpigxdfdd}
+@session Talks and panels |
+@invited INVITED TALK: Qualitative and Quantitative Designs for Speech Translation | Hiyan Alshawi {Hiyan Alshawi Dblpcfxeeae}
+@session Organizers |
+@talk Organizing committee | David D. McDonald {David D. McDonald Dblpecxdjedyc} [organizer]

@@ -1,0 +1,10 @@
+# NLI 2020, held with ACL 2020
+# source: https://aclanthology.org/volumes/2020.nli-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Answering Complex Questions by Combining Information from Curated and Extracted Knowledge Bases | Nikita Bhutani {Nikita Bhutani Dblpbiixjahd}; Xinyi Zheng; Kun Qian; Yunyao Li; H. Jagadish {H. Jagadish Dblpjxhvjagadish}
+Towards Reversal-Based Textual Data Augmentation for NLI Problems with Opposable Classes | Alexey Tarasov {Alexey Tarasov Dblpgdxiiif}
+Examination and Extension of Strategies for Improving Personalized Language Modeling via Interpolation | Liqun Shao {Liqun Shao Dblpbjaxdgbh}; Sahitya Mantravadi {Sahitya Mantravadi Dblpcghxcdhg}; Tom Manzini {Tom Manzini Dblpbhexibie}; Alejandro Buendia {Alejandro Buendia Dblpccfxeheg}; Manon Knoertzer {Manon Knoertzer Dblpcghxccfg}; Soundar Srinivasan {Soundar Srinivasan Dblpbhdxjbda}; Chris Quirk {Chris Quirk Dblpgdxhbid}
+Efficient Deployment of Conversational Natural Language Interfaces over Databases | Anthony Colas {Anthony Colas Dblpdgbxbchc}; Trung Bui {Trung Bui Dblpbiaxagdc}; Franck Dernoncourt {Franck Dernoncourt Dblpbdcxeaed}; Moumita Sinha {Moumita Sinha Dblpbfbxcbfd}; Doo Soon Kim {Doo Soon Kim Dblpddxecch}
+Neural Multi-task Text Normalization and Sanitization with Pointer-Generator | Hoang Nguyen; Sandro Cavallari {Sandro Cavallari Dblpbiixgaif}
+@session Organizers |
+@talk Organizing committee | Ahmed Hassan Awadallah {Ahmed Hassan Awadallah Dblpbehxjbei} [organizer]; Yu Su {Yu Su Dblpdixbahayb} [organizer]; Huan Sun {Huan Sun Dblpddxcjfcyb} [organizer]; Scott Wen-tau Yih {Scott Wen-tau Yih Dblpahxhbcj} [organizer]

@@ -1,0 +1,16 @@
+# NLP and Linguistics 2010, held with ACL 2010
+# source: https://aclanthology.org/volumes/W10-21/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Modeling and Encoding Traditional Wordlists for Machine Applications | Shakthi Poornima {Shakthi Poornima Dblpbcbxfcef}; Jeff Good {Jeff Good Dblpaaxfjhf}
+Evidentiality for Text Trustworthiness Detection | Qi Su {Qi Su Dblpcfxccbyb}; Chu-Ren Huang {Chu-Ren Huang Dblpejxbgbj}; Kai-yun Chen {Kai-yun Chen Dblpfhxibgd}
+On the Role of NLP in Linguistics | Dipti Misra Sharma {Dipti Misra Sharma Dblpfixcbh}
+Matching Needs and Resources: How NLP Can Help Theoretical Linguistics | Alexis Dimitriadis {Alexis Dimitriadis Dblpiaxheje}
+Grammar-Driven versus Data-Driven: Which Parsing System Is More Affected by Domain Shifts? | Barbara Plank {Barbara Plank Dblpegxfcb}; Gertjan van Noord {Gertjan van Noord Dblpajxebed}
+A Cross-Lingual Induction Technique for German Adverbial Participles | Sina Zarrieß {Sina Zarrieß Dblpejxibff}; Aoife Cahill {Aoife Cahill Dblpadxedec}; Jonas Kuhn {Jonas Kuhn Dblpdcxechb}; Christian Rohrer {Christian Rohrer Dblpbcxhcd}
+You Talking to Me? A Predictive Model for Zero Auxiliary Constructions | Andrew Caines {Andrew Caines Dblpbcgxihdc}; Paula Buttery {Paula Buttery Dblpefxibfg}
+Cross-Lingual Variation of Light Verb Constructions: Using Parallel Corpora and Automatic Alignment for Linguistic Research | Tanja Samardžić {Tanja Samardžić Dblpbbhxeaag}; Paola Merlo {Paola Merlo Dblpjexcjah}
+No Sentence Is Too Confusing To Ignore | Paul Cook {Paul Cook Dblpgbxhccd}; Suzanne Stevenson {Suzanne Stevenson Dblpjjxeaab}
+Consonant Co-Occurrence in Stems across Languages: Automatic Analysis and Visualization of a Phonotactic Constraint | Thomas Mayer {Thomas Mayer Dblpfhxjhghyb}; Christian Rohrdantz {Christian Rohrdantz Dblpddxhfch}; Frans Plank {Frans Plank Dblpjbxjhgi}; Peter Bak {Peter Bak Dblpgaxhfbe}; Miriam Butt {Miriam Butt Dblpjixdfh}; Daniel A. Keim {Daniel A. Keim Dblpkxdanielakeim}
+Injecting Linguistics into NLP through Annotation | Eduard Hovy {Eduard Hovy Dblpehxcefe}
+@session Organizers |
+@talk Organizing committee | Fei Xia [organizer]; William Lewis {William Lewis Dblpigxecei} [organizer]; Lori Levin {Lori Levin Dblpchxcigd} [organizer]

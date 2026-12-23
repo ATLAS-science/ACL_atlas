@@ -1,0 +1,17 @@
+# Dependency Grammars 1998, held with ACL 1998
+# source: https://aclanthology.org/volumes/W98-5/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Towards an implementable dependency grammar | Timo Järvinen {Timo Järvinen Dblpaixehgj}; Pasi Tapanainen {Pasi Tapanainen Dblpijxcefg}
+Unit Coordination and Gapping in Dependency Theory | Vincenzo Lombardo Leonardo Lesmo
+Two Useful Measures of Word Order Complexity | Tomas Holan {Tomas Holan Dblpbaxdbed}; Vladislav Kubon {Vladislav Kubon Dblpchxbhje}; Karel Oliva {Karel Oliva Dblpiexebic}; Martin Platek {Martin Platek Dblpbgxgbd}
+How to define a context-free backbone for DGs: Implementing a DG in the LFG formalism | Norbert Broker {Norbert Broker Dblpjixffjc}
+Types of syntagmatic grammatical relations and their representation | Elke Teich {Elke Teich Dblpjaxeaff}
+Movement rules revisited | Eva Hajičová {Eva Hajičová Dblpgexdfed}
+Integration of syntactic and lexical information in a hierarchical dependency grammar | Cristina Barbero {Cristina Barbero Dblpaexgjjd}; Leonardo Lesmo {Leonardo Lesmo Dblpadxddih}; Vincenzo Lombardo {Vincenzo Lombardo Dblpdcxdfii}
+On Parsing Binary Dependency Structures Deterministically in Linear Time | Harri Arnola
+Decision Procedures for Dependency Parsing Using Graded Constraints | Wolfgang Menzel {Wolfgang Menzel Dblpmxwolfgangmenzel}; Ingo Schroder {Ingo Schroder Dblpcaxbaig}
+A Case Study in Implementing Dependency-Based Grammars | Marie Bourdon; Lyne Da Sylva {Lyne Da Sylva Dblphfxdeda}; Michel Gagnon {Michel Gagnon Dblphbxedfb}; Alma Kharrat; Sonja Knoll; Anna Maclachlan {Anna Maclachlan Dblpcaxefhi}
+Parsing with Dependency Relations and Robust Parsing | Jacques Courtin {Jacques Courtin Dblpifxeda}; Damien Genthial {Damien Genthial Dblpjdxbhfi}
+Complements and Adjuncts in Dependency Grammar Parsing Emulated by a Constrained Context-Free Grammar | Tom B.Y. Lai {Tom B.Y. Lai Dblphdxegc}; Changning Huang {Changning Huang Dblpfdxeaib}
+An Annotated Corpus in Japanese Using Tesniere’s Structural Syntax | Yves Lepage {Yves Lepage Dblpfbxbda}; Shin-Ichi Ando {Shin-Ichi Ando Dblpgexbggf}; Susumu Akamine {Susumu Akamine Dblphhxfefh}; Hitoshi Iida {Hitoshi Iida Dblpebxfegf}

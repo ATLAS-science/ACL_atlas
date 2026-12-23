@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,paper,Linguistic Distances,John Nerbonne; Erhard Hinrichs,,,lingdist2006.txt
+1,2006,paper,Semantic Similarity: What for?,Ido Dagan,,,lingdist2006.txt
+1,2006,paper,"Similarity Judgments: Philosophical, Psychological and Mathematical Investigations",Claude St-Jacques; Caroline Barrière,,,lingdist2006.txt
+1,2006,paper,Automatically Creating Datasets for Measures of Semantic Relatedness,Torsten Zesch; Iryna Gurevych,,,lingdist2006.txt
+1,2006,paper,Comparison of Similarity Models for the Relation Discovery Task,Ben Hachey,,,lingdist2006.txt
+1,2006,paper,Sentence Comparison Using Robust Minimal Recursion Semantics and an Ontology,Rebecca Dridan; Francis Bond,,,lingdist2006.txt
+1,2006,paper,Evaluation of Several Phonetic Similarity Algorithms on the Task of Cognate Identification,Grzegorz Kondrak; Tarek Sherif,,,lingdist2006.txt
+1,2006,paper,Evaluation of String Distance Algorithms for Dialectology,Wilbert Heeringa; Peter Kleiweg; Charlotte Gooskens; John Nerbonne,,,lingdist2006.txt
+1,2006,paper,Study of Some Distance Measures for Language and Encoding Identification,Anil Kumar Singh,,,lingdist2006.txt
+1,2006,paper,Towards Case-Based Parsing: Are Chunks Reliable Indicators for Syntax Trees?,Sandra Kübler,,,lingdist2006.txt
+1,2006,paper,A Measure of Aggregate Syntactic Distance,John Nerbonne; Wybo Wiersma,,,lingdist2006.txt
+1,2006,paper,A Structural Similarity Measure,Petr Homola; Vladislav Kuboň,,,lingdist2006.txt
+1,2006,paper,Variants of Tree Similarity in a Question Answering Task,Martin Emms,,,lingdist2006.txt
+1,2006,paper,Total Rank Distance and Scaled Total Rank Distance: Two Alternative Metrics in Computational Linguistics,Anca Dinu; Liviu P. Dinu,,,lingdist2006.txt
+1,2006,session,Organizers,,,,lingdist2006.txt
+1,2006,talk,Organizing committee,John Nerbonne (organizer); Erhard Hinrichs (organizer),Organizers,,lingdist2006.txt

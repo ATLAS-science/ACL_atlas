@@ -1,0 +1,12 @@
+# SMIAE 2012, held with ACL 2012
+# source: https://aclanthology.org/volumes/W12-35/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Multimodal Human-Machine Interaction for Service Robots in Home-Care Environments | Stefan Goetze {Stefan Goetze Dblpgdxfjcd}; Sven Fischer {Sven Fischer Dblphhxebei}; Niko Moritz {Niko Moritz Dblpfhxjihg}; Jens-E. Appell {Jens-E. Appell Dblpehxfij}; Frank Wallhoff {Frank Wallhoff Dblpgdxejbf}
+Integration of Multimodal Interaction as Assistance in Virtual Environments | Kiran Pala {Kiran Pala Dblpjjxibgc}; Ram Naresh {Ram Naresh Dblpfexfef}; Sachin Joshi {Sachin Joshi Dblpcexcdaf}; Suryakanth V Ganagshetty
+Toward a Virtual Assistant for Vulnerable Users: Designing Careful Interaction | Ramin Yaghoubzadeh {Ramin Yaghoubzadeh Dblphbxjabj}; Stefan Kopp {Stefan Kopp Dblphexbdca}
+Speech and Gesture Interaction in an Ambient Assisted Living Lab | Dimitra Anastasiou {Dimitra Anastasiou Dblpccxbabjf}; Cui Jian {Cui Jian Dblpgexhjeh}; Desislava Zhekova {Desislava Zhekova Dblpcgxidgb}
+Reduction of Non-stationary Noise for a Robotic Living Assistant using Sparse Non-negative Matrix Factorization | Benjamin Cauchi {Benjamin Cauchi Dblpbdjxhfbc}; Stefan Goetze {Stefan Goetze Dblpgdxfjcd}; Simon Doclo {Simon Doclo Dblpbbxbede}
+Towards a Self-Learning Assistive Vocal Interface: Vocabulary and Grammar Learning | Janneke van de Loo {Janneke van de Loo Dblpbcdxfbbe}; Jort F. Gemmeke {Jort F. Gemmeke Dblpbcxcfda}; Guy De Pauw {Guy De Pauw Dblppxguydepauw}; Joris Driesen {Joris Driesen Dblpcexhcei}; Hugo Van hamme {Hugo Van hamme Dblphhxgfbj}; Walter Daelemans {Walter Daelemans Dblpdxwalterdaelemans}
+A Bengali Speech Synthesizer on Android OS | Sankar Mukherjee {Sankar Mukherjee Dblpbehxfcfd}; Shyamal Kumar Das Mandal {Shyamal Kumar Das Mandal Dblpbehxfdgd}
+@session Organizers |
+@talk Organizing committee | Dimitra Anastasiou {Dimitra Anastasiou Dblpccxbabjf} [organizer]; Desislava Zhekova {Desislava Zhekova Dblpcgxidgb} [organizer]; Cui Jian {Cui Jian Dblpgexhjeh} [organizer]; Robert Ross {Robert Ross Dblpdbxbjae} [organizer]

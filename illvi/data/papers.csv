@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,paper,MiTextExplorer: Linked brushing and mutual information for exploratory text data analysis,Brendan O’Connor,,,illvi2014.txt
+1,2014,paper,Interactive Learning of Spatial Knowledge for Text to 3D Scene Generation,Angel Chang; Manolis Savva; Christopher Manning,,,illvi2014.txt
+1,2014,paper,Dynamic Wordclouds and Vennclouds for Exploratory Data Analysis,Glen Coppersmith; Erin Kelly,,,illvi2014.txt
+1,2014,paper,Active Learning with Constrained Topic Model,Yi Yang; Shimei Pan; Doug Downey; Kunpeng Zhang,,,illvi2014.txt
+1,2014,paper,GLANCE Visualizes Lexical Phenomena for Language Learning,Mei-Hua Chen; Shih-Ting Huang; Ting-Hui Kao; Hsun-wen Chiu; Tzu-Hsi Yen,,,illvi2014.txt
+1,2014,paper,SPIED: Stanford Pattern based Information Extraction and Diagnostics,Sonal Gupta; Christopher Manning,,,illvi2014.txt
+1,2014,paper,Interactive Exploration of Asynchronous Conversations: Applying a User-centered Approach to Design a Visual Text Analytic System,Enamul Hoque; Giuseppe Carenini; Shafiq Joty,,,illvi2014.txt
+1,2014,paper,MUCK: A toolkit for extracting and visualizing semantic dimensions of large text collections,Rebecca Weiss,,,illvi2014.txt
+1,2014,paper,Design of an Active Learning System with Human Correction for Content Analysis,Nancy McCracken; Jasy Suet Yan Liew; Kevin Crowston,,,illvi2014.txt
+1,2014,paper,LDAvis: A method for visualizing and interpreting topics,Carson Sievert; Kenneth Shirley,,,illvi2014.txt
+1,2014,paper,Hiearchie: Visualization for Hierarchical Topic Models,Alison Smith; Timothy Hawes; Meredith Myers,,,illvi2014.txt
+1,2014,paper,Concurrent Visualization of Relationships between Words and Topics in Topic Models,Alison Smith; Jason Chuang; Yuening Hu; Jordan Boyd-Graber; Leah Findlater,,,illvi2014.txt
+1,2014,session,Organizers,,,,illvi2014.txt
+1,2014,talk,Organizing committee,Jason Chuang (organizer); Spence Green (organizer); Marti Hearst (organizer); Jeffrey Heer (organizer); Philipp Koehn (organizer),Organizers,,illvi2014.txt

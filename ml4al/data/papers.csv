@@ -1,0 +1,29 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Challenging Error Correction in Recognised Byzantine Greek,John Pavlopoulos; Vasiliki Kougia; Esteban Garces Arias; Paraskevi Platanou; Stepan Shabalin; Konstantina Liagkou; Emmanouil Papadatos; Holger Essler; Jean-Baptiste Camps; Franz Fischer,,,ml4al2024.txt
+1,2024,paper,MsBERT: A New Model for the Reconstruction of Lacunae in Hebrew Manuscripts,Avi Shmidman; Ometz Shmidman; Hillel Gershuni; Moshe Koppel,,,ml4al2024.txt
+1,2024,paper,Predicate Sense Disambiguation for UMR Annotation of Latin: Challenges and Insights,Federica Gamba,,,ml4al2024.txt
+1,2024,paper,Classification of Paleographic Artifacts at Scale: Mitigating Confounds and Distribution Shift in Cuneiform Tablet Dating,Danlu Chen; Jiahe Tian; Yufei Weng; Taylor Berg-Kirkpatrick; Jacobo Myerston,,,ml4al2024.txt
+1,2024,paper,Classifier identification in Ancient Egyptian as a low-resource sequence-labelling task,Dmitry Nikolaev; Jorke Grotenhuis; Haleli Harel; Orly Goldwasser,,,ml4al2024.txt
+1,2024,paper,Long Unit Word Tokenization and Bunsetsu Segmentation of Historical Japanese,Hiroaki Ozaki; Kanako Komiya; Masayuki Asahara; Toshinobu Ogiso,,,ml4al2024.txt
+1,2024,paper,A new machine-actionable corpus for ancient text restoration,Will Fitzgerald; Justin Barney,,,ml4al2024.txt
+1,2024,paper,Lacuna Language Learning: Leveraging RNNs for Ranked Text Completion in Digitized Coptic Manuscripts,Lauren Levine; Cindy Li; Lydia Bremer-McCollum; Nicholas Wagner; Amir Zeldes,,,ml4al2024.txt
+1,2024,paper,Deep Learning Meets Egyptology: a Hieroglyphic Transformer for Translating Ancient Egyptian,Mattia De Cao; Nicola De Cao; Angelo Colonna; Alessandro Lenci,,,ml4al2024.txt
+1,2024,paper,"Neural Lemmatization and POS-tagging models for Coptic, Demotic and Earlier Egyptian",Aleksi Sahala; Eliese-Sophia Lincke,,,ml4al2024.txt
+1,2024,paper,UFCNet: Unsupervised Network based on Fourier transform and Convolutional attention for Oracle Character Recognition,Yanan Zhou; Guoqi Liu; Yiping Yang; Linyuan Ru; Dong Liu; Xueshan Li,,,ml4al2024.txt
+1,2024,paper,Coarse-to-Fine Generative Model for Oracle Bone Inscriptions Inpainting,Shibin Wang; Wenjie Guo; Yubo Xu; Dong Liu; Xueshan Li,,,ml4al2024.txt
+1,2024,paper,Restoring Mycenaean Linear B ‘A&B’ series tablets using supervised and transfer learning,Katerina Papavassileiou; Dimitrios Kosmopoulos,,,ml4al2024.txt
+1,2024,paper,CuReD: Deep Learning Optical Character Recognition for Cuneiform Text Editions and Legacy Materials,Shai Gordin; Morris Alper; Avital Romach; Luis Saenz Santos; Naama Yochai; Roey Lalazar,,,ml4al2024.txt
+1,2024,paper,Towards Context-aware Normalization of Variant Characters in Classical Chinese Using Parallel Editions and BERT,Florian Kessler,,,ml4al2024.txt
+1,2024,paper,“Gotta catch ‘em all!”: Retrieving people in Ancient Greek texts combining transformer models and domain knowledge,Marijke Beersmans; Alek Keersmaekers; Evelien de Graaf; Tim Van de Cruys; Mark Depauw; Margherita Fantoli,,,ml4al2024.txt
+1,2024,paper,Adapting transformer models to morphological tagging of two highly inflectional languages: a case study on Ancient Greek and Latin,Alek Keersmaekers; Wouter Mercelis,,,ml4al2024.txt
+1,2024,paper,A deep learning pipeline for the palaeographical dating of ancient Greek papyrus fragments,Graham West; Matthew I. Swindall; James H. Brusuelas; Francesca Maltomini; Marius Gerhardt; Marzia D’Angelo; John F. Wallin,,,ml4al2024.txt
+1,2024,paper,UD-ETCSUX: Toward a Better Understanding of Sumerian Syntax,Kenan Jiang; Adam Anderson,,,ml4al2024.txt
+1,2024,paper,SumTablets: A Transliteration Dataset of Sumerian Tablets,Cole Simmons; Richard Diehl Martinez; Dan Jurafsky,,,ml4al2024.txt
+1,2024,paper,Latin Treebanks in Review: An Evaluation of Morphological Tagging Across Time,Marisa Hudspeth; Brendan O’Connor; Laure Thompson,,,ml4al2024.txt
+1,2024,paper,The Metronome Approach to Sanskrit Meter: Analysis for the Rigveda,Yuzuki Tsukagoshi; Ikki Ohmukai,,,ml4al2024.txt
+1,2024,paper,"Ancient Wisdom, Modern Tools: Exploring Retrieval-Augmented LLMs for Ancient Indian Philosophy",Priyanka Mandikal,,,ml4al2024.txt
+1,2024,paper,Leveraging Part-of-Speech Tagging for Enhanced Stylometry of Latin Literature,Sarah Li Chen; Patrick J. Burns; Thomas J. Bolt; Pramit Chaudhuri; Joseph P. Dexter,,,ml4al2024.txt
+1,2024,paper,Exploring intertextuality across the Homeric poems through language models,Maria Konstantinidou; John Pavlopoulos; Elton Barker,,,ml4al2024.txt
+1,2024,paper,Detecting Narrative Patterns in Biblical Hebrew and Greek,Hope McGovern; Hale Sirin; Tom Lippincott; Andrew Caines,,,ml4al2024.txt
+1,2024,session,Organizers,,,,ml4al2024.txt
+1,2024,talk,Organizing committee,John Pavlopoulos (organizer); Thea Sommerschield (organizer); Yannis Assael (organizer); Shai Gordin (organizer); Kyunghyun Cho (organizer); Marco Passarotti (organizer); Rachele Sprugnoli (organizer); Yudong Liu (organizer); Bin Li (organizer); Adam Anderson (organizer),Organizers,,ml4al2024.txt

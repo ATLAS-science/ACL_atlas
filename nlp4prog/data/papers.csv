@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Code to Comment Translation: A Comparative Study on Model Effectiveness & Errors,Junayed Mahmud; Fahim Faisal; Raihan Islam Arnob; Antonios Anastasopoulos; Kevin Moran,,,nlp4prog2021.txt
+1,2021,paper,ConTest: A Unit Test Completion Benchmark featuring Context,Johannes Villmow; Jonas Depoix; Adrian Ulges,,,nlp4prog2021.txt
+1,2021,paper,CommitBERT: Commit Message Generation Using Pre-Trained Programming Language Model,Tae Hwan Jung,,,nlp4prog2021.txt
+1,2021,paper,Time-Efficient Code Completion Model for the R Programming Language,Artem Popov; Dmitrii Orekhov; Denis Litvinov; Nikolay Korolev; Gleb Morgachev,,,nlp4prog2021.txt
+1,2021,paper,CoTexT: Multi-task Learning with Code-Text Transformer,Long Phan; Hieu Tran; Daniel Le; Hieu Nguyen; James Annibal; Alec Peltekian; Yanfang Ye,,,nlp4prog2021.txt
+1,2021,paper,DIRECT : A Transformer-based Model for Decompiled Identifier Renaming,Vikram Nitin; Anthony Saieva; Baishakhi Ray; Gail Kaiser,,,nlp4prog2021.txt
+1,2021,paper,Shellcode_IA32: A Dataset for Automatic Shellcode Generation,Pietro Liguori; Erfan Al-Hossami; Domenico Cotroneo; Roberto Natella; Bojan Cukic; Samira Shaikh,,,nlp4prog2021.txt
+1,2021,paper,Reading StackOverflow Encourages Cheating: Adding Question Text Improves Extractive Code Generation,Gabriel Orlanski; Alex Gittens,,,nlp4prog2021.txt
+1,2021,paper,Text-to-SQL in the Wild: A Naturally-Occurring Dataset Based on Stack Exchange Data,Moshe Hazoom; Vibhor Malik; Ben Bogin,,,nlp4prog2021.txt
+1,2021,paper,Bag-of-Words Baselines for Semantic Code Search,Xinyu Zhang; Ji Xin; Andrew Yates; Jimmy Lin,,,nlp4prog2021.txt
+1,2021,session,Organizers,,,,nlp4prog2021.txt
+1,2021,talk,Organizing committee,Royi Lachmy (organizer); Ziyu Yao (organizer); Greg Durrett (organizer); Milos Gligoric (organizer); Junyi Jessy Li (organizer); Ray Mooney (organizer); Graham Neubig (organizer); Yu Su (organizer); Huan Sun (organizer); Reut Tsarfaty (organizer),Organizers,,nlp4prog2021.txt

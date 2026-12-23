@@ -1,0 +1,16 @@
+# NLPIR4DL 2009, held with ACL 2009
+# source: https://aclanthology.org/volumes/W09-36/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Researcher affiliation extraction from homepages | István Nagy {István Nagy Dblpfcxbaafh}; Richárd Farkas {Richárd Farkas Dblpdbxbej}; Márk Jelasity {Márk Jelasity Dblpjjxgbi}
+Anchor Text Extraction for Academic Search | Shuming Shi {Shuming Shi Dblpsxshumingshiyb}; Fei Xing; Mingjie Zhu {Mingjie Zhu Dblphhxbgih}; Zaiqing Nie {Zaiqing Nie Dblpnxzaiqingnie}; Ji-Rong Wen {Ji-Rong Wen Dblpwxjrwen}
+Accurate Argumentative Zoning with Maximum Entropy models | Stephen Merity {Stephen Merity Dblpbhhxjcif}; Tara Murphy {Tara Murphy Dblphaxgicc}; James R. Curran {James R. Curran Dblpjgxdgbh}
+Classification of Research Papers into a Patent Classification System Using Two Translation Models | Hidetsugu Nanba {Hidetsugu Nanba Dblpaaxgdff}; Toshiyuki Takezawa {Toshiyuki Takezawa Dblpjexeiig}
+Detecting key sentences for automatic assistance in peer reviewing research articles in educational sciences | Ágnes Sándor {Ágnes Sándor Dblpdcxcbia}; Angela Vorndran {Angela Vorndran Dblpbfbxdbjg}
+Designing a Citation-Sensitive Research Tool: An Initial Study of Browsing-Specific Information Needs | Stephen Wan {Stephen Wan Dblpwxstephenwan}; Cécile Paris {Cécile Paris Dblppxcparis}; Michael Muthukrishna {Michael Muthukrishna Dblpbeixajhe}; Robert Dale {Robert Dale Dblpjcxfjed}
+The ACL Anthology Network Corpus | Dragomir R. Radev {Dragomir R. Radev Dblprxdragomirrradev}; Pradeep Muthukrishnan {Pradeep Muthukrishnan Dblpjhxibfi}; Vahed Qazvinian {Vahed Qazvinian Dblpdixfgca}
+NLP Support for Faceted Navigation in Scholarly Collection | Marti A. Hearst {Marti A. Hearst Dblphxmartiahearst}; Emilia Stoica {Emilia Stoica Dblpjbxcchb}
+FireCite: Lightweight real-time reference string extraction from webpages | Ching Hoi Andy Hong {Ching Hoi Andy Hong Dblpeaxicbc}; Jesse Prabawa Gozali {Jesse Prabawa Gozali Dblpccxceg}; Min-Yen Kan {Min-Yen Kan Dblpkxminyenkan}
+Citations in the Digital Library of Classics: Extracting Canonical References by Using Conditional Random Fields | Matteo Romanello {Matteo Romanello Dblpejxfbhi}; Federico Boschetti {Federico Boschetti Dblpeaxhebe}; Gregory Crane {Gregory Crane Dblpegxege}
+Automatic Extraction of Citation Contexts for Research Paper Summarization: A Coreference-chain based Approach | Dain Kaplan {Dain Kaplan Dblphaxibfg}; Ryu Iida {Ryu Iida Dblpcgxfgfc}; Takenobu Tokunaga {Takenobu Tokunaga Dblpdfxegbe}
+@session Organizers |
+@talk Organizing committee | Min-Yen Kan {Min-Yen Kan Dblpkxminyenkan} [organizer]; Simone Teufel {Simone Teufel Dblpgbxgece} [organizer]

@@ -1,0 +1,35 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alice-carlberger-dblpgdxjdbf, dblp: "63/9315"}
+  - {id: name:ann-copestake-dblphdxfiab, dblp: "73/5801"}
+  - {id: name:eiji-sawamura-dblpcexfagc, dblp: "24/5062"}
+  - {id: name:elisabeth-godbert-dblpcjbxggai, dblp: "291/6608"}
+  - {id: name:johan-carlberger-dblpjgxfdbb, dblp: "96/5311"}
+  - {id: name:john-todman-dblpbhxefaf, dblp: "17/4505"}
+  - {id: name:julio-g-abascal-dblpaxjulioabascal, dblp: "a/JulioAbascal"}
+  - {id: name:kathleen-f-mccoy-dblpbebxdjcg, dblp: "141/3926"}
+  - {id: name:katsuhiko-shirai-dblpdjxiii, dblp: "39/888"}
+  - {id: name:leona-elder-dblpfixejcc, dblp: "58/4922"}
+  - {id: name:lisa-n-masterman-dblpfexcdfa, dblp: "54/2350"}
+  - {id: name:marianne-hickey-dblpihxghie, dblp: "87/6784"}
+  - {id: name:monique-rolbert-dblphfxfegi, dblp: "75/5468"}
+  - {id: name:nestor-garay-vitoria-dblpgxnestorgarayvitoria, dblp: "g/NestorGarayVitoria"}
+  - {id: name:norman-alm-dblpcjxbgd, dblp: "29/163"}
+  - {id: name:pascal-mouret-dblpchxcggf, dblp: "27/2665"}
+  - {id: name:robert-pasero-dblpfixgghb, dblp: "58/6671"}
+  - {id: name:santiago-aguilera-navarro-dblpgixjdaj, dblp: "68/9309"}
+  - {id: name:sira-e-palazuelos-cagigas-dblpgbxchei, dblp: "61/2748"}
+  - {id: name:stefan-langer-dblphhxeabc, dblp: "77/4012"}
+  - {id: name:takahiro-wakao-dblpchxgifc, dblp: "27/6852"}
+  - {id: name:terumasa-ehara-dblpaixbggf, dblp: "08/1665"}
+  - {id: name:yoshiharu-abe-dblpgcxjdaj, dblp: "62/9309"}

@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,1998,paper,Towards an implementable dependency grammar,Timo Järvinen; Pasi Tapanainen,,,depgram1998.txt
+1,1998,paper,Unit Coordination and Gapping in Dependency Theory,Vincenzo Lombardo Leonardo Lesmo,,,depgram1998.txt
+1,1998,paper,Two Useful Measures of Word Order Complexity,Tomas Holan; Vladislav Kubon; Karel Oliva; Martin Platek,,,depgram1998.txt
+1,1998,paper,How to define a context-free backbone for DGs: Implementing a DG in the LFG formalism,Norbert Broker,,,depgram1998.txt
+1,1998,paper,Types of syntagmatic grammatical relations and their representation,Elke Teich,,,depgram1998.txt
+1,1998,paper,Movement rules revisited,Eva Hajičová,,,depgram1998.txt
+1,1998,paper,Integration of syntactic and lexical information in a hierarchical dependency grammar,Cristina Barbero; Leonardo Lesmo; Vincenzo Lombardo,,,depgram1998.txt
+1,1998,paper,On Parsing Binary Dependency Structures Deterministically in Linear Time,Harri Arnola,,,depgram1998.txt
+1,1998,paper,Decision Procedures for Dependency Parsing Using Graded Constraints,Wolfgang Menzel; Ingo Schroder,,,depgram1998.txt
+1,1998,paper,A Case Study in Implementing Dependency-Based Grammars,Marie Bourdon; Lyne Da Sylva; Michel Gagnon; Alma Kharrat; Sonja Knoll; Anna Maclachlan,,,depgram1998.txt
+1,1998,paper,Parsing with Dependency Relations and Robust Parsing,Jacques Courtin; Damien Genthial,,,depgram1998.txt
+1,1998,paper,Complements and Adjuncts in Dependency Grammar Parsing Emulated by a Constrained Context-Free Grammar,Tom B.Y. Lai; Changning Huang,,,depgram1998.txt
+1,1998,paper,An Annotated Corpus in Japanese Using Tesniere’s Structural Syntax,Yves Lepage; Shin-Ichi Ando; Susumu Akamine; Hitoshi Iida,,,depgram1998.txt

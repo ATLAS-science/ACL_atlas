@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alon-lavie-dblpgexcdgj, dblp: "64/2369"}
+  - {id: name:anselmo-penas-dblpihxccih, dblp: "87/2287"}
+  - {id: name:balakrishna-kolluru-dblpfaxbiei, dblp: "50/1848"}
+  - {id: name:bonnie-dorr-dblpdxbonniejdorr, dblp: "d/BonnieJDorr"}
+  - {id: name:chin-yew-lin-dblpgexgied, dblp: "64/6843"}
+  - {id: name:christof-monz-dblpmxchristofmonz, dblp: "m/ChristofMonz"}
+  - {id: name:clare-voss-dblpebxdhjc, dblp: "41/3792"}
+  - {id: name:daniel-gildea-dblpfbxiee, dblp: "51/844"}
+  - {id: name:david-vilar-dblpagxgiid, dblp: "06/6883"}
+  - {id: name:david-zajic-dblphcxdgdi, dblp: "72/3638"}
+  - {id: name:dina-demner-fushman-dblpfjxcacj, dblp: "59/2029"}
+  - {id: name:ding-liu-dblpcgxfcaa, dblp: "26/5200"}
+  - {id: name:enrique-amigo-dblphbxfbhe, dblp: "71/5174"}
+  - {id: name:felisa-verdejo-dblpvxmfelisaverdejo, dblp: "v/MFelisaVerdejo"}
+  - {id: name:gabriel-murray-dblpgjxejgb, dblp: "69/4961"}
+  - {id: name:gregor-leusch-dblpbbxbdhc, dblp: "11/1372"}
+  - {id: name:hermann-ney-dblpnxhermannney, dblp: "n/HermannNey"}
+  - {id: name:jade-goldstein-dblpehxeiib, dblp: "47/4881"}
+  - {id: name:jean-carletta-dblpghxfdec, dblp: "67/5342"}
+  - {id: name:jimmy-lin-dblpaaxhhdj, dblp: "00/7739"}
+  - {id: name:johanna-moore-dblpmxjohannadmoore, dblp: "m/JohannaDMoore"}
+  - {id: name:john-t-maxwell-dblphbxbidi, dblp: "71/1838"}
+  - {id: name:julio-gonzalo-dblpfcxdffj, dblp: "52/3559"}
+  - {id: name:nicola-ueffing-dblpiixdjdi, dblp: "88/3938"}
+  - {id: name:richard-schwartz-dblpfhxbgfi, dblp: "57/1658"}
+  - {id: name:satanjeev-banerjee-dblphgxbgfj, dblp: "76/1659"}
+  - {id: name:stacy-president-dblpdhxfdcc, dblp: "37/5322"}
+  - {id: name:stefan-riezler-dblpddxcgdb, dblp: "33/2631"}
+  - {id: name:steve-renals-dblpddxdhjc, dblp: "33/3792"}
+  - {id: name:yoshihiko-gotoh-dblpfcxgchb, dblp: "52/6271"}

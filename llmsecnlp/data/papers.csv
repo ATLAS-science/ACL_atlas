@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,UTF: Under-trained Tokens as Fingerprints —— a Novel Approach to LLM Identification,Jiacheng Cai; Jiahao Yu; Yangguang Shao; Yuhang Wu; Xinyu Xing,,,llmsecnlp2025.txt
+1,2025,paper,"RedHit: Adaptive Red-Teaming of Large Language Models via Search, Reasoning, and Preference Optimization",Mohsen Sorkhpour; Abbas Yazdinejad; Fattane Zarrinkalam; Ali Dehghantanha,,,llmsecnlp2025.txt
+1,2025,paper,Using Humor to Bypass Safety Guardrails in Large Language Models,Pedro Cisneros-Velarde,,,llmsecnlp2025.txt
+1,2025,paper,LongSafety: Enhance Safety for Long-Context LLMs,Mianqiu Huang; Xiaoran Liu; Shaojun Zhou; Mozhi Zhang; Qipeng Guo; Linyang Li; Pengyu Wang; Yang Gao; Chenkun Tan; Linlin Li; Qun Liu; Yaqian Zhou; Xipeng Qiu; Xuanjing Huang,,,llmsecnlp2025.txt
+1,2025,paper,ArithmAttack: Evaluating Robustness of LLMs to Noisy Context in Math Problem Solving,Zain Ul Abedin; Shahzeb Qamar; Lucie Flek; Akbar Karimi,,,llmsecnlp2025.txt
+1,2025,paper,X-Guard: Multilingual Guard Agent for Content Moderation,Bibek Upadhayay; Vahid Behzadan,,,llmsecnlp2025.txt
+1,2025,paper,RealHarm: A Collection of Real-World Language Model Application Failures,Pierre Le Jeune; Jiaen Liu; Luca Rossi; Matteo Dora,,,llmsecnlp2025.txt
+1,2025,paper,Bypassing LLM Guardrails: An Empirical Analysis of Evasion Attacks against Prompt Injection and Jailbreak Detection Systems,William Hackett; Lewis Birch; Stefan Trawicki; Neeraj Suri; Peter Garraghan,,,llmsecnlp2025.txt
+1,2025,paper,1-2-3 Check: Enhancing Contextual Privacy in LLM via Multi-Agent Reasoning,Wenkai Li; Liwen Sun; Zhenxiang Guan; Xuhui Zhou; Maarten Sap,,,llmsecnlp2025.txt
+1,2025,paper,Fine-Tuning Lowers Safety and Disrupts Evaluation Consistency,Kathleen C. Fraser; Hillary Dawkins; Isar Nejadgholi; Svetlana Kiritchenko,,,llmsecnlp2025.txt
+1,2025,paper,SPADE: Structured Prompting Augmentation for Dialogue Enhancement in Machine-Generated Text Detection,Haoyi Li; Angela Yuan; Soyeon Han; Chirstopher Leckie,,,llmsecnlp2025.txt
+1,2025,paper,Weakest Link in the Chain: Security Vulnerabilities in Advanced Reasoning Models,Arjun Krishna; Erick Galinkin; Aaditya Rastogi,,,llmsecnlp2025.txt
+1,2025,paper,CAPTURE: Context-Aware Prompt Injection Testing and Robustness Enhancement,Gauri Kholkar; Ratinder Ahuja,,,llmsecnlp2025.txt
+1,2025,paper,Shortcut Learning in Safety: The Impact of Keyword Bias in Safeguards,Panuthep Tasawong; Napat Laosaengpha; Wuttikorn Ponwitayarat; Sitiporn Lim; Potsawee Manakul; Samuel Cahyawijaya; Can Udomcharoenchaikit; Peerat Limkonchotiwat; Ekapol Chuangsuwanich; Sarana Nutanong,,,llmsecnlp2025.txt
+1,2025,paper,Beyond Words: Multilingual and Multimodal Red Teaming of MLLMs,Erik Derner; Kristina Batistič,,,llmsecnlp2025.txt
+1,2025,session,Organizers,,,,llmsecnlp2025.txt
+1,2025,talk,Organizing committee,Leon Derczynski (organizer); Jekaterina Novikova (organizer); Muhao Chen (organizer),Organizers,,llmsecnlp2025.txt

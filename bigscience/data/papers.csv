@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Lifelong Pretraining: Continually Adapting Language Models to Emerging Corpora,Xisen Jin; Dejiao Zhang; Henghui Zhu; Wei Xiao; Shang-Wen Li; Xiaokai Wei; Andrew Arnold; Xiang Ren,,,bigscience2022.txt
+1,2022,paper,Using ASR-Generated Text for Spoken Language Modeling,Nicolas Hervé; Valentin Pelloin; Benoit Favre; Franck Dary; Antoine Laurent; Sylvain Meignier; Laurent Besacier,,,bigscience2022.txt
+1,2022,paper,You reap what you sow: On the Challenges of Bias Evaluation Under Multilingual Settings,Zeerak Talat; Aurélie Névéol; Stella Biderman; Miruna Clinciu; Manan Dey; Shayne Longpre; Sasha Luccioni; Maraim Masoud; Margaret Mitchell; Dragomir Radev; Shanya Sharma; Arjun Subramonian; Jaesung Tae; Samson Tan; Deepak Tunuguntla; Oskar Van Der Wal,,,bigscience2022.txt
+1,2022,paper,Diverse Lottery Tickets Boost Ensemble from a Single Pretrained Model,Sosuke Kobayashi; Shun Kiyono; Jun Suzuki; Kentaro Inui,,,bigscience2022.txt
+1,2022,paper,UNIREX: A Unified Learning Framework for Language Model Rationale Extraction,Aaron Chan; Maziar Sanjabi; Lambert Mathias; Liang Tan; Shaoliang Nie; Xiaochang Peng; Xiang Ren; Hamed Firooz,,,bigscience2022.txt
+1,2022,paper,Pipelines for Social Bias Testing of Large Language Models,Debora Nozza; Federico Bianchi; Dirk Hovy,,,bigscience2022.txt
+1,2022,paper,"Entities, Dates, and Languages: Zero-Shot on Historical Texts with T0",Francesco De Toni; Christopher Akiki; Javier De La Rosa; Clémentine Fourrier; Enrique Manjavacas; Stefan Schweter; Daniel van Strien,,,bigscience2022.txt
+1,2022,paper,"A Holistic Assessment of the Carbon Footprint of Noor, a Very Large Arabic Language Model",Imad Lakim; Ebtesam Almazrouei; Ibrahim Abualhaol; Merouane Debbah; Julien Launay,,,bigscience2022.txt
+1,2022,paper,GPT-NeoX-20B: An Open-Source Autoregressive Language Model,Sidney Black; Stella Biderman; Eric Hallahan; Quentin Anthony; Leo Gao; Laurence Golding; Horace He; Connor Leahy; Kyle McDonell; Jason Phang; Michael Pieler; Usvsn Sai Prashanth; Shivanshu Purohit; Laria Reynolds; Jonathan Tow; Ben Wang; Samuel Weinbach,,,bigscience2022.txt
+1,2022,paper,Dataset Debt in Biomedical Language Modeling,Jason Fries; Natasha Seelam; Gabriel Altay; Leon Weber; Myungsun Kang; Debajyoti Datta; Ruisi Su; Samuele Garda; Bo Wang; Simon Ott; Matthias Samwald; Wojciech Kusa,,,bigscience2022.txt
+1,2022,paper,Emergent Structures and Training Dynamics in Large Language Models,Ryan Teehan; Miruna Clinciu; Oleg Serikov; Eliza Szczechla; Natasha Seelam; Shachar Mirkin; Aaron Gokaslan,,,bigscience2022.txt
+1,2022,paper,"Foundation Models of Scientific Knowledge for Chemistry: Opportunities, Challenges and Lessons Learned",Sameera Horawalavithana; Ellyn Ayton; Shivam Sharma; Scott Howland; Megha Subramanian; Scott Vasquez; Robin Cosbey; Maria Glenski; Svitlana Volkova,,,bigscience2022.txt
+1,2022,session,Organizers,,,,bigscience2022.txt
+1,2022,talk,Organizing committee,Angela Fan (organizer); Suzana Ilic (organizer); Thomas Wolf (organizer); Matthias Gallé (organizer),Organizers,,bigscience2022.txt

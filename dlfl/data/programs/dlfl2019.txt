@@ -1,0 +1,10 @@
+# Deep Learning and Formal Languages 2019, held with ACL 2019
+# source: https://aclanthology.org/volumes/W19-39/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Sequential Neural Networks as Automata | William Merrill {William Merrill Dblpbjxdfbc}
+Grammatical Sequence Prediction for Real-Time Neural Semantic Parsing | Chunyang Xiao {Chunyang Xiao Dblpbgjxdccb}; Christoph Teichmann {Christoph Teichmann Dblpbggxbhdi}; Konstantine Arkoudas {Konstantine Arkoudas Dblpidxfagi}
+Relating RNN Layers with the Spectral WFA Ranks in Sequence Modelling | Farhana Ferdousi Liza {Farhana Ferdousi Liza Dblpbiexfdhf}; Marek Grzes {Marek Grzes Dblpibxghfj}
+Multi-Element Long Distance Dependencies: Using SPk Languages to Explore the Characteristics of Long-Distance Dependencies | Abhijit Mahalunkar {Abhijit Mahalunkar Dblpcbhxbgjh}; John Kelleher {John Kelleher Dblpiexgcfe}
+LSTM Networks Can Perform Dynamic Counting | Mirac Suzgun {Mirac Suzgun Dblpcdaxdeha}; Yonatan Belinkov {Yonatan Belinkov Dblpbdgxihaf}; Stuart Shieber {Stuart Shieber Dblpsxstuartmshieber}; Sebastian Gehrmann {Sebastian Gehrmann Dblpbdbxbdhi}
+@session Organizers |
+@talk Organizing committee | Jason Eisner {Jason Eisner Dblpdhxdcgd} [organizer]; Matthias Gallé {Matthias Gallé Dblpjjxhjah} [organizer]; Jeffrey Heinz {Jeffrey Heinz Dblpegxfchj} [organizer]; Ariadna Quattoni {Ariadna Quattoni Dblphhxdiji} [organizer]; Guillaume Rabusseau {Guillaume Rabusseau Dblpbedxhdch} [organizer]

@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,A Tale of Trust and Accuracy: Base vs. Instruct LLMs in RAG Systems,Florin Cuconasu; Giovanni Trappolini; Nicola Tonellotto; Fabrizio Silvestri,,,rag4reports2026.txt
+1,2026,paper,"Decompose, Retrieve, Cite: A RAG Pipeline for Structured Report Generation from Technical Documentation",Himanshu Dhurve; Sreedath Panat; Rajat Dandekar; Raj Dandekar,,,rag4reports2026.txt
+1,2026,paper,"EncouRAGe: Evaluating RAG Local, Reliable, and Efficient",Jan Strich; Martin Semmann; Chris Biemann,,,rag4reports2026.txt
+1,2026,paper,REFSafE: A RAG-Enabled Framework for Predictive Risk Analysis and Automated Safety Report Generation in Mission-Critical Environments,Sanjay Das; Ran Elgedawy; Ethan Seefried; Ryan A. Burchfield; Gavin Wiggins; Dana Hewit; Sudarshan Srinivasan; Prasanna Balaprakash; Robert M. Patton; Todd Thomas; Tirthankar Ghosal,,,rag4reports2026.txt
+1,2026,paper,ORCHID: Orchestrated Retrieval-Augmented Classification of High-Risk Property with Intelligent Decision-Making,Sanjay Das; Maria Mahbub; Vanessa Lama; Brian Starks; Christopher Polchek; Saffell Silvers; Lauren Deck; Prasanna Balaprakash; Robert M. Patton; Tirthankar Ghosal,,,rag4reports2026.txt
+1,2026,paper,A Pipeline to Bootstrap the Evaluation of Retrieval-Augmented Generation for the Automation of Systematic Reviews in Computer Science,Pierre Achkar; Tim Gollub; Arno Simons; Harrisen Scells; Maik Fröbe; Martin Potthast,,,rag4reports2026.txt
+1,2026,paper,UNH @ Rag4Reports: A Broad Exploration of LLM-Judges for RAG,Minna Tran; Ryan McCarthy; Aiden Parsons; Jaren Unzen; Laura Dietz,,,rag4reports2026.txt
+1,2026,paper,Crucible @ Rag4Reports: Generating Nuggets for Report Generation and Evaluation,Laura Dietz; Eugene Yang,,,rag4reports2026.txt
+1,2026,paper,GenAIus at RAG4Reports 2026: Citation-Aware Compression for Multilingual Report Generation,Reyyan Yeniterzi; Suveyda Yeniterzi,,,rag4reports2026.txt
+1,2026,paper,AMU at RAG4Reports 2026 Task B: A Practical Multilingual RAG Pipeline for Citation-Grounded Reports,Maciej Czajka; Piotr Jabłoński; Mateusz Czajka; Konrad Pierzyński; Krzysztof Jassem,,,rag4reports2026.txt
+1,2026,paper,Exploring Capability Thresholds in Ultra-Lightweight LLM Judges for Nugget-Based Report Evaluation,Mann Bajpai; Pulkit Chatwal; Priyanshu Deswal; Harish Pratap Singh; Santosh Kumar Mishra,,,rag4reports2026.txt
+1,2026,paper,EFSG: Evidence-First Structured Generation for Multilingual RAG Report Generation,Shaurya Gupta; Jatin Bedi,,,rag4reports2026.txt
+1,2026,paper,Adapting AutoARGUE for Automatic Report Evaluation under Missing Citation Annotations,Divrose Kaur; Jatin Bedi; Jasmeet Singh,,,rag4reports2026.txt
+1,2026,paper,JU-NLP-PG at RAG4Reports 2026: Memory-Efficient Multilingual Report Generation with 4-bit Quantized LLMs,Swayam Chatterjee; Dipankar Das,,,rag4reports2026.txt
+1,2026,session,Organizers,,,,rag4reports2026.txt
+1,2026,talk,Organizing committee,Eugene Yang (organizer); Dawn Lawrie (organizer); Sean MacAvaney (organizer); James Mayfield (organizer); Luca Soldaini (organizer); Andrew Yates (organizer),Organizers,,rag4reports2026.txt

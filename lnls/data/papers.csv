@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Finding Sub-task Structure with Natural Language Instruction,Ryokan Ri; Yufang Hou; Radu Marinescu; Akihiro Kishimoto,,,lnls2022.txt
+1,2022,paper,GrammarSHAP: An Efficient Model-Agnostic and Structure-Aware NLP Explainer,Edoardo Mosca; Defne Demirtürk; Luca Mülln; Fabio Raffagnato; Georg Groh,,,lnls2022.txt
+1,2022,paper,Single-Turn Debate Does Not Help Humans Answer Hard Reading-Comprehension Questions,Alicia Parrish; Harsh Trivedi; Ethan Perez; Angelica Chen; Nikita Nangia; Jason Phang; Samuel R. Bowman,,,lnls2022.txt
+1,2022,paper,When Can Models Learn From Explanations? A Formal Framework for Understanding the Roles of Explanation Data,Peter Hase; Mohit Bansal,,,lnls2022.txt
+1,2022,paper,A survey on improving NLP models with human explanations,Mareike Hartmann; Daniel Sonntag,,,lnls2022.txt
+1,2022,session,Organizers,,,,lnls2022.txt
+1,2022,talk,Organizing committee,Jacob Andreas (organizer); Karthik Narasimhan (organizer); Aida Nematzadeh (organizer),Organizers,,lnls2022.txt

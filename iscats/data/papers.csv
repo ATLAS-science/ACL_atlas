@@ -1,0 +1,18 @@
+edition,year,kind,title,people,session,track,programme
+1,1997,paper,Summarising: Where are we now? Where should we go?,Karen Sparck Jones,,,iscats1997.txt
+1,1997,paper,Salience-based Content Characterisation of Text Documents,Branimir Boguraev; Christopher Kennedy,,,iscats1997.txt
+1,1997,paper,Using Lexical Chains for Text Summarization,Regina Barzilay; Michael Elhadad,,,iscats1997.txt
+1,1997,paper,Automated Text Summarization in SUMMARIST,Eduard Hovy; ChinYew Lin,,,iscats1997.txt
+1,1997,paper,How to Appreciate the Quality of Automatic Text Summarization? Examples of FAN and MLUCE Protocols and their Results on SERAPHIN,Jean-Luc Minel; Sylvaine Nugier; Gerald Piat,,,iscats1997.txt
+1,1997,paper,A Proposal for Task-based Evaluation of Text Summarization Systems,Therese Firmin Hand,,,iscats1997.txt
+1,1997,paper,Automatic Text Summarization by Paragraph Extraction,Mandar Mitra; Amit Singhal; Chris Buckley,,,iscats1997.txt
+1,1997,paper,Goal-Directed Approach for Text Summarization,Ryo Ochitani; Yoshio Nakao; Fumihito Nishino,,,iscats1997.txt
+1,1997,paper,Statistical methods for retrieving most significant paragraphs in newspaper articles,Jose Abracos; Gabriel Pereira Lopes,,,iscats1997.txt
+1,1997,paper,Sentence extraction as a classification task,Simone Teufel,,,iscats1997.txt
+1,1997,paper,A Scalable Summarization System Using Robust NLP,Chinatsu Aone; Mary Ellen Okurowski; James Gorlinsky; Bjornar Larsen,,,iscats1997.txt
+1,1997,paper,COSY-MATS: An Intelligent and Scalable Summarisation Shell,Maria Aretoulaki,,,iscats1997.txt
+1,1997,paper,From discourse structures to text summaries,Daniel Marcu,,,iscats1997.txt
+1,1997,paper,SimSum: Simulation of summarizing,Brigitte Endres-Niggemeyer,,,iscats1997.txt
+1,1997,paper,A Formal Model of Text Summarization Based on Condensation Operators of a Terminological Logic,Ulrich Reimer; Udo Hahn,,,iscats1997.txt
+1,1997,session,Organizers,,,,iscats1997.txt
+1,1997,talk,Organizing committee,Inderjeet Mani (organizer); Mark Maybury (organizer),Organizers,,iscats1997.txt

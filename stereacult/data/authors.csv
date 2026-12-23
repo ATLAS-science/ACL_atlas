@@ -1,0 +1,33 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:benjamin-huh,Benjamin Huh,,2,0,0,0,0,0,0,2026,2026,2026,5,0,high,one spelling of the name
+name:alexander-manev-dblpeecxjbdc,Alexander Manev,,1,0,0,0,0,0,0,2026,2026,2026,2,3,high,one spelling of the name
+name:badal-nyalang-dblpedfxigac,Badal Nyalang,,1,0,0,0,0,0,0,2026,2026,2026,0,7,high,one spelling of the name
+name:dong-nguyen,Dong Nguyen,,1,0,0,0,0,0,0,2026,2026,2026,3,1,high,one spelling of the name
+name:franziska-weeber-dblpdajxffei,Franziska Weeber,,1,0,0,0,0,0,0,2026,2026,2026,2,2,high,one spelling of the name
+name:gail-rosen-dblpibxidfd,Gail Rosen,,1,0,0,0,0,0,0,2026,2026,2026,1,6,high,one spelling of the name
+name:gena-heng,Gena Heng,,1,0,0,0,0,0,0,2026,2026,2026,4,0,high,one spelling of the name
+name:georg-groh-dblpajxfddf,Georg Groh,,1,0,0,0,0,0,0,2026,2026,2026,2,3,high,one spelling of the name
+name:gustavo-avina-cerecer,Gustavo Aviña Cerecer,,1,0,0,0,0,0,0,2026,2026,2026,0,8,high,one spelling of the name
+name:hak-hyun-kim,Hak Hyun Kim,,1,0,0,0,0,0,0,2026,2026,2026,1,0,high,one spelling of the name
+name:hyunwoo-yoo-dblpdgfxdfia,Hyunwoo Yoo,,1,0,0,0,0,0,0,2026,2026,2026,1,6,high,one spelling of the name
+name:jens-van-der-weide,Jens van der Weide,,1,0,0,0,0,0,0,2026,2026,2026,3,1,high,one spelling of the name
+name:lukas-ellinger-dblpebdxchci,Lukas Ellinger,,1,0,0,0,0,0,0,2026,2026,2026,2,3,high,one spelling of the name
+name:marianne-schaaphok-dblpdcaxhjfg,Marianne Schaaphok,,1,0,0,0,0,0,0,2026,2026,2026,3,1,high,one spelling of the name
+name:michelle-barbosa-dblpeeaxbcab,Michelle Barbosa,,1,0,0,0,0,0,0,2026,2026,2026,2,2,high,one spelling of the name
+name:roos-m-bakker-dblpdbixheag,Roos M. Bakker,,1,0,0,0,0,0,0,2026,2026,2026,3,1,high,one spelling of the name
+name:ruhaib-muhammad,Ruhaib Muhammad,,1,0,0,0,0,0,0,2026,2026,2026,2,4,high,one spelling of the name
+name:saahas-vijayalakshmi-rajaram,Saahas Vijayalakshmi Rajaram,,1,0,0,0,0,0,0,2026,2026,2026,2,4,high,one spelling of the name
+name:salar-khaleghzadegan-dblpciixjgdc,Salar Khaleghzadegan,,1,0,0,0,0,0,0,2026,2026,2026,4,0,high,one spelling of the name
+name:samar-a-assem,Samar A. Assem,,1,0,0,0,0,0,0,2026,2026,2026,0,9,high,one spelling of the name
+name:sebastian-pado-dblppxsebastianpado,Sebastian Padó,,1,0,0,0,0,0,0,2026,2026,2026,2,2,high,one spelling of the name
+name:sina-bagheri-nezhad-dblpdfixjhed,Sina Bagheri Nezhad,,1,0,0,0,0,0,0,2026,2026,2026,0,10,high,one spelling of the name
+name:suriya-priyan-durairaj,Suriya Priyan Durairaj,,1,0,0,0,0,0,0,2026,2026,2026,2,4,high,one spelling of the name
+name:yanhang-li-dblpedhxicjd,Yanhang Li,,1,0,0,0,0,0,0,2026,2026,2026,2,5,high,one spelling of the name
+name:yash-raj-dblpdaixhejc,Yash Raj,,1,0,0,0,0,0,0,2026,2026,2026,4,0,high,one spelling of the name
+name:yuting-tian-dblpbijxfajj,Yuting Tian,,1,0,0,0,0,0,0,2026,2026,2026,4,0,high,one spelling of the name
+name:zexin-zhuang-dblpedhxijjh,Zexin Zhuang,,1,0,0,0,0,0,0,2026,2026,2026,2,5,high,one spelling of the name
+name:zhichao-fan-dblpbchxdbah,Zhichao Fan,,1,0,0,0,0,0,0,2026,2026,2026,2,5,high,one spelling of the name
+name:nabeel-gillani-dblpbbixcgdb,Nabeel Gillani,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:rolando-coto-solano-dblpbjjxifdi,Rolando Coto-Solano,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:soroush-vosoughi-dblpabxbhaj,Soroush Vosoughi,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:weicheng-ma-dblpbchxdbaa,Weicheng Ma,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"

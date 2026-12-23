@@ -1,0 +1,10 @@
+# CLIIR 2006, held with ACL 2006
+# source: https://aclanthology.org/volumes/W06-8/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Indonesian-Japanese CLIR Using Only Limited Resource | Ayu Purwarianti {Ayu Purwarianti Dblpbfxcfch}; Masatoshi Tsuchiya {Masatoshi Tsuchiya Dblpfbxbbjf}; Seiichi Nakagawa {Seiichi Nakagawa Dblpbhxbcbj}
+Hybrid Systems for Information Extraction and Question Answering | Rodolfo Delmonte {Rodolfo Delmonte Dblphcxcdbg}
+Extracting Key Phrases to Disambiguate Personal Name Queries in Web Search | Danushka Bollegala {Danushka Bollegala Dblpbxdanushkabollegala}; Yutaka Matsuo {Yutaka Matsuo Dblpmxymatsuo}; Mitsuru Ishizuka {Mitsuru Ishizuka Dblpixmishizuka}
+How to Find Better Index Terms Through Citations | Anna Ritchie {Anna Ritchie Dblpacxfddb}; Simone Teufel {Simone Teufel Dblpgbxgece}; Stephen Robertson {Stephen Robertson Dblprxserobertson}
+Exploring Semantic Constraints for Document Retrieval | Hua Cheng; Yan Qu {Yan Qu Dblpcixchb}; Jesse Montgomery {Jesse Montgomery Dblpfbxcghd}; David A. Evans {David A. Evans Dblphbxfhaf}
+@session Organizers |
+@talk Organizing committee | John Tait {John Tait Dblptxjohntait} [organizer]; Michael Oakes {Michael Oakes Dblpdjxgigi} [organizer]

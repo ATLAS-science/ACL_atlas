@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2005,paper,TextTree Construction for Parser and Treebank Development,Paula S. Newman,,,aclsoftware2005.txt
+1,2005,paper,Evaluating and Integrating Treebank Parsers on a Biomedical Corpus,Andrew B. Clegg; Adrian J. Shepherd,,,aclsoftware2005.txt
+1,2005,paper,Interleaved Preparation and Output in the COMIC Fission Module,Mary Ellen Foster,,,aclsoftware2005.txt
+1,2005,paper,Designing an Extensible API for Integrating Language Modeling and Realization,Michael White,,,aclsoftware2005.txt
+1,2005,paper,The Evolution of Dominance Constraint Solvers,Alexander Koller; Stefan Thater,,,aclsoftware2005.txt
+1,2005,paper,Hunmorph: Open Source Word Analysis,Viktor Trón; Gyögy Gyepesi; Péter Halácsky; András Kornai; László Németh; Dániel Varga,,,aclsoftware2005.txt
+1,2005,paper,Scaling High-Order Character Language Models to Gigabytes,Bob Carpenter,,,aclsoftware2005.txt
+1,2005,paper,XFST2FSA: Comparing Two Finite-State Toolboxes,Yael Cohen-Sygal; Shuly Wintner,,,aclsoftware2005.txt

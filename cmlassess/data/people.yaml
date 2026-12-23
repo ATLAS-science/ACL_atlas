@@ -1,0 +1,29 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alessandro-lenci-dblpacxchab, dblp: "02/2701"}
+  - {id: name:cedrick-fairon-dblpgjxbhbd, dblp: "69/1713"}
+  - {id: name:clare-r-voss-dblpebxdhjc, dblp: "41/3792"}
+  - {id: name:claudia-soria-dblpjfxdbhj, dblp: "95/3179"}
+  - {id: name:gina-anne-levow-dblphexbbij, dblp: "74/1189"}
+  - {id: name:jill-burstein-dblpbixgbgj, dblp: "18/6169"}
+  - {id: name:john-fairfield-dblpiexjhad, dblp: "84/9703"}
+  - {id: name:kathleen-f-mccoy-dblpbebxdjcg, dblp: "141/3926"}
+  - {id: name:laura-mayfield-tomokiyo-dblphixbgfb, dblp: "78/1651"}
+  - {id: name:lisa-n-michaud-dblpjaxbejd, dblp: "90/1493"}
+  - {id: name:mari-broman-olsen-dblpdexbiac, dblp: "34/1802"}
+  - {id: name:martin-chodorow-dblpeexjgc, dblp: "44/962"}
+  - {id: name:paul-mcfetridge-dblpegxegji, dblp: "46/4698"}
+  - {id: name:simonetta-montemagni-dblpifxbbhg, dblp: "85/1176"}
+  - {id: name:susanne-burger-dblpbaxeade, dblp: "10/4034"}
+  - {id: name:trude-heift-dblpejxfcec, dblp: "49/5242"}
+  - {id: name:vito-pirrelli-dblpccxjcj, dblp: "22/929"}

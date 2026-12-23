@@ -1,0 +1,24 @@
+# Settings of the SIGLEX 99 atlas. It has no repository of its own: it lives in
+# the folder siglex99/ of this conference atlas, and its page is docs/siglex99/
+# (build: ATLAS_SUB=siglex99). Made by tools/import_workshops.py.
+id: siglex99
+short: "SIGLEX 99"
+name: "SIGLEX Workshop on Standardizing Lexical Resources"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ACL_atlas
+site: https://atlas-science.github.io/ACL_atlas/siglex99/
+intro: >-
+  Every circle is a person who took part in SIGLEX 99 (SIGLEX Workshop on Standardizing Lexical Resources).
+  It is about one common form for the dictionaries that programs use.
+  It was held together with ACL, the Annual Meeting of the Association for Computational Linguistics (1999), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and organizers come from the books of the workshop in the ACL Anthology, the open library of the study of
+  language with computers; dblp, the computer science bibliography, gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the organizers of 1999 (the ACL Anthology does not name them).
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

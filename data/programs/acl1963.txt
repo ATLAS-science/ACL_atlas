@@ -1,0 +1,38 @@
+# ACL 1963
+# source: https://aclanthology.org/volumes/1963.earlymt-1/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
+# the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Necessity of introducing some information provided by transformational analysis into MT algorithms | Irena Bellert {Irena Bellert Dblpebxfdcg}
+The use of a random access device for dictionary lookup | Robert S. Betz; Walter Hoffman {Walter Hoffman Dblpfhxcgjg}
+Generative processes for Russian impersonal sentences | C. G. Borkowski; L. R. Micklesen
+Concerning the role of sub-grammars in machine translation | Joyce M. Brady; William B. Estes
+Word-meaning and sentence-meaning | Elinor K. Charney
+Translating ordinary language into symbolic logic | Jared L. Darlington {Jared L. Darlington Dblpddxbhdf}
+The graphic structure of word-breaking | J. L. Dolby; H. L. Resnikoff
+Writing of Chinese recognition grammar for machine translation | Ching-yi Dougherty {Ching-yi Dougherty Dblpbcgxiegc}
+The behavior of English articles | H. P. Edmundson
+On representing syntactic structure | E. R. Gammon
+La traduction automatique et l’enseignement du russe | Yves Gentilhomme
+Word and context association by means of linear networks | Vincent E. Giuliano {Vincent E. Giuliano Dblpafxbdfe}
+A study of the combinatorial properties of Russian nouns | Kenneth E. Harper {Kenneth E. Harper Dblpfbxghjh}
+Connectability calculations, syntactic functions, and Russian syntax | David G. Hays {David G. Hays Dblpggxdeai}
+Punctuation and automatic syntactic analysis | Lydia Hirschberg
+Application of decision tables to syntactic analysis | Walter Hoffman {Walter Hoffman Dblpfhxcgjg}; Amelia Janiotis; Sidney Simon
+Simultaneous computation of lexical and extralinguistic information measures in dialogue | Joseph Jaffe
+Design of a generalized information system | Ronald W. Jonas {Ronald W. Jonas Dblpbcexfije}
+Some experiments performed with an automatic paraphraser | Sheldon Klein {Sheldon Klein Dblpigxecef}
+Interlingual correspondence at the syntactic level | Edward S. Klima {Edward S. Klima Dblpdbhxabgj}
+Sentence structure diagrams | Susumu Kuno {Susumu Kuno Dblpacxfabj}
+Linguistic structure and machine translation | Sydney M. Lamb {Sydney M. Lamb Dblpcaaxcied}
+On redundancy in artificial languages | W. P. Lehmann
+A procedure for automatic sentence structure analysis | D. Lieberman
+An algorithm for the translation of Russian inorganic-chemistry terms | L. R. Micklesen; P. H. Smith
+The application of table processing concepts to the Sakai translation technique | A. Opler; R. Silverstone; Y. Saleh; M. Hildebran; I. Slutzky
+Slavic languages—comparative morphosyntactic research | Milos Pacak {Milos Pacak Dblpajxfhjh}
+Types of language hierarchy | E. D. Pendergraft
+Path economization in exhaustive left-to-right syntactic analysis | Warren J. Plath {Warren J. Plath Dblpdexggg}
+A computer representation for semantic information | Bertram Raphael {Bertram Raphael Dblpibxdhij}
+Specifications for generative grammars used in language data processing | Robert Tabory
+Collecting linguistic data for the grammar of a language | Wayne Tosh
+Derivational suffixes in Russian general vocabulary and in chemical nomenclature | John H. Wahlgren
+On the order of clauses | Victor H. Yngve {Victor H. Yngve Dblpbjxgdge}

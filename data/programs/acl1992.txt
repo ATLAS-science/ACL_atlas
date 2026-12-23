@@ -1,0 +1,58 @@
+# ACL 1992
+# source: https://aclanthology.org/events/acl-1992/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
+# the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Inferring Discourse Relations in Context | Alex Lascarides {Alex Lascarides Dblpbexbgdf}; Nicholas Asher {Nicholas Asher Dblpddxddia}; Jon Oberlander {Jon Oberlander Dblpegxfhhj}
+An Algorithm for VP Ellipsis | Daniel Hardt {Daniel Hardt Dblpeaxfhhd}
+A Simple but Useful Approach to Conjunct Identification | Rajeev Agarwal {Rajeev Agarwal Dblpccxdgdb}; Lois Boggess {Lois Boggess Dblpijxbfie}
+The Representation of Multimodal User Interface Dialogues Using Discourse Pegs | Susann Luperfoy {Susann LuperFoy Dblpaexbdjj}
+Monotonic Semantic Interpretation | Hiyan Alshawi {Hiyan Alshawi Dblpcfxeeae}; Richard Crouch {Richard Crouch Dblpjgxchge}
+Efficiency, Robustness and Accuracy in picky Chart Parsing | David M. Magerman {David M. Magerman Dblpedxdejg}; Carl Weir {Carl Weir Dblpefxeahj}
+A Functional Approach to Generation with TAG | Kathleen F. McCoy {Kathleen F. McCoy Dblpbebxdjcg}; K. Vijay-Shanker {K. Vijay-Shanker Dblpgaxgabj}; Gijoo Yang {Gijoo Yang Dblpibxgdjg}
+Integrating Multiple Knowledge Sources for Detection and Correction of Repairs in Human-Computer Dialog | John Bear {John Bear Dblphdxbccj}; John Dowding {John Dowding Dblpbixdjdj}; Elizabeth Shriberg {Elizabeth Shriberg Dblpfdxcgii}
+Conversational Implicatures in Indirect Replies | Nancy Green {Nancy Green Dblpfbxfdec}; Sandra Carberry {Sandra Carberry Dblpiexbbga}
+Reasoning with Descriptions of Trees | James Rogers {James Rogers Dblpjfxgbag}; K. Vijay-Shanker {K. Vijay-Shanker Dblpgaxgabj}
+Comparing Two Grammar-Based Generation Algorithms: A Case Study | Miroslav Martinovic {Miroslav Martinovic Dblpbixdddg}; Tomek Strzalkowski {Tomek Strzalkowski Dblpsxtomekstrzalkowski}
+Recognition of Linear Context-Free Rewriting Systems | Giorgio Satta {Giorgio Satta Dblpgjxggee}
+Accommodating Context Change | Bonnie Lynn Webber {Bonnie Webber Dblpjfxehdd}; Breck Baldwin {Breck Baldwin Dblpiexdcif}
+Information Retrieval Using Robust Natural Language Processing | Tomek Strzalkowski {Tomek Strzalkowski Dblpsxtomekstrzalkowski}; Barbara Vauthey {Barbara Vauthey Dblpidxdhea}
+Prosodic Aids to Syntactic and Semantic Analysis of Spoken English | Chris Rowles {Chris Rowles Dblpghxbdjj}; Xiuming Huang {Xiuming Huang Dblpchxefch}
+Understanding Natural Language Instructions: The Case of Purpose Clauses | Barbara Di Eugenio {Barbara Di Eugenio Dblpddxfdie}
+Inside-Outside Reestimation From Partially Bracketed Corpora | Fernando Pereira {Fernando Pereira Dblppxfernandocnpereira}; Yves Schabes {Yves Schabes Dblpcexbfd}
+Linear Context-Free Rewriting Systems and Deterministic Tree-Walking Transducers | David J. Weir {David Weir Dblpaexdicc}
+A Connectionist Parser for Structure Unification Grammar | James B. Henderson {James Henderson Dblphxjameshenderson}
+Would I Lie to You? Modelling Misrepresentation and Context in Dialogue | Carl Gutwin {Carl Gutwin Dblpgxcarlgutwin}; Gordon McCalla {G.I. McCalla Dblpeaxdbii}
+Lattice-Based Word Identification in CLARE | David M. Carter {David Carter Dblpefxbcgf}
+An Alternative Conception of Tree-Adjoining Derivation | Yves Schabes {Yves Schabes Dblpcexbfd}; Stuart M. Shieber {Stuart M. Shieber Dblpsxstuartmshieber}
+GPSM: A Generalized Probabilistic Semantic Model for Ambiguity Resolution | Jing-Shin Chang {Jing-Shin Chang Dblpfaxcabf}; Yih-Fen Luo {Yih-Fen Luo Dblpagxgejc}; Keh-Yih Su {Keh-Yih Su Dblpbcxji}
+Development and Evaluation of a Broad-Coverage Probabilistic Grammar of English-Language Computer Manuals | Ezra Black {Ezra Black Dblpdfxbiji}; John Lafferty {John Lafferty Dblpegxgicd}; Salim Roukos {Salim Roukos Dblpabxbebh}
+Modeling Negotiation Subdialogues | Lynn Lambert {Lynn Lambert Dblpaixfcch}; Sandra Carberry {Sandra Carberry Dblpiexbbga}
+Handling Linear Precedence Constraints by Unification | Judith Engelkamp {Judith Engelkamp Dblpiaxbeec}; Gregor Erbach {Gregor Erbach Dblpcfxggai}; Hans Uszkoreit {Hans Uszkoreit Dblpdexfhcf}
+A Unification-Based Semantic Interpretation for Coordinate Constructs | Jong C. Park {Jong C. Park Dblphdxfdhg}
+Corpus-Based Acquisition of Relative Pronoun Disambiguation Heuristics | Claire Cardie {Claire Cardie Dblpcxclairecardie}
+Association-based Natural Language Processing with Neural Networks | Kazuhiro Kimura {Kazuhiro Kimura Dblpghxedhc}; Takashi Uzuoka; Sin-ya Amano {Shin-ya Amano Dblpahxdbhj}
+Tense Trees as the “Fine Structure” of Discourse | Chung Hee Hwang {Chung Hee Hwang Dblpbjxfeae}; Lenhart K. Schubert {Lenhart K. Schubert Dblpsxlenhartkschubert}
+Connection Relations and Quantifier Scope | Longin Latecki {Longin Jan Latecki Dblpeexbgdd}
+Estimating Upper and Lower Bounds on the Performance of Word-Sense Disambiguation Programs | William Gale {William A. Gale Dblpbcxeabb}; Kenneth Ward Church {Kenneth Church Dblpcxkennethwardchurch}; David Yarowsky {David Yarowsky Dblpcfxdiaf}
+A Parameterized Approach to Integrating Aspect With Lexical-Semantics for Machine Translation | Bonnie J. Dorr {Bonnie J. Dorr Dblpdxbonniejdorr}
+Using Classification to Generate Text | Ehud Reiter {Ehud Reiter Dblpcbxdhba}; Chris Mellish {Chris Mellish Dblphcxcefj}
+Correcting Illegal NP Omissions Using Local Focus | Linda Z. Suri {Linda Z. Suri Dblphfxghf}
+Some Problematic Cases of VP Ellipsis | Daniel Hardt {Daniel Hardt Dblpeaxfhhd}
+Understanding Repetition in Natural Language Instructions - The Semantics of Extent | Sheila Rock {Sheila Rock Dblpcixeadc}
+On the Intonation of Mono- and Di-Syllabic Words Within the Discourse Framework of Conversational Games | Jacqueline C. Kowtko {Jacqueline C. Kowtko Dblpcjxdfad}
+Right Association Revisited | Michael Niv {Michael Niv Dblpgexbgcg}
+An LR Category-Neutral Parser With Left Corner Prediction | Paola Merlo {Paola Merlo Dblpjexcjah}
+Incremental Dependency Parsing | Vincenzo Lombardo {Vincenzo Lombardo Dblpdcxdfii}
+Documentation Parser to Extract Software Test Conditions | Patricia Lutsky {Patricia Lutsky Dblpdexcheb}
+A Linguistic and Computational Analysis of the German “Third Construction” | Owen Rambow {Owen Rambow Dblpffxbdda}
+A CCG Approach to Free Word Order Languages | Beryl Hoffman {Beryl Hoffman Dblpeexecgc}
+Information States as First Class Citizens | Jorgen Villadsen {Jorgen Villadsen Dblpvxjorgenvilladsen}
+Spatial Lexicalization in the Translation of Prepositional Phrases | Arturo Trujillo {Arturo Trujillo Dblphgxffg}
+Metonymy: Reassessment, Survey of Acceptability, and Its Treatment in a Machine Translation System | Shin-ichiro Kamei {Shin-ichiro Kamei Dblpabxgcbb}; Takahiro Wakao {Takahiro Wakao Dblpchxgifc}
+A Basis for a Formalization of Linguistic Style | Stephen J. Green {Stephen J. Green Dblpfcxcabj}
+Elaboration in Object Descriptions Through Examples | Vibhu O. Mittal {Vibhu O. Mittal Dblpcbxfbbh}
+The Expression of Local Rhetorical Relations in Instructional Text | Keith Vander Linden {Keith Vander Linden Dblpjjxfbea}
+Generating a Specific Class of Metaphors | Mark Alan Jones {Mark Alan Jones Dblpjjxfgih}
+SEXTANT: Exploring Unexplored Contexts for Semantic Extraction From Syntactic Analysis | Gregory Grefenstette {Gregory Grefenstette Dblpegxjgi}
+A Class-Based Approach to Lexical Discovery | Philip Resnik {Philip Resnik Dblppxphilipresnik}
+Sense-Linking in a Machine Readable Dictionary | Robert Krovetz {Robert Krovetz Dblphfxgge}

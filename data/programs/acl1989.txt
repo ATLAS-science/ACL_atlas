@@ -1,0 +1,38 @@
+# ACL 1989
+# source: https://aclanthology.org/events/acl-1989/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
+# the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A Transfer Model Using a Typed Feature Structure Rewriting System With Inheritance | Mini Zajac {Mini Zajac Dblpeexefbc}
+A Semantic-Head-Driven Generation Algorithm for Unification-Based Formalisms | Stuart M. Shieber {Stuart M. Shieber Dblpsxstuartmshieber}; Gertjan van Noord {Gertjan van Noord Dblpajxebed}; Robert C. Moore {Robert C. Moore Dblpdbxjhj}; Fernando C. N. Pereira {Fernando Pereira Dblppxfernandocnpereira}
+A Three-Valued Interpretation of Negation in Feature Structure Descriptions | Anuj Dawar {Anuj Dawar Dblpdxanujdawar}; K. Vijay-Shanker {K. Vijay-Shanker Dblpgaxgabj}
+Logical Forms in the Core Language Engine | Hiyan Alshawi {Hiyan Alshawi Dblpcfxeeae}; Jan van Eijck {Jan van Eijck Dblpijxcbjf}
+Unification-Based Semantic Interpretation | Robert C. Moore {Robert C. Moore Dblpdbxjhj}
+Reference to Locations | Lewis G. Creary {Lewis G. Creary Dblpaaxgibb}; J. Mark Gawron {Jean Mark Gawron Dblpbhxfhbi}; John Nerbonne {John Nerbonne Dblpnxjohnnerbonne}
+Getting at Discourse Referents | Rebecca J. Passonneau {Rebecca J. Passonneau Dblpaexgjg}
+Conversationally Relevant Descriptions | Amichai Kronfeld {Amichai Kronfeld Dblpbjxdjgf}
+Cooking Up Referring Expressions | Robert Dale {Robert Dale Dblpjcxfjed}
+Word Association Norms, Mutual Information, and Lexicography | Kenneth Ward Church {Kenneth Church Dblpcxkennethwardchurch}; Patrick Hanks {Patrick Hanks Dblpahxhada}
+Lexical Access in Connected Speech Recognition | Ted Briscoe {Ted Briscoe Dblpagxgccc}
+Dictionaries, Dictionary Grammars and Dictionary Entry Parsing | Mary S. Neff {Mary S. Neff Dblpjfxeegb}; Branimir K. Boguraev {B.K. Boguraev Dblpagxcibd}
+Some Chart-Based Techniques for Parsing Ill-Formed Input | Chris S. Mellish {Chris Mellish Dblphcxcefj}
+On Representing Governed Prepositions and Handling “Incorrect” and Novel Prepositions | Hatte R. Blejer {Hatte R. Blejer Dblpidxcbgj}; Sharon Flank {Sharon Flank Dblpjdxeacb}; Andrew Kehler {Andrew Kehler Dblpgbxgige}
+Acquiring Disambiguation Rules From Text | Donald Hindle {Donald Hindle Dblpiexgjed}
+The Effects of Interaction on Spoken Discourse | Sharon L. Oviatt {Sharon L. Oviatt Dblpoxsharonloviatt}; Philip R. Cohen {Philip R. Cohen Dblpgjxbhig}
+How to cover a grammar | René Leermakers {René Leermakers Dblpggxfeje}
+The Structure of Shared Forests in Ambiguous Parsing | Sylvie Billot {Sylvie Billot Dblpicxeagj}; Bernard Lang {Bernard Lang Dblpjhxecgh}
+A Calculus for Semantic Composition and Scoping | Fernando C.N. Pereira {Fernando Pereira Dblppxfernandocnpereira}
+A General Computational Treatment Of The Comparative | Carol Friedman {Carol Friedman Dblpgixgagb}
+The Lexical Semantics of Comparative Expressions in a Multi-Level Semantic Processor | Duane E. Olawsky {Duane E. Olawsky Dblpffxchcf}
+Automatic Acquisition of the Lexical Semantics of Verbs From Sentence Frames | Mort Webster {Mort Webster Dblpiaxfdie}; Mitch Marcus {Mitch Marcus Dblpijxciab}
+Computer Aided Interpretation of Lexical Cooccurrences | Paola Velardi {Paola Velardi Dblpbcxciah}; Maria Teresa Pazienza {Maria Teresa Pazienza Dblpjixcahg}
+A Hybrid Approach to Representation in the Janus Natural Language Processor | Ralph M. Weischedel {Ralph M. Weischedel Dblpbfxehbe}
+Planning Text for Advisory Dialogues | Johanna D. Moore {Johanna D. Moore Dblpmxjohannadmoore}; Cecile L. Paris {Cecile Paris Dblppxcparis}
+Two Constraints on Speech Act Ambiguity | Elizabeth A. Hinkelman {Elizabeth A. Hinkelman Dblpdgxcaih}; James F. Allen {James F. Allen Dblpaxjfallen}
+Treatment of Long Distance Dependencies in LFG and TAG: Functional Uncertainty in LFG Is a Corollary in TAG | Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}; K. Vijay-Shanker {K. Vijay-Shanker Dblpgaxgabj}
+Tree Unification Grammar | Fred Popowich {Fred Popowich Dblppxfpopowich}
+A Generalization of the Offline Parsable Grammars | Andrew Haas {Andrew Haas Dblpcaxdd}
+Discourse Entities in Janus | Damaris M. Ayuso {Damaris M. Ayuso Dblpjexbadj}
+Evaluating Discourse Processing Algorithms | Marilyn A. Walker {Marilyn Walker Dblpwxmarilynawalker}
+A Computational Mechanism for Pronominal Reference | Robert J. P. Ingria {Robert Ingria Dblpicxcjai}; David Stallard {David Stallard Dblphixebaf}
+Parsing as Natural Deduction | Esther Konig {Esther Konig Dblphfxdgei}
+Efficient Parsing for French | Claire Gardent {Claire Gardent Dblphbxgibj}; Gabriel G. Bias; Pierre-Frangois Jurie {Pierre-Frangois Jurie Dblpfaxejjc}; Karine Baschung {Karine Baschung Dblphixcfgb}

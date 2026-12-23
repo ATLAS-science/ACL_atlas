@@ -1,0 +1,25 @@
+# LACSS 2014, held with ACL 2014
+# source: https://aclanthology.org/volumes/W14-25/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Is It All in the Phrasing? Computational Explorations in How We Say What We Say, and Why It Matters | Lillian Lee {Lillian Lee Dblplxlillianlee}
+Creating and Destroying Party Brands | Justin Grimmer {Justin Grimmer Dblpbgfxahic}
+Sociolinguistics for Computational Social Science | Sali Tagliamonte {Sali Tagliamonte Dblpbffxhbcd}
+Location and Language Use in Social Media | Ed Chi {Ed Chi Dblpbdxdba}
+Overview of the 2014 NLP Unshared Task in PoliInformatics | Noah A. Smith {Noah A. Smith Dblpjaxfcae}; Claire Cardie {Claire Cardie Dblpcxclairecardie}; Anne Washington {Anne Washington Dblpgaxcjdc}; John Wilkerson {John Wilkerson Dblpbbgxafei}
+Context-based Natural Language Processing for GIS-based Vague Region Visualization | Wei Chen {Wei Chen Dblpbibxcidc}
+Extracting Socioeconomic Patterns from the News: Modelling Text and Outlet Importance Jointly | Vasileios Lampos {Vasileios Lampos Dblpffxidff}; Daniel Preoţiuc-Pietro {Daniel Preoţiuc-Pietro Dblpbcgxiggi}; Sina Samangooei {Sina Samangooei Dblphdxgdd}; Douwe Gelling {Douwe Gelling Dblpbeixefhg}; Trevor Cohn {Trevor Cohn Dblpggxegbd}
+Fact Checking: Task definition and dataset construction | Andreas Vlachos {Andreas Vlachos Dblpbixbahbyb}; Sebastian Riedel {Sebastian Riedel Dblpbixddeiyb}
+Finding Eyewitness Tweets During Crises | Fred Morstatter {Fred Morstatter Dblpfbxjgih}; Nichola Lubold {Nichola Lubold Dblpbedxhaib}; Heather Pon-Barry {Heather Pon-Barry Dblpaexggjf}; Jürgen Pfeffer {Jürgen Pfeffer Dblpcfxbbcah}; Huan Liu {Huan Liu Dblpjcxdajyb}
+Inducing Information Structures for Data-driven Text Analysis | Andrew Salway {Andrew Salway Dblpjdxfiji}; Samia Touileb {Samia Touileb Dblpbeixefcg}; Endre Tvinnereim {Endre Tvinnereim Dblpcbdxjbbf}
+Information density, Heaps’ Law, and perception of factiness in news | Miriam Boon {Miriam Boon Dblpbjfxdjic}
+Measuring the Public Accountability of New Modes of Governance | Bruno Wueest {Bruno Wueest Dblpcbdxjbai}; Gerold Schneider {Gerold Schneider Dblpbdxejga}; Michael Amsler {Michael Amsler Dblpbcjxfchi}
+Optimizing Features in Active Machine Learning for Complex Qualitative Content Analysis | Jasy Suet Yan Liew {Jasy Suet Yan Liew Dblphdxjfjh}; Nancy McCracken {Nancy McCracken Dblpfexeiei}; Shichun Zhou {Shichun Zhou Dblpcbdxjbbh}; Kevin Crowston {Kevin Crowston Dblpjhxgjdc}
+Power of Confidence: How Poll Scores Impact Topic Dynamics in Political Debates | Vinodkumar Prabhakaran {Vinodkumar Prabhakaran Dblpgexjcib}; Ashima Arora {Ashima Arora Dblpbdhxjhgj}; Owen Rambow {Owen Rambow Dblpffxbdda}
+Predicting Fine-grained Social Roles with Selectional Preferences | Charley Beller {Charley Beller Dblpbdgxihag}; Craig Harman {Craig Harman Dblpbdexachh}; Benjamin Van Durme {Benjamin Van Durme Dblpagxehhf}
+Predicting Party Affiliations from European Parliament Debates | Bjørn Høyland {Bjørn Høyland Dblpebxhigg}; Jean-François Godbout {Jean-François Godbout Dblpcbdxjaje}; Emanuele Lapponi {Emanuele Lapponi Dblpbcexdbab}; Erik Velldal {Erik Velldal Dblpaexicbi}
+Temporal Analysis of Language through Neural Language Models | Yoon Kim {Yoon Kim Dblpahxbfab}; Yi-I Chiu {Yi-I Chiu Dblpbbhxeiff}; Kentaro Hanaki {Kentaro Hanaki Dblpbegxaedh}; Darshan Hegde {Darshan Hegde Dblpbegxafeg}; Slav Petrov {Slav Petrov Dblpbixfjag}
+Using Simple NLP Tools to Trace the Globalization of the Art World | Mohamed AlTantawy {Mohamed AlTantawy Dblphhxhjii}; Alix Rule {Alix Rule Dblpcbdxjbcc}; Owen Rambow {Owen Rambow Dblpffxbdda}; Zhongyu Wang {Zhongyu Wang Dblpjexbaeef}; Rupayan Basu {Rupayan Basu Dblpbigxhheh}
+Issue Framing as a Generalizable Phenomenon | Amber Boydstun {Amber Boydstun Dblpbggxbhai}
+“I Want to Talk About, Again, My Record On Energy ...”: Modeling Agendas and Framing in Political Debates and Other Conversations | Philip Resnik {Philip Resnik Dblppxphilipresnik}
+@session Organizers |
+@talk Organizing committee | Cristian Danescu-Niculescu-Mizil {Cristian Danescu-Niculescu-Mizil Dblpejxdjhg} [organizer]; Jacob Eisenstein {Jacob Eisenstein Dblpicxcdaf} [organizer]; Kathleen McKeown {Kathleen McKeown Dblpmxkathleenmckeown} [organizer]; Noah A. Smith {Noah A. Smith Dblpjaxfcae} [organizer]

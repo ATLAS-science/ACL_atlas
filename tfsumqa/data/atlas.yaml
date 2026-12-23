@@ -1,0 +1,23 @@
+# Settings of the Task-Focused Summarization and QA atlas. It has no repository of its own: it lives in
+# the folder tfsumqa/ of this conference atlas, and its page is docs/tfsumqa/
+# (build: ATLAS_SUB=tfsumqa). Made by tools/import_workshops.py.
+id: tfsumqa
+short: "Task-Focused Summarization and QA"
+name: "Workshop on Task-Focused Summarization and Question Answering"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ACL_atlas
+site: https://atlas-science.github.io/ACL_atlas/tfsumqa/
+intro: >-
+  Every circle is a person who took part in Task-Focused Summarization and QA (Workshop on Task-Focused Summarization and Question Answering).
+  It is about short answers made of many texts for one concrete task.
+  It was held together with ACL, the Annual Meeting of the Association for Computational Linguistics (2006), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and organizers come from the books of the workshop in the ACL Anthology, the open library of the study of
+  language with computers; dblp, the computer science bibliography, gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: ""
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

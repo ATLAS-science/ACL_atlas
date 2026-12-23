@@ -1,0 +1,12 @@
+# Linguistic Structure in Neural NLP 2018, held with ACL 2018
+# source: https://aclanthology.org/volumes/W18-29/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Compositional Morpheme Embeddings with Affixes as Functions and Stems as Arguments | Daniel Edmiston {Daniel Edmiston Dblpcchxchgg}; Karl Stratos {Karl Stratos Dblpahxbbcjd}
+Unsupervised Source Hierarchies for Low-Resource Neural Machine Translation | Anna Currey {Anna Currey Dblpbifxfffc}; Kenneth Heafield {Kenneth Heafield Dblpibxdfea}
+Latent Tree Learning with Differentiable Parsers: Shift-Reduce Parsing and Chart Parsing | Jean Maillard {Jean Maillard Dblpbggxbjha}; Stephen Clark {Stephen Clark Dblpbcxddg}
+Syntax Helps ELMo Understand Semantics: Is Syntax Still Relevant in a Deep Neural Architecture for SRL? | Emma Strubell {Emma Strubell Dblpbfdxccfd}; Andrew McCallum {Andrew McCallum Dblpmxandrewmccallum}
+Subcharacter Information in Japanese Embeddings: When Is It Worth It? | Marzena Karpinska {Marzena Karpinska Dblpcadxfaca}; Bofang Li {Bofang Li Dblpbhdxejif}; Anna Rogers {Anna Rogers Dblpcadxjegc}; Aleksandr Drozd {Aleksandr Drozd Dblpagxbajfh}
+A neural parser as a direct classifier for head-final languages | Hiroshi Kanayama {Hiroshi Kanayama Dblpejxeijg}; Masayasu Muraoka {Masayasu Muraoka Dblpbhexhdcb}; Ryosuke Kohita {Ryosuke Kohita Dblpcaexbagb}
+Syntactic Dependency Representations in Neural Relation Classification | Farhad Nooralahzadeh {Farhad Nooralahzadeh Dblpbfbxieha}; Lilja Øvrelid {Lilja Øvrelid Dblpadxghjh}
+@session Organizers |
+@talk Organizing committee | Georgiana Dinu {Georgiana Dinu Dblpebxbbji} [organizer]; Miguel Ballesteros {Miguel Ballesteros Dblpdixiagf} [organizer]; Avirup Sil {Avirup Sil Dblpahxbaeij} [organizer]; Sam Bowman {Sam Bowman Dblpbbgxafac} [organizer]; Wael Hamza {Wael Hamza Dblpfixeahf} [organizer]; Anders Sogaard {Anders Sogaard Dblpdaxchfg} [organizer]; Tahira Naseem {Tahira Naseem Dblpeexgec} [organizer]; Yoav Goldberg {Yoav Goldberg Dblpgixfcjg} [organizer]

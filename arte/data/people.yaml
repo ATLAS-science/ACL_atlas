@@ -1,0 +1,31 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:angelo-dalli-dblpgfxcfje, dblp: "65/2594"}
+  - {id: name:ben-wellner-dblphhxbegg, dblp: "77/1466"}
+  - {id: name:bonnie-webber-dblpjfxehdd, dblp: "95/4733"}
+  - {id: name:branimir-boguraev-dblpagxcibd, dblp: "06/2813"}
+  - {id: name:david-ahn-dblpjixeged, dblp: "98/4643"}
+  - {id: name:duncan-davidson-dblpcdxbgff, dblp: "23/1655"}
+  - {id: name:estela-saquete-dblpsxestelasaqueteboro, dblp: "s/EstelaSaqueteBoro"}
+  - {id: name:feng-pan-dblpiexbhgjybc, dblp: "84/1769-12"}
+  - {id: name:gail-sinclair-dblpiixeabj, dblp: "88/4019"}
+  - {id: name:inderjeet-mani-dblphixbdda, dblp: "78/1330"}
+  - {id: name:james-pustejovsky-dblphfxfde, dblp: "75/534"}
+  - {id: name:jerry-r-hobbs-dblpjjxfgeg, dblp: "99/5646"}
+  - {id: name:matteo-negri-dblpjfxdghi, dblp: "95/3678"}
+  - {id: name:patricio-martinez-barco-dblpeexecjc, dblp: "44/4292"}
+  - {id: name:pawel-mazur-dblpgixdbfd, dblp: "68/3153"}
+  - {id: name:rafael-munoz-dblpmxrafaelmunoz, dblp: "m/RafaelMunoz"}
+  - {id: name:robert-dale-dblpjcxfjed, dblp: "92/5943"}
+  - {id: name:rutu-mulkar-dblpjjxbeae, dblp: "99/1404"}
+  - {id: name:yorick-wilks-dblpwxyorickwilks, dblp: "w/YorickWilks"}

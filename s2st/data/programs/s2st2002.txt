@@ -1,0 +1,22 @@
+# Speech-to-Speech Translation 2002, held with ACL 2002
+# source: https://aclanthology.org/volumes/W02-7/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Corpus-Centered Computation | Eiichiro Sumita {Eiichiro Sumita Dblpjfxfegf}
+Topic Detection Based on Dialogue History | Takayuki Nakata {Takayuki Nakata Dblpbexbjih}; Takahiro Ikeda {Takahiro Ikeda Dblpfbxibe}; Shinichi Ando {Shinichi Ando Dblpgexbggf}; Akitoshi Okumura {Akitoshi Okumura Dblpbdxdgb}
+Spoken Language Parsing Using Phrase-Level Grammars and Trainable Classifiers | Chad Langley {Chad Langley Dblpbiixijja}; Alon Lavie {Alon Lavie Dblpgexcdgj}; Lori Levin {Lori Levin Dblpchxcigd}; Dorcas Wallace {Dorcas Wallace Dblpiaxbecg}; Donna Gates {Donna Gates Dblpdjxhji}; Kay Peterson {Kay Peterson Dblpgaxbfeg}
+Finding Translation Pairs from English-Japanese Untokenized Aligned Corpora | Genichiro Kikui {Genichiro Kikui Dblpkxgenichirokikui}; Hirofumi Yamamoto {Hirofumi Yamamoto Dblpbbxdhcf}
+Speech Translation Performance of Statistical Dependency Transduction and Semantic Similarity Transduction | Hiyan Alshawi {Hiyan Alshawi Dblpcfxeeae}; Shona Douglas {Shona Douglas Dblpefxcihg}
+Architectures for Speech-to-Speech Translation Using Finite-state Models | Francisco Casacuberta {Francisco Casacuberta Dblpcxfcasacuberta}; Enrique Vidal {Enrique Vidal Dblpdjxdhfi}; Juan Miguel Vilar {Juan Miguel Vilar Dblpfcxfd}
+Evaluation of Direct Speech Translation Method Using Inductive Learning for Conversations in the Travel Domain | Koji Murakami {Koji Murakami Dblpjfxdajf}; Makoto Hiroshige {Makoto Hiroshige Dblpjdxfaca}; Kenji Araki {Kenji Araki Dblpacxceed}; Koji Tochinai {Koji Tochinai Dblpajxbgd}
+Balancing Expressiveness and Simplicity in an Interlingua for Task Based Dialogue | Lori Levin {Lori Levin Dblpchxcigd}; Donna Gates {Donna Gates Dblpdjxhji}; Dorcas Pianta {Dorcas Pianta Dblpcbdxfjdg}; Roldano Cattoni {Roldano Cattoni Dblpjhxfedf}; Nadia Mana {Nadia Mana Dblpcaxgbie}; Kay Peterson {Kay Peterson Dblpgaxbfeg}; Alon Lavie {Alon Lavie Dblpgexcdgj}; Fabio Pianesi {Fabio Pianesi Dblpejxchec}
+Interactive Chinese-to-English Speech Translation Based on Dialogue Management | Chengqing Zong {Chengqing Zong Dblpdixgajd}; Bo Xu {Bo Xu Dblpcgxbbjeyc}; Taiyi Huang {Taiyi Huang Dblpaixcejayb}
+A Flexible Speech to Speech Phrasebook Translator | Manny Rayner {Manny Rayner Dblpaaxbghf}; Pierrette Bouillon {Pierrette Bouillon Dblpjixgfcb}
+Speech Translation on a Tight Budget without Enough Data | Robert E. Frederking {Robert E. Frederking Dblpaaxeieh}; Alan W. Black {Alan W. Black Dblpbxalanwblack}; Ralf D. Brown {Ralf D. Brown Dblphaxcdbb}; Alexander Rudnicky {Alexander Rudnicky Dblpcjxfeab}; John Moody {John Moody Dblpfjxegf}; Eric Steinbrecher {Eric Steinbrecher Dblpjaxfggf}
+Automatic Interpretation System Integrating Free-Style Sentence Translation and Parallel Text Based Translation | Takahiro Ikeda {Takahiro Ikeda Dblpfbxibe}; Shinichi Ando {Shinichi Ando Dblpgexbggf}; Kenji Satoh {Kenji Satoh Dblpgbxeidb}; Akitoshi Okumura {Akitoshi Okumura Dblpbdxdgb}
+Sharing Problems and Solutions for Machine Translation of Spoken and Written Interaction | Sherri Condon {Sherri Condon Dblpdjxghh}; Keith Miller {Keith Miller Dblpfdxhcga}
+Improvements in Non-Verbal Cue Identification Using Multilingual Phone Strings | Tanja Schultz {Tanja Schultz Dblpsxtanjaschultz}; Qin Jin {Qin Jin Dblpehxcgha}; Kornel Laskowski {Kornel Laskowski Dblpjixcdid}; Alicia Tribble {Alicia Tribble Dblpgaxfbjd}; Alex Waibel {Alex Waibel Dblpaixcefg}
+Quality-Sensitive Test Set Selection for a Speech Translation System | Fumiaki Sugaya {Fumiaki Sugaya Dblphhxgbff}; Keiji Yasuda {Keiji Yasuda Dblpaaxedhf}; Toshiyuki Takezawa {Toshiyuki Takezawa Dblpjexeiig}; Seiichi Yamamoto {Seiichi Yamamoto Dblphjxcbaf}
+Towards a Speech-to-Speech Machine Translation Quality Metric | Kurt Godden {Kurt Godden Dblpbbxegcf}
+A Multi-Perspective Evaluation of the NESPOLE! Speech-to-Speech Translation System | Alon Lavie {Alon Lavie Dblpgexcdgj}; Florian Metze {Florian Metze Dblpcgxbgfc}; Roldano Cattoni {Roldano Cattoni Dblpjhxfedf}; Erica Costantini {Erica Costantini Dblpdjxbeae}
+The VI Framework Program in Europe: Some Thoughts About Speech to Speech Translation Research | Gianni Lazzari {Gianni Lazzari Dblpfdxija}

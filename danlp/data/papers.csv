@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,Adaptive Parameters for Entity Recognition with Perceptron HMMs,Massimiliano Ciaramita; Olivier Chapelle,,,danlp2010.txt
+1,2010,paper,Context Adaptation in Statistical Machine Translation Using Models with Exponentially Decaying Cache,Jörg Tiedemann,,,danlp2010.txt
+1,2010,paper,Domain Adaptation to Summarize Human Conversations,Oana Sandu; Giuseppe Carenini; Gabriel Murray; Raymond Ng,,,danlp2010.txt
+1,2010,paper,Exploring Representation-Learning Approaches to Domain Adaptation,Fei Huang; Alexander Yates,,,danlp2010.txt
+1,2010,paper,Using Domain Similarity for Performance Estimation,Vincent Van Asch; Walter Daelemans,,,danlp2010.txt
+1,2010,paper,Self-Training without Reranking for Parser Domain Adaptation and Its Impact on Semantic Role Labeling,Kenji Sagae,,,danlp2010.txt
+1,2010,paper,Domain Adaptation with Unlabeled Data for Dialog Act Tagging,Anna Margolis; Karen Livescu; Mari Ostendorf,,,danlp2010.txt
+1,2010,paper,Frustratingly Easy Semi-Supervised Domain Adaptation,Hal Daumé III; Abhishek Kumar; Avishek Saha,,,danlp2010.txt
+1,2010,session,Organizers,,,,danlp2010.txt
+1,2010,talk,Organizing committee,Hal Daumé III (organizer); Tejaswini Deoskar (organizer); David McClosky (organizer); Barbara Plank (organizer); Jörg Tiedemann (organizer),Organizers,,danlp2010.txt

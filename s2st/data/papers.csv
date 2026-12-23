@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2002,paper,Corpus-Centered Computation,Eiichiro Sumita,,,s2st2002.txt
+1,2002,paper,Topic Detection Based on Dialogue History,Takayuki Nakata; Takahiro Ikeda; Shinichi Ando; Akitoshi Okumura,,,s2st2002.txt
+1,2002,paper,Spoken Language Parsing Using Phrase-Level Grammars and Trainable Classifiers,Chad Langley; Alon Lavie; Lori Levin; Dorcas Wallace; Donna Gates; Kay Peterson,,,s2st2002.txt
+1,2002,paper,Finding Translation Pairs from English-Japanese Untokenized Aligned Corpora,Genichiro Kikui; Hirofumi Yamamoto,,,s2st2002.txt
+1,2002,paper,Speech Translation Performance of Statistical Dependency Transduction and Semantic Similarity Transduction,Hiyan Alshawi; Shona Douglas,,,s2st2002.txt
+1,2002,paper,Architectures for Speech-to-Speech Translation Using Finite-state Models,Francisco Casacuberta; Enrique Vidal; Juan Miguel Vilar,,,s2st2002.txt
+1,2002,paper,Evaluation of Direct Speech Translation Method Using Inductive Learning for Conversations in the Travel Domain,Koji Murakami; Makoto Hiroshige; Kenji Araki; Koji Tochinai,,,s2st2002.txt
+1,2002,paper,Balancing Expressiveness and Simplicity in an Interlingua for Task Based Dialogue,Lori Levin; Donna Gates; Dorcas Pianta; Roldano Cattoni; Nadia Mana; Kay Peterson; Alon Lavie; Fabio Pianesi,,,s2st2002.txt
+1,2002,paper,Interactive Chinese-to-English Speech Translation Based on Dialogue Management,Chengqing Zong; Bo Xu; Taiyi Huang,,,s2st2002.txt
+1,2002,paper,A Flexible Speech to Speech Phrasebook Translator,Manny Rayner; Pierrette Bouillon,,,s2st2002.txt
+1,2002,paper,Speech Translation on a Tight Budget without Enough Data,Robert E. Frederking; Alan W. Black; Ralf D. Brown; Alexander Rudnicky; John Moody; Eric Steinbrecher,,,s2st2002.txt
+1,2002,paper,Automatic Interpretation System Integrating Free-Style Sentence Translation and Parallel Text Based Translation,Takahiro Ikeda; Shinichi Ando; Kenji Satoh; Akitoshi Okumura,,,s2st2002.txt
+1,2002,paper,Sharing Problems and Solutions for Machine Translation of Spoken and Written Interaction,Sherri Condon; Keith Miller,,,s2st2002.txt
+1,2002,paper,Improvements in Non-Verbal Cue Identification Using Multilingual Phone Strings,Tanja Schultz; Qin Jin; Kornel Laskowski; Alicia Tribble; Alex Waibel,,,s2st2002.txt
+1,2002,paper,Quality-Sensitive Test Set Selection for a Speech Translation System,Fumiaki Sugaya; Keiji Yasuda; Toshiyuki Takezawa; Seiichi Yamamoto,,,s2st2002.txt
+1,2002,paper,Towards a Speech-to-Speech Machine Translation Quality Metric,Kurt Godden,,,s2st2002.txt
+1,2002,paper,A Multi-Perspective Evaluation of the NESPOLE! Speech-to-Speech Translation System,Alon Lavie; Florian Metze; Roldano Cattoni; Erica Costantini,,,s2st2002.txt
+1,2002,paper,The VI Framework Program in Europe: Some Thoughts About Speech to Speech Translation Research,Gianni Lazzari,,,s2st2002.txt

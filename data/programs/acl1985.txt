@@ -1,0 +1,44 @@
+# ACL 1985
+# source: https://aclanthology.org/events/acl-1985/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
+# the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Semantics of Temporal Queries and Temporal Data | Carole D. Hafner {Carole D. Hafner Dblphxcaroledhafner}
+Temporal Inferences in Medical Texts | Klaus K. Obermeier {Klaus K. Obermeier Dblpjaxddge}
+Tense, Aspect and the Cognitive Representation of Time | Kenneth Man-kam Yip {Kenneth Man-kam Yip Dblphexbjje}
+Classification of Modality Function and Its Application to Japanese Language Analysis | Shozo Naito {Shozo Naito Dblpjjxgbhj}; Akira Shimazu {Akira Shimazu Dblphdxbahg}; Hirosato Nomura {Hirosato Nomura Dblpcfxddej}
+Universality and Individuality: The Interaction of Noun Phrase Determiners in Copular Clauses | John C. Mallery {John C. Mallery Dblpcjxfbfh}
+Meinongian Semantics for Propositional Semantic Networks | William J. Rapaport {William J. Rapaport Dblphexeeea}
+Speech Acts and Rationality | Philip R. Cohen {Philip R. Cohen Dblpgjxbhig}; Hector J. Levesque {Hector J. Levesque Dblplxhjlevesque}
+Ontological Promiscuity | Jerry R. Hobbs {Jerry R. Hobbs Dblpjjxfgeg}
+Reversible Automata and Induction of the English Auxiliary System | Samuel F. Pilato {Samuel F. Pilato Dblpbexffi}
+The Computational Difficulty of ID/LP Parsing | G. Edward Barton {G. Edward Barton Dblpjgxdghc}
+Some Computational Properties of Tree Adjoining Grammars | K. Vijay-Shankar {K. Vijay-Shanker Dblpgaxgabj}; Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}
+TAG’s as a Grammatical Formalism for Generation | David D. McDonald {David D. McDonald Dblpecxdjedyc}; James D. Pustejovsky {James Pustejovsky Dblphfxfde}
+Modular Logic Grammars | Michael C. McCord {Michael C. McCord Dblpgexcdgg}
+New Approaches to Parsing Conjunctions Using Prolog | Sandiway Fong {Sandiway Fong Dblpdfxbeei}; Robert C. Berwick {Robert C. Berwick Dblpccxcchb}
+Parsing with Discontinuous Constituents | Mark Johnson {Mark Johnson Dblphfxggdcyb}
+Structure Sharing with Binary Trees | Lauri Karttunen {Lauri Karttunen Dblphbxfghf}
+A Structure-Sharing Representation for Unification-Based Grammar Formalisms | Fernando C. N. Pereira {Fernando Pereira Dblppxfernandocnpereira}
+Using Restriction to Extend Parsing Algorithms for Complex-Feature-Based Formalisms | Stuart M. Shieber {Stuart M. Shieber Dblpsxstuartmshieber}
+Semantic Caseframe Parsing and Syntactic Generality | Philip J. Hayes {Philip J. Hayes Dblphjxffbh}; Peggy M. Andersen {Peggy M. Andersen Dblpfexigh}; Scott Safier {Scott Safier Dblpgixbbge}
+Movement in Active Production Networks | Mark A. Jones {Mark A. Jones Dblpaixffgc}; Alan S. Driscoll {Alan S. Driscoll Dblpahxfgjc}
+Parsing Head-Driven Phrase Structure Grammar | Derek Proudian {Derek Proudian Dblpbaxdeha}; Carl Pollard {Carl Pollard Dblpgixficg}
+A Computational Semantics for Natural Language | Lewis G. Creary {Lewis G. Creary Dblpaaxgibb}; Carl J. Pollard {Carl Pollard Dblpgixficg}
+Analysis of Conjunctions in a Rule-Based Parser | Leonardo Lesmo {Leonardo Lesmo Dblpadxddih}; Pietro Torasso {Pietro Torasso Dblpbjxbbib}
+A Pragmatics-Based Approach to Understanding Intersentential Ellipsis | Sandra Carberry {Sandra Carberry Dblpiexbbga}
+Some Pragmatic Issues in the Planning of Definite and Indefinite Noun Phrases | Douglas E. Appelt {Douglas E. Appelt Dblphbxdghc}
+Repairing Reference Identification Failures by Relaxation | Bradley A. Goodman {Bradley A. Goodman Dblpaixbbad}
+Anaphora Resolution: Short-Term Memory and Focusing | Raymonde Guindon {Raymonde Guindon Dblpdixceig}
+Explanation Structures in XSEL | Karen Kukich {Karen Kukich Dblpecxfebd}
+Description Strategies for Naive and Expert Users | Cecile L. Paris {Cecile Paris Dblppxcparis}
+Stress Assignment in Letter to Sound Rules for Speech Synthesis | Kenneth Church {Kenneth Church Dblpcxkennethwardchurch}
+An Eclectic Approach to Building Natural Language Interfaces | Brian Phillips {Brian Phillips Dblpdcxfice}; Michael J. Freiling {Michael J. Freiling Dblpbaxcbgi}; James H. Alexander {James H. Alexander Dblpedxddd}; Steven L. Messick {Steven L. Messick Dblphjxgceh}; Steve Rehfuss {Steve Rehfuss Dblpjaxeeah}; Sheldon Nicholl {Sheldon Nicholl Dblpecxgjad}
+Structure-Sharing in Lexical Representation | Daniel Flickinger {Dan Flickinger Dblpbcxchac}; Carl Pollard {Carl Pollard Dblpgixficg}; Thomas Wasow {Thomas Wasow Dblpjfxhabd}
+A Tool Kit for Lexicon Building | Thomas E. Ahlswede {Thomas Ahlswede Dblpbexbcg}
+Using an On-Line Dictionary to Find Rhyming Words and Pronunciations for Unknown Words | Roy J. Byrd {Roy J. Byrd Dblpecxegga}; Martin S. Chodorow {Martin Chodorow Dblpeexjgc}
+Towards a Self-Extending Lexicon | Uri Zernik {Uri Zernik Dblpjdxbbef}; Michael G. Dyer {Michael G. Dyer Dblpdxmgdyer}
+Grammatical Analysis by Computer of the Lancaster-Oslo/Bergen (LOB) Corpus of British English Texts | Andrew David Beale {Andrew David Beale Dblpccxeghb}
+Extracting Semantic Hierarchies From a Large On-Line Dictionary | Martin S. Chodorow {Martin Chodorow Dblpeexjgc}; Roy J. Byrd {Roy J. Byrd Dblpecxegga}; George E. Heidorn {George E. Heidorn Dblpcjxgaha}
+Dictionaries of the Mind | George A. Miller {George A. Miller Dblpbixdfdd}
+The Use of Syntactic Clues in Discourse Processing | Nan Decker {Nan Decker Dblpgaxdbda}
+Grammar Viewed as a Functioning Part of a Cognitive System | Helen M. Gigley {Helen M. Gigley Dblphcxcba}

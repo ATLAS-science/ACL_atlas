@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Meta-Reinforcement Learning for Mastering Multiple Skills and Generalizing across Environments in Text-based Games,Zhenjie Zhao; Mingfei Sun; Xiaojuan Ma,,,metanlp2021.txt
+1,2021,paper,Soft Layer Selection with Meta-Learning for Zero-Shot Cross-Lingual Transfer,Weijia Xu; Batool Haider; Jason Krone; Saab Mansour,,,metanlp2021.txt
+1,2021,paper,Zero-Shot Compositional Concept Learning,Guangyue Xu; Parisa Kordjamshidi; Joyce Chai,,,metanlp2021.txt
+1,2021,paper,Multi-Pair Text Style Transfer for Unbalanced Data via Task-Adaptive Meta-Learning,Xing Han; Jessica Lundin,,,metanlp2021.txt
+1,2021,paper,On the cross-lingual transferability of multilingual prototypical models across NLU tasks,Oralie Cattan; Sophie Rosset; Christophe Servan,,,metanlp2021.txt
+1,2021,paper,Meta-Learning for Few-Shot Named Entity Recognition,Cyprien de Lichy; Hadrien Glaude; William Campbell,,,metanlp2021.txt
+1,2021,paper,Multi-accent Speech Separation with One Shot Learning,Kuan Po Huang; Yuan-Kuei Wu; Hung-Yi Lee,,,metanlp2021.txt
+1,2021,paper,Semi-supervised Meta-learning for Cross-domain Few-shot Intent Classification,Yue Li; Jiong Zhang,,,metanlp2021.txt
+1,2021,paper,Meta-learning for Classifying Previously Unseen Data Source into Previously Unseen Emotional Categories,Gaël Guibon; Matthieu Labeau; Hélène Flamein; Luce Lefeuvre; Chloé Clavel,,,metanlp2021.txt
+1,2021,session,Organizers,,,,metanlp2021.txt
+1,2021,talk,Organizing committee,Hung-Yi Lee (organizer); Mitra Mohtarami (organizer); Shang-Wen Li (organizer); Di Jin (organizer); Mandy Korpusik (organizer); Shuyan Dong (organizer); Ngoc Thang Vu (organizer); Dilek Hakkani-Tur (organizer),Organizers,,metanlp2021.txt

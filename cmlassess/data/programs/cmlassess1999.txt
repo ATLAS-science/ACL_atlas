@@ -1,0 +1,14 @@
+# Language Assessment 1999, held with ACL 1999
+# source: https://aclanthology.org/volumes/W99-4/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Eliciting Natural Speech From Non-Native Users: Collecting Speech Data for LVCSR | Laura Mayfield Tomokiyo {Laura Mayfield Tomokiyo Dblphixbgfb}; Susanne Burger {Susanne Burger Dblpbaxeade}
+SPEECH COMPARISON IN The Rosetta Stone TM | John Fairfield {John Fairfield Dblpiexjhad}
+Multimedia Computer Technology and Performance-Based Language Testing: A Demonstration of the Computerized Oral Proficiency Instrument (COPI) | Valerie A. Malabonga; Dorry M. Kenyon
+Modeling the language assessment process and result: Proposed architecture for automatic oral proficiency assessment | Gina-Anne Levow {Gina-Anne Levow Dblphexbbij}; Mari Broman Olsen {Mari Broman Olsen Dblpdexbiac}
+Dual Use of Linguistic Resources: Evaluation of MT Systems and Language Learners | Lisa Decrozant; Clare R. Voss {Clare R. Voss Dblpebxdhjc}
+FAME: a Functional Annotation Meta-scheme for multi-modal and multi-lingual Parsing Evaluation | Alessandro Lenci {Alessandro Lenci Dblpacxchab}; Simonetta Montemagni {Simonetta Montemagni Dblpifxbbhg}; Vito Pirrelli {Vito Pirrelli Dblpccxjcj}; Claudia Soria {Claudia Soria Dblpjfxdbhj}
+Modeling User Language Proficiency in a Writing Tutor for Deaf Learners of English | Lisa N. Michaud {Lisa N. Michaud Dblpjaxbejd}; Kathleen F. McCoy {Kathleen F. McCoy Dblpbebxdjcg}
+Exploiting the Student Model to Emphasize Language Pedagogy in Natural Language Processing | Trude Heift {Trude Heift Dblpejxfcec}; Paul McFetridge {Paul McFetridge Dblpegxegji}
+A Web-Based System for Automatic Language Skill Assessment: EVALING | Cedrick Fairon {Cedrick Fairon Dblpgjxbhbd}
+Automated Essay Scoring for Nonnative English Speakers | Jill Burstein {Jill Burstein Dblpbixgbgj}; Martin Chodorow {Martin Chodorow Dblpeexjgc}

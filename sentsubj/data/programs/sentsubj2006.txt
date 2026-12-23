@@ -1,0 +1,13 @@
+# Sentiment and Subjectivity 2006, held with ACL 2006
+# source: https://aclanthology.org/volumes/W06-3/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Extracting Opinions, Opinion Holders, and Topics Expressed in Online News Media Text | Soo-Min Kim {Soo-Min Kim Dblpbefxfdag}; Eduard Hovy {Eduard Hovy Dblpehxcefe}
+Toward Opinion Summarization: Linking the Sources | Veselin Stoyanov {Veselin Stoyanov Dblpchfxdcfi}; Claire Cardie {Claire Cardie Dblpcxclairecardie}
+A System for Summarizing and Visualizing Arguments in Subjective Documents: Toward Supporting Decision Making | Atsushi Fujii {Atsushi Fujii Dblpbexcbej}; Tetsuya Ishikawa {Tetsuya Ishikawa Dblpeexhca}
+User-directed Sentiment Analysis: Visualizing the Affective Content of Documents | Michelle L. Gregory {Michelle L. Gregory Dblpfcxdfad}; Nancy Chinchor {Nancy Chinchor Dblpffxgbj}; Paul Whitney {Paul Whitney Dblpjdxcgdj}; Richard Carter {Richard Carter Dblphexdgda}; Elizabeth Hetzler {Elizabeth Hetzler Dblpbidxbdig}; Alan Turner {Alan Turner Dblpgbxgefa}
+Annotating Attribution in the Penn Discourse TreeBank | Rashmi Prasad {Rashmi Prasad Dblpcaxfjfj}; Nikhil Dinesh {Nikhil Dinesh Dblpeaxegh}; Alan Lee {Alan Lee Dblpchxdadb}; Aravind Joshi {Aravind Joshi Dblpjxaravindkjoshi}; Bonnie Webber {Bonnie Webber Dblpjfxehdd}
+Searching for Sentences Expressing Opinions by using Declaratively Subjective Clues | Nobuaki Hiroshima {Nobuaki Hiroshima Dblpdgxcbad}; Setsuo Yamada {Setsuo Yamada Dblpdbxbafa}; Osamu Furuse {Osamu Furuse Dblpbbxcjhe}; Ryoji Kataoka {Ryoji Kataoka Dblpihxcja}
+Exploitation in Affect Detection in Open-Ended Improvisational Text | Li Zhang; John A. Barnden {John A. Barnden Dblpbxjohnabarnden}; Robert J. Hendley {Robert J. Hendley Dblpihxfahb}; Alan M. Wallington {Alan M. Wallington Dblpwxalanmwallington}
+Towards a validated model for affective classification of texts | Michel Généreux {Michel Généreux Dblpeaxfceh}; Roger Evans {Roger Evans Dblpahxdgja}
+@session Organizers |
+@talk Organizing committee | Michael Gamon {Michael Gamon Dblpgxmichaelgamon} [organizer]; Anthony Aue {Anthony Aue Dblpaxanthonyaue} [organizer]

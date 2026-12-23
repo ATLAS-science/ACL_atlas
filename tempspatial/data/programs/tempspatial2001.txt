@@ -1,0 +1,20 @@
+# Temporal and Spatial Information 2001, held with ACL 2001
+# source: https://aclanthology.org/volumes/W01-13/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Generating A 3D Simulation Of A Car Accident From A Written Description In Natural Language: The CarSim System | Sylvain Dupuy {Sylvain Dupuy Dblpfixfhef}; Arjan Egges {Arjan Egges Dblpcgxbaf}; Vincent Legendre {Vincent Legendre Dblpfaxfdj}; Pierre Nugues {Pierre Nugues Dblpgdxcgef}
+Specification In Terms Of Interactional Properties As A Way To Optimize Semantic Representation Of Spatial Expressions | Viktor Pekar
+Towards Invariant Meanings Of Spatial Prepositions and Preverbs | Jean-Pierre Desclés {Jean-Pierre Desclés Dblpjgxdcgi}; Ewa Gwiazdecka; Azucena Montes-Rendon {Azucena Montes-Rendon Dblpbhxebf}
+Directional PPs And Reference Frames In DRT | Didier Maillat
+A Model For Processing Temporal References In Chinese | Wenjie Li {Wenjie Li Dblpddxdjjjyc}; Kam-Fai Wong {Kam-Fai Wong Dblpwxkamfaiwong}; Chunfa Yuan {Chunfa Yuan Dblpgdxbcdj}
+Telling Temporal Locating Adverbials And Time-Denoting Expressions Apart | Telmo Móia {Telmo Móia Dblpbegxebdd}
+Temporal Information And Discourse Relations In Narratives: The Role Of French Connectives ‘Puis’ And ‘Un Peu Plus Tard’ | Myriam Bras {Myriam Bras Dblpahxbacj}; Anne Le Draoulec {Anne Le Draoulec Dblpbcgxiiib}; Laure Vieu {Laure Vieu Dblpajxgfgj}
+Unifying Tense, Aspect And Modality Across Languages | Cornelia Zelinsky-Wibbelt {Cornelia Zelinsky-Wibbelt Dblpjcxedjj}
+From Temporal Expressions To Temporal Information: Semantic Tagging Of News Messages | Frank Schilder {Frank Schilder Dblpcbxcebj}; Christopher Habel {Christopher Habel Dblphxchristopherhabel}
+A Pilot Study On Annotating Temporal Relations In Text | Andrea Setzer {Andrea Setzer Dblphixccj}; Robert Gaizauskas {Robert Gaizauskas Dblpdixecif}
+A Multilingual Approach To Annotating And Extracting Temporal Information | George Wilson {George Wilson Dblpbfjxcggi}; Inderjeet Mani {Inderjeet Mani Dblphixbdda}; Beth Sundheim {Beth Sundheim Dblpfhxecij}; Lisa Ferro {Lisa Ferro Dblpfbxgef}
+Assigning Time-Stamps To Event-Clauses | Elena Filatova {Elena Filatova Dblpfcxeeaj}; Eduard Hovy {Eduard Hovy Dblpehxcefe}
+A System For Extraction Of Temporal Expressions From French Texts Based On Syntactic And Semantic Constraints | Nikolai Vazov {Nikolai Vazov Dblpgixbbdc}
+The Annotation Of Temporal Information In Natural Language Sentences | Graham Katz {Graham Katz Dblpgfxcbfd}; Fabrizio Arosio {Fabrizio Arosio Dblpcgexdjhh}
+@session Talks and panels |
+@invited Some Facts About Times, Events and Subjects - Invited Talk | Fabio Pianesi {Fabio Pianesi Dblpejxchec}

@@ -1,0 +1,43 @@
+# ACL 1990
+# source: https://aclanthology.org/events/acl-1990/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
+# the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Polynomial Time Parsing of Combinatory Categorial Grammars | K. Vijay-Shanker {K. Vijay-Shanker Dblpgaxgabj}; David J. Weir {David Weir Dblpaexdicc}
+Structure and Intonation in Spoken Language Understanding | Mark Steedman {Mark Steedman Dblpsxmarksteedman}
+Prosody, Syntax and Parsing | John Bear {John Bear Dblphdxbccj}; Patti Price {Patti Price Dblpfdxcece}
+Empirical Study of Predictive Powers of Simple Attachment Schemes for Post-modifier Prepositional Phrases | Greg Whittemore {Greg Whittemore Dblpgcxcgig}; Kathleen Ferrara {Kathleen Ferrara Dblpegxbgaj}; Hans Brunner {Hans Brunner Dblpfixdibf}
+Structural Disambiguation With Constraint Propagation | Hiroshi Maruyama {Hiroshi Maruyama Dblpdhxdhei}
+Memory Capacity and Sentence Processing | Edward Gibson {Edward Gibson Dblpjdxfgej}
+Transforming Syntactic Graphs Into Semantic Graphs | Hae-Chang Rim {Hae-Chang Rim Dblpgbxefid}; Robert F. Simmons {Robert F. Simmons Dblpsxrobertfsimmons}; Jungyun Seo {Jungyun Seo Dblphaxejfi}
+A Compositional Semantics for Focusing Subjuncts | Daniel Lyons {Daniel Lyons Dblpbexdbfg}
+Designer Definites in Logical Form | Mary P. Harper {Mary Harper Dblphxmpharper}
+Mixed Initiative in Dialogue: An Investigation into Discourse Segmentation | Marilyn Walker {Marilyn Walker Dblpwxmarilynawalker}; Steve Whittaker {Steve Whittaker Dblpebxcbefyb}
+Performatives in a Rationally Based Speech Act Theory | Philip R. Cohen {Philip R. Cohen Dblpgjxbhig}; Hector J. Levesque {Hector J. Levesque Dblplxhjlevesque}
+Normal State Implicature | Nancy L. Green {Nancy Green Dblpfbxfdec}
+The Computational Complexity of Avoiding Conversational Implicatures | Ehud Reiter {Ehud Reiter Dblpcbxdhba}
+Free Indexation: Combinatorial Analysis and A Compositional Algorithm | Sandiway Fong {Sandiway Fong Dblpdfxbeei}
+Licensing and Tree Adjoining Grammar in Government Binding Parsing | Robert Frank {Robert Frank Dblpdcxecgyb}
+A Simplified Theory of Tense Representations and Constraints on Their Composition | Michael R. Brent {Michael R. Brent Dblpjcxgdfc}
+Solving Thematic Divergences in Machine Translation | Bonnie Dorr {Bonnie J. Dorr Dblpdxbonniejdorr}
+A Syntactic Filter on Pronominal Anaphora for Slot Grammar | Shalom Lappin {Shalom Lappin Dblpehxeccf}; Michael McCord {Michael C. McCord Dblpgexcdgg}
+Acquiring Core Meanings of Words, Represented as Jackendoff-Style Conceptual Structures, From Correlated Streams of Linguistic and Non-Linguistic Input | Jeffrey Mark Siskind {Jeffrey Mark Siskind Dblpejxfddb}
+Types in Functional Unification Grammars | Michael Elhadad {Michael Elhadad Dblpgjxbhee}
+Defaults in Unification Grammar | Gosse Bouma {Gosse Bouma Dblpbxgossebouma}
+Expressing Disjunctive and Negative Feature Constraints With Classical First-Order Logic | Mark Johnson {Mark Johnson Dblphfxggdcyb}
+Lazy Unification | Kurt Godden {Kurt Godden Dblpbbxegcf}
+Zero Morphemes in Unification-Based Combinatory Categorial Grammar | Chinatsu Aone {Chinatsu Aone Dblphgxfjff}; Kent Wittenburg {Kent Wittenburg Dblpwxkentwittenburg}
+The Limits of Unification | Robert J. P. Ingria {Robert Ingria Dblpicxcjai}
+Asymmetry in Parsing and Generating with Unification Grammars: Case Studies From ELU | Graham Russell {Graham Russell Dblpebxdeac}; John Carroll {John Carroll Dblpcxjohnacarroll}; Susan Warwick
+Automated Inversion of Logic Grammars for Generation | Tomek Strzalkowski {Tomek Strzalkowski Dblpsxtomekstrzalkowski}; Ping Peng {Ping Peng Dblpihxdgfc}
+Algorithms for Generation in Lambek Theorem Proving | Erik-Jan van der Linden {Erik-Jan van der Linden Dblpibxeajb}; Guido Minnen {Guido Minnen Dblpcjxehc}
+Multiple Underlying Systems: Translating User Requests into Programs to Produce Answers | Robert J. Bobrow {Robert J. Bobrow Dblpijxchgg}; Philip Resnik {Philip Resnik Dblppxphilipresnik}; Ralph M. Weischedel {Ralph M. Weischedel Dblpbfxehbe}
+Computational structure of generative phonology and its relation to language comprehension | Eric Sven Ristad {Eric Sven Ristad Dblpcaxbcai}
+Parsing the LOB Corpus | Carl G. de Marcken {Carl de Marcken Dblpjexdbca}
+Automatically Extracting and Representing Collocations for Language Generation | Frank A. Smadja {Frank A. Smadja Dblpsxfranksmadja}; Kathleen R. McKeown {Kathleen McKeown Dblpmxkathleenmckeown}
+Disamibiguating and Interpreting Verb Definitions | Yael Ravin {Yael Ravin Dblpigxcifd}
+Noun Classification From Predicate-Argument Structures | Donald Hindle {Donald Hindle Dblpiexgjed}
+Deterministic Left to Right Parsing of Tree Adjoining Languages | Yves Schabes {Yves Schabes Dblpcexbfd}; K. Vijay-Shanker {K. Vijay-Shanker Dblpgaxgabj}
+An Efficient Parsing Algorithm for Tree Adjoining Grammars | Karin Harbusch {Karin Harbusch Dblphxkarinharbusch}
+Lexical and Syntactic Rules in a Tree Adjoining Grammar | Anne Abeille {Anne Abeille Dblpjixdjjc}
+Bottom-Up Parsing Extending Context-Freeness in a Process Grammar Processor | Massimo Marino {Massimo Marino Dblpfjxhee}
+A Hardware Algorithm for High Speed Morpheme Extraction and Its Implementation | Toshikazu Fukushima {Toshikazu Fukushima Dblpdaxbhef}; Yutaka Ohyama {Yutaka Ohyama Dblpifxejaj}; Hitoshi Miyai {Hitoshi Miyai Dblpaaxfjdj}

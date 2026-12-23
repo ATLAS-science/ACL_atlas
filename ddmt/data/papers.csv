@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,track,programme
+1,2001,paper,Example-based machine translation using DP-matching between work sequences,Eiichiro Sumita,,,ddmt2001.txt
+1,2001,paper,Overcoming the customization bottleneck using example-based MT,Stephen D. Richardson; William B. Dolan; Arul Menezes; Monica Corston-Oliver,,,ddmt2001.txt
+1,2001,paper,Inducing Lexico-Structural Transfer Rules from Parsed Bi-texts,Benoit Lavoie; Michael White; Tanya Korelsky,,,ddmt2001.txt
+1,2001,paper,Approximating Context-Free by Rational Transduction for Example-Based MT,Mark-Jan Nederhof,,,ddmt2001.txt
+1,2001,paper,Stochastic Modelling: From Pattern Classification to Language Translation,Hermann Ney,,,ddmt2001.txt
+1,2001,paper,A best-first alignment algorithm for automatic extraction of transfer mappings from bilingual corpora,Arul Menezes; Stephen D. Richardson,,,ddmt2001.txt
+1,2001,paper,Toward hierarchical models for statistical machine translation of inflected languages,Sonja Niessen; Hermann Ney,,,ddmt2001.txt
+1,2001,paper,An Efficient A* Search Algorithm for Statistical Machine Translation,Franz Josef Och; Nicola Ueffing; Hermann Ney,,,ddmt2001.txt
+1,2001,paper,Building a Statistical Machine Translation System from Scratch: How Much Bang for the Buck Can We Expect?,Ulrich Germann,,,ddmt2001.txt
+1,2001,paper,Machine Translation with Grammar Association: Some Improvements and the Loco_C Model,Federico Prat,,,ddmt2001.txt
+1,2001,paper,Towards a Simple and Accurate Statistical Approach to Learning Translation Relationships among Words,Robert C. Moore,,,ddmt2001.txt
+1,2001,paper,A Comparative Study on Translation Units for Bilingual Lexicon Extraction,Kaoru Yamamoto; Yuji Matsumoto; Mihoko Kitamura,,,ddmt2001.txt
+1,2001,paper,Using the Web as a Bilingual Dictionary,Masaaki Nagata; Teruka Saito; Kenji Suzuki,,,ddmt2001.txt
+1,2001,paper,Adding Domain Specificity to an MT System,Jessie Pinkham; Monica Corston-Oliver,,,ddmt2001.txt
+1,2001,paper,"Using a Support-Vector Machine for Japanese-to-English Translation of Tense, Aspect, and Modality",Masaki Murata; Kiyotaka Uchimoto; Qing Ma; Hitoshi Isahara,,,ddmt2001.txt

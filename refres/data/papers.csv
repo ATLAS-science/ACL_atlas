@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,paper,Multi-Document Person Name Resolution,Michael Fleischman; Eduard Hovy,,,refres2004.txt
+1,2004,paper,Cross Document Co-Reference Resolution Applications for People in the Legal Domain,Christopher Dozier; Thomas Zielund,,,refres2004.txt
+1,2004,paper,Event Clustering on Streaming News Using Co-Reference Chains and Event Words,June-Jei Kuo; Hsin-Hsi Chen,,,refres2004.txt
+1,2004,paper,Coreference Resolution for Information Extraction,Dmitry Zelenko; Chinatsu Aone; Jason Tibbetts,,,refres2004.txt
+1,2004,paper,Applying Coreference to Improve Name Recognition,Heng Ji; Ralph Grishman,,,refres2004.txt
+1,2004,paper,Using Word Similarity Lists for Resolving Indirect Anaphora,Caroline Gasperin; Renata Vieira,,,refres2004.txt
+1,2004,paper,Discourse-New Detectors for Definite Description Resolution: A Survey and a Preliminary Proposal,Massimo Poesio; Olga Uryupina; Renata Vieira; Mijail Alexandrov-Kabadjov; Rodrigo Goulart,,,refres2004.txt
+1,2004,paper,Dynamic Centering,Daniel Hardt,,,refres2004.txt
+1,2004,paper,Ellipsis Resolution for Disguised Agent,Shigeko Nariyama,,,refres2004.txt
+1,2004,paper,Reference Resolution over a Restricted Domain: References to Documents,Andrei Popescu-Belis; Denis Lalanne,,,refres2004.txt
+1,2004,paper,BioAR: Anaphora Resolution for Relating Protein Names to Proteome Database Entries,Jung-Jae Kim; Jong C. Park,,,refres2004.txt
+1,2004,paper,Ellipsis Resolution by Controlled Default Unification for Multi-modal and Speech Dialog Systems,Michael Streit; HansUlrich Krieger,,,refres2004.txt
+1,2004,paper,An Algorithm for Resolving Individual and Abstract Anaphora in Danish Texts and Dialogues,Costanza Navarretta,,,refres2004.txt
+1,2004,paper,Topic Identification in Chinese Based on Centering Model,Ching-Long Yeh; Yi-Chun Chen,,,refres2004.txt

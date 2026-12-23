@@ -1,0 +1,14 @@
+# Evaluation Measures 2005, held with ACL 2005
+# source: https://aclanthology.org/volumes/W05-9/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+A Methodology for Extrinsic Evaluation of Text Summarization: Does ROUGE Correlate? | Bonnie Dorr {Bonnie Dorr Dblpdxbonniejdorr}; Christof Monz {Christof Monz Dblpmxchristofmonz}; Stacy President {Stacy President Dblpdhxfdcc}; Richard Schwartz {Richard Schwartz Dblpfhxbgfi}; David Zajic {David Zajic Dblphcxdgdi}
+On the Subjectivity of Human Authored Summaries | BalaKrishna Kolluru {BalaKrishna Kolluru Dblpfaxbiei}; Yoshihiko Gotoh {Yoshihiko Gotoh Dblpfcxgchb}
+Preprocessing and Normalization for Automatic Evaluation of Machine Translation | Gregor Leusch {Gregor Leusch Dblpbbxbdhc}; Nicola Ueffing {Nicola Ueffing Dblpiixdjdi}; David Vilar {David Vilar Dblpagxgiid}; Hermann Ney {Hermann Ney Dblpnxhermannney}
+Syntactic Features for Evaluation of Machine Translation | Ding Liu {Ding Liu Dblpcgxfcaa}; Daniel Gildea {Daniel Gildea Dblpfbxiee}
+Evaluating Automatic Summaries of Meeting Recordings | Gabriel Murray {Gabriel Murray Dblpgjxejgb}; Steve Renals {Steve Renals Dblpddxdhjc}; Jean Carletta {Jean Carletta Dblpghxfdec}; Johanna Moore {Johanna Moore Dblpmxjohannadmoore}
+Evaluating Summaries and Answers: Two Sides of the Same Coin? | Jimmy Lin {Jimmy Lin Dblpaaxhhdj}; Dina Demner-Fushman {Dina Demner-Fushman Dblpfjxcacj}
+Evaluating DUC 2004 Tasks with the QARLA Framework | Enrique Amigó {Enrique Amigó Dblphbxfbhe}; Julio Gonzalo {Julio Gonzalo Dblpfcxdffj}; Anselmo Peñas {Anselmo Peñas Dblpihxccih}; Felisa Verdejo {Felisa Verdejo Dblpvxmfelisaverdejo}
+On Some Pitfalls in Automatic Evaluation and Significance Testing for MT | Stefan Riezler {Stefan Riezler Dblpddxcgdb}; John T. Maxwell {John T. Maxwell Dblphbxbidi}
+METEOR: An Automatic Metric for MT Evaluation with Improved Correlation with Human Judgments | Satanjeev Banerjee {Satanjeev Banerjee Dblphgxbgfj}; Alon Lavie {Alon Lavie Dblpgexcdgj}
+@session Organizers |
+@talk Organizing committee | Jade Goldstein {Jade Goldstein Dblpehxeiib} [organizer]; Alon Lavie {Alon Lavie Dblpgexcdgj} [organizer]; Chin-Yew Lin {Chin-Yew Lin Dblpgexgied} [organizer]; Clare Voss {Clare Voss Dblpebxdhjc} [organizer]

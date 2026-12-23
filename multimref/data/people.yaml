@@ -1,0 +1,44 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:antonella-de-angeli-dblpgixeghd, dblp: "68/4673"}
+  - {id: name:bertrand-gaiffe-dblpihxggfi, dblp: "87/6658"}
+  - {id: name:christophe-remondeau-dblpjbxdiic, dblp: "91/3882"}
+  - {id: name:dan-loehr-dblpedxbfcg, dblp: "43/1526"}
+  - {id: name:daniela-petrelli-dblpbdxchca, dblp: "13/2720"}
+  - {id: name:daqing-he-dblpebxbde, dblp: "41/134"}
+  - {id: name:e-gabriela-garza-dblpedxdicb, dblp: "43/3821"}
+  - {id: name:elisabeth-andre-dblpaxeandre, dblp: "a/EAndre"}
+  - {id: name:franck-multon-dblpiaxdahc, dblp: "80/3072"}
+  - {id: name:giorgio-p-faconti-dblpfxgiorgiopfaconti, dblp: "f/GiorgioPFaconti"}
+  - {id: name:giulia-cassano-dblpajxdcc, dblp: "09/322"}
+  - {id: name:graeme-ritchie-dblpadxbigd, dblp: "03/1863"}
+  - {id: name:helmut-horacek-dblpaaxfbai, dblp: "00/5108"}
+  - {id: name:hiroshi-nakagawa-dblphbxcfhb, dblp: "71/2571"}
+  - {id: name:j-c-martin-dblpfdxgbid, dblp: "53/6183"}
+  - {id: name:jacques-siroux-dblpjbxbgdf, dblp: "91/1635"}
+  - {id: name:john-lee-dblpbhixijaa, dblp: "178/8900"}
+  - {id: name:karen-kuhn-dblpdbxbhhi, dblp: "31/1778"}
+  - {id: name:knut-hartmann-dblpbexffce, dblp: "14/5524"}
+  - {id: name:laurent-romary-dblpcbxecci, dblp: "21/4228"}
+  - {id: name:luis-a-pineda-dblppxluisalbertopineda, dblp: "p/LuisAlbertoPineda"}
+  - {id: name:marc-guyomard-dblpcixdija, dblp: "28/3890"}
+  - {id: name:masao-sakauchi-dblpsxmasaosakauchi, dblp: "s/MasaoSakauchi"}
+  - {id: name:michael-streit-dblphexgeh, dblp: "74/647"}
+  - {id: name:mieke-massink-dblphjxbhce, dblp: "79/1724"}
+  - {id: name:sharon-oviatt-dblpoxsharonloviatt, dblp: "o/SharonLOviatt"}
+  - {id: name:stig-w-jorgensen-dblphcxfabi, dblp: "72/5018"}
+  - {id: name:thomas-rist-dblpibxccj, dblp: "81/229"}
+  - {id: name:tsuneaki-kato-dblpadxeced, dblp: "03/4243"}
+  - {id: name:walter-gerbino-dblpagxbej, dblp: "06/149"}
+  - {id: name:yoshitomo-yaginuma-dblpdcxbaai, dblp: "32/1008"}
+  - {id: name:yukiko-i-nakano-dblpcjxficd, dblp: "29/5823"}

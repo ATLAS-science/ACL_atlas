@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,CrowS-Pairs-NL: A Benchmark to Evaluate Dutch Stereotype Bias in LLMs,Jens van der Weide; Dong Nguyen; Marianne Schaaphok; Roos M. Bakker,,,stereacult2026.txt
+1,2026,paper,Lost in Translation: Cross-Cultural Bias in LLM-Assisted Medical Symptom Interpretation,Yuting Tian; Salar Khaleghzadegan; Benjamin Huh; Yash Raj; Gena Heng,,,stereacult2026.txt
+1,2026,paper,Exploratory As-Analyzed No-Detection of Culturally-Marked Predicate-Triggered PII Amplification in a Synthetic-English RAG Probe: A Predicate-Resource-Confounded Audit,Yanhang Li; Zhichao Fan; Zexin Zhuang,,,stereacult2026.txt
+1,2026,paper,Controlling Cross-Lingual Answer Distributions in Language Models: Enabling Transfer of Factual Preferences,Lukas Ellinger; Alexander Manev; Georg Groh,,,stereacult2026.txt
+1,2026,paper,Counterfactual Auditing of Cross-Cultural Variation in LLM-Generated Medical Advice,Hyunwoo Yoo; Gail Rosen,,,stereacult2026.txt
+1,2026,paper,Stereotyped by Silence: How LLMs Erase Northeast Indian Languages Through Omission and Orthographic Corruption,Badal Nyalang,,,stereacult2026.txt
+1,2026,paper,Whose Pragmatics? Cultural Grounding as a Bottleneck for Stereotype Detection in Egyptian Arabic Social Media,Samar A. Assem,,,stereacult2026.txt
+1,2026,paper,Measuring Semantic Flow Without Direction: A Rhizomatic Protocol for Stereotype Translation in Cross-Cultural Language Technology,Gustavo Aviña Cerecer,,,stereacult2026.txt
+1,2026,paper,Signals Are Not States: Neuro-Symbolic Safeguards for Culturally Aware Classroom AI,Sina Bagheri Nezhad,,,stereacult2026.txt
+1,2026,paper,AmchiBias: Measuring Stereotypical Bias in Goan Identity Groups with a Minimal Pair Dataset in English and Konkani,Michelle Barbosa; Sebastian Padó; Franziska Weeber,,,stereacult2026.txt
+1,2026,paper,Translation Is Not Representation: English-Hub Routing in Cross-Lingual Bias Benchmarks,Hak Hyun Kim; Benjamin Huh,,,stereacult2026.txt
+1,2026,paper,IndicSteer: Inference-Time Safety Steering for Indic LLMs,Ruhaib Muhammad; Saahas Vijayalakshmi Rajaram; Suriya Priyan Durairaj,,,stereacult2026.txt
+1,2026,session,Organizers,,,,stereacult2026.txt
+1,2026,talk,Organizing committee,Weicheng Ma (organizer); Soroush Vosoughi (organizer); Nabeel Gillani (organizer); Rolando Coto-Solano (organizer),Organizers,,stereacult2026.txt

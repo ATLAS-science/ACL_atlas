@@ -1,0 +1,23 @@
+edition,year,kind,title,people,session,track,programme
+1,2007,paper,"Multi-Component Tree Adjoining Grammars, Dependency Graph Models, and Linguistic Analyses",Joan Chen-Main; Aravind Joshi,,,deepling2007.txt
+1,2007,paper,Perceptron Training for a Wide-Coverage Lexicalized-Grammar Parser,Stephen Clark; James R. Curran,,,deepling2007.txt
+1,2007,paper,Filling Statistics with Linguistics – Property Design for the Disambiguation of German LFG Parses,Martin Forst,,,deepling2007.txt
+1,2007,paper,Exploiting Semantic Information for HPSG Parse Selection,Sanae Fujita; Francis Bond; Stephan Oepen; Takaaki Tanaka,,,deepling2007.txt
+1,2007,paper,Deep Grammars in a Tree Labeling Approach to Syntax-based Statistical Machine Translation,Mark Hopkins; Jonas Kuhn,,,deepling2007.txt
+1,2007,paper,Question Answering based on Semantic Roles,Michael Kaisser; Bonnie Webber,,,deepling2007.txt
+1,2007,paper,Deep Linguistic Processing for Spoken Dialogue Systems,James Allen; Myroslava O. Dzikovska; Mehdi Manshadi; Mary Swift,,,deepling2007.txt
+1,2007,paper,Self- or Pre-Tuning? Deep Linguistic Processing of Language Variants,António Branco; Francisco Costa,,,deepling2007.txt
+1,2007,paper,Pruning the Search Space of a Hand-Crafted Parsing System with a Probabilistic Parser,Aoife Cahill; Tracy Holloway King; John T. Maxwell III,,,deepling2007.txt
+1,2007,paper,Semantic Composition with (Robust) Minimal Recursion Semantics,Ann Copestake,,,deepling2007.txt
+1,2007,paper,A Task-based Comparison of Information Extraction Pattern Models,Mark Greenwood; Mark Stevenson,,,deepling2007.txt
+1,2007,paper,Creating a Systemic Functional Grammar Corpus from the Penn Treebank,Matthew Honnibal; James R. Curran,,,deepling2007.txt
+1,2007,paper,Verb Valency Semantic Representation for Deep Linguistic Processing,Aleš Horák; Karel Pala; Marie Duží; Pavel Materna,,,deepling2007.txt
+1,2007,paper,The Spanish Resource Grammar: Pre-processing Strategy and Lexical Acquisition,Montserrat Marimon; Núria Bel; Sergio Espeja; Natalia Seghezzi,,,deepling2007.txt
+1,2007,paper,Extracting a Verb Lexicon for Deep Parsing from FrameNet,Mark McConville; Myroslava O. Dzikovska,,,deepling2007.txt
+1,2007,paper,"Fips, A “Deep” Linguistic Multilingual Parser",Eric Wehrli,,,deepling2007.txt
+1,2007,paper,Partial Parse Selection for Robust Deep Processing,Yi Zhang; Valia Kordoni; Erin Fitzgerald,,,deepling2007.txt
+1,2007,paper,Validation and Regression Testing for a Cross-linguistic Grammar Resource,Emily M. Bender; Laurie Poulson; Scott Drellishak; Chris Evans,,,deepling2007.txt
+1,2007,paper,Local Ambiguity Packing and Discontinuity in German,Berthold Crysmann,,,deepling2007.txt
+1,2007,paper,The Corpus and the Lexicon: Standardising Deep Lexical Acquisition Evaluation,Yi Zhang; Timothy Baldwin; Valia Kordoni,,,deepling2007.txt
+1,2007,session,Organizers,,,,deepling2007.txt
+1,2007,talk,Organizing committee,Timothy Baldwin (organizer); Mark Dras (organizer); Julia Hockenmaier (organizer); Tracy Holloway King (organizer); Gertjan van Noord (organizer),Organizers,,deepling2007.txt

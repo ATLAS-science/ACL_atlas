@@ -1,0 +1,23 @@
+# Discourse Markers 1998, held with ACL 1998
+# source: https://aclanthology.org/volumes/W98-3/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+A surface-based approach to identifying discourse markers and elementary textual units in unrestricted texts | Daniel Marcu {Daniel Marcu Dblpafxfdcg}
+Identifying the Linguistic Correlates of Rhetorical Relations | Simon H. Corston-Oliver {Simon H. Corston-Oliver Dblpjcxgbii}
+Enriching Automated Essay Scoring Using Discourse Marking | Jill Burstein {Jill Burstein Dblpbixgbgj}; Karen Kukich {Karen Kukich Dblpecxfebd}; Susanne Wolff {Susanne Wolff Dblpeexjaj}; Chi Lu {Chi Lu Dblpdbxdjfj}; Martin Chodorow {Martin Chodorow Dblpeexjgc}
+Representing temporal discourse markers for generation purposes | Brigitte Grote {Brigitte Grote Dblpbaxcdfd}
+On classifying connectives and coherence relations | Liesbeth Degand {Liesbeth Degand Dblphcxfifg}
+Lexical marking of discourse relations - some experimental findings | Claudia Soria {Claudia Soria Dblpjfxdbhj}; Giacomo Ferrari {Giacomo Ferrari Dblpigxgafi}
+Meta-discourse markers and problem-structuring in scientific articles | Simone Teufel {Simone Teufel Dblpgbxgece}
+Linguistic ways for expressing a discourse relation in a lexicalized text generation system | Laurence Danlos {Laurence Danlos Dblpbfxcbfe}
+Similarity and contrast relations and inductive rules | Alistair Knott {Alistair Knott Dblpfjxdjbf}
+Temporal Discourse Markers and the Flow of Events | Frank Schilder {Frank Schilder Dblpcbxcebj}
+Some Exotic Discourse Markers of Spoken Dialog | Nigel Ward {Nigel Ward Dblphfxcbda}
+Lexical Marking and the Recovery of Discourse Structure | Kathleen Dahlgren {Kathleen Dahlgren Dblpgexbaha}
+Discourse Relations versus Discourse Marker Relations | Jacques Jayez {Jacques Jayez Dblpigxbgcc}; Corinne Rossari {Corinne Rossari Dblpbgxggej}
+Signalling in written text: a corpus-based approach | Marie-Paule Pery-Woodley {Marie-Paule Pery-Woodley Dblpfixfegj}
+Anchoring a Lexicalized Tree-Adjoining Grammar for Discourse | Bonnie Lynn Webber {Bonnie Lynn Webber Dblpjfxehdd}; Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}
+Discourse Markers in Spontaneous Dialogue: A Corpus based study of Japanese and English | Masahito Kawamori {Masahito Kawamori Dblphgxfcde}; Takeshi Kawabata {Takeshi Kawabata Dblpjjxfefg}; Akira Shimazu {Akira Shimazu Dblphdxbahg}
+Cue Phrase Selection in Instruction Dialogue Using Machine Learning | Yukiko I. Nakano {Yukiko I. Nakano Dblpcjxficd}; Tsuneaki Kato {Tsuneaki Kato Dblpadxeced}
+Automatic Disambiguation of Discourse Particles | Kerstin Fischer {Kerstin Fischer Dblpfdxghh}; Hans Brandt-Pook {Hans Brandt-Pook Dblpicxfffa}
+Lexical, Prosodic, and Syntactic Cues for Dialog Acts | Daniel Jurafsky {Daniel Jurafsky Dblpdbxjif}; Elizabeth Shriberg {Elizabeth Shriberg Dblpfdxcgii}; Barbara Fox {Barbara Fox Dblpfexfjib}; Traci Curl

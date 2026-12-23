@@ -1,0 +1,35 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Fine-Tuning Large Language Models for Relation Extraction within a Retrieval-Augmented Generation Framework,Sefika Efeoglu; Adrian Paschke,,,xllm2025.txt
+1,2025,paper,Benchmarking Table Extraction: Multimodal LLMs vs Traditional OCR,Guilherme Nunes; Vitor Rolla; Duarte Pereira; Vasco Alves; Andre Carreiro; Márcia Baptista,,,xllm2025.txt
+1,2025,paper,Injecting Structured Knowledge into LLMs via Graph Neural Networks,Zichao Li; Zong Ke; Puning Zhao,,,xllm2025.txt
+1,2025,paper,Regular-pattern-sensitive CRFs for Distant Label Interactions,Sean Papay; Roman Klinger; Sebastian Padó,,,xllm2025.txt
+1,2025,paper,From Syntax to Semantics: Evaluating the Impact of Linguistic Structures on LLM-Based Information Extraction,Anushka Swarup; Avanti Bhandarkar; Ronald Wilson; Tianyu Pan; Damon Woodard,,,xllm2025.txt
+1,2025,paper,Detecting Referring Expressions in Visually Grounded Dialogue with Autoregressive Language Models,Bram Willemsen; Gabriel Skantze,,,xllm2025.txt
+1,2025,paper,Exploring Multilingual Probing in Large Language Models: A Cross-Language Analysis,Daoyang Li; Haiyan Zhao; Qingcheng Zeng; Mengnan Du,,,xllm2025.txt
+1,2025,paper,Self-Contrastive Loop of Thought Method for Text-to-SQL Based on Large Language Model,Fengrui Kang; Mingxi Tan; Xianying Huang; Shiju Yang,,,xllm2025.txt
+1,2025,paper,Combining Automated and Manual Data for Effective Downstream Fine-Tuning of Transformers for Low-Resource Language Applications,Ulyana Isaeva; Danil Astafurov; Nikita Martynov,,,xllm2025.txt
+1,2025,paper,Seamlessly Integrating Tree-Based Positional Embeddings into Transformer Models for Source Code Representation,Patryk Bartkowiak; Filip Graliński,,,xllm2025.txt
+1,2025,paper,Enhancing AMR Parsing with Group Relative Policy Optimization,Botond Barta; Endre Hamerlik; Milán Nyist; Masato Ito; Judit Acs,,,xllm2025.txt
+1,2025,paper,Structure Modeling Approach for UD Parsing of Historical Modern Japanese,Hiroaki Ozaki; Mai Omura; Kanako Komiya; Masayuki Asahara; Toshinobu Ogiso,,,xllm2025.txt
+1,2025,paper,BARTABSA++: Revisiting BARTABSA with Decoder LLMs,Jan Pfister; Tom Völker; Anton Vlasjuk; Andreas Hotho,,,xllm2025.txt
+1,2025,paper,Typed-RAG: Type-Aware Decomposition of Non-Factoid Questions for Retrieval-Augmented Generation,DongGeon Lee; Ahjeong Park; Hyeri Lee; Hyeonseo Nam; Yunho Maeng,,,xllm2025.txt
+1,2025,paper,Do we still need Human Annotators? Prompting Large Language Models for Aspect Sentiment Quad Prediction,Nils Constantin Hellwig; Jakob Fehle; Udo Kruschwitz; Christian Wolff,,,xllm2025.txt
+1,2025,paper,Can LLMs Interpret and Leverage Structured Linguistic Representations? A Case Study with AMRs,Ankush Raut; Xiaofeng Zhu; Maria Leonor Pacheco,,,xllm2025.txt
+1,2025,paper,LLM Dependency Parsing with In-Context Rules,Michael Ginn; Alexis Palmer,,,xllm2025.txt
+1,2025,paper,Cognitive Mirroring for DocRE: A Self-Supervised Iterative Reflection Framework with Triplet-Centric Explicit and Implicit Feedback,Xu Han; Bo Wang; Yueheng Sun; Dongming Zhao; Zongfeng Qu; Ruifang He; Yuexian Hou; Qinghua Hu,,,xllm2025.txt
+1,2025,paper,Cross-Document Event-Keyed Summarization,William Walden; Pavlo Kuchmiichuk; Alexander Martin; Chihsheng Jin; Angela Cao; Claire Sun; Curisia Allen; Aaron Steven White,,,xllm2025.txt
+1,2025,paper,Transfer of Structural Knowledge from Synthetic Languages,Mikhail Budnikov; Ivan Yamshchikov,,,xllm2025.txt
+1,2025,paper,Language Models are Universal Embedders,Xin Zhang; Zehan Li; Yanzhao Zhang; Dingkun Long; Pengjun Xie; Meishan Zhang; Min Zhang,,,xllm2025.txt
+1,2025,paper,DiaDP@XLLM25: Advancing Chinese Dialogue Parsing via Unified Pretrained Language Models and Biaffine Dependency Scoring,Shuoqiu Duan; Xiaoliang Chen; Duoqian Miao; Xu Gu; Xianyong Li; Yajun Du,,,xllm2025.txt
+1,2025,paper,LLMSR@XLLM25: Less is More: Enhancing Structured Multi-Agent Reasoning via Quality-Guided Distillation,Jiahao Yuan; Xingzhe Sun; Xing Yu; Jingwen Wang; Dehui Du; Zhiqing Cui; Zixiang Di,,,xllm2025.txt
+1,2025,paper,SpeechEE@XLLM25: End-to-End Structured Event Extraction from Speech,Soham Chaudhuri; Diganta Biswas; Dipanjan Saha; Dipankar Das; Sivaji Bandyopadhyay,,,xllm2025.txt
+1,2025,paper,DocIE@XLLM25: ZeroSemble - Robust and Efficient Zero-Shot Document Information Extraction with Heterogeneous Large Language Model Ensembles,Nguyen Pham Hoang Le; An Dinh Thien; Son T. Luu; Kiet Van Nguyen,,,xllm2025.txt
+1,2025,paper,DocIE@XLLM25: In-Context Learning for Information Extraction using Fully Synthetic Demonstrations,Nicholas Popovic; Ashish Kangen; Tim Schopf; Michael Färber,,,xllm2025.txt
+1,2025,paper,LLMSR@XLLM25: Integrating Reasoning Prompt Strategies with Structural Prompt Formats for Enhanced Logical Inference,Le Tai; Thin Van,,,xllm2025.txt
+1,2025,paper,DocIE@XLLM25: UIEPrompter: A Unified Training-Free Framework for universal document-level information extraction via Structured Prompt,Chengfeng Qiu; Lifeng Zhou; Kaifeng Wei; Yuke Li,,,xllm2025.txt
+1,2025,paper,LLMSR@XLLM25: SWRV: Empowering Self-Verification of Small Language Models through Step-wise Reasoning and Verification,Danchun Chen,,,xllm2025.txt
+1,2025,paper,LLMSR@XLLM25: An Empirical Study of LLM for Structural Reasoning,Xinye Li; Mingqi Wan; Dianbo Sui,,,xllm2025.txt
+1,2025,paper,LLMSR@XLLM25: A Language Model-Based Pipeline for Structured Reasoning Data Construction,Hongrui Xing; Xinzhang Liu; Zhuo Jiang; Zhihao Yang; Yitong Yao; Zihan Wang; Wenmin Deng; Chao Wang; Shuangyong Song; Wang Yang; Zhongjiang He; Yongxiang Li,,,xllm2025.txt
+1,2025,paper,SpeechEE@XLLM25: Retrieval-Enhanced Few-Shot Prompting for Speech Event Extraction,Máté Gedeon,,,xllm2025.txt
+1,2025,session,Organizers,,,,xllm2025.txt
+1,2025,talk,Organizing committee,Hao Fei (organizer); Kewei Tu (organizer); Yuhui Zhang (organizer); Xiang Hu (organizer); Wenjuan Han (organizer); Zixia Jia (organizer); Zilong Zheng (organizer); Yixin Cao (organizer); Meishan Zhang (organizer); Wei Lu (organizer); N. Siddharth (organizer); Lilja Øvrelid (organizer); Nianwen Xue (organizer); Yue Zhang (organizer),Organizers,,xllm2025.txt

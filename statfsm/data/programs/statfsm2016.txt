@@ -1,0 +1,14 @@
+# StatFSM 2016, held with ACL 2016
+# source: https://aclanthology.org/volumes/W16-24/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Equivalences between Ranked and Unranked Weighted Tree Automata via Binarization | Toni Dietze {Toni Dietze Dblpbgjxjjib}
+Adaptive Importance Sampling from Finite State Automata | Christoph Teichmann {Christoph Teichmann Dblpbggxbhdi}; Kasimir Wansing; Alexander Koller {Alexander Koller Dblpfcxdeag}
+Transition-based dependency parsing as latent-variable constituent parsing | Mark-Jan Nederhof {Mark-Jan Nederhof Dblpidxbgf}
+Distributed representation and estimation of WFST-based n-gram models | Cyril Allauzen {Cyril Allauzen Dblpifxcgif}; Michael Riley {Michael Riley Dblphdxjce}; Brian Roark {Brian Roark Dblpajxceg}
+Learning Transducer Models for Morphological Analysis from Example Inflections | Markus Forsberg {Markus Forsberg Dblpbdxfgga}; Mans Hulden {Mans Hulden Dblpgjxbgcf}
+Data-Driven Spelling Correction using Weighted Finite-State Methods | Miikka Silfverberg {Miikka Silfverberg Dblpjjxghbk}; Pekka Kauppinen {Pekka Kauppinen Dblpcbbxhfcf}; Krister Lindén {Krister Lindén Dblphhxbfbg}
+EM-Training for Weighted Aligned Hypergraph Bimorphisms | Frank Drewes {Frank Drewes Dblpdxfrankdrewes}; Kilian Gebhardt {Kilian Gebhardt Dblpbddxcfgf}; Heiko Vogler {Heiko Vogler Dblpvxheikovogler}
+On the Correspondence between Compositional Matrix-Space Models of Language and Weighted Automata | Shima Asaadi {Shima Asaadi Dblpcbaxgage}; Sebastian Rudolph {Sebastian Rudolph Dblphjxggdd}
+Pynini: A Python library for weighted finite-state grammar compilation | Kyle Gorman {Kyle Gorman Dblphfxjcei}
+@session Organizers |
+@talk Organizing committee | Bryan Jurish {Bryan Jurish Dblpicxbaie} [organizer]; Andreas Maletti {Andreas Maletti Dblpeixdfjb} [organizer]; Kay-Michael Würzner {Kay-Michael Würzner Dblpfgxhhdh} [organizer]; Uwe Springmann {Uwe Springmann Dblpbefxgifa} [organizer]

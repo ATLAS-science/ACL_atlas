@@ -1,0 +1,14 @@
+# MAGMaR 2025, held with ACL 2025
+# source: https://aclanthology.org/volumes/2025.magmar-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+MultiReflect: Multimodal Self-Reflective RAG-based Automated Fact-Checking | Uku Kangur {Uku Kangur Dblpdiaxdbgd}; Krish Agrawal {Krish Agrawal Dblpdhjxgcdd}; Yashashvi Singh; Ahmed Sabir {Ahmed Sabir Dblpcchxgfhh}; Rajesh Sharma {Rajesh Sharma Dblpbgxhgjbyc}
+CollEX – A Multimodal Agentic RAG System Enabling Interactive Exploration of Scientific Collections | Florian Schneider {Florian Schneider Dblpebxijaeyb}; Narges Baba Ahmadi {Narges Baba Ahmadi Dblpeafxcijc}; Niloufar Baba Ahmadi {Niloufar Baba Ahmadi Dblpeafxedah}; Iris Vogel {Iris Vogel Dblpeafxdfbe}; Martin Semmann {Martin Semmann Dblpgaxbabbi}; Chris Biemann {Chris Biemann Dblpcaxgbaa}
+VoxRAG: A Step Toward Transcription-Free RAG Systems in Spoken Question Answering | Zackary Rackauckas {Zackary Rackauckas Dblpdghxjcfb}; Julia Hirschberg {Julia Hirschberg Dblphxjuliahirschberg}
+Cross-modal Clustering-based Retrieval for Scalable and Robust Image Captioning | Jingyi You {Jingyi You Dblpcgjxghdj}; Hiroshi Sasaki {Hiroshi Sasaki Dblpghxciagyj}; Kazuma Kadowaki {Kazuma Kadowaki Dblpebxhgfc}
+Multimodal Retrieval-Augmented Generation: Unified Information Processing Across Text, Image, Table, and Video Modalities | Nazarii Drushchak {Nazarii Drushchak Dblpdeaxdjha}; Nataliya Polyakovska {Nataliya Polyakovska Dblpcdfxghcf}; Maryna Bautina; Taras Semenchenko {Taras Semenchenko Dblpedexghhd}; Jakub Koscielecki; Wojciech Sykala; Michal Wegrzynowski
+Making LVLMs Look Twice: Contrastive Decoding with Contrast Images | Avshalom Manevich {Avshalom Manevich Dblpddixagig}; Reut Tsarfaty {Reut Tsarfaty Dblpcbxdhbg}
+MT2ST: Adaptive Multi-Task to Single-Task Learning | Dong Liu {Dong Liu Dblpjixbhdh}; Yanxuan Yu {Yanxuan Yu Dblpdjfxghhi}
+Cross-Modal Augmentation for Low-Resource Language Understanding and Generation | Zichao Li; Zong Ke {Zong Ke Dblpdjexijdg}
+FORTIFY: Generative Model Fine-tuning with ORPO for ReTrieval Expansion of InFormal NoisY Text | Dan DeGenaro {Dan DeGenaro Dblpddgxgcig}; Eugene Yang {Eugene Yang Dblpbchxaeicyb}; David Etter {David Etter Dblpahxgcfi}; Cameron Carpenter {Cameron Carpenter Dblpdexjhjj}; Kate Sanders {Kate Sanders Dblpagxfigdyc}; Alexander Martin {Alexander Martin Dblpdfcxdbje}; Kenton Murray {Kenton Murray Dblpbjcxcaij}; Reno Kriz {Reno Kriz Dblpccaxcaab}
+@session Organizers |
+@talk Organizing committee | Reno Kriz {Reno Kriz Dblpccaxcaab} [organizer]; Kenton Murray {Kenton Murray Dblpbjcxcaij} [organizer]

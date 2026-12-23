@@ -1,0 +1,10 @@
+# LNLS 2022, held with ACL 2022
+# source: https://aclanthology.org/volumes/2022.lnls-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Finding Sub-task Structure with Natural Language Instruction | Ryokan Ri {Ryokan Ri Dblpcfexjfjg}; Yufang Hou {Yufang Hou Dblpifxbabdbyb}; Radu Marinescu {Radu Marinescu Dblpmxradumarinescuc}; Akihiro Kishimoto {Akihiro Kishimoto Dblpehxdbei}
+GrammarSHAP: An Efficient Model-Agnostic and Structure-Aware NLP Explainer | Edoardo Mosca {Edoardo Mosca Dblpihxdjj}; Defne Demirtürk; Luca Mülln {Luca Mülln Dblpdjbxcjdd}; Fabio Raffagnato; Georg Groh {Georg Groh Dblpajxfddf}
+Single-Turn Debate Does Not Help Humans Answer Hard Reading-Comprehension Questions | Alicia Parrish {Alicia Parrish Dblpceixhfee}; Harsh Trivedi {Harsh Trivedi Dblpjfxjfig}; Ethan Perez {Ethan Perez Dblpbjcxbibc}; Angelica Chen {Angelica Chen Dblpcebxfijc}; Nikita Nangia {Nikita Nangia Dblpbjjxcdjh}; Jason Phang {Jason Phang Dblpcchxdbhe}; Samuel R. Bowman {Samuel R. Bowman Dblpbbgxafac}
+When Can Models Learn From Explanations? A Formal Framework for Understanding the Roles of Explanation Data | Peter Hase {Peter Hase Dblpfbxfbfd}; Mohit Bansal {Mohit Bansal Dblpdcxfced}
+A survey on improving NLP models with human explanations | Mareike Hartmann {Mareike Hartmann Dblpcagxgifj}; Daniel Sonntag {Daniel Sonntag Dblpidxfifi}
+@session Organizers |
+@talk Organizing committee | Jacob Andreas {Jacob Andreas Dblpjhxibfe} [organizer]; Karthik Narasimhan {Karthik Narasimhan Dblpbehxadcc} [organizer]; Aida Nematzadeh {Aida Nematzadeh Dblpbfdxjffg} [organizer]

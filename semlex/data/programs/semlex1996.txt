@@ -1,0 +1,15 @@
+# Semantic Lexicons 1996, held with ACL 1996
+# source: https://aclanthology.org/volumes/W96-3/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: the ACL Anthology does not name the organizers.
+Breadth and Depth of Semantic Lexicons - Notes on the Workshop | Evelyne Viegas {Evelyne Viegas Dblpaaxecdd}
+How Language Structures Concepts - an Outline | Leonard Talmy {Leonard Talmy Dblpedxcidf}
+Controlling the Application of Lexical Rules | Ted Briscoe {Ted Briscoe Dblpagxgccc}; Ann Copestake {Ann Copestake Dblphdxfiab}
+Using Lexical Semantic Techniques to Classify Free-Responses | Jill Burstein {Jill Burstein Dblpbixgbgj}; Randy Kaplan {Randy Kaplan Dblpcexedib}; Susanne Wolff {Susanne Wolff Dblpeexjaj}; Chi Lu {Chi Lu Dblpdbxdjfj}
+Acquisition of Computational-Semantic Lexicons from Machine Readable Lexical Resources | Jason J.S. Chang {Jason J.S. Chang Dblpjdxgeb}; J.N. Chen
+Acquisition of Semantic Lexicons: Using Word Sense Disambiguation to Improve Precision | Bonnie J. Dorr {Bonnie J. Dorr Dblpdxbonniejdorr}; Doug Jones {Doug Jones Dblpcajxeffe}
+The Lexical Semantics of English Count and Mass Nouns | Brendan S. Gillon {Brendan S. Gillon Dblpifxgfac}
+Lexical Rules is Italicized | Stephen Helmreich {Stephen Helmreich Dblpgdxbgcb}; David Farwell {David Farwell Dblpadxcgdj}
+Qualia Structure and the Compositional Interpretation of Compounds | Michael Johnston {Michael Johnston Dblphhxcfcj}; Federica Busa {Federica Busa Dblpbbgxaabc}
+Lexical Rules for Deverbal Adjectives | Victor Raskin {Victor Raskin Dblpcexcaca}; Sergei Nirenburg {Sergei Nirenburg Dblpcixfegf}
+Morphological Productivity in the Lexicon | Onur T. Sehitoglu {Onur T. Sehitoglu Dblpfgxbfcd}; H. Cem Bozsahin {H. Cem Bozsahin Dblpddxdeje}

@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,paper,Competence and Performance Grammar in Incremental Processing,Vincenzo Lombardo; Alessandro Mazzei; Patrick Sturt,,,incparse2004.txt
+1,2004,paper,Stochastically Evaluating the Validity of Partial Parse Trees in Incremental Parsing,Yoshihide Kato; Shigeki Matsubara; Yasuyoshi Inagaki,,,incparse2004.txt
+1,2004,paper,Efficient Incremental Beam-Search Parsing with Generative and Discriminative Models,Brian Roark,,,incparse2004.txt
+1,2004,paper,Incremental Parsing with Reference Interaction,Scott C. Stoness; Joel Tetreault; James Allen,,,incparse2004.txt
+1,2004,paper,Lookahead in Deterministic Left-Corner Parsing,James Henderson,,,incparse2004.txt
+1,2004,paper,An Efficient Algorithm to Induce Minimum Average Lookahead Grammars for Incremental LR Parsing,Dekai Wu; Yihai Shen,,,incparse2004.txt
+1,2004,paper,A Statistical Constraint Dependency Grammar (CDG) Parser,Wen Wang; Mary P. Harper,,,incparse2004.txt
+1,2004,paper,Incrementality in Deterministic Dependency Parsing,Joakim Nivre,,,incparse2004.txt
+1,2004,paper,The Information-Processing Difficulty of Incremental Parsing,John Hale,,,incparse2004.txt
+1,2004,paper,Incrementality in Syntactic Processing: Computational Models and Experimental Evidence,Patrick Sturt,,,incparse2004.txt
+1,2004,paper,Dynamic Dependency Parsing,Michael Daum,,,incparse2004.txt
+1,2004,paper,"Incremental Parsing, or Incremental Grammar?",Matthew Purver; Ruth Kempson,,,incparse2004.txt
+1,2004,paper,Modeling Sentence Processing in ACT-R,Shravan Vasishth; Richard L. Lewis,,,incparse2004.txt
