@@ -2,8 +2,7 @@
 # source: https://aclanthology.org/events/acl-1984/ (data of the ACL Anthology, https://github.com/acl-org/acl-anthology, read 2026-12-23)
 # the ids of the authors: https://dblp.org/db/conf/acl/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # programme: https://aclanthology.org/P84-1000.pdf (read 2026-12-23)
-#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 115 papers of the proceedings placed in their sessions, 5 talks only in the programme, 1 papers of the proceedings not named in the programme (kept at the top), 5 papers of the programme not in the proceedings (left out)
-Semantic Relevance and Aspect Dependency in a Given Subject Domain: Contents-driven algorithmic processing of fuzzy wordmeanings to form dynamic stereotype representations | Burghard B. Rieger {Burghard B. Rieger Dblprxburghardbrieger}
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 116 papers of the proceedings placed in their sessions, 5 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 4 papers of the programme not in the proceedings (left out)
 @session Invited Papers | 
 @invited User Models in Dialog Systems | Wolfgang Wahlster {Wolfgang Wahlster Dblpwxwolfgangwahlster}
 @invited Functional Unification Grammar: A Formalism for Machine Translation | Martin Kay {Martin Kay Dblpccxeead}
@@ -102,6 +101,7 @@ Building a Large Knowledge Base for a Natural Language System | Jerry R. Hobbs {
 Linguistically Motivated Descriptive Term Selection | K. Sparck Jones {K. Sparck Jones Dblpjxkarensparckjones}; J.I. Tait {J.I. Tait Dblptxjohntait}
 @session Inference and Semantics | 
 Inferencing on Linguistically Based Semantic Structures | Eva Hajičová {Eva Hajičová Dblpgexdfed}; Milena Hnátková {Milena Hnátková Dblpigxcadb}
+Semantic Relevance and Aspect Dependency in a Given Subject Domain: Contents-driven algorithmic processing of fuzzy wordmeanings to form dynamic stereotype representations | Burghard B. Rieger {Burghard B. Rieger Dblprxburghardbrieger}
 @session Pragmatics | 
 A Plan Recognition Model for Clarification Subdialogues | Diane J. Litman {Diane Litman Dblplxdianejlitman}; James F. Allen {James F. Allen Dblpaxjfallen}
 A Computational Theory of Dispositions | Lotfi A. Zadeh {Lotfi A. Zadeh Dblpzxlazadeh}
