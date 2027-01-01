@@ -84,7 +84,6 @@ framesem	Frame Semantics	Frame Semantics in NLP: A Workshop in Honor of Chuck Fi
 illvi	ILLVI	Workshop on Interactive Language Learning, Visualization, and Interfaces	people and learning programs that work on language together
 keyphrase	Keyphrase Extraction	Workshop on Novel Computational Approaches to Keyphrase Extraction	choosing the few words that say what a text is about
 statfsm	StatFSM	Workshop on Statistical NLP and Weighted Automata	simple machines with states and weights that read and write sentences
-mrqa	MRQA	Workshop on Machine Reading for Question Answering	a program reads a page and answers questions about it
 relnln	Linguistic Structure in Neural NLP	Workshop on the Relevance of Linguistic Structure in Neural Architectures for NLP	whether neural networks still need grammar
 challengehml	Challenge-HML	Grand Challenge and Workshop on Human Multimodal Language	understanding words, voice and face together
 dlfl	Deep Learning and Formal Languages	Workshop on Deep Learning and Formal Languages: Building Bridges	what kinds of strict artificial languages a neural network can learn
