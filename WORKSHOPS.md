@@ -67,7 +67,6 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [MetaNLP](https://atlas-science.github.io/ACL_atlas/metanlp/) | Workshop on Meta Learning and Its Applications to Natural Language Processing | 2021 | 9 |
 | [ML4AL](https://atlas-science.github.io/ACL_atlas/ml4al/) | Workshop on Machine Learning for Ancient Languages | 2024 | 26 |
 | [Mobile Language Processing](https://atlas-science.github.io/ACL_atlas/mobilelp/) | Workshop on Mobile Language Processing | 2008 | 7 |
-| [MRQA](https://atlas-science.github.io/ACL_atlas/mrqa/) | Workshop on Machine Reading for Question Answering | 2018 | 11 |
 | [Multilingual Named Entities](https://atlas-science.github.io/ACL_atlas/mlner/) | Workshop on Multilingual and Mixed-language Named Entity Recognition | 2003 | 9 |
 | [Multimedia Reference](https://atlas-science.github.io/ACL_atlas/multimref/) | Workshop on Referring Phenomena in a Multimedia Context and their Computational Treatment | 1997 | 16 |
 | [NeSp-NLP](https://atlas-science.github.io/ACL_atlas/nespnlp/) | Workshop on Negation and Speculation in Natural Language Processing | 2010 | 14 |

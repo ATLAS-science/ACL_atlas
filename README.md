@@ -24,7 +24,7 @@ build are in [`data/stats.json`](data/stats.json).
 - **Programmes**: sessions, session chairs, invited talks and panels, where a programme was found (see below), and tutorials.
   They are shown with a label and counted apart from the papers.
 - **Journal papers**: papers of the journals *TACL* and *Computational Linguistics* that were presented at the conference (2013-2020, 2023-2026).
-- **Workshops**: 111 workshops that were held only together with ACL are atlases of their own, because they have
+- **Workshops**: 110 workshops that were held only together with ACL are atlases of their own, because they have
   their own organizers. The list is in [WORKSHOPS.md](WORKSHOPS.md). Their papers are not counted as ACL papers.
   Workshops that were also held with other conferences are in
   [NLP-Workshops_atlas](https://github.com/ATLAS-science/NLP-Workshops_atlas) and
